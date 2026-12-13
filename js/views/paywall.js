@@ -23,7 +23,7 @@ export async function renderPaywall(root, reason) {
   if (isPro()) {
     root.innerHTML = `<div class="page"><div class="empty">
       <div class="soon-ic">${icon('star')}</div><h2>You’re on Loopkeeper Pro</h2>
-      <p>${proPlan() === 'preview' ? 'Preview mode is on for testing.' : 'Thank you for supporting an independent app.'}</p>
+      <p>Thank you for supporting an independent app.</p>
       <a class="btn btn-primary" href="https://play.google.com/store/account/subscriptions">Manage subscription</a>
       <a class="btn btn-ghost" href="#/home">Back to app</a></div></div>`;
     return;
@@ -83,6 +83,7 @@ export async function renderPaywall(root, reason) {
     const r = await purchase(sel);
     $('#buy', root).disabled = false;
     if (r.ok) { toast('Welcome to Loopkeeper Pro!'); location.hash = '#/home'; }
+    else if (r.reason === 'pending') toast('Your payment is pending. Pro unlocks as soon as Google Play confirms it.');
     else if (r.reason !== 'cancelled') toast('The purchase didn’t go through. Please try again.');
   };
 

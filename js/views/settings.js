@@ -4,7 +4,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 
-export const VERSION = '0.9.1';
+export const VERSION = '0.9.2';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -29,8 +29,8 @@ export async function renderSettings(root) {
 
     ${isPro() ? `
     <div class="card set-card pro-on">
-      <div class="set-row">${icon('star')}<span class="grow"><b>Loopkeeper Pro</b><br><span class="tiny">${proPlan() === 'preview' ? 'Preview mode (for testing)' : (PLANS.find(p => p.sku === proPlan())?.label || 'Active') + ' plan · active'}</span></span></div>
-      ${proPlan() !== 'preview' ? `<a class="set-row link-row" href="https://play.google.com/store/account/subscriptions">${icon('settings')}<span class="grow"><b>Manage subscription</b><br><span class="tiny">Change or cancel in Google Play</span></span>${icon('chev', 'class="ic-more"')}</a>` : ''}
+      <div class="set-row">${icon('star')}<span class="grow"><b>Loopkeeper Pro</b><br><span class="tiny">${(PLANS.find(p => p.sku === proPlan())?.label || 'Active') + ' plan · active'}</span></span></div>
+      <a class="set-row link-row" href="https://play.google.com/store/account/subscriptions">${icon('settings')}<span class="grow"><b>Manage subscription</b><br><span class="tiny">Change or cancel in Google Play</span></span>${icon('chev', 'class="ic-more"')}</a>
     </div>` : `
     <a class="pro-card" href="#/pro">
       <span class="pro-card-ic">${icon('star')}</span>
@@ -87,13 +87,6 @@ export async function renderSettings(root) {
   };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
-  // Gizli test anahtarı: sürüm satırına 7 kez dokununca Pro önizlemesi açılır/kapanır
-  let taps = 0;
-  $('#ver', root).onclick = () => {
-    if (++taps < 7) return;
-    taps = 0; const on = !prefs.get('proPreview', false); prefs.set('proPreview', on);
-    toast(on ? 'Pro preview on' : 'Pro preview off'); renderSettings(root);
-  };
   $('#replay', root).onclick = () => { prefs.set('onboarded', false); location.hash = '#/welcome'; };
 
   // Yedek al: tüm projeler ve fotoğraflar tek bir JSON dosyasına
