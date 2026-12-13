@@ -1,8 +1,9 @@
 // EKRAN: Ayarlar — görünüm, sayaç tercihleri, yedekleme/geri yükleme, hakkında.
 import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, allYarns, putYarn, deleteYarnRaw, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, toast, confirmSheet } from '../ui.js';
+import { esc, $, $$, toast, confirmSheet, sheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
+import { LANGS, lang } from '../i18n.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.0.0';
@@ -48,6 +49,7 @@ export async function renderSettings(root) {
     </a>`}
 
     <h2 class="set-h">Appearance</h2>
+    <button class="card set-card set-row link-row" id="langBtn" style="margin-bottom:10px">${icon('globe')}<span class="grow"><b>Language</b><br><span class="tiny" translate="no">${prefs.get('lang', 'auto') === 'auto' ? '' : esc(LANGS.find(l => l[0] === lang())?.[1] || '')}</span>${prefs.get('lang', 'auto') === 'auto' ? `<span class="tiny">Automatic (device language)</span>` : ''}</span>${icon('chev', 'class="ic-more"')}</button>
     <div class="card set-card">
       <div class="set-row">${icon('moon')}<span class="grow"><b>Theme</b></span></div>
       <div class="seg" id="theme">${[['system', 'System'], ['light', 'Light'], ['dark', 'Dark']].map(([k, l]) =>
@@ -91,6 +93,7 @@ export async function renderSettings(root) {
     prefs.set('theme', b.dataset.v); applyTheme(b.dataset.v);
     $$('#theme button', root).forEach(x => x.classList.toggle('on', x === b));
   };
+  $('#langBtn', root).onclick = pickLanguage;
   $('#units', root).onclick = e => {
     const b = e.target.closest('[data-v]'); if (!b) return;
     prefs.set('units', b.dataset.v); $$('#units button', root).forEach(x => x.classList.toggle('on', x === b));
@@ -167,4 +170,16 @@ export async function renderSettings(root) {
     for (const yy of await allYarns()) if (yy.sample) await deleteYarnRaw(yy.id);
     toast('Samples removed'); renderSettings(root);
   });
+}
+
+// Dil seçici: her dil kendi adıyla listelenir; seçince uygulama yeniden yüklenir
+function pickLanguage() {
+  const cur = prefs.get('lang', 'auto');
+  const s = sheet(`<h2>Language</h2>
+    <div class="lang-list">
+      <button class="lang-opt ${cur === 'auto' ? 'on' : ''}" data-l="auto"><span class="grow">Automatic (device language)</span>${cur === 'auto' ? icon('check') : ''}</button>
+      ${LANGS.map(([c, n]) => `<button class="lang-opt ${cur === c ? 'on' : ''}" data-l="${c}" lang="${c}" translate="no"><span class="grow">${esc(n)}</span>${cur === c ? icon('check') : ''}</button>`).join('')}
+    </div>
+    <p class="tiny" style="margin-top:12px">Translations are new — tell us if something reads oddly.</p>`, { label: 'Language' });
+  s.el.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; prefs.set('lang', b.dataset.l); location.reload(); };
 }

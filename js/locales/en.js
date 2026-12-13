@@ -14,5 +14,8 @@ export default {
   'voice.label': 'Voice counting',
   'voice.started': 'Listening — say “next”, “back” or “undo”',
   'voice.denied': 'Allow microphone access to count by voice',
-  'voice.unsupported': 'Voice counting needs Google Chrome on Android'
+  'voice.unsupported': 'Voice counting needs Google Chrome on Android',
+  'voice.next': 'next, plus, row, add, up, count, yes, done, one',
+  'voice.back': 'back, minus, down, previous, remove',
+  'voice.undo': 'undo, oops, cancel'
 };

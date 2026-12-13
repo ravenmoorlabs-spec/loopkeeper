@@ -1,6 +1,7 @@
 // ÇOKLU DİL: Arayüzdeki tüm metinler js/locales/<dil>.js dosyalarından gelir.
 // t('anahtar', { değişken }) → seçili dildeki metin. Çeviri yoksa İngilizcesi gösterilir.
 import { prefs } from './db.js';
+import { setVoiceWords } from './voice.js';
 import en from './locales/en.js';
 
 // Desteklenen diller: kod, kendi dilindeki adı, ses tanıma için bölge kodu
@@ -32,6 +33,9 @@ export async function initI18n() {
     try { dict = (await import(`./locales/${want}.js`)).default; } catch (e) { dict = en; current = 'en'; }
   }
   document.documentElement.lang = current;
+  // Sesli komut kelimeleri: İngilizce her zaman çalışır, seçili dilin kelimeleri eklenir
+  const words = k => [...new Set(`${en[k]},${dict[k] || ''}`.split(',').map(w => w.trim().toLowerCase()).filter(Boolean))];
+  setVoiceWords({ next: words('voice.next'), back: words('voice.back'), undo: words('voice.undo') });
   return current;
 }
 
@@ -53,3 +57,88 @@ export const fmtNum = n => Number(n).toLocaleString(current);
 export const locale = () => (current === 'zh' ? 'zh-CN' : current === 'nb' ? 'nb-NO' : current);
 // Varsayılan metinli çeviri (sözlük gibi uzun listeler için)
 export const td = (key, def) => dict[key] ?? en[key] ?? def;
+
+/* ================= EKRAN ÇEVİRMENİ =================
+   Ekranlar İngilizce yazılır; bu çevirmen ekrana eklenen her metni sözlükte arar ve seçili dile çevirir.
+   - Tam eşleşme: "Shopping list" → "Alışveriş listesi"
+   - Kalıp: "Page {a} of {b}" → "Sayfa {a} / {b}" (sayılar ve adlar korunur)
+   - Biçimli cümle: <b>…</b> içeren paragraflar bütün olarak çevrilir (dil bilgisi bozulmasın)
+   Kullanıcının yazdıkları (proje adı, notlar) translate="no" ile işaretli alanlarda hiç dokunulmaz. */
+let exact = null, templates = [], collect = null, observer = null;
+const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
+const INLINE = new Set(['B', 'STRONG', 'I', 'EM', 'BR', 'SPAN']);
+const norm = s => s.replace(/\s+/g, ' ').trim();
+
+function compile() {
+  exact = new Map(); templates = [];
+  for (const [k, v] of Object.entries(dict)) {
+    if (typeof v !== 'string' || /^[a-z0-9]+(\.[\w-]+)+$/.test(k)) continue;     // t() anahtarlarını atla
+    if (/\{\w+\}/.test(k)) {
+      const names = [];
+      const re = new RegExp('^' + k.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{(\w+)\\?\}/g, (m, n) => { names.push(n); return /^[a-d]$/.test(n) ? '([-+−]?[\\d.,]+)' : '(.+?)'; }) + '$');
+      templates.push({ re, names, v, fixed: k.replace(/\{\w+\}/g, '').length });
+    } else exact.set(k, v);
+  }
+  templates.sort((a, b) => b.fixed - a.fixed);   // en çok sabit metni olan önce denensin
+}
+
+export function tr(s) {
+  const key = norm(s); if (!key || !/[A-Za-z]/.test(key)) return null;
+  const hit = exact.get(key);
+  if (hit != null) return hit;
+  for (const tp of templates) {
+    const m = key.match(tp.re); if (!m) continue;
+    const vals = Object.fromEntries(tp.names.map((n, i) => [n, m[i + 1]]));
+    return tp.v.replace(/\{(\w+)\}/g, (x, n) => vals[n] != null ? (tr(vals[n]) ?? vals[n]) : x);
+  }
+  if (collect && !collect.has(key)) { collect.add(key); console.debug('I18NMISS ' + key); }
+  return null;
+}
+
+const skip = el => !el || el.closest?.('[translate="no"], script, style, .rd-pages');
+const skipText = el => !el || el.closest?.('[translate="no"], script, style, textarea, svg, .rd-pages');
+function richKey(el) {
+  if (!el.firstElementChild || el.childNodes.length > 12) return null;
+  for (const c of el.querySelectorAll('*')) if (!INLINE.has(c.tagName) || (c.tagName === 'SPAN' && c.attributes.length)) return null;
+  return norm(el.innerHTML.replace(/<br>/g, '<br>'));
+}
+function translateTree(root) {
+  if (!root || skip(root.nodeType === 1 ? root : root.parentElement)) return;
+  if (root.nodeType === 3) { if (skipText(root.parentElement)) return; const v = tr(root.nodeValue); if (v != null) root.nodeValue = root.nodeValue.replace(norm(root.nodeValue), v); return; }
+  if (root.nodeType !== 1) return;
+  const els = [root, ...root.querySelectorAll('*')];
+  const done = new Set();
+  for (const el of els) {
+    if (skip(el)) continue;
+    for (const a of ATTRS) { const v0 = el.getAttribute(a); if (v0) { const v = tr(v0); if (v != null) el.setAttribute(a, v); } }
+    if (!el.closest('svg') && /^(P|H1|H2|H3|LI|LABEL|DIV|SPAN|BUTTON)$/.test(el.tagName) && ![...done].some(d => d.contains(el))) {
+      const k = richKey(el);
+      if (k) { const v = exact.get(k); if (v != null) { el.innerHTML = v; done.add(el); continue; } if (collect && /[A-Za-z]{3}/.test(el.textContent) && !collect.has('§' + k)) { collect.add('§' + k); console.debug('I18NMISS §' + k); } }
+    }
+  }
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const texts = []; while (w.nextNode()) texts.push(w.currentNode);
+  for (const n of texts) {
+    if ([...done].some(d => d.contains(n)) || skipText(n.parentElement)) continue;
+    const v = tr(n.nodeValue); if (v != null) n.nodeValue = n.nodeValue.replace(norm(n.nodeValue), v);
+  }
+}
+
+// Uygulama açılırken bir kez çağrılır
+export function startTranslator() {
+  if (localStorage.getItem('lks-i18nCollect')) { collect = new Set(); window.__i18nMiss = collect; }
+  if (current === 'en' && !collect) return;
+  compile();
+  translateTree(document.body);
+  observer = new MutationObserver(list => {
+    observer.disconnect();
+    for (const m of list) {
+      if (m.type === 'characterData') translateTree(m.target);
+      else if (m.type === 'attributes') { const v = tr(m.target.getAttribute(m.attributeName) || ''); if (v != null) m.target.setAttribute(m.attributeName, v); }
+      else m.addedNodes.forEach(translateTree);
+    }
+    observer.observe(document.body, OBS);
+  });
+  observer.observe(document.body, OBS);
+}
+const OBS = { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS };

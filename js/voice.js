@@ -17,7 +17,7 @@ export const voiceWords = () => WORDS;
 export function parseCommand(text) {
   const t = ' ' + String(text).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ') + ' ';
   for (const cmd of ['undo', 'back', 'next']) {           // önce özel komutlar
-    if (WORDS[cmd].some(w => t.includes(' ' + w.toLowerCase() + ' '))) return cmd;
+    if (WORDS[cmd].some(w => /[\u3040-\u9fff\uac00-\ud7af]/.test(w) ? t.includes(w) : t.includes(' ' + w.toLowerCase() + ' '))) return cmd;
   }
   return null;
 }

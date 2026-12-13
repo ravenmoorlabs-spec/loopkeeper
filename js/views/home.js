@@ -1,4 +1,5 @@
 // EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
+import { locale } from '../i18n.js';
 // devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
 import { allProjects, putProject, photoUrl } from '../db.js';
 import { icon } from '../icons.js';
@@ -31,7 +32,7 @@ export async function renderHome(root) {
   const finished = projects.filter(p => p.status === 'done').sort((a, b) => (b.finishDate || '').localeCompare(a.finishDate || '')).slice(0, 6);
   const wk = weekSummary(projects);
   const st = streak(projects);
-  const dateLine = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+  const dateLine = new Date().toLocaleDateString(locale(), { weekday: 'long', month: 'long', day: 'numeric' });
 
   root.innerHTML = `
   <div class="page home">
@@ -45,7 +46,7 @@ export async function renderHome(root) {
       <a class="btn btn-accent" href="#/new">${icon('plus')}New project</a></div>`}
 
     <section class="kpis">
-      ${kpi('Rows this week', wk.rows.toLocaleString('en-US'), delta(wk.rows, wk.prevRows))}
+      ${kpi('Rows this week', wk.rows.toLocaleString(locale()), delta(wk.rows, wk.prevRows))}
       ${kpi('Time this week', fmtShort(wk.ms), delta(wk.ms, wk.prevMs))}
       ${kpi('Day streak', st, st ? (st === 1 ? 'day' : 'days') : 'Start today', true)}
     </section>
@@ -95,7 +96,7 @@ export async function renderHome(root) {
     const max = Math.max(1, ...vals);
     $('#bars', root).innerHTML = wk.days.map((d, i) => {
       const [y, m, dd] = d.key.split('-').map(Number);
-      const label = new Date(y, m - 1, dd).toLocaleDateString('en-US', { weekday: 'short' }).slice(0, 2);
+      const label = new Date(y, m - 1, dd).toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2);
       const v = vals[i], h = Math.round(v / max * 100);
       const txt = metric === 'r' ? v : (v ? fmtShort(v) : '');
       return `<div class="bar ${i === 6 ? 'today' : ''}" title="${label}: ${metric === 'r' ? v + ' rows' : fmtDuration(v)}">
@@ -176,7 +177,7 @@ function dueRow(p) {
   const when = n < 0 ? `${-n} day${n === -1 ? '' : 's'} overdue` : n === 0 ? 'Due today' : n === 1 ? 'Due tomorrow' : `Due in ${n} days`;
   const pct = progress(p);
   return `<a class="due-row" href="#/project/${esc(p.id)}">
-    <span class="due-date ${n < 0 ? 'late' : n <= 7 ? 'soon' : ''}"><b>${p.dueDate.slice(8)}</b>${new Date(p.dueDate + 'T12:00').toLocaleDateString('en-US', { month: 'short' })}</span>
+    <span class="due-date ${n < 0 ? 'late' : n <= 7 ? 'soon' : ''}"><b>${p.dueDate.slice(8)}</b>${new Date(p.dueDate + 'T12:00').toLocaleDateString(locale(), { month: 'short' })}</span>
     <span class="grow"><b>${esc(p.name)}</b><br><span class="tiny">${when}${pct !== null ? ` · ${pct}% done` : ''}</span></span>
     ${icon('chev', 'class="ic-more"')}
   </a>`;

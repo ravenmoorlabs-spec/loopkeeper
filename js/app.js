@@ -23,7 +23,7 @@ import { renderHome } from './views/home.js';
 import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
 import { prefs } from './db.js';
-import { initI18n } from './i18n.js';
+import { initI18n, startTranslator } from './i18n.js';
 import { renderPaywall } from './views/paywall.js';
 import { renderReader } from './views/reader.js';
 import { addSamplePattern } from './patterns.js';
@@ -100,6 +100,7 @@ applyTheme();
   // Verilerin tarayıcı tarafından silinmemesi için kalıcı depolama iste
   try { await navigator.storage?.persist?.(); } catch (e) {}
   await initI18n();
+  startTranslator();
   await migrateV1();
   await migrateSampleFlag();
   await seedIfEmpty();

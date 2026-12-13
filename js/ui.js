@@ -1,4 +1,5 @@
 // ARAYÜZ YARDIMCILARI: Her ekranın kullandığı ortak parçalar
+import { locale } from './i18n.js';
 // (güvenli metin, bildirimler, alttan açılan pencereler, tarih/süre biçimleri).
 import { icon } from './icons.js';
 import { prefs } from './db.js';
@@ -29,7 +30,7 @@ export function today() {
 export function fmtDate(s) {
   if (!s) return '';
   const [y, m, d] = s.split('-').map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  return new Date(y, m - 1, d).toLocaleDateString(locale(), { month: 'short', day: 'numeric', year: 'numeric' });
 }
 export function timeAgo(t) {
   if (!t) return 'Not started';
@@ -40,7 +41,7 @@ export function timeAgo(t) {
   const d = Math.floor(s / 86400);
   if (d === 1) return 'Yesterday';
   if (d < 30) return `${d} days ago`;
-  return new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  return new Date(t).toLocaleDateString(locale(), { month: 'short', day: 'numeric' });
 }
 // milisaniye → "2 h 15 min"
 export function fmtDuration(ms) {

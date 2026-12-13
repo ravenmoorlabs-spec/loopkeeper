@@ -1,4 +1,5 @@
 // EKRAN: İstatistikler — dönem seçimi, özet sayılar, grafik, seri, ısı haritası, proje dağılımı.
+import { locale } from '../i18n.js';
 import { allProjects, prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration } from '../ui.js';
@@ -74,8 +75,8 @@ export async function renderStats(root) {
     $('#bars', root).innerHTML = series.map((x, i) => {
       const [y, m, d] = x.key.split('-').map(Number);
       const date = daily ? new Date(y, m - 1, d) : new Date(y, m - 1, 1);
-      const label = daily ? (series.length > 7 ? (i % 5 === 4 || i === series.length - 1 ? String(d) : '') : date.toLocaleDateString('en-US', { weekday: 'short' }).slice(0, 2))
-        : date.toLocaleDateString('en-US', { month: 'short' }).slice(0, series.length > 12 ? 1 : 3);
+      const label = daily ? (series.length > 7 ? (i % 5 === 4 || i === series.length - 1 ? String(d) : '') : date.toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2))
+        : date.toLocaleDateString(locale(), { month: 'short' }).slice(0, series.length > 12 ? 1 : 3);
       const v = vals[i], h = Math.round(v / max * 100);
       const show = series.length <= 12 && v;
       return `<div class="bar ${i === series.length - 1 ? 'today' : ''}" title="${esc(x.key)}: ${metric === 'r' ? v + ' rows' : fmtDuration(v)}">
