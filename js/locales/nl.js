@@ -737,5 +737,6 @@ export default {
  "toy": "speelgoed",
  "gift": "cadeau",
  "Row": "Toer",
- "of {a} · {b} to go": "van {a} · nog {b}"
+ "of {a} · {b} to go": "van {a} · nog {b}",
+ "Good night": "Goedenacht"
 };

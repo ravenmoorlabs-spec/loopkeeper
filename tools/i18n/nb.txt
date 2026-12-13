@@ -1,0 +1,740 @@
+Lukk
+Omgang
+Legg til en omgang
+−1 omgang
+Angre
+av {goal}
+Neste
+omgang {row}
+Fokusmodus
+Trykk hvor som helst for å telle en omgang
+Fokus
+Stemmetelling
+Lytter — si «neste», «tilbake» eller «angre»
+Tillat mikrofonen for å telle med stemmen
+Stemmetelling krever Google Chrome på Android
+neste, pluss, omgang, legg til, opp, tell, ja, ferdig, en
+tilbake, minus, ned, forrige, fjern
+angre, ups, avbryt
+Hjem
+Prosjekter
+Lager
+Verktøy
+Statistikk
+Innstillinger
+Tilbake
+Avbryt
+Lagre
+Lagre endringer
+Lagret
+Lagrer…
+Lagres automatisk
+Slett
+Fjern
+Gi nytt navn
+Rediger
+Legg til
+Ferdig
+Fortsett
+Neste
+Hopp over
+Åpne
+Lukk
+Kopier
+Søk
+Mer
+Mindre
+Angi
+Tilbakestill
+Gjenopprett
+Tøm
+Valgfritt
+Ingen
+Alle
+I dag
+Akkurat nå
+Totalt
+Kom i gang
+Start i dag
+Tilbake til appen
+Tilbake til prosjekter
+Tilbake til lageret
+Tilbake til verktøy
+Flere handlinger
+Lukk tipset
+Bytt visning
+Hvert prosjekt, pent tatt vare på
+Hold styr på omganger, tid, bilder og notater for alt på pinnene eller heklenålen.
+Hver omgang teller
+Én stor knapp teller omganger og masker. Gjort en feil? Angre med ett trykk.
+Oppskrifter som husker for deg
+Gjentakelsestellere og påminnelser sier nøyaktig når du skal øke, felle eller bytte farge.
+Bilder, notater, tid og fremdrift for hvert arbeid — lagret privat på telefonen.
+Ingen kontoer, ingen sporing, ingen reklame
+Lysbilde {a} av {b}
+God morgen
+God ettermiddag
+God kveld
+Laster inn prosjektene dine…
+Kommer snart
+Nylig ferdige
+Omganger denne uken
+Tid denne uken
+Dager på rad
+{a} % mot forrige uke
+Aktiv {a} av de siste {b} dagene
+Frist {x}
+Frist om {a} dager
+Frist om {a} dager · {b} % ferdig
+Frist i dag
+Frist i morgen
+Forsinket
+Sist arbeidet
+Start ditt første prosjekt
+Ta vare på hvert påbegynte arbeid, ferdige plagg og idé
+Nytt prosjekt
+Opprett prosjekt
+Rediger prosjekt
+Prosjekt
+Prosjektnavn *
+Gi prosjektet et navn.
+Fant ikke prosjektet
+Det kan ha blitt slettet.
+Prosjekt opprettet
+Prosjekt slettet
+Prosjekt duplisert
+Endringer lagret
+Prosjekthandlinger
+Prosjektdeler
+Prosjektnotater
+Prosjektbilde
+Dupliser
+Merk som ferdig
+Merk som pågående
+Merket som pågående
+Ferdig! Godt jobbet 🎉
+Slett prosjekt
+Slette dette prosjektet?
+«{x}», telleren, bildene og notatene fjernes for godt.
+Dette kan ikke angres.
+Søk i prosjekter
+Søk navn, garn, merkelapp…
+Sorter prosjekter
+Sorter etter
+Nylig arbeidet med
+Nylig lagt til
+Nyeste først
+Navn (A–Å)
+Filtrer etter status
+Status
+Planlagt
+Pågår
+Satt på pause
+Ferdig
+Ikke startet
+Teknikk
+Strikking
+Hekling
+Type
+Frem og tilbake (omganger)
+Rundt
+Heklenål
+Pinner
+Garn
+Oppskrift
+Oppskriftsnavn eller designer
+Merkelapper
+Skill merkelapper med komma.
+gave, pledd, vinter
+Frist
+Startet
+Forside
+Legg til forsidebilde
+f.eks. Søndagsjakke
+Omgangsmål
+Sett et mål
+Omgang {a}
+Omgang {a} av {b}
+{x} · Omgang {a} av {b}
+{x} · Omgang {a}
+{a} prosjekter · {b} pågår
+for {a} t siden
+for {a} dager siden
+{x} · for {a} t siden
+{x} · Akkurat nå
+heklenål {a} mm
+pinner {a} mm
+rundpinne {a} mm
+Teller
+Notater
+Bilder
+Detaljer
+Omganger
+Masker
+Tid
+Tidtaker
+Start tidtaker
+Sett tidtaker på pause
+Tidtakeren går
+Økt lagret
+Legg til en maske
+Fjern en maske
+Legg til en omgang
+Fjern en omgang
+Angi antall omganger
+Tilbakestille omganger til {a}?
+Tilbakestill til {a}
+Koblede tellere tilbakestilles også. Du kan fortsatt angre.
+Du kan fortsatt angre.
+Teller tilbakestilt
+Mål nådd
+total tid
+Oppskriftshjelpere
+Gjør vanskelige oppskrifter enkle.
+<b>Gjør vanskelige oppskrifter enkle.</b> Legg til en <b>teller</b> for gjentakelser eller deler (som «Ører ferdige»), eller en <b>påminnelse</b> som «Øk hver 6. omgang» — vi sier fra på riktig omgang.
+Trykk på <b>+ Omgang</b> hver gang du er ferdig med en omgang. Gjort en feil? <b>Angre</b> setter alt tilbake.
+Legg til teller
+Legg til påminnelse
+Ny teller
+Rediger teller
+Slett teller
+Denne telleren fjernes.
+Teller lagt til
+Navn
+f.eks. Mønsterrapport, Ører ferdige
+Tell opp
+Gjentakelse
+Deler
+Lengde på gjentakelse (omganger)
+Hvor mange deler (f.eks. 2 ører)
+Mål (valgfritt)
+Koble til omgangstelleren
+Teller med når du legger til en omgang
+Koblet
+Gi telleren et navn.
+Angi verdi
+Rediger {x}
+Pluss én
+Minus én
+Del ferdig
+Fullfør del
+av {a} · {b} gjentakelse ferdig
+av {a} · {b} gjentakelser ferdige
+av {a} · ferdig
+av {a}
+omganger · del {a} av {b}
+alle {a} deler ferdige
+{x}: del {a} av {b}
+Alle {a} {x} ferdige
+Påminnelse
+Ny påminnelse
+Rediger påminnelse
+Slett påminnelse
+Påminnelse slettet
+Hva skal gjøres
+f.eks. Øk 4 masker
+Skriv hva påminnelsen gjelder.
+Hver … omgang
+Fra omgang
+Hvor mange ganger (valgfritt)
+La stå tomt for ingen grense
+Hver {a}. omgang fra omgang {b}
+Hver {a}. omgang fra omgang {b}
+Hver {a}. omgang fra omgang {b} · {c} ganger
+Hver {a}. omgang fra omgang {b} · {c} ganger
+Omgang {a}: {x}
+{a}. gang
+{a}. gang
+{a}. gang
+{a}. gang
+Neste:
+Neste: {x} · omgang {a}
+(om {a})
+Omganger {x} …
+Fokus
+Stemme
+Legg til et bilde
+Legg til bilder
+Bilde
+Bilder lagt til
+Legger til {a} bilde…
+Legger til {a} bilder…
+Kunne ikke legge til bildet
+Kunne ikke lagre. Prøv et mindre bilde.
+Slett bilde
+Slette dette bildet?
+Bilde slettet
+Åpne bilde
+Fjern bilde
+Dette er forsidebildet
+Forside oppdatert
+Ta bilder av fremdriften — det første bildet blir forsiden.
+Notat lagret
+Maskeantall, endringer, påminnelser…
+Legg til oppskriften din
+En PDF eller et bilde av en papiroppskrift. Følg den så med linjemarkør, notater og omgangstelleren.
+Legg til en oppskrift til
+Legger til oppskrift…
+Kunne ikke lese filen. Prøv en PDF eller et bilde.
+Kunne ikke åpne denne PDF-en
+PDF · {a} side · {b} notat
+PDF · {a} sider · {b} notat
+PDF · {a} side · {b} notater
+PDF · {a} sider · {b} notater
+Bilde · {a} notater
+Bilde · {a} notat
+Oppskriftsleser
+Oppskriftsvalg
+Lukk oppskrift
+Side {a} av {b}
+Laster inn side…
+Zoom inn
+Zoom ut
+Opp
+Ned
+Linje
+Notat
+Tegn
+Flytt markøren én linje opp
+Flytt markøren én linje ned
+Dra den <b>gule linjen</b> til omgangen du er på, eller trykk på oppskriften for å flytte den. Den flytter seg ned for hver <b>+ Omgang</b>.
+Trykk hvor som helst på oppskriften for å plassere notatet
+Nytt notat
+Rediger notat
+Notat {a}
+Lagre notat
+f.eks. Bytt til farge B her
+Markørstørrelse: liten
+Markørstørrelse: middels
+Markørstørrelse: stor
+Markørstørrelse endret
+Markøren følger omgangene: på
+Markøren følger omgangene: av
+Markøren flytter seg med hver omgang
+Markøren blir stående
+Gi oppskriften nytt navn
+Slett oppskrift
+Slette denne oppskriften?
+Filen, markørposisjonen og notatene fjernes.
+Oppskrift slettet
+Oppskrift fjernet
+Fjerne denne oppskriften?
+Tegneverktøy
+Penn
+Merkepenn
+Viskelær
+Angre strek
+Fjern alle tegninger
+Fjerne alle tegninger?
+Alle penne- og merkepennstreker på denne oppskriften fjernes.
+Fest diagramforklaringen øverst
+Fest en annen forklaring
+Fjern festet forklaring
+Diagramforklaring
+Forklaring festet
+Dra over diagramforklaringen for å feste den
+Dra litt lenger for å markere forklaringen
+rød
+blå
+grønn
+svart
+gul
+rosa
+turkis
+Garn fra lageret ditt
+Ikke noe garn koblet ennå
+Åpne et garn på lageret og trykk på «Bruk i prosjekt»
+Åpne et garn og trykk på <b>Bruk i prosjekt</b> for å reservere nøster. Da ser du alltid hva som faktisk er ledig.
+Hold oversikt over hvert nøste og bruk strikkekalkulatorene
+Søk etter garn
+Søk merke, farge, fiber…
+Sorter garn
+Flest nøster
+Merke (A–Å)
+Legg til garn
+Rediger garn
+Slett garn
+Slette dette garnet?
+«{x}» fjernes fra lageret ditt.
+Garn slettet
+Lagt til på lageret
+Legg til på lageret
+Garnnavn
+f.eks. Merino DK
+Merke
+f.eks. Hearthside
+Legg til et merke eller garnnavn.
+Merke, tykkelse, farge
+Farge
+Fargenavn
+Farge {x}
+Velg en farge
+f.eks. Rust, 2311
+Tykkelse
+Fiber
+f.eks. 80 % ull
+Innfargingsparti
+Nøster
+Per nøste
+Løpelengde per nøste (m)
+Løpelengde per nøste (yd)
+Gram per nøste
+Fra banderolen, f.eks. 100
+Oppbevart i
+f.eks. Blå boks, hylle 2
+Legg til et nøste
+Fjern et halvt nøste
+Bruk i prosjekt
+Bruk i et prosjekt
+Brukt i
+Reserver
+Reservert for prosjekt
+Frigjør fra prosjekt
+Tilbake på lageret
+Opprett et prosjekt først
+Ikke brukt ennå
+nøster
+nøster på lager
+{a} nøste · {b} m
+{a} nøster · {b} m
+{a} nøste · {b} yd
+{a} nøster · {b} yd
+{x} · {a} nøster
+{x} · {a} nøste · {b} yd
+{x} · {a} nøster · {b} yd
+{a} av {b} nøster i bruk
+{a} nøster
+{a} i bruk
+{a} ledige
+{a} m ledig
+{a} yd ledig
+{a} nøster ledige på lageret
+{a} m · {b} g
+{a} yd · {b} g
+m trengs totalt
+yd trengs totalt
+totalt
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Handleliste
+Legg til i handlelisten
+Lagt til i handlelisten
+Legg til garn, pinner, knapper…
+{a} å kjøpe
+Kjøpt
+Fjern kjøpte varer
+Ingenting å kjøpe ennå
+Legg til ting her, eller åpne et garn og velg «Legg til i handlelisten».
+Kalkulatorer og hurtigoppslag
+Strikkefasthetskalkulator
+Hvor mange masker og omganger for din størrelse
+Øk og fell jevnt
+Nøyaktige instruksjoner for å fordele endringer over en omgang
+Bytte garn
+Hvor mange nøster av garnet ditt du må kjøpe
+Pinne- og heklenålstørrelser
+Metriske, amerikanske og britiske størrelser side om side
+Enhetsomregner
+Centimeter, tommer, yards, gram og unser
+Hekleuttrykk USA ↔ UK
+Bland aldri mer sammen stav og dobbelstav
+Forkortelser og symboler
+Slå opp alle forkortelser og diagramsymboler
+Fargepalett fra bilde
+Hent garnfarger fra hvilket som helst bilde
+Mål strikkeprøven over {a} cm.
+Mål strikkeprøven over {a} tommer.
+Masker på {a} cm
+Masker på {a} tommer
+Omganger på {a} cm
+Omganger på {a} tommer
+Ønsket bredde (cm)
+Ønsket bredde (tommer)
+Ønsket lengde (cm)
+Ønsket lengde (tommer)
+masker å legge opp
+omganger å strikke
+For {a} × {b} cm. Legg til kantmasker om oppskriften krever det.
+For {a} × {b} tommer. Legg til kantmasker om oppskriften krever det.
+Tilpass en oppskrift
+Avviker strikkefastheten din fra oppskriften? Regn om maskeantallene.
+Oppskrift: masker på {a} cm
+Oppskrift: masker på {a} tommer
+Du: masker på {a} cm
+Du: masker på {a} tommer
+Maskeantall i oppskriften
+masker med din strikkefasthet
+Bruk dette overalt der oppskriften sier {a} masker.
+Masker nå
+Øk {a} masker jevnt →
+Fell {a} masker jevnt →
+Øk {a} m jevnt
+masker
+{x} — gjenta {a} ganger
+M1 = øk én maske. K2tog = strikk to rett sammen (felling). Ved hekling leses «K» som «1 maske i hver», M1 som «2 masker i neste» og K2tog som «2 sammen».
+Fra oppskriften:
+Garnet ditt:
+Nøster i oppskriften
+Sikkerhetsmargin
+nøster å kjøpe
+Nøyaktig {a} nøster, rundet opp med marginen din.
+Bytt bare til garn med samme tykkelse og sjekk strikkefastheten. Kjøp fra samme parti om du kan.
+Strikkepinner
+Heklenåler
+Størrelsene følger Craft Yarn Councils tabell. Merker kan variere litt; den metriske størrelsen er mest pålitelig.
+Lengde
+Enheter
+Metrisk
+Imperisk
+Samme maske kan ha ulike navn. Sjekk hvilke uttrykk oppskriften bruker — det står som regel øverst.
+fastmaske
+stav
+halvstav
+dobbelstav
+trippelstav
+dobbelstav (trippel)
+firedobbel stav
+halv dobbelstav
+kjedemaske
+kast
+kast
+hopp over
+hopp over
+fasthet
+strikkeprøve
+fell av
+fell av
+Symboler i heklediagrammer
+Ingen treff
+Velg et bilde
+En solnedgang, en blomst, et rom du er glad i — vi finner fargene
+{x} kopiert
+Kunne ikke lese bildet
+Bildet ditt
+Annenhver
+Omtrent
+Begynnelse
+Fell av — avslutt kanten så den ikke rakner
+Kontrastfarge
+Luftmaske
+Luftmaskebue — rommet under en luftmaskelenke
+Legg opp
+Fortsett
+Stav (US) · treble i britiske uttrykk
+Felling — gjør omgangen smalere
+Strømpepinner
+Dobbelstav (US)
+Bare fremre maskeledd
+Bare bakre maskeledd
+Følgende
+Halvstav (US) · half treble i UK
+Økning — gjør omgangen bredere
+Rett
+To rett sammen — høyrevendt felling
+Strikk i fremre og bakre maskeledd av samme maske — en økning
+Venstre pinne
+Markør
+Øk én — løft tråden mellom maskene og strikk den
+Venstrevendt økning
+Høyrevendt økning
+Hovedfarge
+Magisk ring — justerbar start for hekling rundt
+Vrang
+To vrang sammen — en felling
+Sett markør
+Trekk den løse masken over
+Gjenstående
+Omgang rundt
+Høyre pinne
+Rettside — siden som synes
+Fastmaske (US) · double crochet i UK
+To fastmasker sammen — en felling
+Ta løs
+Kjedemaske
+Flytt markøren
+Mellomrom
+Løs, løs, strikk — venstrevendt felling
+Maske(r)
+Glattstrikk — rett på retten, vrang på vrangen
+I bakre maskeledd
+Sammen
+Dobbelstav (US) · double treble i UK
+Vrangside — innsiden
+Tråden bak arbeidet
+Tråden foran arbeidet
+Kast
+Usynlig felling — gjennom fremre ledd, pent i amigurumi
+Reliefstav forfra
+Reliefstav bakfra
+Puffmaske — flere løse løkker heklet sammen
+Bobbel — flere uferdige masker heklet sammen
+Picot — liten pyntebue av luftmasker
+Flette — masker krysset med hjelpepinne
+Flette 4 foran — 2 m foran arbeidet
+Flette 4 bak — 2 m bak arbeidet
+Vikle og snu — for forkortede omganger
+Strikkefasthet (spenning) — masker og omganger på 10 cm / 4 tommer
+Håndarbeidet ditt i tall
+Historikk, rekker og sikkerhetskopier med ett trykk
+Siste 7 dager
+Siste 30 dager
+Siste 12 måneder
+Per måned
+Hele perioden
+Uke
+Måned
+År
+Brukt tid
+Tid per prosjekt
+telte omganger
+aktive dager
+nåværende rekke
+lengste rekke
+ferdige prosjekter
+per ferdig prosjekt
+Aktivitet de siste {a} ukene
+{x}: {a} omganger
+{x}: {a} min
+{x}: {a} t {b} min
+{a} t {b} min
+{a} min
+{a} t {b} min · {c} omganger
+{a} min · {b} omganger
+{a} dager
+{a} måneder
+dag
+dager
+omganger
+garn
+teller
+påminnelse
+håndarbeid
+ferdige
+Utseende
+Tema
+Lyst
+Mørkt
+System
+Språk
+Automatisk (enhetens språk)
+Oversettelsene er nye — si fra hvis noe høres rart ut.
+Vibrering
+Vibrerer for hver omgang, kraftigere ved påminnelser
+Hold skjermen på
+Mens et prosjekt er åpent
+Imperisk (yd, tommer)
+Metrisk (m, cm)
+For garnlengder og verktøy
+Dataene dine
+Alt lagres privat på denne enheten. Ta en sikkerhetskopi før du bytter telefon.
+Eksporter sikkerhetskopi
+{a} prosjekter, med bilder og oppskrifter, i én fil
+{a} prosjekter, med bilder og oppskrifter, i én fil · Pro
+Forbereder sikkerhetskopi…
+Sikkerhetskopien er lagret i nedlastingene dine
+Kunne ikke lage sikkerhetskopien
+Gjenopprett fra sikkerhetskopi
+Legger til prosjekter fra en Loopkeeper-sikkerhetskopi
+Gjenopprette {a} prosjekt?
+Gjenopprette {a} prosjekter?
+De legges til ved siden av prosjektene du har nå.
+Sikkerhetskopien er gjenopprettet
+Den filen er ikke en Loopkeeper-sikkerhetskopi
+Den filen er for stor til å være en Loopkeeper-sikkerhetskopi
+Fjern eksempelprosjekter
+Fjerne eksempelprosjektene?
+Bare eksempelprosjektene fjernes. Dine egne prosjekter blir.
+{a} eksempler å rydde bort
+Eksempler fjernet
+Vis velkomstskjermene igjen
+Om
+Laget av Ravenmoor Labs
+Personvernerklæring
+Personvern
+Vilkår
+Kontakt
+Kunne ikke lagre
+Loopkeeper Pro
+Du har Loopkeeper Pro
+Oppgrader til Loopkeeper Pro
+Prøv Loopkeeper Pro gratis i {a} dager
+Ubegrenset med prosjekter, oppskriftsleser, lager og mer
+Ubegrenset med prosjekter, oppskriftsleser, garnlager og mer
+Plass til hvert prosjekt
+Ubegrenset med prosjekter
+Ubegrenset med tellere og påminnelser
+Åpne PDF-oppskrifter med omgangsmarkør og notater
+Gjentakelser, koblede tellere og varsler for vanskelige oppskrifter
+Garnlager og verktøy
+Full statistikk og sikkerhetskopier
+Velg et abonnement
+Årlig
+Månedlig
+Livstid
+Best verdi
+Betal én gang, behold for alltid
+Avslutt når som helst
+/ måned
+/ år
+{price} / måned
+Start {a} dagers gratis prøveperiode
+Abonner månedlig
+Gratis i {a} dager, deretter {price} per år. Avslutt i Google Play før prøveperioden er over, så blir du ikke belastet.
+{price} per måned. Fornyes automatisk til du avslutter i Google Play.
+Gjenopprett kjøp
+Administrer abonnement
+Kjøp fungerer i Google Play-versjonen av Loopkeeper
+Åpne Google Play-versjonen for å gjenopprette kjøp
+Kjøpet gikk ikke gjennom. Prøv igjen.
+Velkommen til Loopkeeper Pro!
+Gratisabonnementet har {a} prosjekter. Velg Pro for ubegrenset med prosjekter.
+Gratisabonnementet har {a} ekstra teller per prosjekt.
+Gratisabonnementet har {a} påminnelse per prosjekt.
+Sikkerhetskopier er en del av Loopkeeper Pro.
+Denne funksjonen er en del av Loopkeeper Pro.
+Forhåndsvisning (for testing)
+Forhåndsvisning er på for testing.
+Lytter…
+Mikrofonen er av
+Noe gikk galt
+Prøv igjen
+Fant ikke siden
+Telling
+Lagring er ikke tilgjengelig i denne nettleseren, så endringer blir ikke tatt vare på.
+{a} prosjekt, med bilder og oppskrifter, i én fil
+Strikking {a} %
+Hekling {a} %
+{x} · {y}
+Ferdig {x}
+Fra banderolen, f.eks. {a}
+f.eks. {a} % ull
+f.eks. Øk {a} masker
+f.eks. Rust, {a}
+{x} ✓
+Reserver nøster til et prosjekt, så vet du hva som faktisk er ledig
+Masker for en størrelse
+Masker du trenger
+Aktiv
+Hoved
+Angre
+én gang
+på omgang {a}
+nøster ledige
+−{a} omgang
+· {a} min
+· {a} t {b} min
++ Omgang
+pledd
+jakke
+lue
+leke
+gave
+Omgang
+av {a} · {b} igjen
+God natt

@@ -1,0 +1,740 @@
+Stäng
+Varv
+Lägg till ett varv
+−1 varv
+Ångra
+av {goal}
+Nästa
+varv {row}
+Fokusläge
+Tryck var som helst för att räkna ett varv
+Fokus
+Röststyrd räkning
+Lyssnar — säg ”nästa”, ”tillbaka” eller ”ångra”
+Tillåt mikrofonen för att räkna med rösten
+Röststyrd räkning kräver Google Chrome på Android
+nästa, plus, varv, lägg till, upp, räkna, ja, klar, ett
+tillbaka, minus, ner, föregående, ta bort
+ångra, hoppsan, avbryt
+Hem
+Projekt
+Förråd
+Verktyg
+Statistik
+Inställningar
+Tillbaka
+Avbryt
+Spara
+Spara ändringar
+Sparat
+Sparar…
+Sparas automatiskt
+Radera
+Ta bort
+Byt namn
+Redigera
+Lägg till
+Klar
+Fortsätt
+Nästa
+Hoppa över
+Öppna
+Stäng
+Kopiera
+Sök
+Mer
+Mindre
+Ange
+Nollställ
+Återställ
+Rensa
+Valfritt
+Ingen
+Alla
+Idag
+Nyss
+Totalt
+Kom igång
+Börja idag
+Tillbaka till appen
+Tillbaka till projekt
+Tillbaka till förrådet
+Tillbaka till verktyg
+Fler åtgärder
+Stäng tipset
+Byt vy
+Varje projekt, fint förvarat
+Håll koll på varv, tid, foton och anteckningar för allt på stickorna eller virknålen.
+Varje varv räknas
+En stor knapp räknar varv och maskor. Blev det fel? Ångra med ett tryck.
+Mönster som minns åt dig
+Upprepningsräknare och varvpåminnelser säger exakt när du ska öka, minska eller byta färg.
+Foton, anteckningar, tid och framsteg för varje arbete — privat sparat i din telefon.
+Inga konton, ingen spårning, ingen reklam
+Bild {a} av {b}
+God morgon
+God eftermiddag
+God kväll
+Laddar dina projekt…
+Snart
+Nyligen klara
+Varv den här veckan
+Tid den här veckan
+Dagar i rad
+{a} % jämfört med förra veckan
+Aktiv {a} av de senaste {b} dagarna
+Klart {x}
+Klart om {a} dagar
+Klart om {a} dagar · {b} % klart
+Klart idag
+Klart imorgon
+Försenad
+Senast arbetat
+Starta ditt första projekt
+Spara varje pågående arbete, färdigt plagg och idé
+Nytt projekt
+Skapa projekt
+Redigera projekt
+Projekt
+Projektnamn *
+Ge ditt projekt ett namn.
+Projektet hittades inte
+Det kan ha raderats.
+Projekt skapat
+Projekt raderat
+Projekt duplicerat
+Ändringar sparade
+Projektåtgärder
+Projektdelar
+Projektanteckningar
+Projektfoto
+Duplicera
+Markera som klar
+Markera som pågående
+Markerad som pågående
+Klar! Bra jobbat 🎉
+Radera projekt
+Radera det här projektet?
+”{x}”, dess räknare, foton och anteckningar tas bort för gott.
+Det går inte att ångra.
+Sök projekt
+Sök namn, garn, tagg…
+Sortera projekt
+Sortera efter
+Nyligen arbetat med
+Nyligen tillagda
+Nyaste först
+Namn (A–Ö)
+Filtrera efter status
+Status
+Planerad
+Pågår
+Pausad
+Klar
+Inte påbörjad
+Teknik
+Stickning
+Virkning
+Typ
+Fram och tillbaka (varv)
+Runt
+Virknål
+Stickor
+Garn
+Mönster
+Mönsternamn eller designer
+Taggar
+Separera taggar med kommatecken.
+present, filt, vinter
+Slutdatum
+Påbörjad
+Omslag
+Lägg till omslagsfoto
+t.ex. Söndagskofta
+Varvmål
+Sätt ett mål
+Varv {a}
+Varv {a} av {b}
+{x} · Varv {a} av {b}
+{x} · Varv {a}
+{a} projekt · {b} pågår
+för {a} tim sedan
+för {a} dagar sedan
+{x} · för {a} tim sedan
+{x} · Nyss
+virknål {a} mm
+stickor {a} mm
+rundstickor {a} mm
+Räknare
+Anteckningar
+Foton
+Detaljer
+Varv
+Maskor
+Tid
+Timer
+Starta timer
+Pausa timer
+Timern går
+Session sparad
+Lägg till en maska
+Ta bort en maska
+Lägg till ett varv
+Ta bort ett varv
+Ange antal varv
+Nollställ varv till {a}?
+Nollställ till {a}
+Länkade räknare nollställs också. Du kan fortfarande ångra.
+Du kan fortfarande ångra.
+Räknaren nollställd
+Målet nått
+total tid
+Mönsterhjälpare
+Gör svåra mönster enkla.
+<b>Gör svåra mönster enkla.</b> Lägg till en <b>räknare</b> för upprepningar eller delar (som ”Öron klara”), eller en <b>påminnelse</b> som ”Öka vart 6:e varv” — vi säger till på rätt varv.
+Tryck på <b>+ Varv</b> varje gång du stickat klart ett varv. Blev det fel? <b>Ångra</b> återställer allt.
+Lägg till räknare
+Lägg till påminnelse
+Ny räknare
+Redigera räknare
+Radera räknare
+Den här räknaren tas bort.
+Räknare tillagd
+Namn
+t.ex. Mönsterrapport, Öron klara
+Räkna uppåt
+Upprepning
+Delar
+Upprepningens längd (varv)
+Hur många delar (t.ex. 2 öron)
+Mål (valfritt)
+Länka till varvräknaren
+Räknar med när du lägger till ett varv
+Länkad
+Ge räknaren ett namn.
+Ange värde
+Redigera {x}
+Plus ett
+Minus ett
+Del klar
+Avsluta del
+av {a} · {b} upprepning klar
+av {a} · {b} upprepningar klara
+av {a} · klar
+av {a}
+varv · del {a} av {b}
+alla {a} delar klara
+{x}: del {a} av {b}
+Alla {a} {x} klara
+Påminnelse
+Ny påminnelse
+Redigera påminnelse
+Radera påminnelse
+Påminnelse raderad
+Vad ska göras
+t.ex. Öka 4 maskor
+Skriv vad påminnelsen gäller.
+Var … varv
+Från varv
+Hur många gånger (valfritt)
+Lämna tomt för ingen gräns
+Vart {a}:e varv från varv {b}
+Vart {a}:e varv från varv {b}
+Vart {a}:e varv från varv {b} · {c} gånger
+Vart {a}:e varv från varv {b} · {c} gånger
+Varv {a}: {x}
+{a}:a gången
+{a}:a gången
+{a}:e gången
+{a}:e gången
+Härnäst:
+Härnäst: {x} · varv {a}
+(om {a})
+Varv {x} …
+Fokus
+Röst
+Lägg till ett foto
+Lägg till foton
+Foto
+Foton tillagda
+Lägger till {a} foto…
+Lägger till {a} foton…
+Det gick inte att lägga till fotot
+Det gick inte att spara. Prova ett mindre foto.
+Radera foto
+Radera det här fotot?
+Foto raderat
+Öppna foto
+Ta bort foto
+Det här är omslagsfotot
+Omslaget uppdaterat
+Fota dina framsteg — första fotot blir omslaget.
+Anteckning sparad
+Maskantal, ändringar, påminnelser…
+Lägg till ditt mönster
+En PDF eller ett foto av ett pappersmönster. Följ det sedan med radmarkör, anteckningar och varvräknaren.
+Lägg till ett mönster till
+Lägger till mönster…
+Det gick inte att läsa filen. Prova en PDF eller ett foto.
+Det gick inte att öppna den här PDF:en
+PDF · {a} sida · {b} anteckning
+PDF · {a} sidor · {b} anteckning
+PDF · {a} sida · {b} anteckningar
+PDF · {a} sidor · {b} anteckningar
+Foto · {a} anteckningar
+Foto · {a} anteckning
+Mönsterläsare
+Mönsteralternativ
+Stäng mönster
+Sida {a} av {b}
+Laddar sida…
+Zooma in
+Zooma ut
+Upp
+Ner
+Linje
+Anteckning
+Rita
+Flytta markören en rad upp
+Flytta markören en rad ner
+Dra den <b>gula linjen</b> till varvet du är på, eller tryck på mönstret för att flytta den. Den flyttar ner med varje <b>+ Varv</b>.
+Tryck var som helst på mönstret för att placera din anteckning
+Ny anteckning
+Redigera anteckning
+Anteckning {a}
+Spara anteckning
+t.ex. Byt till färg B här
+Markörstorlek: liten
+Markörstorlek: mellan
+Markörstorlek: stor
+Markörstorlek ändrad
+Markören följer varven: på
+Markören följer varven: av
+Markören flyttar med varje varv
+Markören står still
+Byt namn på mönster
+Radera mönster
+Radera det här mönstret?
+Filen, markörens position och anteckningarna tas bort.
+Mönster raderat
+Mönster borttaget
+Ta bort det här mönstret?
+Ritverktyg
+Penna
+Överstrykningspenna
+Suddgummi
+Ångra streck
+Rensa alla teckningar
+Rensa alla teckningar?
+Alla penn- och överstrykningsmarkeringar på det här mönstret tas bort.
+Fäst teckenförklaringen överst
+Fäst en annan teckenförklaring
+Ta bort fäst teckenförklaring
+Teckenförklaring
+Teckenförklaring fäst
+Dra över diagrammets teckenförklaring för att fästa den
+Dra lite längre för att markera teckenförklaringen
+röd
+blå
+grön
+svart
+gul
+rosa
+turkos
+Garn från ditt förråd
+Inget garn länkat än
+Öppna ett garn i förrådet och tryck på ”Använd i projekt”
+Öppna ett garn och tryck på <b>Använd i projekt</b> för att reservera nystan. Då ser du alltid vad som verkligen är ledigt.
+Håll koll på varje nystan och använd stickkalkylatorerna
+Sök garn
+Sök märke, färg, fiber…
+Sortera garn
+Flest nystan
+Märke (A–Ö)
+Lägg till garn
+Redigera garn
+Radera garn
+Radera det här garnet?
+”{x}” tas bort från ditt förråd.
+Garn raderat
+Tillagt i förrådet
+Lägg till i förrådet
+Garnnamn
+t.ex. Merino DK
+Märke
+t.ex. Hearthside
+Lägg till ett märke eller garnnamn.
+Märke, tjocklek, färg
+Färg
+Färgnamn
+Färg {x}
+Välj valfri färg
+t.ex. Rost, 2311
+Tjocklek
+Fiber
+t.ex. 80 % ull
+Färgbad
+Nystan
+Per nystan
+Löplängd per nystan (m)
+Löplängd per nystan (yd)
+Gram per nystan
+Från banderollen, t.ex. 100
+Förvaras i
+t.ex. Blå låda, hylla 2
+Lägg till ett nystan
+Ta bort ett halvt nystan
+Använd i projekt
+Använd i ett projekt
+Används i
+Reservera
+Reserverat för projekt
+Frigör från projekt
+Tillbaka i förrådet
+Skapa ett projekt först
+Inte använt än
+nystan
+nystan i förrådet
+{a} nystan · {b} m
+{a} nystan · {b} m
+{a} nystan · {b} yd
+{a} nystan · {b} yd
+{x} · {a} nystan
+{x} · {a} nystan · {b} yd
+{x} · {a} nystan · {b} yd
+{a} av {b} nystan används
+{a} nystan
+{a} används
+{a} lediga
+{a} m ledigt
+{a} yd ledigt
+{a} nystan lediga i ditt förråd
+{a} m · {b} g
+{a} yd · {b} g
+m behövs totalt
+yd behövs totalt
+totalt
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Inköpslista
+Lägg till i inköpslistan
+Tillagt i inköpslistan
+Lägg till garn, stickor, knappar…
+{a} att köpa
+Köpt
+Rensa köpta
+Inget att köpa än
+Lägg till saker här, eller öppna ett garn och välj ”Lägg till i inköpslistan”.
+Kalkylatorer och snabbguider
+Stickfasthetskalkylator
+Hur många maskor och varv för din storlek
+Öka och minska jämnt
+Exakta instruktioner för att fördela ändringar över ett varv
+Byta garn
+Hur många nystan av ditt garn du ska köpa
+Sticknings- och virknålsstorlekar
+Metriska, amerikanska och brittiska storlekar sida vid sida
+Enhetsomvandlare
+Centimeter, tum, yards, gram och uns
+Virktermer USA ↔ UK
+Blanda aldrig mer ihop stolpe och dubbelstolpe
+Förkortningar och symboler
+Slå upp mönsterförkortningar och diagramsymboler
+Färgpalett från foto
+Hämta garnfärger ur vilken bild som helst
+Mät din provlapp över {a} cm.
+Mät din provlapp över {a} tum.
+Maskor på {a} cm
+Maskor på {a} tum
+Varv på {a} cm
+Varv på {a} tum
+Önskad bredd (cm)
+Önskad bredd (tum)
+Önskad längd (cm)
+Önskad längd (tum)
+maskor att lägga upp
+varv att sticka
+För {a} × {b} cm. Lägg till kantmaskor om mönstret kräver det.
+För {a} × {b} tum. Lägg till kantmaskor om mönstret kräver det.
+Anpassa ett mönster
+Skiljer sig din stickfasthet från mönstret? Räkna om maskantalen.
+Mönster: maskor på {a} cm
+Mönster: maskor på {a} tum
+Du: maskor på {a} cm
+Du: maskor på {a} tum
+Maskantal i mönstret
+maskor med din stickfasthet
+Använd detta överallt där mönstret säger {a} maskor.
+Maskor nu
+Öka {a} maskor jämnt →
+Minska {a} maskor jämnt →
+Öka {a} m jämnt
+maskor
+{x} — upprepa {a} gånger
+M1 = öka en maska. K2tog = sticka två räta tillsammans (minskning). Vid virkning, läs ”K” som ”1 maska i varje”, M1 som ”2 maskor i nästa” och K2tog som ”2 tillsammans”.
+Enligt mönstret:
+Ditt garn:
+Nystan enligt mönstret
+Säkerhetsmarginal
+nystan att köpa
+Exakt {a} nystan, avrundat med din marginal.
+Byt till garn med samma tjocklek och kontrollera stickfastheten. Köp från samma färgbad om du kan.
+Stickor
+Virknålar
+Storlekarna följer Craft Yarn Councils tabell. Märken kan skilja sig lite; den metriska storleken är mest pålitlig.
+Längd
+Enheter
+Metriskt
+Brittiskt
+Samma maska kan ha olika namn. Kolla vilka termer mönstret använder — det står oftast högst upp.
+fast maska
+stolpe
+halvstolpe
+dubbelstolpe
+trippelstolpe
+dubbelstolpe (trippel)
+fyrdubbel stolpe
+halv dubbelstolpe
+smygmaska
+omslag
+omslag
+hoppa över
+hoppa över
+spänning
+stickfasthet
+maska av
+maska av
+Symboler i virkdiagram
+Inga träffar
+Välj ett foto
+En solnedgång, en blomma, ett rum du älskar — vi hittar färgerna
+{x} kopierat
+Det gick inte att läsa fotot
+Ditt foto
+Växelvis
+Ungefär
+Början
+Maska av — avsluta kanten så att den inte repas upp
+Kontrastfärg
+Luftmaska
+Luftmaskbåge — mellanrummet under en luftmaskkedja
+Lägg upp
+Fortsätt
+Stolpe (US) · treble i brittiska termer
+Minskning — gör varvet smalare
+Strumpstickor
+Dubbelstolpe (US)
+Endast främre maskbågen
+Endast bakre maskbågen
+Följande
+Halvstolpe (US) · half treble i UK
+Ökning — gör varvet bredare
+Rät
+Två räta tillsammans — högerlutande minskning
+Sticka i främre och bakre maskbågen på samma maska — en ökning
+Vänster sticka
+Markör
+Öka en — lyft tråden mellan maskorna och sticka den
+Vänsterlutande ökning
+Högerlutande ökning
+Huvudfärg
+Magisk ring — justerbar början för rundvirkning
+Avig
+Två aviga tillsammans — en minskning
+Sätt markör
+Drag den lyfta maskan över
+Återstående
+Varv runt
+Höger sticka
+Rätsida — sidan som syns
+Fast maska (US) · double crochet i UK
+Två fasta maskor tillsammans — en minskning
+Lyft
+Smygmaska
+Flytta markören
+Mellanrum
+Lyft, lyft, sticka — vänsterlutande minskning
+Maska/maskor
+Slätstickning — räta på rätsidan, aviga på avigsidan
+I bakre maskbågen
+Tillsammans
+Dubbelstolpe (US) · double treble i UK
+Avigsida — insidan
+Tråden bakom arbetet
+Tråden framför arbetet
+Omslag
+Osynlig minskning — i främre maskbågarna, snyggt i amigurumi
+Reliefstolpe framifrån
+Reliefstolpe bakifrån
+Puffmaska — flera lösa öglor virkade ihop
+Knopp — flera ofärdiga maskor virkade ihop
+Picot — liten dekorativ ögla av luftmaskor
+Fläta — maskor korsade med hjälpsticka
+Fläta 4 fram — 2 m framför arbetet
+Fläta 4 bak — 2 m bakom arbetet
+Linda och vänd — för förkortade varv
+Stickfasthet (spänning) — maskor och varv på 10 cm / 4 tum
+Ditt handarbete i siffror
+Din historik, sviter och säkerhetskopior med ett tryck
+Senaste 7 dagarna
+Senaste 30 dagarna
+Senaste 12 månaderna
+Per månad
+All tid
+Vecka
+Månad
+År
+Använd tid
+Tid per projekt
+räknade varv
+aktiva dagar
+nuvarande svit
+längsta svit
+klara projekt
+per klart projekt
+Aktivitet de senaste {a} veckorna
+{x}: {a} varv
+{x}: {a} min
+{x}: {a} tim {b} min
+{a} tim {b} min
+{a} min
+{a} tim {b} min · {c} varv
+{a} min · {b} varv
+{a} dagar
+{a} månader
+dag
+dagar
+varv
+garn
+räknare
+påminnelse
+handarbete
+klara
+Utseende
+Tema
+Ljust
+Mörkt
+System
+Språk
+Automatiskt (enhetens språk)
+Översättningarna är nya — säg till om något låter konstigt.
+Vibration
+Vibrerar vid varje varv, starkare vid påminnelser
+Håll skärmen på
+Medan ett projekt är öppet
+Brittiskt (yd, tum)
+Metriskt (m, cm)
+För garnlängder och verktyg
+Dina data
+Allt sparas privat på den här enheten. Gör en säkerhetskopia innan du byter telefon.
+Exportera säkerhetskopia
+{a} projekt, med foton och mönster, i en fil
+{a} projekt, med foton och mönster, i en fil · Pro
+Förbereder säkerhetskopia…
+Säkerhetskopian sparad i dina nedladdningar
+Det gick inte att skapa säkerhetskopian
+Återställ från säkerhetskopia
+Lägger till projekt från en Loopkeeper-säkerhetskopia
+Återställ {a} projekt?
+Återställ {a} projekt?
+De läggs till bredvid dina nuvarande projekt.
+Säkerhetskopian återställd
+Den filen är ingen Loopkeeper-säkerhetskopia
+Den filen är för stor för att vara en Loopkeeper-säkerhetskopia
+Ta bort exempelprojekt
+Ta bort exempelprojekten?
+Bara exempelprojekten tas bort. Dina egna projekt finns kvar.
+{a} exempel att rensa bort
+Exempel borttagna
+Visa välkomstskärmarna igen
+Om
+Skapad av Ravenmoor Labs
+Integritetspolicy
+Integritet
+Villkor
+Kontakt
+Det gick inte att spara
+Loopkeeper Pro
+Du har Loopkeeper Pro
+Uppgradera till Loopkeeper Pro
+Prova Loopkeeper Pro gratis i {a} dagar
+Obegränsat med projekt, mönsterläsare, förråd och mer
+Obegränsat med projekt, mönsterläsare, garnförråd och mer
+Plats för varje projekt
+Obegränsat med projekt
+Obegränsat med räknare och påminnelser
+Öppna PDF-mönster med varvmarkör och anteckningar
+Upprepningar, länkade räknare och varvaviseringar för svåra mönster
+Garnförråd och verktyg
+Full statistik och säkerhetskopior
+Välj en plan
+Årlig
+Månatlig
+Livstid
+Bästa värde
+Betala en gång, behåll för alltid
+Avsluta när du vill
+/ månad
+/ år
+{price} / månad
+Starta {a} dagars gratis provperiod
+Prenumerera månadsvis
+Gratis i {a} dagar, sedan {price} per år. Avsluta i Google Play innan provperioden tar slut så debiteras du inte.
+{price} per månad. Förnyas automatiskt tills du avslutar i Google Play.
+Återställ köp
+Hantera prenumeration
+Köp fungerar i Google Play-versionen av Loopkeeper
+Öppna Google Play-versionen för att återställa köp
+Köpet gick inte igenom. Försök igen.
+Välkommen till Loopkeeper Pro!
+Gratisplanen har {a} projekt. Skaffa Pro för obegränsat med projekt.
+Gratisplanen har {a} extra räknare per projekt.
+Gratisplanen har {a} påminnelse per projekt.
+Säkerhetskopior ingår i Loopkeeper Pro.
+Den här funktionen ingår i Loopkeeper Pro.
+Förhandsläge (för test)
+Förhandsläget är på för test.
+Lyssnar…
+Mikrofonen av
+Något gick fel
+Försök igen
+Sidan hittades inte
+Räkning
+Lagring är inte tillgänglig i den här webbläsaren, så ändringar sparas inte.
+{a} projekt, med foton och mönster, i en fil
+Stickning {a} %
+Virkning {a} %
+{x} · {y}
+Klar {x}
+Från banderollen, t.ex. {a}
+t.ex. {a} % ull
+t.ex. Öka {a} maskor
+t.ex. Rost, {a}
+{x} ✓
+Reservera nystan för ett projekt så vet du vad som verkligen är ledigt
+Maskor för en storlek
+Maskor du behöver
+Aktiv
+Huvud
+Ångra
+en gång
+på varv {a}
+nystan lediga
+−{a} varv
+· {a} min
+· {a} tim {b} min
++ Varv
+filt
+kofta
+mössa
+leksak
+present
+Varv
+av {a} · {b} kvar
+God natt

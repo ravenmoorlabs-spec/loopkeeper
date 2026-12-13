@@ -1,0 +1,740 @@
+Tutup
+Baris
+Tambah satu baris
+−1 baris
+Urungkan
+dari {goal}
+Berikutnya
+baris {row}
+Mode fokus
+Ketuk di mana saja untuk menghitung satu baris
+Fokus
+Hitung dengan suara
+Mendengarkan — ucapkan “lanjut”, “kembali”, atau “urungkan”
+Izinkan mikrofon untuk menghitung dengan suara
+Hitung dengan suara memerlukan Google Chrome di Android
+lanjut, berikutnya, tambah, baris, naik, hitung, ya, selesai, satu
+kembali, kurang, turun, sebelumnya, hapus
+urungkan, batal, aduh
+Beranda
+Proyek
+Stok
+Alat
+Statistik
+Pengaturan
+Kembali
+Batal
+Simpan
+Simpan perubahan
+Tersimpan
+Menyimpan…
+Tersimpan otomatis
+Hapus
+Lepas
+Ganti nama
+Edit
+Tambah
+Selesai
+Lanjutkan
+Berikutnya
+Lewati
+Buka
+Tutup
+Salin
+Cari
+Lainnya
+Lebih sedikit
+Atur
+Atur ulang
+Pulihkan
+Bersihkan
+Opsional
+Tidak ada
+Semua
+Hari ini
+Baru saja
+Total
+Mulai
+Mulai hari ini
+Kembali ke aplikasi
+Kembali ke proyek
+Kembali ke stok
+Kembali ke alat
+Tindakan lain
+Tutup tips
+Ganti tampilan
+Setiap proyek, tersimpan rapi
+Catat baris, waktu, foto, dan catatan untuk semua yang ada di jarum rajut atau hakpen.
+Setiap baris terhitung
+Satu tombol besar menghitung baris dan tusukan. Salah? Urungkan dengan sekali ketuk.
+Pola yang mengingat untukmu
+Penghitung pengulangan dan pengingat baris memberi tahu kapan menambah, mengurangi, atau ganti warna.
+Foto, catatan, waktu, dan kemajuan setiap karya — tersimpan pribadi di ponselmu.
+Tanpa akun, tanpa pelacakan, tanpa iklan
+Slide {a} dari {b}
+Selamat pagi
+Selamat siang
+Selamat malam
+Memuat proyekmu…
+Segera
+Baru selesai
+Baris minggu ini
+Waktu minggu ini
+Hari berturut-turut
+{a}% vs minggu lalu
+Aktif {a} dari {b} hari terakhir
+Tenggat {x}
+Tenggat {a} hari lagi
+Tenggat {a} hari lagi · {b}% selesai
+Tenggat hari ini
+Tenggat besok
+Lewat tenggat
+Terakhir dikerjakan
+Mulai proyek pertamamu
+Simpan setiap karya yang sedang dibuat, yang sudah jadi, dan setiap ide
+Proyek baru
+Buat proyek
+Edit proyek
+Proyek
+Nama proyek *
+Beri nama proyekmu.
+Proyek tidak ditemukan
+Mungkin sudah dihapus.
+Proyek dibuat
+Proyek dihapus
+Proyek diduplikasi
+Perubahan tersimpan
+Tindakan proyek
+Bagian proyek
+Catatan proyek
+Foto proyek
+Duplikasi
+Tandai selesai
+Tandai sedang dikerjakan
+Ditandai sedang dikerjakan
+Selesai! Hebat 🎉
+Hapus proyek
+Hapus proyek ini?
+“{x}”, penghitungnya, foto, dan catatannya akan dihapus selamanya.
+Tindakan ini tidak bisa diurungkan.
+Cari proyek
+Cari nama, benang, tag…
+Urutkan proyek
+Urutkan menurut
+Baru dikerjakan
+Baru ditambahkan
+Terbaru dulu
+Nama (A–Z)
+Saring menurut status
+Status
+Direncanakan
+Sedang dikerjakan
+Dijeda
+Selesai
+Belum dimulai
+Teknik
+Merajut
+Merenda
+Jenis
+Datar (baris)
+Melingkar
+Hakpen
+Jarum rajut
+Benang
+Pola
+Nama pola atau desainer
+Tag
+Pisahkan tag dengan koma.
+hadiah, selimut, musim dingin
+Tenggat
+Dimulai
+Sampul
+Tambah foto sampul
+mis. Kardigan hari Minggu
+Target baris
+Atur target
+Baris {a}
+Baris {a} dari {b}
+{x} · Baris {a} dari {b}
+{x} · Baris {a}
+{a} proyek · {b} sedang dikerjakan
+{a} jam lalu
+{a} hari lalu
+{x} · {a} jam lalu
+{x} · Baru saja
+hakpen {a} mm
+jarum {a} mm
+jarum melingkar {a} mm
+Penghitung
+Catatan
+Foto
+Detail
+Baris
+Tusukan
+Waktu
+Pengatur waktu
+Mulai pengatur waktu
+Jeda pengatur waktu
+Pengatur waktu berjalan
+Sesi tersimpan
+Tambah satu tusukan
+Kurangi satu tusukan
+Tambah satu baris
+Kurangi satu baris
+Atur jumlah baris
+Atur ulang baris ke {a}?
+Atur ulang ke {a}
+Penghitung yang tertaut juga diatur ulang. Kamu masih bisa mengurungkannya.
+Kamu masih bisa mengurungkannya.
+Penghitung diatur ulang
+Target tercapai
+total waktu
+Pembantu pola
+Permudah pola yang rumit.
+<b>Permudah pola yang rumit.</b> Tambahkan <b>penghitung</b> untuk pengulangan atau bagian (seperti “Telinga jadi”), atau <b>pengingat</b> seperti “Tambah setiap 6 baris” — kami beri tahu di baris yang tepat.
+Ketuk <b>+ Baris</b> setiap selesai satu baris. Salah? <b>Urungkan</b> mengembalikan semuanya.
+Tambah penghitung
+Tambah pengingat
+Penghitung baru
+Edit penghitung
+Hapus penghitung
+Penghitung ini akan dihapus.
+Penghitung ditambahkan
+Nama
+mis. Pengulangan pola, Telinga jadi
+Hitung naik
+Pengulangan
+Bagian
+Panjang pengulangan (baris)
+Berapa bagian (mis. 2 telinga)
+Target (opsional)
+Tautkan ke penghitung baris
+Ikut naik saat kamu menambah baris
+Tertaut
+Beri nama penghitung.
+Atur nilai
+Edit {x}
+Tambah satu
+Kurang satu
+Bagian selesai
+Selesaikan bagian
+dari {a} · {b} pengulangan selesai
+dari {a} · {b} pengulangan selesai
+dari {a} · selesai
+dari {a}
+baris · bagian {a} dari {b}
+semua {a} bagian selesai
+{x}: bagian {a} dari {b}
+Semua {a} {x} selesai
+Pengingat
+Pengingat baru
+Edit pengingat
+Hapus pengingat
+Pengingat dihapus
+Yang harus dilakukan
+mis. Tambah 4 tusukan
+Tulis untuk apa pengingat ini.
+Setiap … baris
+Mulai dari baris
+Berapa kali (opsional)
+Kosongkan agar tanpa batas
+Setiap {a} baris mulai baris {b}
+Setiap {a} baris mulai baris {b}
+Setiap {a} baris mulai baris {b} · {c} kali
+Setiap {a} baris mulai baris {b} · {c} kali
+Baris {a}: {x}
+ke-{a} kali
+ke-{a} kali
+ke-{a} kali
+ke-{a} kali
+Berikutnya:
+Berikutnya: {x} · baris {a}
+({a} lagi)
+Baris {x} …
+Fokus
+Suara
+Tambah foto
+Tambah foto
+Foto
+Foto ditambahkan
+Menambahkan {a} foto…
+Menambahkan {a} foto…
+Tidak bisa menambahkan foto itu
+Tidak bisa menyimpan. Coba foto yang lebih kecil.
+Hapus foto
+Hapus foto ini?
+Foto dihapus
+Buka foto
+Lepas foto
+Ini foto sampul
+Sampul diperbarui
+Foto kemajuanmu — foto pertama jadi sampul.
+Catatan tersimpan
+Jumlah tusukan, perubahan, pengingat…
+Tambahkan polamu
+PDF atau foto pola kertas. Lalu ikuti dengan penanda baris, catatan, dan penghitung baris.
+Tambah pola lain
+Menambahkan pola…
+Tidak bisa membaca file. Coba PDF atau foto.
+Tidak bisa membuka PDF ini
+PDF · {a} halaman · {b} catatan
+PDF · {a} halaman · {b} catatan
+PDF · {a} halaman · {b} catatan
+PDF · {a} halaman · {b} catatan
+Foto · {a} catatan
+Foto · {a} catatan
+Pembaca pola
+Opsi pola
+Tutup pola
+Halaman {a} dari {b}
+Memuat halaman…
+Perbesar
+Perkecil
+Naik
+Turun
+Garis
+Catatan
+Gambar
+Naikkan penanda satu baris
+Turunkan penanda satu baris
+Seret <b>garis kuning</b> ke baris yang sedang kamu kerjakan, atau ketuk pola untuk memindahkannya. Garis turun setiap <b>+ Baris</b>.
+Ketuk di mana saja pada pola untuk menaruh catatan
+Catatan baru
+Edit catatan
+Catatan {a}
+Simpan catatan
+mis. Ganti ke warna B di sini
+Ukuran penanda: kecil
+Ukuran penanda: sedang
+Ukuran penanda: besar
+Ukuran penanda diubah
+Penanda mengikuti baris: aktif
+Penanda mengikuti baris: nonaktif
+Penanda bergerak setiap baris
+Penanda tetap di tempat
+Ganti nama pola
+Hapus pola
+Hapus pola ini?
+File, posisi penanda, dan catatan akan dihapus.
+Pola dihapus
+Pola dilepas
+Lepas pola ini?
+Alat gambar
+Pena
+Stabilo
+Penghapus
+Urungkan goresan
+Hapus semua gambar
+Hapus semua gambar?
+Semua coretan pena dan stabilo di pola ini akan dihapus.
+Sematkan keterangan simbol di atas
+Sematkan keterangan lain
+Lepas keterangan yang disematkan
+Keterangan simbol
+Keterangan disematkan
+Seret di atas keterangan simbol untuk menyematkannya
+Seret sedikit lagi untuk memilih keterangan
+merah
+biru
+hijau
+hitam
+kuning
+merah muda
+toska
+Benang dari stokmu
+Belum ada benang yang ditautkan
+Buka benang di stok lalu ketuk “Gunakan di proyek”
+Buka benang lalu ketuk <b>Gunakan di proyek</b> untuk menyisihkan gulungan. Kamu selalu bisa melihat yang benar-benar tersedia.
+Lacak setiap gulungan dan gunakan kalkulator rajut
+Cari benang
+Cari merek, warna, serat…
+Urutkan benang
+Gulungan terbanyak
+Merek (A–Z)
+Tambah benang
+Edit benang
+Hapus benang
+Hapus benang ini?
+“{x}” akan dihapus dari stokmu.
+Benang dihapus
+Ditambahkan ke stok
+Tambahkan ke stok
+Nama benang
+mis. Merino DK
+Merek
+mis. Hearthside
+Tambahkan merek atau nama benang.
+Merek, ketebalan, warna
+Warna
+Nama warna
+Warna {x}
+Pilih warna apa saja
+mis. Karat, 2311
+Ketebalan
+Serat
+mis. 80% wol
+Nomor celup
+Gulungan
+Per gulungan
+Panjang per gulungan (m)
+Panjang per gulungan (yd)
+Gram per gulungan
+Dari label, mis. 100
+Disimpan di
+mis. Kotak biru, rak 2
+Tambah satu gulungan
+Kurangi setengah gulungan
+Gunakan di proyek
+Gunakan di sebuah proyek
+Dipakai di
+Sisihkan
+Disisihkan untuk proyek
+Lepaskan dari proyek
+Dikembalikan ke stok
+Buat proyek dulu
+Belum dipakai
+gulungan
+gulungan di stok
+{a} gulungan · {b} m
+{a} gulungan · {b} m
+{a} gulungan · {b} yd
+{a} gulungan · {b} yd
+{x} · {a} gulungan
+{x} · {a} gulungan · {b} yd
+{x} · {a} gulungan · {b} yd
+{a} dari {b} gulungan dipakai
+{a} gulungan
+{a} dipakai
+{a} tersedia
+{a} m tersedia
+{a} yd tersedia
+{a} gulungan tersedia di stokmu
+{a} m · {b} g
+{a} yd · {b} g
+m dibutuhkan total
+yd dibutuhkan total
+total
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Daftar belanja
+Tambahkan ke daftar belanja
+Ditambahkan ke daftar belanja
+Tambah benang, jarum, kancing…
+{a} untuk dibeli
+Sudah dibeli
+Hapus yang sudah dibeli
+Belum ada yang perlu dibeli
+Tambahkan di sini, atau buka benang lalu pilih “Tambahkan ke daftar belanja”.
+Kalkulator dan referensi cepat
+Kalkulator gauge
+Berapa tusukan dan baris untuk ukuranmu
+Tambah & kurang merata
+Petunjuk tepat untuk membagi perubahan dalam satu baris
+Pengganti benang
+Berapa gulungan benangmu yang perlu dibeli
+Ukuran jarum & hakpen
+Ukuran metrik, AS, dan Inggris berdampingan
+Konverter satuan
+Sentimeter, inci, yard, gram, dan ons
+Istilah renda AS ↔ Inggris
+Tak lagi tertukar antara tusuk tiang dan tusuk tiang ganda
+Singkatan & simbol
+Cari singkatan pola atau simbol diagram apa pun
+Palet warna dari foto
+Ambil warna benang dari gambar apa pun
+Ukur swatch-mu sepanjang {a} cm.
+Ukur swatch-mu sepanjang {a} inci.
+Tusukan dalam {a} cm
+Tusukan dalam {a} inci
+Baris dalam {a} cm
+Baris dalam {a} inci
+Lebar yang diinginkan (cm)
+Lebar yang diinginkan (inci)
+Panjang yang diinginkan (cm)
+Panjang yang diinginkan (inci)
+tusukan untuk dibuat awal
+baris untuk dikerjakan
+Untuk {a} × {b} cm. Tambahkan tusukan tepi yang diminta pola.
+Untuk {a} × {b} inci. Tambahkan tusukan tepi yang diminta pola.
+Sesuaikan pola
+Gauge-mu berbeda dari pola? Konversi jumlah tusukannya.
+Pola: tusukan dalam {a} cm
+Pola: tusukan dalam {a} inci
+Kamu: tusukan dalam {a} cm
+Kamu: tusukan dalam {a} inci
+Jumlah tusukan di pola
+tusukan dengan gauge-mu
+Pakai ini di mana pun pola menyebut {a} tusukan.
+Tusukan sekarang
+Tambah {a} tusukan merata →
+Kurangi {a} tusukan merata →
+Tambah {a} tsk merata
+tusukan
+{x} — ulangi {a} kali
+M1 = tambah satu tusukan. K2tog = rajut dua bersama (pengurangan). Untuk merenda, baca “K” sebagai “1 tusukan di tiap tusukan”, M1 sebagai “2 tusukan di berikutnya”, dan K2tog sebagai “2 bersama”.
+Dari pola:
+Benangmu:
+Gulungan sesuai pola
+Cadangan
+gulungan untuk dibeli
+Tepat {a} gulungan, dibulatkan dengan cadanganmu.
+Ganti dengan benang berketebalan sama dan cek gauge dengan swatch. Kalau bisa, beli dari nomor celup yang sama.
+Jarum rajut
+Hakpen
+Ukuran mengikuti tabel Craft Yarn Council. Tiap merek bisa sedikit berbeda; ukuran metrik paling bisa diandalkan.
+Panjang
+Satuan
+Metrik
+Imperial
+Tusukan yang sama bisa punya nama berbeda. Cek istilah yang dipakai polamu — biasanya tertulis di bagian atas.
+tusuk tunggal
+tusuk tiang
+tusuk setengah tiang
+tusuk tiang ganda
+tusuk tiang tripel
+tusuk tiang ganda (tripel)
+tusuk tiang empat lilit
+tusuk setengah tiang ganda
+tusuk selip
+lilit benang
+lilit benang
+lewati
+lewati
+ketegangan
+gauge
+tutup tusukan
+tutup tusukan
+Simbol diagram renda
+Tidak ada hasil
+Pilih foto
+Matahari terbenam, bunga, ruangan favoritmu — kami temukan warnanya
+{x} disalin
+Tidak bisa membaca foto itu
+Fotomu
+Bergantian
+Kira-kira
+Awal
+Tutup tusukan — selesaikan tepi agar tidak terurai
+Warna kontras
+Rantai
+Ruang rantai — celah di bawah rantai
+Buat tusukan awal
+Lanjutkan
+Tusuk tiang (AS) · treble dalam istilah Inggris
+Pengurangan — membuat baris menyempit
+Jarum dua ujung
+Tusuk tiang ganda (AS)
+Hanya lubang depan
+Hanya lubang belakang
+Berikutnya
+Tusuk setengah tiang (AS) · half treble di Inggris
+Penambahan — membuat baris melebar
+Rajut
+Rajut dua bersama — pengurangan miring ke kanan
+Rajut di depan dan belakang tusukan yang sama — penambahan
+Jarum kiri
+Penanda
+Tambah satu — angkat benang di antara tusukan lalu rajut
+Penambahan miring ke kiri
+Penambahan miring ke kanan
+Warna utama
+Lingkaran ajaib — awal yang bisa dikencangkan untuk merenda melingkar
+Purl
+Purl dua bersama — pengurangan
+Pasang penanda
+Lewatkan tusukan yang diselipkan ke atas
+Sisa
+Putaran
+Jarum kanan
+Sisi kanan — sisi yang terlihat
+Tusuk tunggal (AS) · double crochet di Inggris
+Dua tusuk tunggal bersama — pengurangan
+Selip
+Tusuk selip
+Pindahkan penanda
+Ruang
+Selip, selip, rajut — pengurangan miring ke kiri
+Tusukan
+Stockinette — rajut di sisi kanan, purl di sisi kiri
+Melalui lubang belakang
+Bersama
+Tusuk tiang ganda (AS) · double treble di Inggris
+Sisi kiri — sisi dalam
+Benang di belakang
+Benang di depan
+Lilit benang
+Pengurangan tak terlihat — lewat lubang depan, rapi untuk amigurumi
+Tusuk tiang timbul depan
+Tusuk tiang timbul belakang
+Tusuk puff — beberapa lilitan longgar ditarik bersama
+Bobble — beberapa tusukan belum selesai ditutup bersama
+Picot — lingkaran hias kecil dari rantai
+Kepang — tusukan disilangkan dengan jarum bantu
+Kepang 4 depan — 2 tsk ditahan di depan
+Kepang 4 belakang — 2 tsk ditahan di belakang
+Lilit dan balik — untuk baris pendek
+Gauge (ketegangan) — tusukan dan baris per 10 cm / 4 inci
+Kerajinanmu dalam angka
+Riwayat, rentetan, dan cadangan sekali ketuk
+7 hari terakhir
+30 hari terakhir
+12 bulan terakhir
+Per bulan
+Sepanjang waktu
+Minggu
+Bulan
+Tahun
+Waktu yang dihabiskan
+Waktu per proyek
+baris dihitung
+hari aktif
+rentetan saat ini
+rentetan terpanjang
+proyek selesai
+per proyek selesai
+Aktivitas {a} minggu terakhir
+{x}: {a} baris
+{x}: {a} mnt
+{x}: {a} j {b} mnt
+{a} j {b} mnt
+{a} mnt
+{a} j {b} mnt · {c} baris
+{a} mnt · {b} baris
+{a} hari
+{a} bulan
+hari
+hari
+baris
+benang
+penghitung
+pengingat
+kerajinan
+selesai
+Tampilan
+Tema
+Terang
+Gelap
+Sistem
+Bahasa
+Otomatis (bahasa perangkat)
+Terjemahan ini baru — beri tahu kami jika ada yang terdengar aneh.
+Getaran
+Bergetar setiap baris, lebih kuat saat pengingat
+Biarkan layar menyala
+Selama proyek terbuka
+Imperial (yd, inci)
+Metrik (m, cm)
+Untuk panjang benang dan alat
+Datamu
+Semua tersimpan pribadi di perangkat ini. Buat cadangan sebelum ganti ponsel.
+Ekspor cadangan
+{a} proyek, dengan foto dan pola, dalam satu file
+{a} proyek, dengan foto dan pola, dalam satu file · Pro
+Menyiapkan cadangan…
+Cadangan tersimpan di unduhan
+Tidak bisa membuat cadangan
+Pulihkan dari cadangan
+Menambahkan proyek dari file cadangan Loopkeeper
+Pulihkan {a} proyek?
+Pulihkan {a} proyek?
+Proyek akan ditambahkan di samping proyekmu sekarang.
+Cadangan dipulihkan
+File itu bukan cadangan Loopkeeper
+File itu terlalu besar untuk cadangan Loopkeeper
+Hapus proyek contoh
+Hapus proyek contoh?
+Hanya proyek contoh yang dihapus. Proyekmu tetap ada.
+{a} contoh untuk dibersihkan
+Contoh dihapus
+Tampilkan layar sambutan lagi
+Tentang
+Dibuat oleh Ravenmoor Labs
+Kebijakan privasi
+Privasi
+Ketentuan
+Kontak
+Tidak bisa menyimpan
+Loopkeeper Pro
+Kamu memakai Loopkeeper Pro
+Upgrade ke Loopkeeper Pro
+Coba Loopkeeper Pro gratis selama {a} hari
+Proyek tanpa batas, pembaca pola, stok, dan lainnya
+Proyek tanpa batas, pembaca pola, stok benang, dan lainnya
+Ruang untuk setiap proyek
+Proyek tanpa batas
+Penghitung & pengingat tanpa batas
+Buka pola PDF dengan penanda baris dan catatan
+Pengulangan, penghitung tertaut, dan peringatan baris untuk pola rumit
+Stok benang & alat
+Statistik lengkap & cadangan
+Pilih paket
+Tahunan
+Bulanan
+Seumur hidup
+Paling hemat
+Bayar sekali, milikmu selamanya
+Batalkan kapan saja
+/ bulan
+/ tahun
+{price} / bulan
+Mulai uji coba gratis {a} hari
+Langganan bulanan
+Gratis {a} hari, lalu {price} per tahun. Batalkan di Google Play sebelum uji coba berakhir dan kamu tidak akan ditagih.
+{price} per bulan. Diperpanjang otomatis sampai kamu membatalkan di Google Play.
+Pulihkan pembelian
+Kelola langganan
+Pembelian berfungsi di versi Google Play Loopkeeper
+Buka versi Google Play untuk memulihkan pembelian
+Pembelian tidak berhasil. Silakan coba lagi.
+Selamat datang di Loopkeeper Pro!
+Paket gratis berisi {a} proyek. Pakai Pro untuk proyek tanpa batas.
+Paket gratis berisi {a} penghitung tambahan per proyek.
+Paket gratis berisi {a} pengingat per proyek.
+Cadangan adalah bagian dari Loopkeeper Pro.
+Fitur ini bagian dari Loopkeeper Pro.
+Mode pratinjau (untuk pengujian)
+Mode pratinjau aktif untuk pengujian.
+Mendengarkan…
+Mikrofon mati
+Terjadi kesalahan
+Coba lagi
+Halaman tidak ditemukan
+Menghitung
+Penyimpanan tidak tersedia di browser ini, jadi perubahan tidak akan disimpan.
+{a} proyek, dengan foto dan pola, dalam satu file
+Merajut {a}%
+Merenda {a}%
+{x} · {y}
+Selesai {x}
+Dari label, mis. {a}
+mis. {a}% wol
+mis. Tambah {a} tusukan
+mis. Karat, {a}
+{x} ✓
+Sisihkan gulungan untuk proyek agar tahu mana yang benar-benar tersedia
+Tusukan untuk suatu ukuran
+Tusukan yang dibutuhkan
+Aktif
+Utama
+Urungkan
+sekali
+di baris {a}
+gulungan tersedia
+−{a} baris
+· {a} mnt
+· {a} j {b} mnt
++ Baris
+selimut
+kardigan
+topi
+mainan
+hadiah
+Baris
+dari {a} · sisa {b}
+Selamat malam

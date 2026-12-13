@@ -737,5 +737,6 @@ export default {
  "toy": "hračka",
  "gift": "dárek",
  "Row": "Řada",
- "of {a} · {b} to go": "z {a} · zbývá {b}"
+ "of {a} · {b} to go": "z {a} · zbývá {b}",
+ "Good night": "Dobrou noc"
 };

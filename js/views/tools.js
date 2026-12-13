@@ -166,12 +166,12 @@ function renderTool(root, t) {
       <div class="seg" id="gk" style="margin-top:10px"><button class="on" data-k="all">All</button><button data-k="k">Knitting</button><button data-k="c">Crochet</button></div>
       <div class="card table-card" style="margin-top:12px"><div id="gl"></div></div>
       <h2 class="set-h">Crochet chart symbols</h2>
-      <div class="symgrid">${SYMBOLS.map(([k, svg]) => `<div class="sym">${svg}<b>${esc(GLOSS.find(g => g[2] === k)?.[0] || k)}</b><span class="tiny">${esc(td('g.' + k, GLOSS.find(g => g[2] === k)?.[3] || ''))}</span></div>`).join('')}</div>`);
+      <div class="symgrid">${SYMBOLS.map(([k, svg]) => `<div class="sym">${svg}<b>${esc(GLOSS.find(g => g[2] === k)?.[0] || k)}</b><span class="tiny">${esc(td(GLOSS.find(g => g[2] === k)?.[3] || ''))}</span></div>`).join('')}</div>`);
     let kind = 'all';
     const draw = () => {
       const q = $('#gq', root).value.trim().toLowerCase();
-      const rows = GLOSS.filter(([a, k, key, d]) => (kind === 'all' || k === kind || k === 'b') && (!q || a.toLowerCase().includes(q) || td('g.' + key, d).toLowerCase().includes(q)));
-      $('#gl', root).innerHTML = rows.length ? rows.map(([a, k, key, d]) => `<div class="gl-row"><b>${esc(a)}</b><span>${esc(td('g.' + key, d))}</span></div>`).join('') : '<p class="tiny" style="padding:14px 0">No matches</p>';
+      const rows = GLOSS.filter(([a, k, key, d]) => (kind === 'all' || k === kind || k === 'b') && (!q || a.toLowerCase().includes(q) || td(d).toLowerCase().includes(q)));
+      $('#gl', root).innerHTML = rows.length ? rows.map(([a, k, key, d]) => `<div class="gl-row"><b>${esc(a)}</b><span>${esc(td(d))}</span></div>`).join('') : '<p class="tiny" style="padding:14px 0">No matches</p>';
     };
     $('#gq', root).oninput = draw;
     $('#gk', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; $$('#gk button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };

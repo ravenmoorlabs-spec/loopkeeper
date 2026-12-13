@@ -737,3 +737,4 @@ zabawka
 prezent
 Rząd
 z {a} · zostało {b}
+Dobranoc

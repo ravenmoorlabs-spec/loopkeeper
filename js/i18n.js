@@ -55,8 +55,8 @@ export function tn(key, n, vars = {}) {
 export const lang = (speech = false) => speech ? (LANGS.find(x => x[0] === current)?.[2] || 'en-US') : current;
 export const fmtNum = n => Number(n).toLocaleString(current);
 export const locale = () => (current === 'zh' ? 'zh-CN' : current === 'nb' ? 'nb-NO' : current);
-// Varsayılan metinli çeviri (sözlük gibi uzun listeler için)
-export const td = (key, def) => dict[key] ?? en[key] ?? def;
+// İngilizce metnin seçili dildeki karşılığı (yoksa kendisi) — arama gibi yerlerde kullanılır
+export const td = s => tr(s) ?? s;
 
 /* ================= EKRAN ÇEVİRMENİ =================
    Ekranlar İngilizce yazılır; bu çevirmen ekrana eklenen her metni sözlükte arar ve seçili dile çevirir.
@@ -83,6 +83,7 @@ function compile() {
 }
 
 export function tr(s) {
+  if (!exact) return null;
   const key = norm(s); if (!key || !/[A-Za-z]/.test(key)) return null;
   const hit = exact.get(key);
   if (hit != null) return hit;

@@ -737,5 +737,6 @@ export default {
  "toy": "jouet",
  "gift": "cadeau",
  "Row": "Rang",
- "of {a} · {b} to go": "sur {a} · encore {b}"
+ "of {a} · {b} to go": "sur {a} · encore {b}",
+ "Good night": "Bonne nuit"
 };

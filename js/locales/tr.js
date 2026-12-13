@@ -737,5 +737,6 @@ export default {
  "toy": "oyuncak",
  "gift": "hediye",
  "Row": "Sıra",
- "of {a} · {b} to go": "/ {a} · {b} kaldı"
+ "of {a} · {b} to go": "/ {a} · {b} kaldı",
+ "Good night": "İyi geceler"
 };

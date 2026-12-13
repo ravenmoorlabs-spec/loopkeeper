@@ -1,0 +1,740 @@
+Sulje
+Kerros
+Lisää yksi kerros
+−1 kerros
+Kumoa
+/ {goal}
+Seuraava
+kerros {row}
+Keskittymistila
+Laske kerros napauttamalla mihin tahansa
+Keskity
+Äänilaskenta
+Kuuntelen — sano ”seuraava”, ”takaisin” tai ”kumoa”
+Salli mikrofoni, niin voit laskea äänellä
+Äänilaskenta vaatii Google Chromen Androidilla
+seuraava, plus, kerros, lisää, ylös, laske, kyllä, valmis, yksi
+takaisin, miinus, alas, edellinen, poista
+kumoa, hups, peruuta
+Koti
+Projektit
+Varasto
+Työkalut
+Tilastot
+Asetukset
+Takaisin
+Peruuta
+Tallenna
+Tallenna muutokset
+Tallennettu
+Tallennetaan…
+Tallentuu automaattisesti
+Poista
+Poista
+Nimeä uudelleen
+Muokkaa
+Lisää
+Valmis
+Jatka
+Seuraava
+Ohita
+Avaa
+Sulje
+Kopioi
+Haku
+Lisää
+Vähemmän
+Aseta
+Nollaa
+Palauta
+Tyhjennä
+Valinnainen
+Ei mitään
+Kaikki
+Tänään
+Juuri nyt
+Yhteensä
+Aloitetaan
+Aloita tänään
+Takaisin sovellukseen
+Takaisin projekteihin
+Takaisin varastoon
+Takaisin työkaluihin
+Lisää toimintoja
+Sulje vinkki
+Vaihda näkymää
+Jokainen projekti hyvässä tallessa
+Seuraa kerroksia, aikaa, kuvia ja muistiinpanoja kaikesta puikoilla tai koukussa olevasta.
+Jokainen kerros lasketaan
+Yksi iso painike laskee kerrokset ja silmukat. Tuliko virhe? Kumoa yhdellä napautuksella.
+Ohjeet, jotka muistavat puolestasi
+Toistolaskurit ja kerrosmuistutukset kertovat tarkalleen, milloin lisätä, kaventaa tai vaihtaa väriä.
+Kuvat, muistiinpanot, aika ja edistyminen jokaisesta työstä — yksityisesti puhelimessasi.
+Ei tilejä, ei seurantaa, ei mainoksia
+Dia {a}/{b}
+Huomenta
+Hyvää iltapäivää
+Hyvää iltaa
+Ladataan projekteja…
+Tulossa
+Äskettäin valmistuneet
+Kerroksia tällä viikolla
+Aikaa tällä viikolla
+Päiväputki
+{a} % vs. viime vko
+Aktiivinen {a}/{b} viime päivänä
+Määräpäivä {x}
+Määräpäivään {a} päivää
+Määräpäivään {a} päivää · {b} % valmis
+Määräpäivä tänään
+Määräpäivä huomenna
+Myöhässä
+Viimeksi työstetty
+Aloita ensimmäinen projektisi
+Säilytä jokainen kesken oleva työ, valmis työ ja idea
+Uusi projekti
+Luo projekti
+Muokkaa projektia
+Projekti
+Projektin nimi *
+Anna projektille nimi.
+Projektia ei löytynyt
+Se on ehkä poistettu.
+Projekti luotu
+Projekti poistettu
+Projekti kopioitu
+Muutokset tallennettu
+Projektin toiminnot
+Projektin osiot
+Projektin muistiinpanot
+Projektin kuva
+Kopioi
+Merkitse valmiiksi
+Merkitse keskeneräiseksi
+Merkitty keskeneräiseksi
+Valmis! Hienoa työtä 🎉
+Poista projekti
+Poistetaanko tämä projekti?
+”{x}”, sen laskuri, kuvat ja muistiinpanot poistetaan pysyvästi.
+Tätä ei voi kumota.
+Hae projekteja
+Hae nimeä, lankaa, tunnistetta…
+Lajittele projektit
+Lajitteluperuste
+Viimeksi työstetyt
+Viimeksi lisätyt
+Uusimmat ensin
+Nimi (A–Ö)
+Suodata tilan mukaan
+Tila
+Suunniteltu
+Kesken
+Tauolla
+Valmis
+Ei aloitettu
+Tekniikka
+Neulonta
+Virkkaus
+Tyyppi
+Tasona (kerrokset)
+Suljettuna
+Virkkuukoukku
+Puikot
+Lanka
+Ohje
+Ohjeen nimi tai suunnittelija
+Tunnisteet
+Erota tunnisteet pilkuilla.
+lahja, peitto, talvi
+Määräpäivä
+Aloitettu
+Kansikuva
+Lisää kansikuva
+esim. Sunnuntaineuletakki
+Kerrostavoite
+Aseta tavoite
+Kerros {a}
+Kerros {a}/{b}
+{x} · Kerros {a}/{b}
+{x} · Kerros {a}
+{a} projektia · {b} kesken
+{a} t sitten
+{a} päivää sitten
+{x} · {a} t sitten
+{x} · Juuri nyt
+koukku {a} mm
+puikot {a} mm
+pyöröpuikko {a} mm
+Laskuri
+Muistiinpanot
+Kuvat
+Tiedot
+Kerrokset
+Silmukat
+Aika
+Ajastin
+Käynnistä ajastin
+Keskeytä ajastin
+Ajastin käy
+Istunto tallennettu
+Lisää yksi silmukka
+Poista yksi silmukka
+Lisää yksi kerros
+Poista yksi kerros
+Aseta kerrosmäärä
+Nollataanko kerrokset arvoon {a}?
+Nollaa arvoon {a}
+Linkitetyt laskurit nollautuvat myös. Voit vielä kumota.
+Voit vielä kumota.
+Laskuri nollattu
+Tavoite saavutettu
+kokonaisaika
+Ohjeen apurit
+Tee monimutkaisista ohjeista helppoja.
+<b>Tee monimutkaisista ohjeista helppoja.</b> Lisää <b>laskuri</b> toistoille tai osille (kuten ”Korvat tehty”) tai <b>muistutus</b>, kuten ”Lisää joka 6. kerros” — ilmoitamme oikealla kerroksella.
+Napauta <b>+ Kerros</b> aina kun saat kerroksen valmiiksi. Tuliko virhe? <b>Kumoa</b> palauttaa kaiken.
+Lisää laskuri
+Lisää muistutus
+Uusi laskuri
+Muokkaa laskuria
+Poista laskuri
+Tämä laskuri poistetaan.
+Laskuri lisätty
+Nimi
+esim. Mallikerta, Korvat tehty
+Laske ylöspäin
+Toisto
+Osat
+Toiston pituus (kerroksia)
+Montako osaa (esim. 2 korvaa)
+Tavoite (valinnainen)
+Linkitä kerroslaskuriin
+Kasvaa, kun lisäät kerroksen
+Linkitetty
+Anna laskurille nimi.
+Aseta arvo
+Muokkaa: {x}
+Plus yksi
+Miinus yksi
+Osa valmis
+Viimeistele osa
+/ {a} · {b} toisto valmis
+/ {a} · {b} toistoa valmis
+/ {a} · valmis
+/ {a}
+kerrosta · osa {a}/{b}
+kaikki {a} osaa valmiina
+{x}: osa {a}/{b}
+{x}: kaikki {a} valmiina
+Muistutus
+Uusi muistutus
+Muokkaa muistutusta
+Poista muistutus
+Muistutus poistettu
+Mitä tehdään
+esim. Lisää 4 silmukkaa
+Kirjoita, mitä varten muistutus on.
+Joka … kerros
+Alkaen kerroksesta
+Kuinka monta kertaa (valinnainen)
+Jätä tyhjäksi, jos ei rajaa
+Joka {a}. kerros kerroksesta {b} alkaen
+Joka {a}. kerros kerroksesta {b} alkaen
+Joka {a}. kerros kerroksesta {b} alkaen · {c} kertaa
+Joka {a}. kerros kerroksesta {b} alkaen · {c} kertaa
+Kerros {a}: {x}
+{a}. kerta
+{a}. kerta
+{a}. kerta
+{a}. kerta
+Seuraavaksi:
+Seuraavaksi: {x} · kerros {a}
+({a} päästä)
+Kerrokset {x} …
+Keskity
+Ääni
+Lisää kuva
+Lisää kuvia
+Kuva
+Kuvat lisätty
+Lisätään {a} kuva…
+Lisätään {a} kuvaa…
+Kuvan lisääminen epäonnistui
+Tallennus epäonnistui. Kokeile pienempää kuvaa.
+Poista kuva
+Poistetaanko tämä kuva?
+Kuva poistettu
+Avaa kuva
+Poista kuva
+Tämä on kansikuva
+Kansikuva päivitetty
+Kuvaa edistymisesi — ensimmäisestä kuvasta tulee kansikuva.
+Muistiinpano tallennettu
+Silmukkamäärät, muutokset, muistutukset…
+Lisää ohjeesi
+PDF tai kuva paperiohjeesta. Seuraa sitä rivikorostimen, muistiinpanojen ja kerroslaskurin avulla.
+Lisää toinen ohje
+Lisätään ohjetta…
+Tiedostoa ei voitu lukea. Kokeile PDF:ää tai kuvaa.
+Tätä PDF:ää ei voitu avata
+PDF · {a} sivu · {b} muistiinpano
+PDF · {a} sivua · {b} muistiinpano
+PDF · {a} sivu · {b} muistiinpanoa
+PDF · {a} sivua · {b} muistiinpanoa
+Kuva · {a} muistiinpanoa
+Kuva · {a} muistiinpano
+Ohjeen lukija
+Ohjeen asetukset
+Sulje ohje
+Sivu {a}/{b}
+Ladataan sivua…
+Lähennä
+Loitonna
+Ylös
+Alas
+Viiva
+Muistiinpano
+Piirrä
+Siirrä korostinta rivi ylöspäin
+Siirrä korostinta rivi alaspäin
+Vedä <b>keltainen viiva</b> kerrokselle, jolla olet, tai siirrä sitä napauttamalla ohjetta. Se siirtyy alas jokaisella <b>+ Kerros</b> -painalluksella.
+Lisää muistiinpano napauttamalla ohjetta
+Uusi muistiinpano
+Muokkaa muistiinpanoa
+Muistiinpano {a}
+Tallenna muistiinpano
+esim. Vaihda tässä väriin B
+Korostimen koko: pieni
+Korostimen koko: keskikoko
+Korostimen koko: suuri
+Korostimen koko vaihdettu
+Korostin seuraa kerroksia: päällä
+Korostin seuraa kerroksia: pois
+Korostin siirtyy joka kerroksella
+Korostin pysyy paikallaan
+Nimeä ohje uudelleen
+Poista ohje
+Poistetaanko tämä ohje?
+Tiedosto, korostimen sijainti ja muistiinpanot poistetaan.
+Ohje poistettu
+Ohje poistettu
+Poistetaanko tämä ohje?
+Piirtotyökalut
+Kynä
+Korostuskynä
+Pyyhekumi
+Kumoa veto
+Tyhjennä kaikki piirrokset
+Tyhjennetäänkö kaikki piirrokset?
+Kaikki kynä- ja korostusmerkinnät tästä ohjeesta poistetaan.
+Kiinnitä merkkiselitys ylös
+Kiinnitä toinen merkkiselitys
+Poista kiinnitetty selitys
+Merkkiselitys
+Merkkiselitys kiinnitetty
+Kiinnitä merkkiselitys vetämällä sen yli
+Vedä vähän pidemmälle valitaksesi selityksen
+punainen
+sininen
+vihreä
+musta
+keltainen
+pinkki
+turkoosi
+Lanka varastostasi
+Lankaa ei ole vielä linkitetty
+Avaa lanka varastosta ja napauta ”Käytä projektissa”
+Avaa lanka ja napauta <b>Käytä projektissa</b> varataksesi keriä. Näet aina, mikä on oikeasti vapaana.
+Pidä kirjaa jokaisesta kerästä ja käytä neulontalaskureita
+Hae lankaa
+Hae merkkiä, väriä, kuitua…
+Lajittele langat
+Eniten keriä
+Merkki (A–Ö)
+Lisää lanka
+Muokkaa lankaa
+Poista lanka
+Poistetaanko tämä lanka?
+”{x}” poistetaan varastostasi.
+Lanka poistettu
+Lisätty varastoon
+Lisää varastoon
+Langan nimi
+esim. Merino DK
+Merkki
+esim. Hearthside
+Lisää merkki tai langan nimi.
+Merkki, paksuus, väri
+Väri
+Värin nimi
+Väri {x}
+Valitse mikä tahansa väri
+esim. Ruoste, 2311
+Paksuus
+Kuitu
+esim. 80 % villaa
+Värjäyserä
+Keriä
+Kerää kohden
+Juoksevuus kerää kohden (m)
+Juoksevuus kerää kohden (yd)
+Grammaa kerää kohden
+Vyötteestä, esim. 100
+Säilytyspaikka
+esim. Sininen laatikko, hylly 2
+Lisää yksi kerä
+Poista puoli kerää
+Käytä projektissa
+Käytä projektissa
+Käytössä
+Varaa
+Varattu projektille
+Vapauta projektista
+Palautettu varastoon
+Luo ensin projekti
+Ei vielä käytetty
+keriä
+keriä varastossa
+{a} kerä · {b} m
+{a} keriä · {b} m
+{a} kerä · {b} yd
+{a} keriä · {b} yd
+{x} · {a} keriä
+{x} · {a} kerä · {b} yd
+{x} · {a} keriä · {b} yd
+{a}/{b} keriä käytössä
+{a} keriä
+{a} käytössä
+{a} vapaana
+{a} m vapaana
+{a} yd vapaana
+{a} keriä vapaana varastossa
+{a} m · {b} g
+{a} yd · {b} g
+m tarvitaan yhteensä
+yd tarvitaan yhteensä
+yhteensä
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Ostoslista
+Lisää ostoslistalle
+Lisätty ostoslistalle
+Lisää lankaa, puikkoja, nappeja…
+{a} ostettavana
+Ostettu
+Poista ostetut
+Ei vielä mitään ostettavaa
+Lisää tähän asioita tai avaa lanka ja valitse ”Lisää ostoslistalle”.
+Laskurit ja pikaohjeet
+Neuletiheyslaskuri
+Montako silmukkaa ja kerrosta kokoosi
+Tasainen lisäys ja kavennus
+Tarkat ohjeet muutosten jakamiseen kerrokselle
+Langan vaihto
+Montako kerää lankaasi pitää ostaa
+Puikko- ja koukkukoot
+Metriset, yhdysvaltalaiset ja brittiläiset koot rinnakkain
+Yksikkömuunnin
+Senttimetrit, tuumat, jaardit, grammat ja unssit
+Virkkaustermit US ↔ UK
+Älä enää koskaan sekoita pylvästä ja kaksoispylvästä
+Lyhenteet ja symbolit
+Etsi mikä tahansa ohjeen lyhenne tai kaaviomerkki
+Väripaletti kuvasta
+Poimi lankavärit mistä tahansa kuvasta
+Mittaa mallitilkkusi {a} cm:n matkalta.
+Mittaa mallitilkkusi {a} tuuman matkalta.
+Silmukoita {a} cm:llä
+Silmukoita {a} tuumalla
+Kerroksia {a} cm:llä
+Kerroksia {a} tuumalla
+Haluttu leveys (cm)
+Haluttu leveys (tuumaa)
+Haluttu pituus (cm)
+Haluttu pituus (tuumaa)
+silmukkaa luotavaksi
+kerrosta neulottavaksi
+Kokoon {a} × {b} cm. Lisää reunasilmukat, jos ohje vaatii.
+Kokoon {a} × {b} tuumaa. Lisää reunasilmukat, jos ohje vaatii.
+Sovita ohje
+Poikkeaako neuletiheytesi ohjeesta? Muunna silmukkamäärät.
+Ohje: silmukoita {a} cm:llä
+Ohje: silmukoita {a} tuumalla
+Sinä: silmukoita {a} cm:llä
+Sinä: silmukoita {a} tuumalla
+Silmukkamäärä ohjeessa
+silmukkaa sinun tiheydelläsi
+Käytä tätä kaikkialla, missä ohjeessa lukee {a} silmukkaa.
+Silmukoita nyt
+Lisää {a} silmukkaa tasaisesti →
+Kavenna {a} silmukkaa tasaisesti →
+Lisää {a} s tasaisesti
+silmukkaa
+{x} — toista {a} kertaa
+M1 = lisää yksi silmukka. K2tog = neulo kaksi oikein yhteen (kavennus). Virkatessa lue ”K” muodossa ”1 silmukka jokaiseen”, M1 ”2 silmukkaa seuraavaan” ja K2tog ”2 yhteen”.
+Ohjeen mukaan:
+Sinun lankasi:
+Ohjeen keräpaljous
+Turvamarginaali
+keriä ostettavaksi
+Tasan {a} kerää, pyöristetty marginaalisi kanssa.
+Vaihda vain samanpaksuiseen lankaan ja tarkista tiheys. Osta samasta värjäyserästä, jos voit.
+Neulepuikot
+Virkkuukoukut
+Koot noudattavat Craft Yarn Councilin taulukkoa. Merkit voivat erota hieman; metrinen koko on luotettavin.
+Pituus
+Yksiköt
+Metrinen
+Brittiläinen
+Samalla silmukalla voi olla eri nimiä. Tarkista, mitä termejä ohjeesi käyttää — yleensä se kerrotaan alussa.
+kiinteä silmukka
+pylväs
+puolipylväs
+kaksoispylväs
+kolmoispylväs
+kaksoispylväs (kolmois)
+nelinkertainen pylväs
+puolikaksoispylväs
+piilosilmukka
+langankierto
+langankierto
+ohita
+ohita
+tiheys
+neuletiheys
+päättele
+päättele
+Virkkauskaavion symbolit
+Ei osumia
+Valitse kuva
+Auringonlasku, kukka, rakas huone — löydämme niiden värit
+{x} kopioitu
+Kuvaa ei voitu lukea
+Sinun kuvasi
+Vuorotellen
+Noin
+Alku
+Päättely — reunan sulkeminen, jottei työ purkaudu
+Kontrastiväri
+Ketjusilmukka
+Ketjukaari — rako ketjun alla
+Luo silmukat
+Jatka
+Pylväs (US) · treble brittiläisin termein
+Kavennus — kaventaa kerrosta
+Sukkapuikot
+Kaksoispylväs (US)
+Vain etureunasta
+Vain takareunasta
+Seuraava
+Puolipylväs (US) · half treble UK:ssa
+Lisäys — leventää kerrosta
+Oikea
+Kaksi oikein yhteen — oikealle kallistuva kavennus
+Neulo saman silmukan etu- ja takareunasta — lisäys
+Vasen puikko
+Merkki
+Lisää silmukka — nosta silmukoiden välinen lanka ja neulo se
+Vasemmalle kallistuva lisäys
+Oikealle kallistuva lisäys
+Pääväri
+Taikarengas — säädettävä aloitus suljettuun virkkaukseen
+Nurja
+Kaksi nurin yhteen — kavennus
+Aseta merkki
+Vedä nostettu silmukka yli
+Jäljellä
+Kierros
+Oikea puikko
+Oikea puoli — näkyvä puoli
+Kiinteä silmukka (US) · double crochet UK:ssa
+Kaksi kiinteää yhteen — kavennus
+Nosta
+Piilosilmukka
+Siirrä merkki
+Väli
+Nosta, nosta, neulo — vasemmalle kallistuva kavennus
+Silmukka(t)
+Sileä neule — oikealla puolella oikein, nurjalla nurin
+Takareunasta
+Yhteen
+Kaksoispylväs (US) · double treble UK:ssa
+Nurja puoli — sisäpuoli
+Lanka työn takana
+Lanka työn edessä
+Langankierto
+Näkymätön kavennus — etureunoista, siisti amigurumissa
+Etupuolen kohopylväs
+Takapuolen kohopylväs
+Puffisilmukka — useita löysiä lenkkejä yhteen
+Nyppy — useita keskeneräisiä silmukoita yhteen
+Nirkko — pieni koristelenkki ketjusilmukoista
+Palmikko — silmukat ristitään apupuikolla
+Palmikko 4 eteen — 2 s työn edessä
+Palmikko 4 taakse — 2 s työn takana
+Kierrä ja käännä — lyhennettyihin kerroksiin
+Neuletiheys — silmukat ja kerrokset 10 cm / 4 tuumaa kohden
+Käsityösi numeroina
+Historia, putket ja varmuuskopiot yhdellä napautuksella
+Viimeiset 7 päivää
+Viimeiset 30 päivää
+Viimeiset 12 kuukautta
+Kuukausittain
+Koko ajalta
+Viikko
+Kuukausi
+Vuosi
+Käytetty aika
+Aika projekteittain
+laskettua kerrosta
+aktiivista päivää
+nykyinen putki
+pisin putki
+valmista projektia
+valmista projektia kohden
+Aktiivisuus viimeisen {a} viikon ajalta
+{x}: {a} kerrosta
+{x}: {a} min
+{x}: {a} t {b} min
+{a} t {b} min
+{a} min
+{a} t {b} min · {c} kerrosta
+{a} min · {b} kerrosta
+{a} päivää
+{a} kuukautta
+päivä
+päivää
+kerrosta
+lanka
+laskuri
+muistutus
+käsityö
+valmiina
+Ulkoasu
+Teema
+Vaalea
+Tumma
+Järjestelmä
+Kieli
+Automaattinen (laitteen kieli)
+Käännökset ovat uusia — kerro, jos jokin kuulostaa oudolta.
+Värinä
+Värisee jokaisella kerroksella, voimakkaammin muistutuksissa
+Pidä näyttö päällä
+Kun projekti on auki
+Brittiläinen (yd, tuumat)
+Metrinen (m, cm)
+Lankapituuksille ja työkaluille
+Tietosi
+Kaikki tallennetaan yksityisesti tälle laitteelle. Tee varmuuskopio ennen puhelimen vaihtoa.
+Vie varmuuskopio
+{a} projektia kuvineen ja ohjeineen yhdessä tiedostossa
+{a} projektia kuvineen ja ohjeineen yhdessä tiedostossa · Pro
+Valmistellaan varmuuskopiota…
+Varmuuskopio tallennettu latauksiin
+Varmuuskopion luominen epäonnistui
+Palauta varmuuskopiosta
+Lisää projektit Loopkeeperin varmuuskopiotiedostosta
+Palautetaanko {a} projekti?
+Palautetaanko {a} projektia?
+Ne lisätään nykyisten projektiesi rinnalle.
+Varmuuskopio palautettu
+Tiedosto ei ole Loopkeeperin varmuuskopio
+Tiedosto on liian suuri Loopkeeperin varmuuskopioksi
+Poista esimerkkiprojektit
+Poistetaanko esimerkkiprojektit?
+Vain esimerkkiprojektit poistetaan. Omat projektisi säilyvät.
+{a} esimerkkiä poistettavana
+Esimerkit poistettu
+Näytä tervetulonäkymät uudelleen
+Tietoja
+Tekijä: Ravenmoor Labs
+Tietosuojakäytäntö
+Tietosuoja
+Ehdot
+Yhteystiedot
+Tallennus epäonnistui
+Loopkeeper Pro
+Sinulla on Loopkeeper Pro
+Päivitä Loopkeeper Prohon
+Kokeile Loopkeeper Prota ilmaiseksi {a} päivää
+Rajattomasti projekteja, ohjeen lukija, varasto ja muuta
+Rajattomasti projekteja, ohjeen lukija, lankavarasto ja muuta
+Tilaa jokaiselle projektille
+Rajattomasti projekteja
+Rajattomasti laskureita ja muistutuksia
+Avaa PDF-ohjeet kerroskorostimen ja muistiinpanojen kera
+Toistot, linkitetyt laskurit ja kerroshälytykset vaativiin ohjeisiin
+Lankavarasto ja työkalut
+Täydet tilastot ja varmuuskopiot
+Valitse tilaus
+Vuosittain
+Kuukausittain
+Elinikäinen
+Paras hinta
+Maksa kerran, omistat ikuisesti
+Peru milloin tahansa
+/ kk
+/ vuosi
+{price} / kk
+Aloita {a} päivän ilmainen kokeilu
+Tilaa kuukausittain
+{a} päivää ilmaiseksi, sitten {price} vuodessa. Peru Google Playssa ennen kokeilun päättymistä, niin sinua ei veloiteta.
+{price} kuukaudessa. Uusiutuu automaattisesti, kunnes perut Google Playssa.
+Palauta ostot
+Hallitse tilausta
+Ostot toimivat Loopkeeperin Google Play -versiossa
+Avaa Google Play -versio palauttaaksesi ostot
+Osto ei onnistunut. Yritä uudelleen.
+Tervetuloa Loopkeeper Prohon!
+Ilmaisessa tilauksessa on {a} projektia. Prolla rajattomasti.
+Ilmaisessa tilauksessa on {a} lisälaskuri projektia kohden.
+Ilmaisessa tilauksessa on {a} muistutus projektia kohden.
+Varmuuskopiot kuuluvat Loopkeeper Prohon.
+Tämä ominaisuus kuuluu Loopkeeper Prohon.
+Esikatselutila (testaukseen)
+Esikatselutila on päällä testausta varten.
+Kuuntelen…
+Mikrofoni pois
+Jokin meni pieleen
+Yritä uudelleen
+Sivua ei löytynyt
+Laskenta
+Tallennustila ei ole käytettävissä tässä selaimessa, joten muutokset eivät säily.
+{a} projekti kuvineen ja ohjeineen yhdessä tiedostossa
+Neulonta {a} %
+Virkkaus {a} %
+{x} · {y}
+Valmis {x}
+Vyötteestä, esim. {a}
+esim. {a} % villaa
+esim. Lisää {a} silmukkaa
+esim. Ruoste, {a}
+{x} ✓
+Varaa keriä projektille, niin tiedät mikä on oikeasti vapaana
+Silmukat kokoon
+Tarvittavat silmukat
+Aktiivinen
+Pää
+Kumoa
+kerran
+kerroksella {a}
+keriä vapaana
+−{a} kerros
+· {a} min
+· {a} t {b} min
++ Kerros
+peitto
+neuletakki
+pipo
+lelu
+lahja
+Kerros
+/ {a} · {b} jäljellä
+Hyvää yötä

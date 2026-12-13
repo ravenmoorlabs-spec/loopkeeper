@@ -737,3 +737,4 @@ oyuncak
 hediye
 Sıra
 / {a} · {b} kaldı
+İyi geceler

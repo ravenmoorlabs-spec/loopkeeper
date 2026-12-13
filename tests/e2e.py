@@ -1,7 +1,7 @@
 """Loopkeeper end-to-end and adversarial test suite.
 Run: python3 e2e.py [filter]   (server must be serving the repo on :8765)
 Every test gets a fresh browser context (empty storage)."""
-import asyncio, json, sys, re, base64, os, traceback
+import asyncio, json, json, sys, re, base64, os, traceback
 from playwright.async_api import async_playwright
 
 B = 'http://localhost:8765/index.html'
@@ -17,6 +17,7 @@ window.__csp = []; window.__errs = [];
 document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI));
 """
 
+MISS = set()
 class Ctx:
     def __init__(self, browser, onboarded=True, pro=False, size=(390, 844), scheme='light', host=B, offline_ok=False):
         self.browser, self.onboarded, self.pro, self.size, self.scheme, self.host = browser, onboarded, pro, size, scheme, host
@@ -27,8 +28,11 @@ class Ctx:
         init = INIT
         if self.onboarded: init += "localStorage.setItem('lks-onboarded','true');"
         if self.pro: init += "localStorage.setItem('lks-proPreview','true');"
+        if os.environ.get('UILANG'): init += "localStorage.setItem('lks-lang','\"%s\"');" % os.environ['UILANG']
+        if os.environ.get('COLLECT'): init += "localStorage.setItem('lks-i18nCollect','1');"
         await self.ctx.add_init_script(init)
         self.pg = await self.ctx.new_page()
+        self.pg.on('console', lambda m: MISS.add(m.text[9:]) if m.text.startswith('I18NMISS ') else None)
         self.pg.on('pageerror', lambda e: self.errors.append('PAGEERROR ' + str(e)))
         self.pg.on('console', lambda m: self.errors.append('CONSOLE ' + m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
         def req(r):
@@ -164,6 +168,33 @@ async def counter_flows(b):
         await c.shot('counter')
         return c.errors
 
+@test
+async def focus_and_voice(b):
+    fake_sr = '''
+    window.__srSay = [];
+    class FakeSR { constructor(){ this.continuous=false; } start(){ const say = window.__srSay.shift();
+        setTimeout(() => { if (say) this.onresult && this.onresult({resultIndex:0, results:[Object.assign([{transcript:say}], {isFinal:true})]}); this.onend && this.onend(); }, 150); }
+      stop(){} }
+    window.webkitSpeechRecognition = FakeSR; window.SpeechRecognition = FakeSR;'''
+    async with Ctx(b, pro=True) as c:
+        await c.ctx.add_init_script(fake_sr)
+        await c.boot(); await c.open_project('Granny')
+        await c.pg.click('#focusBtn'); await c.pg.wait_for_selector('.focus')
+        for _ in range(3): await c.pg.click('#foTap')
+        check(await c.text('#foNum') == '21', 'focus taps counted: ' + await c.text('#foNum'))
+        await c.pg.click('#foUndo'); check(await c.text('#foNum') == '20', 'focus undo')
+        check('Change colour' in await c.text('#foAlert'), 'reminder in focus mode')
+        await c.shot('focus')
+        await c.pg.evaluate("window.__srSay.push('next row', 'next', 'undo')")
+        await c.pg.click('#foMic'); await c.pg.wait_for_timeout(1500)
+        check(await c.text('#foNum') == '21', 'voice next/next/undo: ' + await c.text('#foNum'))
+        await c.pg.click('#foMic'); await c.pg.click('#foClose'); await c.pg.wait_for_timeout(300)
+        check(await c.text('#rows') == '21', 'counter tab updated after focus')
+    async with Ctx(b) as c:      # free user -> voice needs Pro
+        await c.boot(); await c.open_project('Granny'); await c.pg.click('#micBtn'); await c.pg.wait_for_timeout(400)
+        check('#/pro' in await c.hash(), 'voice is Pro')
+        return c.errors
+
 # ------------------------------------------------------------------ PHOTOS & NOTES
 @test
 async def photos_notes(b):
@@ -255,6 +286,94 @@ async def tools_free_and_pro(b):
         for p in ['week', 'month', 'year', 'all']:
             await c.go('#/stats', 500); await c.pg.click(f'[data-p={p}]'); await c.pg.wait_for_timeout(300)
             check(await c.count('#bars .bar') > 0, f'stats {p} bars')
+        return c.errors
+
+@test
+async def glossary_palette_shop(b):
+    async with Ctx(b, pro=True) as c:
+        await c.boot(); await c.go('#/tools/glossary', 600)
+        n_all = await c.count('.gl-row'); await c.pg.fill('#gq', 'k2tog'); await c.pg.wait_for_timeout(200)
+        check(await c.count('.gl-row') == 1 and n_all > 50, f'glossary search ({n_all})')
+        check(await c.count('.sym') >= 10, 'chart symbols')
+        await c.go('#/tools/palette', 500); await c.pg.set_input_files('#pin', JPG); await c.pg.wait_for_selector('.pal-row', timeout=8000)
+        check(await c.count('.pal-row') >= 2, 'palette colours')
+        hexv = await c.pg.get_attribute('[data-yarn]', 'data-yarn'); await c.pg.click('[data-yarn]'); await c.pg.wait_for_selector('#f')
+        check(await c.pg.input_value('#cc') == hexv, 'palette colour carried to yarn form')
+        await c.shot('palette-form')
+        await c.go('#/stash/shop', 500); await c.pg.fill('#txt', 'Blue DK x3'); await c.pg.press('#txt', 'Enter'); await c.pg.wait_for_timeout(200)
+        check(await c.count('.shop-row') == 1, 'shop add')
+        await c.pg.click('.shop-row'); await c.pg.wait_for_timeout(200); check(await c.count('.shop-row.done') == 1, 'shop check')
+        await c.pg.click('#clear'); await c.pg.wait_for_timeout(200); check(await c.count('.shop-row') == 0, 'shop clear')
+        await c.go('#/stash', 600); await c.pg.click('.ycard'); await c.pg.wait_for_selector('.qty'); await c.pg.click('#more'); await c.pg.click('text=Add to shopping list')
+        await c.go('#/stash', 500); check('1' in await c.text('.cart'), 'cart badge')
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/tools/palette', 500); check('#/pro' in await c.hash(), 'palette is Pro')
+        await c.go('#/tools/glossary', 500); check('#/pro' not in await c.hash(), 'glossary free')
+        return c.errors
+
+@test
+async def parts_and_drawing(b):
+    async with Ctx(b, pro=True) as c:
+        await c.boot(); await c.new_project('Bunny')
+        await c.pg.click('#addCounter'); await c.pg.fill('#cName', 'Ear'); await c.pg.click('#cMode [data-v=part]')
+        check(not await c.pg.is_hidden('#sizeF'), 'parts size field'); await c.pg.fill('#cSize', '2'); await c.pg.click('.sheet [data-ok]'); await c.pg.wait_for_timeout(300)
+        for _ in range(3): await c.pg.click('.ccard [data-act=plus]')
+        check('piece 1 of 2' in await c.text('.ccard'), 'part label')
+        await c.pg.click('[data-act=piece]'); await c.pg.wait_for_timeout(200)
+        check('piece 2 of 2' in await c.text('.ccard') and (await c.text('.ccard-val b')).strip() == '0', 'piece advance resets rows')
+        await c.pg.click('[data-act=piece]'); await c.pg.wait_for_timeout(200)
+        check('all 2 pieces done' in await c.text('.ccard') and await c.count('[data-act=piece]') == 0, 'all pieces done')
+        await c.pg.click('#undo'); await c.pg.wait_for_timeout(200); check('piece 2 of 2' in await c.text('.ccard'), 'undo piece')
+        # drawing
+        await c.go('#/projects', 500); await c.open_project('Granny'); await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(600)
+        await c.pg.click('.pat .btn-primary'); await c.pg.wait_for_selector('.rd-page canvas', timeout=8000); await c.pg.wait_for_timeout(1500)
+        await c.pg.click('[data-tip-close]'); await c.pg.evaluate("document.querySelector('#scroll').scrollTop=0"); await c.pg.wait_for_timeout(300)
+        await c.pg.click('#drawBtn'); box = await c.pg.locator('.rd-page >> nth=0').bounding_box()
+        await c.pg.mouse.move(box['x'] + 60, box['y'] + 150); await c.pg.mouse.down()
+        for i in range(10): await c.pg.mouse.move(box['x'] + 60 + i * 15, box['y'] + 150 + i * 4)
+        await c.pg.mouse.up()
+        await c.pg.click('[data-tool=hl]'); await c.pg.mouse.move(box['x'] + 40, box['y'] + 260); await c.pg.mouse.down(); await c.pg.mouse.move(box['x'] + 300, box['y'] + 270); await c.pg.mouse.up()
+        check(await c.count('.rd-ink path') == 2, 'two strokes drawn')
+        await c.shot('drawing')
+        await c.pg.click('#inkUndo'); check(await c.count('.rd-ink path') == 1, 'undo stroke')
+        await c.pg.click('[data-tool=erase]'); await c.pg.mouse.move(box['x'] + 120, box['y'] + 166); await c.pg.mouse.down(); await c.pg.mouse.move(box['x'] + 122, box['y'] + 168); await c.pg.mouse.up()
+        check(await c.count('.rd-ink path') == 0, 'eraser removes stroke')
+        await c.pg.click('#inkUndo'); await c.pg.click('#inkDone'); await c.pg.wait_for_timeout(500)
+        check(await c.count('.ink-bar') == 0, 'draw mode closed')
+        # pin key
+        await c.pg.click('#menu'); await c.pg.click('text=Pin chart key'); await c.pg.wait_for_timeout(200)
+        await c.pg.mouse.move(box['x'] + 100, box['y'] + 60); await c.pg.mouse.down(); await c.pg.mouse.move(box['x'] + 100, box['y'] + 140, steps=5); await c.pg.mouse.up(); await c.pg.wait_for_timeout(1200)
+        check(not await c.pg.is_hidden('#key'), 'key strip visible')
+        h = await c.pg.evaluate("document.querySelector('#keyCv').height"); check(h > 20, f'key cropped ({h})')
+        await c.shot('key-strip')
+        await c.pg.reload(); await c.pg.wait_for_selector('.rd-page'); await c.pg.wait_for_timeout(1500)
+        check(await c.count('.rd-ink path') == 1 and not await c.pg.is_hidden('#key'), 'drawing + key persist')
+        await c.pg.click('#keyToggle'); await c.pg.wait_for_timeout(200); check(await c.pg.is_hidden('.rd-key-body'), 'key collapses')
+        return c.errors
+
+@test
+async def languages(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/settings', 700)
+        await c.pg.click('#langBtn'); await c.pg.wait_for_timeout(300)
+        check(await c.count('.lang-opt') == 21, 'language list has auto + 20')
+        await c.pg.click('.lang-opt[data-l=tr]'); await c.pg.wait_for_timeout(3000)
+        check(await c.pg.evaluate("document.documentElement.lang") == 'tr', 'html lang tr')
+        check('Projeler' in await c.text('nav'), 'nav translated to Turkish')
+        await c.go('#/projects', 800); await c.open_project('Granny')
+        check('Sıra' in await c.text('#plus'), 'row button translated')
+        await c.pg.click('#plus'); await c.pg.wait_for_timeout(300)
+        await c.go('#/tools/glossary', 700); await c.pg.fill('#gq', 'zincir'); await c.pg.wait_for_timeout(300)
+        check(await c.count('.gl-row') >= 1, 'glossary search works on translated text')
+        await c.go('#/settings', 700)
+        # every language loads without errors and translates the nav
+        expect = dict(es='Proyectos', pt='Projetos', fr='Projets', de='Projekte', it='Progetti', nl='Projecten', pl='Projekty', ru='Проекты',
+                      uk='Проєкти', cs='Projekty', sv='Projekt', da='Projekter', nb='Prosjekter', fi='Projektit', ja='プロジェクト', ko='프로젝트', zh='项目', id='Proyek')
+        for code, word in expect.items():
+            await c.pg.evaluate(f"localStorage.setItem('lks-lang', JSON.stringify('{code}'))"); await c.pg.reload(); await c.pg.wait_for_timeout(1500)
+            check(word in await c.text('nav'), f'{code} nav')
+        await c.pg.evaluate("localStorage.setItem('lks-lang', JSON.stringify('auto'))"); await c.pg.reload(); await c.pg.wait_for_timeout(1500)
+        check('Projects' in await c.text('nav'), 'auto falls back to English in an English browser')
         return c.errors
 
 # ------------------------------------------------------------------ SETTINGS / BACKUP
@@ -437,6 +556,7 @@ async def main():
     w = max(len(n) for n, _, _ in RESULTS)
     for n, s, d in RESULTS:
         print(f'{s:4} {n.ljust(w)}  {"; ".join(d) if d else ""}')
+    if os.environ.get('COLLECT'): open('/tmp/i18n_miss.json', 'w').write(json.dumps(sorted(MISS), ensure_ascii=False, indent=0))
     print(f"\n{sum(s == 'PASS' for _, s, _ in RESULTS)}/{len(RESULTS)} passed")
 
 asyncio.run(main())

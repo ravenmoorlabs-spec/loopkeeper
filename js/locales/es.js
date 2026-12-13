@@ -737,5 +737,6 @@ export default {
  "toy": "juguete",
  "gift": "regalo",
  "Row": "Vuelta",
- "of {a} · {b} to go": "de {a} · faltan {b}"
+ "of {a} · {b} to go": "de {a} · faltan {b}",
+ "Good night": "Buenas noches"
 };

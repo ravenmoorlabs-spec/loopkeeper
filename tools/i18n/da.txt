@@ -1,0 +1,740 @@
+Luk
+Pind
+Tilføj en pind
+−1 pind
+Fortryd
+af {goal}
+Næste
+pind {row}
+Fokustilstand
+Tryk hvor som helst for at tælle en pind
+Fokus
+Stemmetælling
+Lytter — sig ”næste”, ”tilbage” eller ”fortryd”
+Tillad mikrofonen for at tælle med stemmen
+Stemmetælling kræver Google Chrome på Android
+næste, plus, pind, tilføj, op, tæl, ja, færdig, en
+tilbage, minus, ned, forrige, fjern
+fortryd, ups, annuller
+Hjem
+Projekter
+Lager
+Værktøjer
+Statistik
+Indstillinger
+Tilbage
+Annuller
+Gem
+Gem ændringer
+Gemt
+Gemmer…
+Gemmes automatisk
+Slet
+Fjern
+Omdøb
+Rediger
+Tilføj
+Færdig
+Fortsæt
+Næste
+Spring over
+Åbn
+Luk
+Kopier
+Søg
+Mere
+Mindre
+Angiv
+Nulstil
+Gendan
+Ryd
+Valgfrit
+Ingen
+Alle
+I dag
+Lige nu
+I alt
+Kom i gang
+Start i dag
+Tilbage til appen
+Tilbage til projekter
+Tilbage til lageret
+Tilbage til værktøjer
+Flere handlinger
+Luk tip
+Skift visning
+Hvert projekt, pænt gemt
+Hold styr på pinde, tid, fotos og noter for alt på pindene eller hæklenålen.
+Hver pind tæller
+En stor knap tæller pinde og masker. Lavet en fejl? Fortryd med et tryk.
+Opskrifter, der husker for dig
+Gentagelsestællere og pindpåmindelser fortæller præcis, hvornår du skal tage ud, tage ind eller skifte farve.
+Fotos, noter, tid og fremskridt for hvert arbejde — gemt privat på din telefon.
+Ingen konti, ingen sporing, ingen reklamer
+Dias {a} af {b}
+Godmorgen
+God eftermiddag
+Godaften
+Indlæser dine projekter…
+Snart
+For nylig færdige
+Pinde i denne uge
+Tid i denne uge
+Dage i træk
+{a} % ift. sidste uge
+Aktiv {a} af de seneste {b} dage
+Frist {x}
+Frist om {a} dage
+Frist om {a} dage · {b} % færdig
+Frist i dag
+Frist i morgen
+Overskredet
+Senest arbejdet
+Start dit første projekt
+Gem hvert igangværende arbejde, færdigt stykke og idé
+Nyt projekt
+Opret projekt
+Rediger projekt
+Projekt
+Projektnavn *
+Giv dit projekt et navn.
+Projektet blev ikke fundet
+Det er måske slettet.
+Projekt oprettet
+Projekt slettet
+Projekt kopieret
+Ændringer gemt
+Projekthandlinger
+Projektafsnit
+Projektnoter
+Projektfoto
+Kopier
+Marker som færdig
+Marker som i gang
+Markeret som i gang
+Færdig! Godt gået 🎉
+Slet projekt
+Slet dette projekt?
+”{x}”, dets tæller, fotos og noter fjernes for altid.
+Det kan ikke fortrydes.
+Søg i projekter
+Søg navn, garn, tag…
+Sorter projekter
+Sorter efter
+Senest arbejdet på
+Senest tilføjet
+Nyeste først
+Navn (A–Å)
+Filtrer efter status
+Status
+Planlagt
+I gang
+På pause
+Færdig
+Ikke startet
+Teknik
+Strik
+Hækling
+Type
+Frem og tilbage (pinde)
+Rundt
+Hæklenål
+Pinde
+Garn
+Opskrift
+Opskriftens navn eller designer
+Tags
+Adskil tags med kommaer.
+gave, tæppe, vinter
+Frist
+Startet
+Forside
+Tilføj forsidefoto
+f.eks. Søndagscardigan
+Pindmål
+Sæt et mål
+Pind {a}
+Pind {a} af {b}
+{x} · Pind {a} af {b}
+{x} · Pind {a}
+{a} projekter · {b} i gang
+for {a} t siden
+for {a} dage siden
+{x} · for {a} t siden
+{x} · Lige nu
+hæklenål {a} mm
+pinde {a} mm
+rundpind {a} mm
+Tæller
+Noter
+Fotos
+Detaljer
+Pinde
+Masker
+Tid
+Timer
+Start timer
+Sæt timer på pause
+Timeren kører
+Session gemt
+Tilføj en maske
+Fjern en maske
+Tilføj en pind
+Fjern en pind
+Angiv antal pinde
+Nulstil pinde til {a}?
+Nulstil til {a}
+Forbundne tællere nulstilles også. Du kan stadig fortryde.
+Du kan stadig fortryde.
+Tæller nulstillet
+Mål nået
+samlet tid
+Opskriftshjælpere
+Gør svære opskrifter nemme.
+<b>Gør svære opskrifter nemme.</b> Tilføj en <b>tæller</b> til gentagelser eller dele (som ”Ører færdige”), eller en <b>påmindelse</b> som ”Tag ud hver 6. pind” — vi siger til på den rigtige pind.
+Tryk på <b>+ Pind</b>, hver gang du er færdig med en pind. Lavet en fejl? <b>Fortryd</b> sætter alt tilbage.
+Tilføj tæller
+Tilføj påmindelse
+Ny tæller
+Rediger tæller
+Slet tæller
+Denne tæller fjernes.
+Tæller tilføjet
+Navn
+f.eks. Mønstergentagelse, Ører færdige
+Tæl op
+Gentagelse
+Dele
+Gentagelsens længde (pinde)
+Hvor mange dele (f.eks. 2 ører)
+Mål (valgfrit)
+Forbind med pindtælleren
+Tæller med, når du tilføjer en pind
+Forbundet
+Giv tælleren et navn.
+Angiv værdi
+Rediger {x}
+Plus en
+Minus en
+Del færdig
+Afslut del
+af {a} · {b} gentagelse færdig
+af {a} · {b} gentagelser færdige
+af {a} · færdig
+af {a}
+pinde · del {a} af {b}
+alle {a} dele færdige
+{x}: del {a} af {b}
+Alle {a} {x} færdige
+Påmindelse
+Ny påmindelse
+Rediger påmindelse
+Slet påmindelse
+Påmindelse slettet
+Hvad skal gøres
+f.eks. Tag 4 masker ud
+Skriv, hvad påmindelsen handler om.
+Hver … pind
+Fra pind
+Hvor mange gange (valgfrit)
+Lad stå tomt for ingen grænse
+Hver {a}. pind fra pind {b}
+Hver {a}. pind fra pind {b}
+Hver {a}. pind fra pind {b} · {c} gange
+Hver {a}. pind fra pind {b} · {c} gange
+Pind {a}: {x}
+{a}. gang
+{a}. gang
+{a}. gang
+{a}. gang
+Næste:
+Næste: {x} · pind {a}
+(om {a})
+Pinde {x} …
+Fokus
+Stemme
+Tilføj et foto
+Tilføj fotos
+Foto
+Fotos tilføjet
+Tilføjer {a} foto…
+Tilføjer {a} fotos…
+Fotoet kunne ikke tilføjes
+Kunne ikke gemme. Prøv et mindre foto.
+Slet foto
+Slet dette foto?
+Foto slettet
+Åbn foto
+Fjern foto
+Dette er forsidefotoet
+Forside opdateret
+Fotografér dine fremskridt — det første foto bliver forsiden.
+Note gemt
+Maskeantal, ændringer, påmindelser…
+Tilføj din opskrift
+En PDF eller et foto af en papiropskrift. Følg den derefter med linjemarkør, noter og pindtæller.
+Tilføj endnu en opskrift
+Tilføjer opskrift…
+Filen kunne ikke læses. Prøv en PDF eller et foto.
+Denne PDF kunne ikke åbnes
+PDF · {a} side · {b} note
+PDF · {a} sider · {b} note
+PDF · {a} side · {b} noter
+PDF · {a} sider · {b} noter
+Foto · {a} noter
+Foto · {a} note
+Opskriftslæser
+Opskriftsindstillinger
+Luk opskrift
+Side {a} af {b}
+Indlæser side…
+Zoom ind
+Zoom ud
+Op
+Ned
+Linje
+Note
+Tegn
+Flyt markøren en linje op
+Flyt markøren en linje ned
+Træk den <b>gule linje</b> til den pind, du er på, eller tryk på opskriften for at flytte den. Den rykker ned ved hver <b>+ Pind</b>.
+Tryk hvor som helst på opskriften for at placere din note
+Ny note
+Rediger note
+Note {a}
+Gem note
+f.eks. Skift til farve B her
+Markørstørrelse: lille
+Markørstørrelse: mellem
+Markørstørrelse: stor
+Markørstørrelse ændret
+Markøren følger pindene: til
+Markøren følger pindene: fra
+Markøren rykker med hver pind
+Markøren bliver stående
+Omdøb opskrift
+Slet opskrift
+Slet denne opskrift?
+Filen, markørens placering og noterne fjernes.
+Opskrift slettet
+Opskrift fjernet
+Fjern denne opskrift?
+Tegneværktøjer
+Pen
+Overstregningstusch
+Viskelæder
+Fortryd streg
+Ryd alle tegninger
+Ryd alle tegninger?
+Alle pen- og overstregningsmærker på denne opskrift fjernes.
+Fastgør diagramforklaringen øverst
+Fastgør en anden forklaring
+Fjern fastgjort forklaring
+Diagramforklaring
+Forklaring fastgjort
+Træk hen over diagramforklaringen for at fastgøre den
+Træk lidt længere for at markere forklaringen
+rød
+blå
+grøn
+sort
+gul
+lyserød
+turkis
+Garn fra dit lager
+Intet garn forbundet endnu
+Åbn et garn på lageret, og tryk på ”Brug i projekt”
+Åbn et garn, og tryk på <b>Brug i projekt</b> for at reservere nøgler. Så ser du altid, hvad der reelt er ledigt.
+Hold styr på hvert nøgle, og brug strikkeberegnerne
+Søg garn
+Søg mærke, farve, fiber…
+Sorter garn
+Flest nøgler
+Mærke (A–Å)
+Tilføj garn
+Rediger garn
+Slet garn
+Slet dette garn?
+”{x}” fjernes fra dit lager.
+Garn slettet
+Tilføjet til lageret
+Tilføj til lageret
+Garnnavn
+f.eks. Merino DK
+Mærke
+f.eks. Hearthside
+Tilføj et mærke eller garnnavn.
+Mærke, tykkelse, farve
+Farve
+Farvenavn
+Farve {x}
+Vælg en farve
+f.eks. Rust, 2311
+Tykkelse
+Fiber
+f.eks. 80 % uld
+Indfarvningsnummer
+Nøgler
+Pr. nøgle
+Løbelængde pr. nøgle (m)
+Løbelængde pr. nøgle (yd)
+Gram pr. nøgle
+Fra banderolen, f.eks. 100
+Opbevaret i
+f.eks. Blå kasse, hylde 2
+Tilføj et nøgle
+Fjern et halvt nøgle
+Brug i projekt
+Brug i et projekt
+Brugt i
+Reserver
+Reserveret til projekt
+Frigiv fra projekt
+Tilbage på lageret
+Opret et projekt først
+Ikke brugt endnu
+nøgler
+nøgler på lager
+{a} nøgle · {b} m
+{a} nøgler · {b} m
+{a} nøgle · {b} yd
+{a} nøgler · {b} yd
+{x} · {a} nøgler
+{x} · {a} nøgle · {b} yd
+{x} · {a} nøgler · {b} yd
+{a} af {b} nøgler i brug
+{a} nøgler
+{a} i brug
+{a} ledige
+{a} m ledigt
+{a} yd ledigt
+{a} nøgler ledige på dit lager
+{a} m · {b} g
+{a} yd · {b} g
+m nødvendigt i alt
+yd nødvendigt i alt
+i alt
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Indkøbsliste
+Føj til indkøbslisten
+Føjet til indkøbslisten
+Tilføj garn, pinde, knapper…
+{a} at købe
+Købt
+Ryd købte varer
+Intet at købe endnu
+Tilføj ting her, eller åbn et garn og vælg ”Føj til indkøbslisten”.
+Beregnere og hurtigopslag
+Strikkefasthedsberegner
+Hvor mange masker og pinde til din størrelse
+Tag jævnt ud og ind
+Præcise instruktioner til at fordele ændringer over en pind
+Udskift garn
+Hvor mange nøgler af dit garn du skal købe
+Pind- og hæklenålsstørrelser
+Metriske, amerikanske og britiske størrelser side om side
+Enhedsomregner
+Centimeter, tommer, yards, gram og ounces
+Hækletermer USA ↔ UK
+Forveksl aldrig mere stangmaske og dobbelt stangmaske
+Forkortelser og symboler
+Slå enhver forkortelse eller diagramsymbol op
+Farvepalet fra foto
+Hent garnfarver fra ethvert billede
+Mål din strikkeprøve over {a} cm.
+Mål din strikkeprøve over {a} tommer.
+Masker på {a} cm
+Masker på {a} tommer
+Pinde på {a} cm
+Pinde på {a} tommer
+Ønsket bredde (cm)
+Ønsket bredde (tommer)
+Ønsket længde (cm)
+Ønsket længde (tommer)
+masker at slå op
+pinde at strikke
+Til {a} × {b} cm. Læg kantmasker til, hvis opskriften kræver det.
+Til {a} × {b} tommer. Læg kantmasker til, hvis opskriften kræver det.
+Tilpas en opskrift
+Afviger din strikkefasthed fra opskriften? Omregn maskeantallene.
+Opskrift: masker på {a} cm
+Opskrift: masker på {a} tommer
+Dig: masker på {a} cm
+Dig: masker på {a} tommer
+Maskeantal i opskriften
+masker med din strikkefasthed
+Brug dette overalt, hvor opskriften siger {a} masker.
+Masker nu
+Tag {a} masker jævnt ud →
+Tag {a} masker jævnt ind →
+Tag {a} m jævnt ud
+masker
+{x} — gentag {a} gange
+M1 = tag en maske ud. K2tog = strik to ret sammen (indtagning). Ved hækling læses ”K” som ”1 maske i hver”, M1 som ”2 masker i næste” og K2tog som ”2 sammen”.
+Fra opskriften:
+Dit garn:
+Nøgler i opskriften
+Sikkerhedsmargen
+nøgler at købe
+Præcis {a} nøgler, rundet op med din margen.
+Skift kun til garn af samme tykkelse, og tjek strikkefastheden. Køb fra samme indfarvning, hvis du kan.
+Strikkepinde
+Hæklenåle
+Størrelserne følger Craft Yarn Councils skema. Mærker kan variere lidt; den metriske størrelse er mest pålidelig.
+Længde
+Enheder
+Metrisk
+Imperial
+Den samme maske kan have forskellige navne. Tjek, hvilke termer opskriften bruger — det står som regel øverst.
+fastmaske
+stangmaske
+halvstangmaske
+dobbelt stangmaske
+tredobbelt stangmaske
+dobbelt stangmaske (tredobbelt)
+firdobbelt stangmaske
+halv dobbelt stangmaske
+kædemaske
+omslag
+omslag
+spring over
+spring over
+fasthed
+strikkeprøve
+luk af
+luk af
+Symboler i hæklediagrammer
+Ingen resultater
+Vælg et foto
+En solnedgang, en blomst, et rum du elsker — vi finder farverne
+{x} kopieret
+Fotoet kunne ikke læses
+Dit foto
+Skiftevis
+Cirka
+Begyndelse
+Luk af — afslut kanten, så den ikke trevler op
+Kontrastfarve
+Luftmaske
+Luftmaskebue — rummet under en luftmaskekæde
+Slå op
+Fortsæt
+Stangmaske (US) · treble i britiske termer
+Indtagning — gør pinden smallere
+Strømpepinde
+Dobbelt stangmaske (US)
+Kun forreste maskeled
+Kun bageste maskeled
+Følgende
+Halvstangmaske (US) · half treble i UK
+Udtagning — gør pinden bredere
+Ret
+To ret sammen — højrehældende indtagning
+Strik i forreste og bageste maskeled af samme maske — en udtagning
+Venstre pind
+Markør
+Tag en ud — løft tråden mellem maskerne og strik den
+Venstrehældende udtagning
+Højrehældende udtagning
+Hovedfarve
+Magisk ring — justerbar start til rundhækling
+Vrang
+To vrang sammen — en indtagning
+Sæt markør
+Træk den løse maske over
+Resterende
+Omgang
+Højre pind
+Retside — den synlige side
+Fastmaske (US) · double crochet i UK
+To fastmasker sammen — en indtagning
+Tag løs af
+Kædemaske
+Flyt markør
+Mellemrum
+Løs, løs, strik — venstrehældende indtagning
+Maske(r)
+Glatstrik — ret på retsiden, vrang på vrangsiden
+Gennem bageste maskeled
+Sammen
+Dobbelt stangmaske (US) · double treble i UK
+Vrangside — indersiden
+Tråden bag arbejdet
+Tråden foran arbejdet
+Omslag
+Usynlig indtagning — gennem forreste maskeled, pænt i amigurumi
+Reliefstangmaske forfra
+Reliefstangmaske bagfra
+Puffmaske — flere løse løkker hæklet sammen
+Bobbel — flere uafsluttede masker hæklet sammen
+Picot — lille pyntebue af luftmasker
+Snoning — masker krydset med hjælpepind
+Snoning 4 foran — 2 m foran arbejdet
+Snoning 4 bagved — 2 m bag arbejdet
+Vikl og vend — til forkortede pinde
+Strikkefasthed (spænding) — masker og pinde på 10 cm / 4 tommer
+Dit håndarbejde i tal
+Din historik, stimer og sikkerhedskopier med ét tryk
+Seneste 7 dage
+Seneste 30 dage
+Seneste 12 måneder
+Pr. måned
+Hele tiden
+Uge
+Måned
+År
+Brugt tid
+Tid pr. projekt
+talte pinde
+aktive dage
+nuværende stime
+længste stime
+færdige projekter
+pr. færdigt projekt
+Aktivitet de seneste {a} uger
+{x}: {a} pinde
+{x}: {a} min
+{x}: {a} t {b} min
+{a} t {b} min
+{a} min
+{a} t {b} min · {c} pinde
+{a} min · {b} pinde
+{a} dage
+{a} måneder
+dag
+dage
+pinde
+garn
+tæller
+påmindelse
+håndarbejde
+færdige
+Udseende
+Tema
+Lyst
+Mørkt
+System
+Sprog
+Automatisk (enhedens sprog)
+Oversættelserne er nye — sig til, hvis noget lyder mærkeligt.
+Vibration
+Vibrerer ved hver pind, kraftigere ved påmindelser
+Hold skærmen tændt
+Mens et projekt er åbent
+Imperial (yd, tommer)
+Metrisk (m, cm)
+Til garnlængder og værktøjer
+Dine data
+Alt gemmes privat på denne enhed. Lav en sikkerhedskopi, før du skifter telefon.
+Eksportér sikkerhedskopi
+{a} projekter, med fotos og opskrifter, i én fil
+{a} projekter, med fotos og opskrifter, i én fil · Pro
+Forbereder sikkerhedskopi…
+Sikkerhedskopi gemt i dine overførsler
+Sikkerhedskopien kunne ikke oprettes
+Gendan fra sikkerhedskopi
+Tilføjer projekter fra en Loopkeeper-sikkerhedskopi
+Gendan {a} projekt?
+Gendan {a} projekter?
+De tilføjes ved siden af dine nuværende projekter.
+Sikkerhedskopi gendannet
+Den fil er ikke en Loopkeeper-sikkerhedskopi
+Den fil er for stor til at være en Loopkeeper-sikkerhedskopi
+Fjern eksempelprojekter
+Fjern eksempelprojekterne?
+Kun eksempelprojekterne fjernes. Dine egne projekter bliver.
+{a} eksempler at rydde op
+Eksempler fjernet
+Vis velkomstskærmene igen
+Om
+Lavet af Ravenmoor Labs
+Privatlivspolitik
+Privatliv
+Vilkår
+Kontakt
+Kunne ikke gemme
+Loopkeeper Pro
+Du har Loopkeeper Pro
+Opgrader til Loopkeeper Pro
+Prøv Loopkeeper Pro gratis i {a} dage
+Ubegrænsede projekter, opskriftslæser, lager og mere
+Ubegrænsede projekter, opskriftslæser, garnlager og mere
+Plads til alle projekter
+Ubegrænsede projekter
+Ubegrænsede tællere og påmindelser
+Åbn PDF-opskrifter med pindmarkør og noter
+Gentagelser, forbundne tællere og pindadvarsler til svære opskrifter
+Garnlager og værktøjer
+Fuld statistik og sikkerhedskopier
+Vælg et abonnement
+Årligt
+Månedligt
+Livstid
+Bedste værdi
+Betal én gang, behold for altid
+Opsig når som helst
+/ måned
+/ år
+{price} / måned
+Start {a} dages gratis prøveperiode
+Abonnér månedligt
+Gratis i {a} dage, derefter {price} om året. Opsig i Google Play før prøveperioden slutter, så bliver du ikke opkrævet.
+{price} om måneden. Fornyes automatisk, indtil du opsiger i Google Play.
+Gendan køb
+Administrer abonnement
+Køb virker i Google Play-versionen af Loopkeeper
+Åbn Google Play-versionen for at gendanne køb
+Købet gik ikke igennem. Prøv igen.
+Velkommen til Loopkeeper Pro!
+Gratisabonnementet har {a} projekter. Få Pro for ubegrænsede projekter.
+Gratisabonnementet har {a} ekstra tæller pr. projekt.
+Gratisabonnementet har {a} påmindelse pr. projekt.
+Sikkerhedskopier er en del af Loopkeeper Pro.
+Denne funktion er en del af Loopkeeper Pro.
+Forhåndsvisning (til test)
+Forhåndsvisning er slået til for test.
+Lytter…
+Mikrofon slået fra
+Noget gik galt
+Prøv igen
+Siden blev ikke fundet
+Tælling
+Lagring er ikke tilgængelig i denne browser, så ændringer gemmes ikke.
+{a} projekt, med fotos og opskrifter, i én fil
+Strik {a} %
+Hækling {a} %
+{x} · {y}
+Færdig {x}
+Fra banderolen, f.eks. {a}
+f.eks. {a} % uld
+f.eks. Tag {a} masker ud
+f.eks. Rust, {a}
+{x} ✓
+Reserver nøgler til et projekt, så du ved, hvad der reelt er ledigt
+Masker til en størrelse
+Masker du skal bruge
+Aktiv
+Hoved
+Fortryd
+én gang
+på pind {a}
+nøgler ledige
+−{a} pind
+· {a} min
+· {a} t {b} min
++ Pind
+tæppe
+cardigan
+hue
+legetøj
+gave
+Pind
+af {a} · {b} tilbage
+Godnat

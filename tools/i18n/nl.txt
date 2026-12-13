@@ -737,3 +737,4 @@ speelgoed
 cadeau
 Toer
 van {a} · nog {b}
+Goedenacht

@@ -737,3 +737,4 @@ hračka
 dárek
 Řada
 z {a} · zbývá {b}
+Dobrou noc
