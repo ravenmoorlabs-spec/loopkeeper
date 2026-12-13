@@ -6,6 +6,7 @@ import { esc, $, $$, coverArt, fmtDuration, fmtDate, timeAgo, toast, buzz } from
 import { progress, touch } from '../model.js';
 import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
 import { weekSummary, streak, delta, logActivity } from '../stats.js';
+import { isPro } from '../pro.js';
 
 const DAY = 86400000;
 
@@ -72,6 +73,12 @@ export async function renderHome(root) {
       <div class="sec-head"><h2>Recently finished</h2></div>
       <div class="rail">${finished.map(railCard).join('')}</div>
     </section>` : ''}
+
+    ${isPro() ? '' : `
+    <a class="pro-card home-pro" href="#/pro">
+      <span class="pro-card-ic">${icon('star')}</span>
+      <span class="grow"><b>Try Loopkeeper Pro free for 7 days</b><br><span>Unlimited projects, pattern reader, yarn stash and more</span></span>${icon('chev', 'class="ic-more"')}
+    </a>`}
   </div>`;
 
   // Kapak fotoğraflarını yükle

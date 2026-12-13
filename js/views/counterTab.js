@@ -4,6 +4,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
 import { logActivity } from '../stats.js';
+import { canAddCounter, canAddReminder } from '../pro.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder } from '../counters.js';
 
 // 1 → 1st, 2 → 2nd, 3 → 3rd, 4 → 4th …
@@ -183,6 +184,7 @@ export function paneCounter(pane, p, save) {
   ]);
 
   function editCounter(k) {
+    if (!k && !canAddCounter(p)) { location.hash = '#/pro/counters'; return; }
     const isNew = !k; k = k ? { ...k } : newCounter();
     const s = sheet(`
       <h2>${isNew ? 'New counter' : 'Edit counter'}</h2>
@@ -226,6 +228,7 @@ export function paneCounter(pane, p, save) {
   });
 
   function editReminder(r) {
+    if (!r && !canAddReminder(p)) { location.hash = '#/pro/reminders'; return; }
     const isNew = !r; r = r ? { ...r } : newReminder({ from: Math.max(1, c.rows + 1) });
     const s = sheet(`
       <h2>${isNew ? 'New reminder' : 'Edit reminder'}</h2>

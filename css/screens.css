@@ -257,3 +257,46 @@ body.no-nav #app { padding-bottom: 24px; }
 .pager i { width: 7px; height: 7px; border-radius: 9px; background: var(--line); transition: width .25s, background .25s; }
 .pager i.on { width: 22px; background: var(--ink); }
 .welcome .btn-block { min-height: 54px; font-size: 16px; }
+
+/* ---------- Pro: ödeme sayfası ve tanıtım kartları ---------- */
+.paywall { min-height: 100dvh; background: var(--bg); }
+.pw-hero { position: relative; height: 230px; overflow: hidden; }
+.pw-hero img { width: 100%; height: 100%; object-fit: cover; }
+.pw-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, var(--bg)); }
+.pw-close { position: absolute; z-index: 2; top: max(12px, env(safe-area-inset-top)); right: 12px; }
+.pw-body { margin-top: -40px; position: relative; z-index: 2; display: grid; gap: 14px; padding-bottom: 40px; }
+.pw-badge { justify-self: start; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 8px; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 13px; }
+.pw-badge svg { width: 15px; height: 15px; fill: var(--sun); color: var(--sun); }
+.pw-body h1 { font-size: clamp(28px, 8vw, 36px); }
+.pw-reason { background: var(--coral-soft); color: var(--coral-deep); font-weight: 600; font-size: 14.5px; padding: 10px 12px; border-radius: 10px; }
+.perks { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 14px; }
+.perks li { display: flex; gap: 14px; align-items: flex-start; }
+.perk-ic { width: 40px; height: 40px; border-radius: 11px; background: var(--surface); box-shadow: var(--shadow); display: grid; place-items: center; flex: none; color: var(--coral); }
+.perk-ic svg { width: 20px; height: 20px; }
+.perks b { font-size: 15.5px; }
+.plans { display: grid; gap: 10px; margin-top: 6px; }
+.plan { position: relative; display: flex; align-items: center; gap: 14px; text-align: left; padding: 16px; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow); transition: box-shadow .15s; }
+.plan.on { box-shadow: 0 0 0 2px var(--ink); }
+.plan-radio { width: 22px; height: 22px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--ink-3); flex: none; }
+.plan.on .plan-radio { box-shadow: inset 0 0 0 7px var(--ink); }
+.plan b { font-size: 16px; }
+.plan-price { display: grid; text-align: right; }
+.plan-price b { font-size: 18px; letter-spacing: -.02em; }
+.plan-tag { position: absolute; top: -10px; right: 14px; background: var(--coral); color: #fff; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+.pw-cta { min-height: 58px; font-size: 17px; border-radius: 16px; margin-top: 6px; }
+.pw-fine { text-align: center; line-height: 1.5; }
+.pw-links { display: flex; justify-content: center; gap: 20px; }
+.pw-links .link { color: var(--ink-2); font-size: 14px; font-weight: 600; }
+
+.pro-card { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: var(--r-lg); background: var(--ink); color: var(--bg); text-decoration: none; margin-top: 6px; }
+.pro-card span span { font-size: 13px; opacity: .75; }
+.pro-card b { font-size: 15.5px; }
+.pro-card .ic-more { color: currentColor; opacity: .6; }
+.pro-card-ic { width: 40px; height: 40px; border-radius: 11px; background: color-mix(in srgb, var(--bg) 14%, transparent); display: grid; place-items: center; flex: none; }
+.pro-card-ic svg { width: 20px; height: 20px; color: var(--sun); fill: var(--sun); }
+.home-pro { margin-top: 24px; }
+.pro-on .set-row > svg:first-child { color: var(--sun); fill: var(--sun); }
+.perks li > span:last-child { line-height: 1.35; }
+.pw-links { align-items: center; }
+.pw-links .link { min-height: 40px; display: inline-flex; align-items: center; }
+.pro-card .grow { line-height: 1.35; }

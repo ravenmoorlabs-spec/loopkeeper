@@ -4,6 +4,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, CRAFT, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, today } from '../ui.js';
 import { totalTime, newProject } from '../model.js';
 import { paneCounter, stopTimer } from './counterTab.js';
+import { canAddProject } from '../pro.js';
 
 const TABS = [['counter', 'Counter'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
 
@@ -59,6 +60,7 @@ export async function renderDetail(root, id, tab) {
       p.status = 'active'; p.finishDate = ''; await save(); window.dispatchEvent(new Event('hashchange'));
     } }]),
     { label: 'Duplicate', icon: 'copy', run: async () => {
+      if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
       const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
         status: 'planned', timeSpent: 0, timerStart: null, lastWorkedAt: null, createdAt: Date.now(), finishDate: '',
         counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] },

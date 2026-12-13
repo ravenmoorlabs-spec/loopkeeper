@@ -2,8 +2,9 @@
 import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
+import { isPro, proPlan, PLANS } from '../pro.js';
 
-export const VERSION = '0.4.0';
+export const VERSION = '0.5.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -26,6 +27,16 @@ export async function renderSettings(root) {
       <h1 class="h-sm grow">Settings</h1>
     </header>
 
+    ${isPro() ? `
+    <div class="card set-card pro-on">
+      <div class="set-row">${icon('star')}<span class="grow"><b>Loopkeeper Pro</b><br><span class="tiny">${proPlan() === 'preview' ? 'Preview mode (for testing)' : (PLANS.find(p => p.sku === proPlan())?.label || 'Active') + ' plan · active'}</span></span></div>
+      ${proPlan() !== 'preview' ? `<a class="set-row link-row" href="https://play.google.com/store/account/subscriptions">${icon('settings')}<span class="grow"><b>Manage subscription</b><br><span class="tiny">Change or cancel in Google Play</span></span>${icon('chev', 'class="ic-more"')}</a>` : ''}
+    </div>` : `
+    <a class="pro-card" href="#/pro">
+      <span class="pro-card-ic">${icon('star')}</span>
+      <span class="grow"><b>Upgrade to Loopkeeper Pro</b><br><span>Unlimited projects, pattern reader, stash and more</span></span>${icon('chev', 'class="ic-more"')}
+    </a>`}
+
     <h2 class="set-h">Appearance</h2>
     <div class="card set-card">
       <div class="set-row">${icon('moon')}<span class="grow"><b>Theme</b></span></div>
@@ -44,7 +55,7 @@ export async function renderSettings(root) {
     <h2 class="set-h">Your data</h2>
     <div class="card set-card">
       <p class="tiny set-p">${persistent ? 'Everything is stored privately on this device. Make a backup before changing phones.' : 'Storage is not available in this browser, so changes will not be kept.'}</p>
-      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos, as one file</span></span>${icon('chev', 'class="ic-more"')}</button>
+      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos, as one file${isPro() ? '' : ' · Pro'}</span></span>${icon('chev', 'class="ic-more"')}</button>
       <label class="set-row link-row">${icon('upload')}<span class="grow"><b>Restore from backup</b><br><span class="tiny">Adds projects from a Loopkeeper backup file</span></span>${icon('chev', 'class="ic-more"')}
         <input type="file" accept=".json,application/json" id="import" class="sr"></label>
       ${samples.length ? `<button class="set-row link-row" id="rmSamples">${icon('trash')}<span class="grow"><b>Remove sample projects</b><br><span class="tiny">${samples.length} sample${samples.length === 1 ? '' : 's'} to clear away</span></span>${icon('chev', 'class="ic-more"')}</button>` : ''}
@@ -54,7 +65,7 @@ export async function renderSettings(root) {
     <div class="card set-card">
       <a class="set-row link-row" href="privacy.html">${icon('shield')}<span class="grow"><b>Privacy policy</b><br><span class="tiny">No accounts, no tracking, no ads</span></span>${icon('chev', 'class="ic-more"')}</a>
       <div class="set-row">${icon('mail')}<span class="grow"><b>Contact</b><br><span class="tiny">ravenmoorlabs@gmail.com</span></span></div>
-      <div class="set-row">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b><br><span class="tiny">Made by Ravenmoor Labs</span></span></div>
+      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
     </div>
     <button class="btn btn-ghost btn-block" id="replay" style="margin-top:8px">Show welcome screens again</button>
   </div>`;
@@ -66,10 +77,18 @@ export async function renderSettings(root) {
   };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
+  // Gizli test anahtarı: sürüm satırına 7 kez dokununca Pro önizlemesi açılır/kapanır
+  let taps = 0;
+  $('#ver', root).onclick = () => {
+    if (++taps < 7) return;
+    taps = 0; const on = !prefs.get('proPreview', false); prefs.set('proPreview', on);
+    toast(on ? 'Pro preview on' : 'Pro preview off'); renderSettings(root);
+  };
   $('#replay', root).onclick = () => { prefs.set('onboarded', false); location.hash = '#/welcome'; };
 
   // Yedek al: tüm projeler ve fotoğraflar tek bir JSON dosyasına
   $('#export', root).onclick = async () => {
+    if (!isPro()) { location.hash = '#/pro/backup'; return; }
     toast('Preparing backup…');
     try {
       const photos = await allPhotos();

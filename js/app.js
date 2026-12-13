@@ -4,6 +4,7 @@
 //   #/projects            → proje listesi
 //   #/settings            → ayarlar
 //   #/welcome             → ilk açılış tanıtımı
+//   #/pro                 → Loopkeeper Pro ödeme sayfası
 //   #/new                 → yeni proje formu
 //   #/project/ID          → proje detayı
 //   #/project/ID/edit     → proje düzenleme
@@ -19,6 +20,8 @@ import { renderHome } from './views/home.js';
 import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
 import { prefs } from './db.js';
+import { renderPaywall } from './views/paywall.js';
+import { canAddProject, refreshEntitlement } from './pro.js';
 
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
 const root = $('#app');
@@ -36,7 +39,9 @@ async function route() {
   const [, a = 'home', b, c] = (location.hash || '#/home').split('/');
   const section = a === 'project' || a === 'new' ? 'projects' : a === 'settings' ? 'home' : a;
   drawNav(section);
-  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome';
+  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro';
+  // Ücretsiz planda proje sınırına gelindiyse ödeme sayfasına yönlendir
+  if (a === 'new' && !(await canAddProject())) { location.replace('#/pro/projects'); return; }
   document.body.classList.toggle('no-nav', $('#nav').hidden);
 
   if (a === 'new') await renderForm(root, null);
@@ -46,6 +51,7 @@ async function route() {
   else if (a === 'projects') await renderList(root);
   else if (a === 'settings') await renderSettings(root);
   else if (a === 'welcome') renderWelcome(root);
+  else if (a === 'pro') await renderPaywall(root, b);
   else await renderHome(root);
 
   // Yeni bir sayfaya geçildiyse en üste kaydır (aynı sayfa yenilendiyse yerinde kal)
@@ -68,6 +74,8 @@ applyTheme();
   route();
   // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
   if (await attachSamplePhotos()) route();
+  // Google Play'deki Pro durumunu kontrol et (Play sürümünde)
+  refreshEntitlement();
 })();
 
 // İnternetsiz çalışma (service worker)

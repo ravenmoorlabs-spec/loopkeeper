@@ -1,0 +1,95 @@
+// EKRAN: Loopkeeper Pro ödeme sayfası.
+import { icon } from '../icons.js';
+import { esc, $, $$, toast } from '../ui.js';
+import { loadPrices, purchase, refreshEntitlement, billingAvailable, isPro, proPlan, FREE } from '../pro.js';
+
+const REASONS = {
+  projects:  `The free plan includes ${FREE.projects} projects. Go Pro for unlimited projects.`,
+  counters:  `The free plan includes ${FREE.counters} extra counter per project.`,
+  reminders: `The free plan includes ${FREE.reminders} reminder per project.`,
+  backup:    'Backups are part of Loopkeeper Pro.',
+  feature:   'This feature is part of Loopkeeper Pro.'
+};
+
+const PERKS = [
+  ['projects', 'Unlimited projects', 'Keep every work in progress, finished piece and idea'],
+  ['sort', 'Unlimited counters & reminders', 'Repeats, linked counters and row alerts for complex patterns'],
+  ['note', 'Pattern reader', 'Open PDF patterns with a row highlighter and notes'],
+  ['stash', 'Yarn stash & tools', 'Track every skein and use the knitting calculators'],
+  ['stats', 'Full stats & backups', 'Your crafting history, streaks and one-tap backups']
+];
+
+export async function renderPaywall(root, reason) {
+  if (isPro()) {
+    root.innerHTML = `<div class="page"><div class="empty">
+      <div class="soon-ic">${icon('star')}</div><h2>You’re on Loopkeeper Pro</h2>
+      <p>${proPlan() === 'preview' ? 'Preview mode is on for testing.' : 'Thank you for supporting an independent app.'}</p>
+      <a class="btn btn-primary" href="https://play.google.com/store/account/subscriptions">Manage subscription</a>
+      <a class="btn btn-ghost" href="#/home">Back to app</a></div></div>`;
+    return;
+  }
+  const plans = await loadPrices();
+  let sel = 'pro_yearly';
+  const ctaText = sku => sku === 'pro_yearly' ? 'Start 7-day free trial' : sku === 'pro_monthly' ? 'Subscribe monthly' : 'Buy lifetime access';
+  const fine = sku => {
+    const p = plans.find(x => x.sku === sku);
+    return sku === 'pro_yearly' ? `Free for 7 days, then ${p.price} per year. Cancel anytime in Google Play before the trial ends and you won’t be charged.`
+      : sku === 'pro_monthly' ? `${p.price} per month. Renews automatically until you cancel in Google Play.`
+      : `${p.price} once. No subscription — Pro is yours to keep.`;
+  };
+
+  root.innerHTML = `
+  <div class="paywall">
+    <div class="pw-hero">
+      <img src="samples/granny-2.jpg" alt="">
+      <a class="icon-btn on-photo pw-close" href="#/home" aria-label="Close">${icon('close')}</a>
+    </div>
+    <div class="page pw-body">
+      <span class="pw-badge">${icon('star')}Loopkeeper Pro</span>
+      <h1>Make room for every project</h1>
+      ${reason && REASONS[reason] ? `<p class="pw-reason">${esc(REASONS[reason])}</p>` : ''}
+      <ul class="perks">${PERKS.map(([ic, t, d]) => `<li><span class="perk-ic">${icon(ic)}</span><span><b>${t}</b><br><span class="tiny">${d}</span></span></li>`).join('')}</ul>
+
+      <div class="plans" role="radiogroup" aria-label="Choose a plan">${plans.map(p => `
+        <button class="plan ${p.sku === sel ? 'on' : ''}" role="radio" aria-checked="${p.sku === sel}" data-sku="${p.sku}">
+          ${p.best ? '<span class="plan-tag">Best value</span>' : ''}
+          <span class="plan-radio"></span>
+          <span class="grow"><b>${p.label}</b><br><span class="tiny">${p.monthly || p.note}</span></span>
+          <span class="plan-price"><b>${esc(p.price)}</b><span class="tiny">${p.per}</span></span>
+        </button>`).join('')}
+      </div>
+
+      <button class="btn btn-accent btn-block pw-cta" id="buy">${ctaText(sel)}</button>
+      <p class="tiny pw-fine" id="fine">${fine(sel)}</p>
+      <div class="pw-links">
+        <button class="link" id="restore">Restore purchases</button>
+        <a class="link" href="terms.html">Terms</a>
+        <a class="link" href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </div>`;
+
+  $('.plans', root).onclick = e => {
+    const b = e.target.closest('[data-sku]'); if (!b) return;
+    sel = b.dataset.sku;
+    $$('.plan', root).forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', on); });
+    $('#buy', root).textContent = ctaText(sel);
+    $('#fine', root).textContent = fine(sel);
+  };
+
+  $('#buy', root).onclick = async () => {
+    if (!(await billingAvailable())) { toast('Purchases work in the Google Play version of Loopkeeper'); return; }
+    $('#buy', root).disabled = true;
+    const r = await purchase(sel);
+    $('#buy', root).disabled = false;
+    if (r.ok) { toast('Welcome to Loopkeeper Pro!'); location.hash = '#/home'; }
+    else if (r.reason !== 'cancelled') toast('The purchase didn’t go through. Please try again.');
+  };
+
+  $('#restore', root).onclick = async () => {
+    if (!(await billingAvailable())) { toast('Open the Google Play version to restore purchases'); return; }
+    const pro = await refreshEntitlement();
+    toast(pro ? 'Pro restored' : 'No previous purchase found on this Google account');
+    if (pro) location.hash = '#/home';
+  };
+}
