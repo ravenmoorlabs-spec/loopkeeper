@@ -1,4 +1,5 @@
 // EKRANLAR: İplik stoku — liste, iplik detayı ve ekleme/düzenleme formu.
+import { td } from '../i18n.js';
 import { allYarns, getYarn, putYarn, deleteYarnRaw, allProjects, addPhoto, deletePhoto, photoUrl, prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, sheet, confirmSheet, actionMenu, tip } from '../ui.js';
@@ -54,7 +55,7 @@ export async function renderStash(root) {
       `<button class="chip ${state.w === k ? 'on' : ''}" data-w="${k}">${l} <b>${k === 'all' ? yarns.length : yarns.filter(y => y.weight === k).length}</b></button>`).join('');
     const q = state.q.trim().toLowerCase();
     const list = yarns.filter(y => state.w === 'all' || y.weight === state.w)
-      .filter(y => !q || [y.brand, y.name, y.colorName, y.fiber, y.dyeLot, y.location].join(' ').toLowerCase().includes(q))
+      .filter(y => !q || [y.brand, y.name, y.colorName, y.fiber, y.dyeLot, y.location].map(s => s ? s + ' ' + td(String(s)) : '').join(' ').toLowerCase().includes(q))
       .sort(SORTS[state.sort][1]);
     $('#grid', root).innerHTML = list.length ? list.map(y => {
       const used = allocated(y);

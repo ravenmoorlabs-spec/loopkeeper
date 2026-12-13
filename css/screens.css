@@ -695,3 +695,8 @@ body.no-scroll { overflow: hidden; }
 .lang-opt { display: flex; align-items: center; min-height: 50px; padding: 0 12px; border-radius: 12px; background: none; border: 0; font: 500 16px/1.2 inherit; color: var(--ink); text-align: left; }
 .lang-opt.on { background: var(--surface-2); font-weight: 650; }
 .lang-opt svg { width: 20px; height: 20px; color: var(--coral); }
+/* Uzun dillerde sekmeler sığmazsa yana kaysın */
+.tabs { display: flex; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: 1 0 auto; padding: 0 9px; }
+.tabs b { margin-left: 3px; }

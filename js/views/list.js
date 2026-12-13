@@ -1,4 +1,5 @@
 // EKRAN: Projeler listesi — arama, durum filtresi, sıralama ve proje kartları.
+import { td } from '../i18n.js';
 import { allProjects, photoUrl, prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, STATUS, CRAFT, pill, timeAgo, fmtDuration, coverArt, actionMenu } from '../ui.js';
@@ -45,7 +46,7 @@ export async function renderList(root) {
 
     const list = projects
       .filter(p => state.filter === 'all' || p.status === state.filter)
-      .filter(p => !q || [p.name, p.yarn, p.tool, p.pattern, ...(p.tags || [])].join(' ').toLowerCase().includes(q))
+      .filter(p => !q || [p.name, p.yarn, p.tool, p.pattern, ...(p.tags || [])].map(s => s ? s + ' ' + td(String(s)) : '').join(' ').toLowerCase().includes(q))
       .sort(SORTS[state.sort].fn);
 
     const cards = $('#cards', root);

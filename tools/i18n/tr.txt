@@ -414,14 +414,14 @@ Stoğunda {a} çile boşta
 m toplam gerekli
 yd toplam gerekli
 toplam
-Dantel (Lace)
-Fingering
-Sport
-DK
-Worsted
-Aran
-Kalın (Bulky)
-Çok kalın (Super bulky)
+Çok ince (Lace)
+İnce (Fingering)
+İnce-orta (Sport)
+Orta (DK)
+Orta-kalın (Worsted)
+Kalın (Aran)
+Çok kalın (Bulky)
+Ekstra kalın (Super bulky)
 Alışveriş listesi
 Alışveriş listesine ekle
 Alışveriş listesine eklendi
@@ -738,3 +738,38 @@ hediye
 Sıra
 / {a} · {b} kaldı
 İyi geceler
+Burgulu hırka
+Granny kare battaniye
+Lastik örgü bere
+Amigurumi tavşan
+Klasik Granny Kare
+Bol burgulu hırka
+Örnek proje. Her 8. sırada burgu çaprazla.\nKollara 2 cm ekledim.
+Örnek proje. Her 4 sırada bir renk değiştir.\nKareleri zincir geçme ile birleştir.
+Örnek proje. 12 cm 2x2 lastik, sonra jarse.
+Örnek proje. Kesintisiz turlarla ör. İlk ilmeği işaretle.
+Yün karışımı, aran kalınlıkta, 9 çile
+Kalın akrilik, 6 renk
+Merino DK, 1 çile
+Pamuk 4 kat, beyaz ve pembe
+Renk şeridi
+Birleştirilen kareler
+Lastik desen (2x2)
+Yapılan kulaklar
+Yapılan kollar
+Renk değiştir
+Tepe eksiltme turu
+6 ilmeği eşit aralıkla artır
+Tarçın
+Kot mavisi
+Açık gri
+Kar beyazı
+Gül kurusu
+İncir
+%100 akrilik
+%100 merino yün
+%100 pamuk
+Akrilik ve yün
+Kanepenin yanındaki sepet
+2. çekmece
+Hırkadan artan.

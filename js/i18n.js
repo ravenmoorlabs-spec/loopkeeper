@@ -64,15 +64,18 @@ export const td = s => tr(s) ?? s;
    - Kalıp: "Page {a} of {b}" → "Sayfa {a} / {b}" (sayılar ve adlar korunur)
    - Biçimli cümle: <b>…</b> içeren paragraflar bütün olarak çevrilir (dil bilgisi bozulmasın)
    Kullanıcının yazdıkları (proje adı, notlar) translate="no" ile işaretli alanlarda hiç dokunulmaz. */
-let exact = null, templates = [], collect = null, observer = null;
+let exact = null, templates = [], collect = null, observer = null, samples = new Map();
 const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
 const INLINE = new Set(['B', 'STRONG', 'I', 'EM', 'BR', 'SPAN']);
 const norm = s => s.replace(/\s+/g, ' ').trim();
 
 function compile() {
   exact = new Map(); templates = [];
+  // Örnek projelerin/ipliklerin metinleri: form alanlarında da çevrilir (kullanıcı düzenlemediyse)
+  samples = new Map((dict.__sample || []).map(k => [norm(k), dict[k]]));
   for (const [k, v] of Object.entries(dict)) {
     if (typeof v !== 'string' || /^[a-z0-9]+(\.[\w-]+)+$/.test(k)) continue;     // t() anahtarlarını atla
+    if (k.includes('\n')) { exact.set(norm(k), v); continue; }
     if (/\{\w+\}/.test(k)) {
       const names = [];
       const re = new RegExp('^' + k.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{(\w+)\\?\}/g, (m, n) => { names.push(n); return /^[a-d]$/.test(n) ? '([-+−]?[\\d.,]+)' : '(.+?)'; }) + '$');
@@ -112,6 +115,9 @@ function translateTree(root) {
   for (const el of els) {
     if (skip(el)) continue;
     for (const a of ATTRS) { const v0 = el.getAttribute(a); if (v0) { const v = tr(v0); if (v != null) el.setAttribute(a, v); } }
+    if ((el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') && el.value && samples.size) {
+      const v = samples.get(norm(el.value)); if (v != null) el.value = v;
+    }
     if (!el.closest('svg') && /^(P|H1|H2|H3|LI|LABEL|DIV|SPAN|BUTTON)$/.test(el.tagName) && ![...done].some(d => d.contains(el))) {
       const k = richKey(el);
       if (k) { const v = exact.get(k); if (v != null) { el.innerHTML = v; done.add(el); continue; } if (collect && /[A-Za-z]{3}/.test(el.textContent) && !collect.has('§' + k)) { collect.add('§' + k); console.debug('I18NMISS §' + k); } }

@@ -11,10 +11,11 @@ for code in (sys.argv[1:] or [c for c in NAMES if os.path.exists(f'{D}/{c}.txt')
     lines = open(f'{D}/{code}.txt', encoding='utf-8').read().rstrip('\n').split('\n')
     errs = []
     if len(lines) != len(master): errs.append(f'line count {len(lines)} != {len(master)}')
-    out = {}
+    out = {}; samples = []
     for i, (k, v) in enumerate(zip(master, lines), 1):
         v = v.strip()
         if not v: errs.append(f'{i}: empty'); continue
+        if k.startswith('~'): k = k[1:].replace('\\n', '\n'); v = v.replace('\\n', '\n'); samples.append(k)
         key = k[1:] if k.startswith('@') else k
         src = EN.get(k[1:], '') if k.startswith('@') else k
         if k.startswith('@') and k[1:] not in EN: errs.append(f'{i}: unknown key {k}')
@@ -23,6 +24,7 @@ for code in (sys.argv[1:] or [c for c in NAMES if os.path.exists(f'{D}/{c}.txt')
         out[key] = v
     if errs:
         ok = False; print(code, 'ERRORS'); print('\n'.join(errs[:15])); continue
+    out['__sample'] = samples
     with open(f'{OUT}/{code}.js', 'w', encoding='utf-8') as f:
         f.write(f'// {NAMES[code]} — machine-assisted translation, reviewed for UI context. Keys are the English UI text.\nexport default ')
         f.write(json.dumps(out, ensure_ascii=False, indent=1)); f.write(';\n')
