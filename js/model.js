@@ -68,3 +68,33 @@ export async function seedIfEmpty() {
   ];
   for (const s of samples) await putProject(s);
 }
+
+// Örnek projelere gerçek fotoğraflar ekler (samples/ klasöründen) — bir kez çalışır.
+// Kullanıcı örnek projeyi silmiş ya da kendi fotoğrafını eklemişse dokunmaz.
+const SAMPLE_PHOTOS = {
+  'Granny square blanket': ['granny-1', 'granny-2', 'granny-3'],
+  'Ribbed beanie': ['beanie-1'],
+  'Amigurumi bunny': ['bunny-1', 'bunny-2', 'bunny-3']
+};
+export async function attachSamplePhotos() {
+  if (prefs.get('sample-photos-v1', false)) return false;
+  const { addPhoto } = await import('./db.js');
+  let changed = false;
+  try {
+    for (const p of await allProjects()) {
+      const files = SAMPLE_PHOTOS[p.name];
+      if (!files || !(p.tags || []).includes('sample') || p.photoIds.length) continue;
+      for (const f of files) {
+        const res = await fetch(`samples/${f}.jpg`);
+        if (!res.ok) throw new Error('offline');
+        const ph = await addPhoto(p.id, await res.blob());
+        p.photoIds.push(ph.id);
+      }
+      p.coverId = p.photoIds[0];
+      await putProject(p);
+      changed = true;
+    }
+    prefs.set('sample-photos-v1', true);
+  } catch (e) { /* internet yoksa bir dahaki açılışta tekrar dener */ }
+  return changed;
+}

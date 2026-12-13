@@ -7,7 +7,7 @@
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
 import { icon } from './icons.js';
 import { $, $$ } from './ui.js';
-import { migrateV1, seedIfEmpty } from './model.js';
+import { migrateV1, seedIfEmpty, attachSamplePhotos } from './model.js';
 import { renderList } from './views/list.js';
 import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
@@ -50,6 +50,8 @@ window.addEventListener('hashchange', route);
   await migrateV1();
   await seedIfEmpty();
   route();
+  // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
+  if (await attachSamplePhotos()) route();
 })();
 
 // İnternetsiz çalışma (service worker)
