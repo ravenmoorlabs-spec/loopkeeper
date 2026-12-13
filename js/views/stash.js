@@ -20,7 +20,8 @@ export async function renderStash(root) {
 
   root.innerHTML = `
   <div class="page">
-    <header class="page-head"><h1>Stash</h1>
+    <header class="page-head"><h1 class="grow">Stash</h1>
+      <a class="icon-btn cart" href="#/stash/shop" aria-label="Shopping list">${icon('cart')}${shopOpen() ? `<span class="badge">${shopOpen()}</span>` : ''}</a>
       <button class="icon-btn" id="sortBtn" aria-label="Sort yarn">${icon('sort')}</button></header>
     ${yarns.length ? `
     <section class="summary">
@@ -155,6 +156,7 @@ export async function renderYarn(root, id) {
     $('#use', root).onclick = use; $('#use2', root)?.addEventListener('click', use);
     $('#more', root).onclick = () => actionMenu('Yarn', [
       { label: 'Edit yarn', icon: 'edit', run: () => location.hash = `#/stash/${y.id}/edit` },
+      { label: 'Add to shopping list', icon: 'cart', run: () => { shopAdd([displayName(y), y.colorName, y.dyeLot ? 'lot ' + y.dyeLot : ''].filter(Boolean).join(' · ')); toast('Added to shopping list'); } },
       { label: 'Delete yarn', icon: 'trash', danger: true, run: async () => {
         if (!(await confirmSheet({ title: 'Delete this yarn?', text: `“${displayName(y)}” will be removed from your stash.`, ok: 'Delete', danger: true }))) return;
         if (y.photoId) await deletePhoto(y.photoId);
@@ -170,6 +172,8 @@ export async function renderYarnForm(root, id) {
   const editing = !!id;
   if (!editing && !(await canAddYarn())) { location.replace('#/pro/feature'); return; }
   const y = editing ? await getYarn(id) : newYarn();
+  // Renk paleti aracından gelen renk
+  if (!editing && prefs.get('draftColor', null)) { y.color = prefs.get('draftColor'); prefs.set('draftColor', null); }
   if (!y) { location.hash = '#/stash'; return; }
   let pending = null, removePhoto = false;
   const U = units() === 'imperial' ? 'yd' : 'm';
@@ -250,4 +254,33 @@ export async function renderYarnForm(root, id) {
     } catch (err) { $('#save', root).disabled = false; toast('Could not save'); }
   };
   f.onsubmit = save; $('#save', root).onclick = save;
+}
+
+/* ================= ALIŞVERİŞ LİSTESİ ================= */
+// Liste küçük olduğu için tercihlerde saklanır: [{ id, text, done }]
+const shopGet = () => { const l = prefs.get('shop', []); return Array.isArray(l) ? l.filter(x => x && typeof x.text === 'string').slice(0, 300) : []; };
+const shopSet = l => prefs.set('shop', l.map(x => ({ id: String(x.id).slice(0, 20), text: String(x.text).slice(0, 120), done: !!x.done })));
+const shopOpen = () => shopGet().filter(x => !x.done).length;
+export function shopAdd(text) { const l = shopGet(); l.unshift({ id: Date.now().toString(36), text, done: false }); shopSet(l); }
+
+export function renderShop(root) {
+  const draw = () => {
+    const l = shopGet(), open = l.filter(x => !x.done), done = l.filter(x => x.done);
+    const row = x => `<label class="shop-row ${x.done ? 'done' : ''}"><input type="checkbox" data-id="${esc(x.id)}" ${x.done ? 'checked' : ''}><i class="cb"></i><span class="grow">${esc(x.text)}</span>
+      <button class="icon-btn" data-del="${esc(x.id)}" aria-label="Remove">${icon('close')}</button></label>`;
+    root.innerHTML = `
+    <div class="page">
+      <header class="page-head"><a class="icon-btn" href="#/stash" aria-label="Back to stash">${icon('back')}</a>
+        <div class="grow"><h1 class="h-sm">Shopping list</h1><p class="sub">${open.length} to buy</p></div></header>
+      <form class="shop-add" id="add"><input class="input" id="txt" maxlength="120" placeholder="Add yarn, needles, buttons…" autocomplete="off"><button class="btn btn-primary" aria-label="Add">${icon('plus')}</button></form>
+      ${l.length ? `<div class="card list-card shop">${open.map(row).join('')}${done.length ? `<p class="set-h" style="margin:14px 0 4px">Bought</p>${done.map(row).join('')}` : ''}</div>
+        ${done.length ? `<button class="btn btn-ghost btn-block" id="clear" style="margin-top:8px">Clear bought items</button>` : ''}`
+        : `<div class="empty"><div class="soon-ic">${icon('cart')}</div><h2>Nothing to buy yet</h2><p>Add items here, or open a yarn and choose “Add to shopping list”.</p></div>`}
+    </div>`;
+    $('#add', root).onsubmit = e => { e.preventDefault(); const v = $('#txt', root).value.trim(); if (!v) return; shopAdd(v); draw(); $('#txt', root).focus(); };
+    $$('[data-id]', root).forEach(cb => cb.onchange = () => { const l2 = shopGet(); const it = l2.find(x => x.id === cb.dataset.id); if (it) it.done = cb.checked; shopSet(l2); draw(); });
+    $$('[data-del]', root).forEach(b => b.onclick = e => { e.preventDefault(); shopSet(shopGet().filter(x => x.id !== b.dataset.del)); draw(); });
+    $('#clear', root)?.addEventListener('click', () => { shopSet(shopGet().filter(x => !x.done)); draw(); });
+  };
+  draw();
 }

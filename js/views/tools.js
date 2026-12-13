@@ -1,8 +1,10 @@
 // EKRAN: Araçlar — hesaplayıcılar ve başvuru tabloları.
 import { icon } from '../icons.js';
-import { esc, $, $$ } from '../ui.js';
+import { esc, $, $$, toast } from '../ui.js';
 import { prefs } from '../db.js';
 import { isPro } from '../pro.js';
+import { TERMS as GLOSS, SYMBOLS } from '../glossary.js';
+import { td } from '../i18n.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
@@ -11,7 +13,9 @@ const TOOLS = [
   { id: 'substitute', title: 'Yarn substitution', text: 'How many skeins of your yarn to buy', ic: 'yarn', pro: true, tone: 'sage' },
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
-  { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' }
+  { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'glossary', title: 'Abbreviations & symbols', text: 'Look up any pattern abbreviation or chart symbol', ic: 'book', tone: 'sky' },
+  { id: 'palette', title: 'Colour palette from photo', text: 'Pull yarn colours out of any picture', ic: 'palette', pro: true, tone: 'coral' }
 ];
 // Olayları paylaşılan kapsayıcıya değil, bu sayfanın kendi öğesine bağla (sayfa değişince kendiliğinden temizlenir)
 const page = root => root.firstElementChild;
@@ -156,6 +160,49 @@ function renderTool(root, t) {
     page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
   }
 
+  if (t.id === 'glossary') {
+    shell(root, t, `
+      <label class="search"><span class="sr">Search</span>${icon('search')}<input class="input" id="gq" type="search" placeholder="k2tog, sc, yo…" autocomplete="off"></label>
+      <div class="seg" id="gk" style="margin-top:10px"><button class="on" data-k="all">All</button><button data-k="k">Knitting</button><button data-k="c">Crochet</button></div>
+      <div class="card table-card" style="margin-top:12px"><div id="gl"></div></div>
+      <h2 class="set-h">Crochet chart symbols</h2>
+      <div class="symgrid">${SYMBOLS.map(([k, svg]) => `<div class="sym">${svg}<b>${esc(GLOSS.find(g => g[2] === k)?.[0] || k)}</b><span class="tiny">${esc(td('g.' + k, GLOSS.find(g => g[2] === k)?.[3] || ''))}</span></div>`).join('')}</div>`);
+    let kind = 'all';
+    const draw = () => {
+      const q = $('#gq', root).value.trim().toLowerCase();
+      const rows = GLOSS.filter(([a, k, key, d]) => (kind === 'all' || k === kind || k === 'b') && (!q || a.toLowerCase().includes(q) || td('g.' + key, d).toLowerCase().includes(q)));
+      $('#gl', root).innerHTML = rows.length ? rows.map(([a, k, key, d]) => `<div class="gl-row"><b>${esc(a)}</b><span>${esc(td('g.' + key, d))}</span></div>`).join('') : '<p class="tiny" style="padding:14px 0">No matches</p>';
+    };
+    $('#gq', root).oninput = draw;
+    $('#gk', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; $$('#gk button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
+    draw();
+  }
+
+  if (t.id === 'palette') {
+    shell(root, t, `
+      <div class="stack">
+        <label class="pal-drop" id="drop">${icon('image')}<b>Choose a photo</b><span class="tiny">A sunset, a flower, a room you love — we’ll find its colours</span>
+          <input type="file" accept="image/*" id="pin" class="sr"></label>
+        <div id="pal"></div>
+      </div>`);
+    $('#pin', root).onchange = async e => {
+      const f = e.target.files[0]; if (!f || !/^image\//.test(f.type)) return;
+      const url = URL.createObjectURL(f);
+      try {
+        const colors = await extractPalette(f, 6);
+        $('#drop', root).innerHTML = `<img src="${url}" alt="Your photo"><input type="file" accept="image/*" id="pin2" class="sr">`;
+        $('#pal', root).innerHTML = `
+          <div class="pal-strip">${colors.map(c => `<i style="background:${c.hex};flex:${Math.max(6, c.share)}"></i>`).join('')}</div>
+          <div class="pal-list">${colors.map(c => `
+            <div class="pal-row"><span class="pal-sw" style="background:${c.hex}"></span><b>${c.hex.toUpperCase()}</b><span class="tiny">${c.share}%</span>
+              <button class="btn btn-ghost small" data-copy="${c.hex}">Copy</button>
+              <button class="btn btn-soft small" data-yarn="${c.hex}">Add yarn</button></div>`).join('')}</div>`;
+        $$('[data-copy]', root).forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copy); toast('Copied ' + b.dataset.copy); } catch (er) { toast(b.dataset.copy); } });
+        $$('[data-yarn]', root).forEach(b => b.onclick = () => { prefs.set('draftColor', b.dataset.yarn); location.hash = '#/stash/new'; });
+      } catch (er) { toast('Couldn’t read that photo'); }
+    };
+  }
+
   if (t.id === 'terms') {
     shell(root, t, `
       <p class="tiny">The same stitch can have different names. Check which terms your pattern uses — it’s usually stated near the top.</p>
@@ -163,4 +210,31 @@ function renderTool(root, t) {
         ${TERMS.map(([a, an, b, bn]) => `<tr><td><b>${a}</b><br><span class="tiny">${an}</span></td><td><b>${b}</b><br><span class="tiny">${bn}</span></td></tr>`).join('')}
       </tbody></table></div>`);
   }
+}
+
+// Fotoğraftan baskın renkleri bulur (k-ortalamalar kümeleme, tamamen telefonda çalışır)
+async function extractPalette(file, k) {
+  const bmp = await createImageBitmap(file);
+  const W = 96, H = Math.max(1, Math.round(W * bmp.height / bmp.width));
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(bmp, 0, 0, W, H);
+  const d = g.getImageData(0, 0, W, H).data, px = [];
+  for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200) px.push([d[i], d[i + 1], d[i + 2]]);
+  // Başlangıç merkezleri: aydınlığa göre sıralı piksellerden eşit aralıklı seçim
+  const sorted = [...px].sort((a, b) => (a[0] + a[1] + a[2]) - (b[0] + b[1] + b[2]));
+  let cent = Array.from({ length: k }, (_, i) => [...sorted[Math.floor((i + .5) * sorted.length / k)]]);
+  let assign = new Array(px.length).fill(0);
+  for (let it = 0; it < 12; it++) {
+    const sum = cent.map(() => [0, 0, 0, 0]);
+    px.forEach((p, i) => {
+      let best = 0, bd = Infinity;
+      cent.forEach((q, j) => { const dd = (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 + (p[2] - q[2]) ** 2; if (dd < bd) { bd = dd; best = j; } });
+      assign[i] = best; const s = sum[best]; s[0] += p[0]; s[1] += p[1]; s[2] += p[2]; s[3]++;
+    });
+    cent = sum.map((s, j) => s[3] ? [s[0] / s[3], s[1] / s[3], s[2] / s[3]] : cent[j]);
+  }
+  const counts = cent.map((_, j) => assign.filter(a => a === j).length);
+  const hex = q => '#' + q.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  return cent.map((q, j) => ({ hex: hex(q), share: Math.round(counts[j] / px.length * 100) }))
+    .filter(x => x.share > 0).sort((a, b) => b.share - a.share);
 }

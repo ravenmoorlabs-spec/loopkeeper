@@ -17,12 +17,13 @@ import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
 import { renderTools } from './views/tools.js';
 import { renderStats } from './views/statsPage.js';
-import { renderStash, renderYarn, renderYarnForm } from './views/stash.js';
+import { renderStash, renderYarn, renderYarnForm, renderShop } from './views/stash.js';
 import { seedYarns } from './yarn.js';
 import { renderHome } from './views/home.js';
 import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
 import { prefs } from './db.js';
+import { initI18n } from './i18n.js';
 import { renderPaywall } from './views/paywall.js';
 import { renderReader } from './views/reader.js';
 import { addSamplePattern } from './patterns.js';
@@ -68,6 +69,7 @@ async function routeInner() {
   else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, dec(b), dec(d));
   else if (a === 'project' && b) cleanup = await renderDetail(root, dec(b), c);
   else if (a === 'stash' && b === 'new') await renderYarnForm(root, null);
+  else if (a === 'stash' && b === 'shop') renderShop(root);
   else if (a === 'stash' && b && c === 'edit') await renderYarnForm(root, dec(b));
   else if (a === 'stash' && b) await renderYarn(root, dec(b));
   else if (a === 'stash') await renderStash(root);
@@ -97,6 +99,7 @@ applyTheme();
 (async () => {
   // Verilerin tarayıcı tarafından silinmemesi için kalıcı depolama iste
   try { await navigator.storage?.persist?.(); } catch (e) {}
+  await initI18n();
   await migrateV1();
   await migrateSampleFlag();
   await seedIfEmpty();

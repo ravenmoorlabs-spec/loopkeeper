@@ -5,6 +5,8 @@ import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMe
 import { totalTime, progress, touch } from '../model.js';
 import { logActivity } from '../stats.js';
 import { advanceRows } from '../rows.js';
+import { openFocus, voiceButton } from './focus.js';
+import { t } from '../i18n.js';
 import { canAddCounter, canAddReminder } from '../pro.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder } from '../counters.js';
 
@@ -23,6 +25,10 @@ export function paneCounter(pane, p, save) {
   <div class="stack">
     ${tip('counter', 'Tap <b>+ Row</b> each time you finish a row. Made a mistake? <b>Undo</b> puts everything back.')}
     <div class="card counter2">
+      <div class="c2-tools">
+        <button class="c2-btn" id="micBtn" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
+        <button class="c2-btn" id="focusBtn" aria-label="${t('focus.title')}">${icon('expand')}<span>${t('focus.open')}</span></button>
+      </div>
       <div class="ring-wrap">
         <svg class="ring-svg" viewBox="0 0 240 240" aria-hidden="true">
           <circle cx="120" cy="120" r="108" class="ring-track"/>
@@ -140,6 +146,9 @@ export function paneCounter(pane, p, save) {
     save(); drawMain();
   };
   $('#plus', pane).onclick = () => moveRows(1);
+  $('#focusBtn', pane).onclick = () => openFocus(p, () => drawAll());
+  const undoRow = () => { const h = c.history.pop(); if (!h) return; const before = c.rows; restore(p, h); if (c.rows < before) logActivity(p, { rows: c.rows - before }); save(); drawAll(); };
+  const stopMic = voiceButton($('#micBtn', pane), { onNext: () => moveRows(1), onBack: () => moveRows(-1), onUndo: undoRow });
   $('#minus', pane).onclick = () => moveRows(-1);
   $('#undo', pane).onclick = () => {
     const h = c.history.pop(); if (!h) return;
@@ -299,5 +308,5 @@ export function paneCounter(pane, p, save) {
   acquire();
 
   drawAll(); tick();
-  return () => { clearInterval(iv); release(); document.removeEventListener('visibilitychange', onVis); };
+  return () => { clearInterval(iv); release(); stopMic(); document.removeEventListener('visibilitychange', onVis); };
 }

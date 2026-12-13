@@ -4,9 +4,11 @@
 import { getProject, putProject, prefs, uid } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
-import { normalize, nextAfter, hitsAt } from '../counters.js';
+import { normalize, nextAfter, hitsAt, restore } from '../counters.js';
 import { advanceRows } from '../rows.js';
 import { openPdf, renderPage, getFile, removePattern } from '../patterns.js';
+import { voiceButton } from './focus.js';
+import { t } from '../i18n.js';
 
 const SIZES = { s: 26, m: 40, l: 60 };       // vurgulayıcı yüksekliği (px, %100 yakınlaştırmada)
 const ZOOMS = [1, 1.4, 2];
@@ -40,6 +42,7 @@ export async function renderReader(root, projectId, fileId) {
         <button class="rd-tool" id="lineDown" aria-label="Highlighter down one line">${icon('back', 'style="rotate:-90deg"')}</button>
         <button class="rd-tool ${meta.ruler.on ? 'on' : ''}" id="rulerBtn" aria-pressed="${meta.ruler.on}">${icon('edit')}<span>Line</span></button>
         <button class="rd-tool" id="noteBtn" aria-pressed="false">${icon('note')}<span>Note</span></button>
+        <button class="rd-tool" id="rdMic" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
         <span class="grow"></span>
         <span class="rd-next tiny" id="next"></span>
       </div>
@@ -198,6 +201,11 @@ export async function renderReader(root, projectId, fileId) {
     buzz(30); drawCount(); save(true);
   };
 
+  const stopMic = voiceButton($('#rdMic', root), {
+    onNext: () => $('#plus', root).click(), onBack: () => $('#minus', root).click(),
+    onUndo: () => { const h = p.counter.history.pop(); if (!h) return; restore(p, h); drawCount(); save(true); }
+  });
+
   /* ---------- Araçlar ve menü ---------- */
   $('#lineDown', root).onclick = () => stepLine(1);
   $('#lineUp', root).onclick = () => stepLine(-1);
@@ -258,7 +266,7 @@ export async function renderReader(root, projectId, fileId) {
   requestAnimationFrame(() => { const b = $('.rd-band', pagesEl); if (b) scroll.scrollTop = b.offsetTop + b.parentElement.offsetTop - scroll.clientHeight / 3; });
 
   return () => {
-    clearTimeout(saveT); putProject(p).catch(() => {});
+    clearTimeout(saveT); putProject(p).catch(() => {}); stopMic();
     io?.disconnect(); ro.disconnect(); scroll.removeEventListener('scroll', onScroll);
     document.removeEventListener('visibilitychange', onVis); try { lock?.release(); } catch (e) {}
     if (imgUrl) URL.revokeObjectURL(imgUrl); pdf?.destroy?.();

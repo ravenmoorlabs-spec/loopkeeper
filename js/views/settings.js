@@ -119,6 +119,7 @@ export async function renderSettings(root) {
         projects: await allProjects(),
         photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
         yarns: await allYarns(),
+        shop: prefs.get('shop', []),
         files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
       };
       const file = new Blob([JSON.stringify(data)], { type: 'application/json' });
@@ -153,6 +154,7 @@ export async function renderSettings(root) {
       for (const ph of data.photos) await putPhotoRaw({ id: ph.id, projectId: ph.projectId, createdAt: Number(ph.createdAt) || Date.now(), blob: dataToBlob(ph.blob), thumb: dataToBlob(ph.thumb || ph.blob) });
       for (const x of data.files) await putFile({ id: x.id, projectId: x.projectId, type: x.type, name: String(x.name || 'Pattern').slice(0, 60), pages: Math.max(1, Math.min(2000, parseInt(x.pages) || 1)), createdAt: Number(x.createdAt) || Date.now(), blob: dataToBlob(x.blob), thumb: x.thumb ? dataToBlob(x.thumb) : null });
       for (const yy of data.yarns) await putYarn(yy);
+      if (Array.isArray(data.shop)) prefs.set('shop', data.shop.filter(x => x && typeof x.text === 'string').slice(0, 300).map(x => ({ id: String(x.id || Date.now()).slice(0, 20), text: x.text.slice(0, 120), done: !!x.done })));
       for (const p of data.projects) await putProject(p);
       toast('Backup restored'); renderSettings(root);
     } catch (err) { toast('That file is not a Loopkeeper backup'); }
