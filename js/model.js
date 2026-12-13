@@ -1,0 +1,70 @@
+// VERİ MODELİ: Bir projenin hangi bilgileri tuttuğu ve bu bilgilerle yapılan hesaplar.
+import { uid, putProject, allProjects, prefs } from './db.js';
+import { today } from './ui.js';
+
+// Yeni boş proje
+export function newProject(fields = {}) {
+  return {
+    id: uid(),
+    name: '', craft: 'crochet', status: 'planned',
+    tool: '', yarn: '', pattern: '', tags: [],
+    startDate: '', dueDate: '', finishDate: '',
+    notes: '',
+    coverId: null, photoIds: [],
+    counter: { rows: 0, stitches: 0, goal: 0, history: [] },
+    timeSpent: 0, timerStart: null,
+    createdAt: Date.now(), updatedAt: Date.now(), lastWorkedAt: null,
+    ...fields
+  };
+}
+
+// Toplam çalışma süresi (sayaç çalışıyorsa şu ana kadarki kısmı da ekler)
+export const totalTime = p => p.timeSpent + (p.timerStart ? Date.now() - p.timerStart : 0);
+
+// Hedefe göre ilerleme yüzdesi (hedef yoksa null)
+export const progress = p => p.counter.goal > 0 ? Math.min(100, Math.round(p.counter.rows / p.counter.goal * 100)) : null;
+
+// Projede çalışıldığını kaydeder; "Planned" ise otomatik "In progress" yapar
+export function touch(p) {
+  p.lastWorkedAt = Date.now();
+  if (p.status === 'planned') { p.status = 'active'; if (!p.startDate) p.startDate = today(); return true; }
+  return false;
+}
+
+// İlk sürümden (basit sayaç) gelen verileri yeni veritabanına taşır — bir kez çalışır
+export async function migrateV1() {
+  if (prefs.get('migrated-v1', false)) return;
+  let old = null;
+  try { old = JSON.parse(localStorage.getItem('loopkeeper-v1')); } catch (e) {}
+  const existing = await allProjects();
+  if (old?.projects?.length && !existing.length) {
+    for (const o of old.projects) {
+      await putProject(newProject({
+        name: o.name || 'My project', notes: o.notes || '',
+        status: o.rows > 0 ? 'active' : 'planned',
+        counter: { rows: o.rows || 0, stitches: o.stitches || 0, goal: o.goal || 0, history: [] },
+        lastWorkedAt: o.rows > 0 ? Date.now() : null
+      }));
+    }
+  }
+  prefs.set('migrated-v1', true);
+}
+
+// İlk açılışta, hiç proje yoksa gösterilecek örnek projeler
+export async function seedIfEmpty() {
+  if (prefs.get('seeded', false)) return;
+  prefs.set('seeded', true);
+  if ((await allProjects()).length) return;
+  const day = 86400000;
+  const samples = [
+    newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', tool: '5 mm hook', yarn: 'Chunky acrylic, 6 colours',
+      tags: ['blanket', 'sample'], startDate: today(), notes: 'Sample project. Change colour every 4 rows.\nJoin squares with slip stitch.',
+      counter: { rows: 18, stitches: 0, goal: 48, history: [] }, timeSpent: 3.5 * 3600000, lastWorkedAt: Date.now() - 2 * 3600000 }),
+    newProject({ name: 'Ribbed beanie', craft: 'knit', status: 'paused', tool: '4.5 mm circular', yarn: 'Merino DK, 1 skein',
+      tags: ['hat', 'sample'], notes: 'Sample project. 2x2 rib for 12 cm, then stockinette.',
+      counter: { rows: 34, stitches: 0, goal: 70, history: [] }, timeSpent: 2 * 3600000, lastWorkedAt: Date.now() - 6 * day }),
+    newProject({ name: 'Amigurumi bunny', craft: 'crochet', status: 'planned', tool: '3 mm hook', yarn: 'Cotton 4-ply, white and pink',
+      tags: ['toy', 'sample'], notes: 'Sample project. Work in continuous rounds. Mark the first stitch.', createdAt: Date.now() - 9 * day })
+  ];
+  for (const s of samples) await putProject(s);
+}

@@ -1,30 +1,44 @@
 // SERVICE WORKER: uygulamanın internetsiz çalışmasını sağlar.
-// İlk açılışta dosyaları telefona kaydeder (önbellek), sonra oradan açar.
-// Uygulamayı güncellediğinde aşağıdaki sürüm numarasını 1 artır (v1 -> v2).
-const CACHE = 'loopkeeper-v1';
-const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+// Strateji:
+//   - Uygulamanın kendi dosyaları: önce internetten en güncelini dene, olmazsa telefondaki kopyayı aç.
+//     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
+//   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
+// Uygulamayı güncellediğinde sürüm numarasını 1 artır.
+const CACHE = 'loopkeeper-v2';
+const CORE = [
+  './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
+  './css/app.css', './css/screens.css',
+  './js/app.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
+  './js/views/list.js', './js/views/form.js', './js/views/detail.js', './js/views/soon.js'
+];
 
-// Kurulum: dosyaları önbelleğe al
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)));
   self.skipWaiting();
 });
 
-// Eski sürümlerin önbelleğini temizle
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys =>
-    Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
   self.clients.claim();
 });
 
-// Her istekte: önce önbelleğe bak, yoksa internetten getir ve kaydet
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
-  e.respondWith(
-    caches.match(e.request).then(hit => hit || fetch(e.request).then(res => {
-      const copy = res.clone();
-      caches.open(CACHE).then(c => c.put(e.request, copy));
-      return res;
-    }).catch(() => caches.match('./index.html')))
-  );
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+
+  // Google yazı tipleri: önbellek öncelikli
+  if (url.host.includes('fonts.googleapis.com') || url.host.includes('fonts.gstatic.com')) {
+    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
+      const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res;
+    })));
+    return;
+  }
+  if (url.origin !== location.origin) return;
+
+  // Kendi dosyalarımız: ağ öncelikli, olmazsa önbellek
+  e.respondWith(fetch(req).then(res => {
+    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    return res;
+  }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));
 });

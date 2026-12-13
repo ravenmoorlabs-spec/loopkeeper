@@ -1,0 +1,108 @@
+// VERİTABANI: Projeler ve fotoğraflar telefonun içindeki IndexedDB'de saklanır.
+// localStorage'dan farkı: çok daha büyük veri (fotoğraflar dahil) tutabilir.
+// IndexedDB yoksa (çok nadir) veriler sadece uygulama açıkken bellekte tutulur.
+
+const DB_NAME = 'loopkeeper-studio';
+const DB_VERSION = 1;
+let dbp = null;
+const memory = { projects: new Map(), photos: new Map() };
+export let persistent = true;
+
+function open() {
+  if (dbp) return dbp;
+  dbp = new Promise(resolve => {
+    try {
+      const req = indexedDB.open(DB_NAME, DB_VERSION);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains('projects')) db.createObjectStore('projects', { keyPath: 'id' });
+        if (!db.objectStoreNames.contains('photos')) {
+          const s = db.createObjectStore('photos', { keyPath: 'id' });
+          s.createIndex('projectId', 'projectId');
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => { persistent = false; resolve(null); };
+    } catch (e) { persistent = false; resolve(null); }
+  });
+  return dbp;
+}
+
+// Küçük yardımcı: bir IndexedDB isteğini Promise'e çevirir
+const wait = req => new Promise((res, rej) => { req.onsuccess = () => res(req.result); req.onerror = () => rej(req.error); });
+
+async function tx(store, mode, fn) {
+  const db = await open();
+  if (!db) return fn(null, memory[store]);
+  const t = db.transaction(store, mode);
+  const result = await fn(t.objectStore(store));
+  await new Promise((res, rej) => { t.oncomplete = res; t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); });
+  return result;
+}
+
+export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+
+/* ---------- Projeler ---------- */
+export const allProjects = () => tx('projects', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
+export const getProject = id => tx('projects', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
+export function putProject(p) {
+  p.updatedAt = Date.now();
+  return tx('projects', 'readwrite', (s, m) => m ? m.set(p.id, p) : wait(s.put(p)));
+}
+export async function deleteProject(id) {
+  const photos = await photosFor(id);
+  for (const ph of photos) await deletePhoto(ph.id);
+  return tx('projects', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));
+}
+
+/* ---------- Fotoğraflar ---------- */
+// Fotoğrafı küçültüp sıkıştırır: büyük sürüm (en fazla 1600px) ve liste için küçük sürüm (480px)
+async function shrink(file, max, quality) {
+  const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' }).catch(() => null);
+  let w, h, src = bmp;
+  if (!bmp) {                       // eski tarayıcılar için yedek yol
+    src = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
+  }
+  w = src.width; h = src.height;
+  const k = Math.min(1, max / Math.max(w, h));
+  const c = document.createElement('canvas');
+  c.width = Math.round(w * k); c.height = Math.round(h * k);
+  c.getContext('2d').drawImage(src, 0, 0, c.width, c.height);
+  return new Promise(res => c.toBlob(res, 'image/jpeg', quality));
+}
+
+export async function addPhoto(projectId, file) {
+  const [blob, thumb] = await Promise.all([shrink(file, 1600, .84), shrink(file, 480, .8)]);
+  const photo = { id: uid(), projectId, blob, thumb, createdAt: Date.now() };
+  await tx('photos', 'readwrite', (s, m) => m ? m.set(photo.id, photo) : wait(s.put(photo)));
+  return photo;
+}
+export const getPhoto = id => tx('photos', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
+export const photosFor = projectId => tx('photos', 'readonly', (s, m) =>
+  m ? [...m.values()].filter(p => p.projectId === projectId) : wait(s.index('projectId').getAll(projectId)));
+export function deletePhoto(id) {
+  revoke(id);
+  return tx('photos', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));
+}
+
+// Fotoğrafları ekranda göstermek için geçici adresler (blob URL) üretir ve önbellekte tutar
+const urls = new Map();
+export async function photoUrl(id, size = 'thumb') {
+  if (!id) return '';
+  const key = id + size;
+  if (urls.has(key)) return urls.get(key);
+  const p = await getPhoto(id);
+  if (!p) return '';
+  const u = URL.createObjectURL(size === 'thumb' ? p.thumb : p.blob);
+  urls.set(key, u);
+  return u;
+}
+function revoke(id) {
+  for (const s of ['thumb', 'full']) { const k = id + s; if (urls.has(k)) { URL.revokeObjectURL(urls.get(k)); urls.delete(k); } }
+}
+
+/* ---------- Ayarlar (küçük tercihler) ---------- */
+export const prefs = {
+  get(k, d) { try { const v = localStorage.getItem('lks-' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('lks-' + k, JSON.stringify(v)); } catch (e) {} }
+};

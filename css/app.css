@@ -1,0 +1,185 @@
+/* =====================================================================
+   LOOPKEEPER STUDIO — TASARIM SİSTEMİ
+   Renkler, yazı tipleri, boşluklar ve ortak bileşenler burada tanımlı.
+   Uygulamanın her ekranı bu kuralları kullanır; böylece her şey tutarlı görünür.
+   ===================================================================== */
+
+/* ---------- 1. Tasarım değişkenleri (token) ---------- */
+:root {
+  color-scheme: light dark;
+  /* Marka renkleri */
+  --coral: #ff6b57;
+  --coral-deep: light-dark(#e2492f, #ff8a78);
+  --coral-soft: light-dark(#ffe6e0, #4a2621);
+  --sun: #ffc93c;
+  --sun-soft: light-dark(#fff3cf, #47391a);
+  --sage: light-dark(#2f8f6b, #6fd1a8);
+  --sage-soft: light-dark(#dff3ea, #1d3a2f);
+  --sky: light-dark(#3a6fd8, #8fb0ff);
+  --sky-soft: light-dark(#e3ecff, #1f2a47);
+  /* Zemin ve yazı */
+  --bg: light-dark(#fbf6f3, #15111a);
+  --surface: light-dark(#ffffff, #211a27);
+  --surface-2: light-dark(#f4ece7, #2b2232);
+  --ink: light-dark(#1d1b2e, #f6ece8);
+  --ink-2: light-dark(#5e5669, #b7abc1);
+  --ink-3: light-dark(#8d8497, #857a90);
+  --line: light-dark(#ece0d9, #3a2f42);
+  /* Ölçüler */
+  --r-sm: 10px; --r: 16px; --r-lg: 24px; --r-xl: 32px;
+  --shadow: 0 1px 2px rgba(29,27,46,.06), 0 8px 24px -12px rgba(29,27,46,.18);
+  --shadow-lg: 0 20px 50px -20px rgba(29,27,46,.45);
+  --nav-h: 68px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+
+/* ---------- 2. Temel kurallar ---------- */
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.5 var(--font-body); overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; margin: 0; }
+p { margin: 0; }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; border-radius: 6px; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- 3. Yerleşim ---------- */
+#app { min-height: 100dvh; padding-bottom: calc(var(--nav-h) + var(--safe-b)); }
+.page { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; animation: pageIn .22s ease-out; }
+@keyframes pageIn { from { opacity: 0; transform: translateY(6px); } }
+.page-head { display: flex; align-items: center; gap: 12px; padding: 22px 0 14px; }
+.page-head h1 { font-size: 32px; flex: 1; }
+.stack { display: grid; gap: 12px; }
+.row { display: flex; align-items: center; gap: 10px; }
+.grow { flex: 1; }
+.muted { color: var(--ink-2); }
+.small { font-size: 14px; }
+.tiny { font-size: 13px; color: var(--ink-3); }
+
+/* ---------- 4. Butonlar ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 20px; border-radius: 999px;
+  font-weight: 700; text-decoration: none; transition: transform .1s, background .15s;
+}
+.btn:active { transform: scale(.97); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-primary { background: var(--coral); color: #fff; }
+.btn-dark { background: var(--ink); color: var(--bg); }
+.btn-soft { background: var(--surface-2); color: var(--ink); }
+.btn-ghost { color: var(--ink-2); padding: 0 12px; }
+.btn-danger { background: var(--coral-soft); color: var(--coral-deep); }
+.btn-block { width: 100%; }
+.btn[disabled] { opacity: .4; pointer-events: none; }
+.icon-btn {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  color: var(--ink); flex: none;
+}
+.icon-btn svg { width: 22px; height: 22px; }
+.icon-btn.on-photo { background: rgba(20,14,24,.45); color: #fff; backdrop-filter: blur(8px); }
+.fab {
+  position: fixed; right: max(16px, calc(50% - 344px)); bottom: calc(var(--nav-h) + var(--safe-b) + 16px);
+  z-index: 20; box-shadow: var(--shadow-lg); min-height: 56px; padding: 0 22px;
+}
+
+/* ---------- 5. Kartlar, rozetler, çipler ---------- */
+.card { background: var(--surface); border-radius: var(--r-lg); padding: 18px; box-shadow: var(--shadow); }
+.card h3 { font-size: 18px; }
+.card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px;
+  border-radius: 999px; font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.st-active { background: var(--coral-soft); color: var(--coral-deep); }
+.st-planned { background: var(--sky-soft); color: var(--sky); }
+.st-paused { background: var(--sun-soft); color: light-dark(#8a6500, #ffd66b); }
+.st-done { background: var(--sage-soft); color: var(--sage); }
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 2px 0 4px; margin: 0 -16px; padding-inline: 16px; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: 15px;
+  background: var(--surface); color: var(--ink-2); border: 1.5px solid var(--line);
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.chip b { font-weight: 700; color: var(--ink-3); font-size: 13px; }
+.chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip.on b { color: inherit; opacity: .7; }
+
+/* ---------- 6. Form öğeleri ---------- */
+.field { display: grid; gap: 6px; }
+.field > span { font-weight: 700; font-size: 14px; color: var(--ink-2); }
+.input, .select, .textarea {
+  width: 100%; min-height: 50px; padding: 12px 14px; font-size: 16px;
+  background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r);
+  transition: border-color .15s;
+}
+.input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--coral); }
+.textarea { min-height: 140px; resize: vertical; line-height: 1.55; }
+.search { position: relative; }
+.search svg { position: absolute; left: 14px; top: 50%; translate: 0 -50%; width: 20px; color: var(--ink-3); pointer-events: none; }
+.search .input { padding-left: 44px; border-radius: 999px; }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: var(--surface-2); border-radius: 999px; padding: 4px; gap: 4px; }
+.seg button { min-height: 42px; border-radius: 999px; font-weight: 700; color: var(--ink-2); font-size: 15px; }
+.seg button.on { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.err { color: var(--coral-deep); font-size: 14px; font-weight: 700; }
+
+/* ---------- 7. Alt gezinme çubuğu ---------- */
+.nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  height: calc(var(--nav-h) + var(--safe-b)); padding-bottom: var(--safe-b);
+  background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(14px);
+  border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.nav a {
+  display: grid; place-items: center; align-content: center; gap: 3px;
+  color: var(--ink-3); text-decoration: none; font-size: 12px; font-weight: 700;
+}
+.nav a svg { width: 24px; height: 24px; }
+.nav a.on { color: var(--coral-deep); }
+.nav a.on svg { background: var(--coral-soft); border-radius: 999px; width: 52px; padding: 2px 14px; height: 28px; }
+
+/* ---------- 8. Alttan açılan pencere (sheet) ve bildirim (toast) ---------- */
+.scrim { position: fixed; inset: 0; z-index: 50; background: rgba(15,10,20,.5); display: flex; align-items: flex-end; justify-content: center; animation: fade .18s; }
+@keyframes fade { from { opacity: 0; } }
+.sheet {
+  width: 100%; max-width: 560px; max-height: 88dvh; overflow-y: auto;
+  background: var(--surface); border-radius: var(--r-xl) var(--r-xl) 0 0;
+  padding: 10px 20px calc(20px + var(--safe-b)); animation: up .24s cubic-bezier(.2,.9,.3,1);
+}
+@keyframes up { from { transform: translateY(40px); opacity: 0; } }
+.sheet .grip { width: 40px; height: 5px; border-radius: 9px; background: var(--line); margin: 0 auto 14px; }
+.sheet h2 { font-size: 22px; margin-bottom: 8px; }
+.sheet .acts { display: grid; gap: 10px; margin-top: 18px; }
+.menu-item { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 54px; padding: 0 6px; font-weight: 700; border-radius: var(--r); }
+.menu-item svg { width: 22px; height: 22px; color: var(--ink-2); }
+.menu-item.danger, .menu-item.danger svg { color: var(--coral-deep); }
+.toast-wrap { position: fixed; left: 0; right: 0; bottom: calc(var(--nav-h) + var(--safe-b) + 84px); z-index: 60; display: grid; justify-items: center; pointer-events: none; padding: 0 16px; }
+.toast {
+  pointer-events: auto; display: flex; align-items: center; gap: 14px; max-width: 520px;
+  background: var(--ink); color: var(--bg); border-radius: var(--r); padding: 12px 16px; font-weight: 700;
+  box-shadow: var(--shadow-lg); animation: up .2s;
+}
+.toast button { color: var(--sun); font-weight: 800; min-height: 32px; }
+
+/* ---------- 9. Boş durum ---------- */
+.empty { text-align: center; padding: 48px 20px; display: grid; gap: 10px; justify-items: center; }
+.empty svg { width: 120px; height: 120px; }
+.empty h2 { font-size: 24px; }
+.empty p { color: var(--ink-2); max-width: 32ch; }
