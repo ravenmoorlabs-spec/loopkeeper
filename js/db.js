@@ -3,9 +3,9 @@
 // IndexedDB yoksa (çok nadir) veriler sadece uygulama açıkken bellekte tutulur.
 
 const DB_NAME = 'loopkeeper-studio';
-const DB_VERSION = 2;
+const DB_VERSION = 3;
 let dbp = null;
-const memory = { projects: new Map(), photos: new Map(), files: new Map() };
+const memory = { projects: new Map(), photos: new Map(), files: new Map(), yarns: new Map() };
 export let persistent = true;
 
 function open() {
@@ -25,6 +25,8 @@ function open() {
           const f = db.createObjectStore('files', { keyPath: 'id' });
           f.createIndex('projectId', 'projectId');
         }
+        // Sürüm 3: iplik stoku
+        if (!db.objectStoreNames.contains('yarns')) db.createObjectStore('yarns', { keyPath: 'id' });
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => { persistent = false; resolve(null); };
@@ -126,3 +128,9 @@ export const filesFor = projectId => tx('files', 'readonly', (s, m) =>
 export const allFiles = () => tx('files', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
 export const deleteFile = id => tx('files', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));
 export { shrink };
+
+/* ---------- İplik stoku ---------- */
+export const allYarns = () => tx('yarns', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
+export const getYarn = id => tx('yarns', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
+export function putYarn(y) { y.updatedAt = Date.now(); return tx('yarns', 'readwrite', (s, m) => m ? m.set(y.id, y) : wait(s.put(y))); }
+export const deleteYarnRaw = id => tx('yarns', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));

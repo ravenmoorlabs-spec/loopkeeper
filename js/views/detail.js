@@ -6,6 +6,8 @@ import { totalTime, newProject } from '../model.js';
 import { paneCounter, stopTimer } from './counterTab.js';
 import { canAddProject } from '../pro.js';
 import { importPattern, removePattern, getFile, canAddPattern } from '../patterns.js';
+import { allYarns } from '../db.js';
+import { yarnArt, displayName, fmtSkeins, fmtLen, weightLabel } from '../yarn.js';
 
 const TABS = [['counter', 'Counter'], ['pattern', 'Pattern'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
 
@@ -215,5 +217,16 @@ function paneDetails(pane, p) {
   ];
   pane.innerHTML = `
   <div class="card dl">${rows.map(([ic, k, v]) => `<div class="dl-row">${icon(ic)}<span class="k">${k}</span><span class="v ${v ? '' : 'none'}">${esc(v || '—')}</span></div>`).join('')}</div>
+  <section class="block" style="margin-top:16px"><div class="block-head"><h3>Yarn from your stash</h3><a class="btn btn-ghost small" href="#/stash">${icon('stash')}Stash</a></div><div id="yarns"></div></section>
   <a class="btn btn-soft btn-block" style="margin-top:12px" href="#/project/${esc(p.id)}/edit">${icon('edit')}Edit details</a>`;
+  // Bu projeye ayrılmış iplikler
+  allYarns().then(ys => {
+    const mine = ys.map(y => ({ y, a: (y.allocations || []).find(a => a.projectId === p.id) })).filter(x => x.a);
+    const el = pane.querySelector('#yarns'); if (!el) return;
+    el.innerHTML = mine.length ? `<div class="card list-card">${mine.map(({ y, a }) => `
+      <a class="due-row" href="#/stash/${esc(y.id)}"><span class="ysw">${yarnArt(y.color)}</span>
+        <span class="grow"><b>${esc(displayName(y))}</b><br><span class="tiny">${esc(y.colorName || weightLabel(y.weight))} · ${fmtSkeins(a.skeins)}${y.metersPerSkein ? ' · ' + fmtLen(a.skeins * y.metersPerSkein) : ''}</span></span>
+        ${icon('chev', 'class="ic-more"')}</a>`).join('')}</div>`
+      : `<a class="empty-row" href="#/stash">${icon('yarn')}<span><b>No yarn linked yet</b><br><span class="tiny">Open a yarn in your stash and tap “Use in project”</span></span></a>`;
+  });
 }

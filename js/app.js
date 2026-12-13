@@ -16,6 +16,8 @@ import { renderList } from './views/list.js';
 import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
 import { renderSoon } from './views/soon.js';
+import { renderStash, renderYarn, renderYarnForm } from './views/stash.js';
+import { seedYarns } from './yarn.js';
 import { renderHome } from './views/home.js';
 import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
@@ -41,7 +43,7 @@ async function route() {
   const [, a = 'home', b, c, d] = (location.hash || '#/home').split('/');
   const section = a === 'project' || a === 'new' ? 'projects' : a === 'settings' ? 'home' : a;
   drawNav(section);
-  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro' || (c === 'pattern' && !!d);
+  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro' || (a === 'stash' && (b === 'new' || c === 'edit')) || (c === 'pattern' && !!d);
   // Ücretsiz planda proje sınırına gelindiyse ödeme sayfasına yönlendir
   if (a === 'new' && !(await canAddProject())) { location.replace('#/pro/projects'); return; }
   document.body.classList.toggle('no-nav', $('#nav').hidden);
@@ -50,7 +52,11 @@ async function route() {
   else if (a === 'project' && c === 'edit') await renderForm(root, decodeURIComponent(b));
   else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, decodeURIComponent(b), decodeURIComponent(d));
   else if (a === 'project' && b) cleanup = await renderDetail(root, decodeURIComponent(b), c);
-  else if (['stash', 'tools', 'stats'].includes(a)) renderSoon(root, a);
+  else if (a === 'stash' && b === 'new') await renderYarnForm(root, null);
+  else if (a === 'stash' && b && c === 'edit') await renderYarnForm(root, decodeURIComponent(b));
+  else if (a === 'stash' && b) await renderYarn(root, decodeURIComponent(b));
+  else if (a === 'stash') await renderStash(root);
+  else if (['tools', 'stats'].includes(a)) renderSoon(root, a);
   else if (a === 'projects') await renderList(root);
   else if (a === 'settings') await renderSettings(root);
   else if (a === 'welcome') renderWelcome(root);
@@ -74,6 +80,7 @@ applyTheme();
   await addCardiganSample();
   await addSampleCounters();
   await addSampleHistory();
+  await seedYarns();
   route();
   // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
   if (await attachSamplePhotos()) route();

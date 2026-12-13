@@ -1,10 +1,10 @@
 // EKRAN: Ayarlar — görünüm, sayaç tercihleri, yedekleme/geri yükleme, hakkında.
-import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, prefs, persistent } from '../db.js';
+import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, allYarns, putYarn, deleteYarnRaw, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 
-export const VERSION = '0.6.0';
+export const VERSION = '0.7.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -44,6 +44,12 @@ export async function renderSettings(root) {
         `<button data-v="${k}" class="${theme === k ? 'on' : ''}">${l}</button>`).join('')}</div>
     </div>
 
+    <div class="card set-card" style="margin-top:10px">
+      <div class="set-row">${icon('sort')}<span class="grow"><b>Units</b><br><span class="tiny">For yarn lengths and tools</span></span></div>
+      <div class="seg" id="units">${[['metric', 'Metric (m, cm)'], ['imperial', 'Imperial (yd, in)']].map(([k, l]) =>
+        `<button data-v="${k}" class="${prefs.get('units', 'metric') === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+    </div>
+
     <h2 class="set-h">Counting</h2>
     <div class="card set-card">
       <label class="set-row toggle">${icon('vibrate')}<span class="grow"><b>Vibration</b><br><span class="tiny">Buzz on every row, stronger on reminders</span></span>
@@ -75,6 +81,10 @@ export async function renderSettings(root) {
     prefs.set('theme', b.dataset.v); applyTheme(b.dataset.v);
     $$('#theme button', root).forEach(x => x.classList.toggle('on', x === b));
   };
+  $('#units', root).onclick = e => {
+    const b = e.target.closest('[data-v]'); if (!b) return;
+    prefs.set('units', b.dataset.v); $$('#units button', root).forEach(x => x.classList.toggle('on', x === b));
+  };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
   // Gizli test anahtarı: sürüm satırına 7 kez dokununca Pro önizlemesi açılır/kapanır
@@ -96,6 +106,7 @@ export async function renderSettings(root) {
         app: 'loopkeeper', version: 1, exportedAt: new Date().toISOString(),
         projects: await allProjects(),
         photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
+        yarns: await allYarns(),
         files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
       };
       const file = new Blob([JSON.stringify(data)], { type: 'application/json' });
@@ -122,6 +133,7 @@ export async function renderSettings(root) {
       if (!ok) return;
       for (const ph of data.photos || []) await putPhotoRaw({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await dataToBlob(ph.blob), thumb: await dataToBlob(ph.thumb || ph.blob) });
       for (const f of data.files || []) await putFile({ ...f, blob: await dataToBlob(f.blob), thumb: f.thumb ? await dataToBlob(f.thumb) : null });
+      for (const yy of data.yarns || []) await putYarn(yy);
       for (const p of data.projects) await putProject(p);
       toast('Backup restored'); renderSettings(root);
     } catch (err) { toast('That file is not a Loopkeeper backup'); }
@@ -131,6 +143,7 @@ export async function renderSettings(root) {
   $('#rmSamples', root)?.addEventListener('click', async () => {
     if (!(await confirmSheet({ title: 'Remove sample projects?', text: 'Only the sample projects are removed. Your own projects stay.', ok: 'Remove', danger: true }))) return;
     for (const p of samples) await deleteProject(p.id);
+    for (const yy of await allYarns()) if (yy.sample) await deleteYarnRaw(yy.id);
     toast('Samples removed'); renderSettings(root);
   });
 }
