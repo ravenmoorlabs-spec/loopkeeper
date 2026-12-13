@@ -4,7 +4,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 
-export const VERSION = '0.7.0';
+export const VERSION = '0.8.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {

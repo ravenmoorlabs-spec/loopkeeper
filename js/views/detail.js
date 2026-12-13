@@ -1,7 +1,7 @@
 // EKRAN: Proje detayı — sayaç, çalışma süresi, fotoğraflar, notlar ve bilgiler.
 import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, uid } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, CRAFT, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, today } from '../ui.js';
+import { esc, $, $$, CRAFT, STATUS, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, today } from '../ui.js';
 import { totalTime, newProject } from '../model.js';
 import { paneCounter, stopTimer } from './counterTab.js';
 import { canAddProject } from '../pro.js';
@@ -29,13 +29,14 @@ export async function renderDetail(root, id, tab) {
         <a class="icon-btn on-photo" href="#/project/${esc(p.id)}/edit" aria-label="Edit project">${icon('edit')}</a>
         <button class="icon-btn on-photo" id="more" aria-label="More actions">${icon('more')}</button>
       </div>
-    </div>
-    <div class="page detail-body">
-      <div class="title-block">
-        <div class="row wrap">${pill(p.status)}<span class="craft">${icon(CRAFT[p.craft]?.icon || 'yarn')}${CRAFT[p.craft]?.label || ''}</span>
-          ${p.dueDate ? `<span class="craft">${icon('calendar')}Due ${fmtDate(p.dueDate)}</span>` : ''}</div>
+      <div class="hero-title">
+        <div class="row wrap"><span class="glass-pill ${p.status}">${STATUS[p.status]?.label || ''}</span>
+          <span class="glass-pill plain">${icon(CRAFT[p.craft]?.icon || 'yarn')}${CRAFT[p.craft]?.label || ''}</span>
+          ${p.dueDate ? `<span class="glass-pill plain">${icon('calendar')}Due ${fmtDate(p.dueDate)}</span>` : ''}</div>
         <h1>${esc(p.name)}</h1>
       </div>
+    </div>
+    <div class="page detail-body">
       <nav class="tabs" role="tablist" aria-label="Project sections">${TABS.map(([k, l]) =>
         `<button role="tab" data-t="${k}" aria-selected="${k === tab}" class="${k === tab ? 'on' : ''}">${l}${k === 'photos' && p.photoIds.length ? ` <b>${p.photoIds.length}</b>` : ''}</button>`).join('')}</nav>
       <section id="pane"></section>

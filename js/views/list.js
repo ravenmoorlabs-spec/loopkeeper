@@ -13,14 +13,16 @@ const SORTS = {
 };
 
 export async function renderList(root) {
-  const state = { q: '', filter: prefs.get('filter', 'all'), sort: prefs.get('sort', 'recent') };
+  const state = { q: '', filter: prefs.get('filter', 'all'), sort: prefs.get('sort', 'recent'), view: prefs.get('view', 'grid') };
   const projects = await allProjects();
+  const active = projects.filter(p => p.status === 'active').length;
 
   root.innerHTML = `
   <div class="page">
     <header class="page-head">
-      <h1>Projects</h1>
-      <button class="icon-btn" id="sortBtn" aria-label="Sort projects">${icon('sort')}</button>
+      <div class="grow"><h1>Projects</h1>${projects.length ? `<p class="sub">${projects.length} project${projects.length === 1 ? '' : 's'}${active ? ` · ${active} in progress` : ''}</p>` : ''}</div>
+      ${projects.length ? `<button class="icon-btn" id="viewBtn" aria-label="Switch layout"></button>
+      <button class="icon-btn" id="sortBtn" aria-label="Sort projects">${icon('sort')}</button>` : ''}
     </header>
     ${projects.length ? `
     <div class="stack">
@@ -28,7 +30,6 @@ export async function renderList(root) {
         <input class="input" id="q" type="search" placeholder="Search name, yarn, tag…" autocomplete="off"></label>
       <div class="chips" id="filters" role="tablist" aria-label="Filter by status"></div>
     </div>
-    <section class="summary" id="summary"></section>
     <div class="cards" id="cards"></div>` : emptyState()}
   </div>
   <a class="btn btn-primary fab" href="#/new">${icon('plus')}New project</a>`;
@@ -38,28 +39,23 @@ export async function renderList(root) {
   const draw = async () => {
     const q = state.q.trim().toLowerCase();
     const counts = Object.fromEntries(FILTERS.map(([k]) => [k, k === 'all' ? projects.length : projects.filter(p => p.status === k).length]));
-    $('#filters', root).innerHTML = FILTERS.map(([k, l]) =>
+    $('#filters', root).innerHTML = FILTERS.filter(([k]) => k === 'all' || counts[k]).map(([k, l]) =>
       `<button class="chip ${state.filter === k ? 'on' : ''}" role="tab" aria-selected="${state.filter === k}" data-f="${k}">${l} <b>${counts[k]}</b></button>`).join('');
+    $('#viewBtn', root).innerHTML = icon(state.view === 'grid' ? 'list' : 'grid');
 
     const list = projects
       .filter(p => state.filter === 'all' || p.status === state.filter)
       .filter(p => !q || [p.name, p.yarn, p.tool, p.pattern, ...(p.tags || [])].join(' ').toLowerCase().includes(q))
       .sort(SORTS[state.sort].fn);
 
-    // Özet şerit: aktif proje sayısı, toplam süre
-    const active = projects.filter(p => p.status === 'active').length;
-    const hours = projects.reduce((s, p) => s + totalTime(p), 0);
-    const done = projects.filter(p => p.status === 'done').length;
-    $('#summary', root).innerHTML = [[active, 'in progress'], [done, 'finished'], [hours < 3600000 ? fmtDuration(hours) : (hours / 3600000).toFixed(hours < 36000000 ? 1 : 0).replace('.0', '') + ' h', 'crafted']]
-      .map(([n, l]) => `<div><b>${esc(n)}</b><span>${l}</span></div>`).join('');
-
-    $('#cards', root).innerHTML = list.length ? list.map(card).join('') :
+    const cards = $('#cards', root);
+    cards.className = 'cards ' + state.view;
+    cards.innerHTML = list.length ? list.map(state.view === 'grid' ? gridCard : rowCard).join('') :
       `<p class="muted none">No projects match${q ? ` “${esc(state.q)}”` : ''}.</p>`;
 
-    // Kapak fotoğraflarını yükle
     for (const el of $$('[data-cover]', root)) {
       const url = await photoUrl(el.dataset.cover, 'thumb');
-      if (url) el.innerHTML = `<img src="${url}" alt="">`;
+      if (url) el.insertAdjacentHTML('beforeend', `<img src="${url}" alt="">`);
     }
   };
 
@@ -68,6 +64,7 @@ export async function renderList(root) {
     const b = e.target.closest('[data-f]'); if (!b) return;
     state.filter = b.dataset.f; prefs.set('filter', state.filter); draw();
   };
+  $('#viewBtn', root).onclick = () => { state.view = state.view === 'grid' ? 'list' : 'grid'; prefs.set('view', state.view); draw(); };
   $('#sortBtn', root).onclick = () => actionMenu('Sort by', Object.entries(SORTS).map(([k, s]) => ({
     label: s.label + (state.sort === k ? '  ✓' : ''), icon: k === 'recent' ? 'clock' : k === 'name' ? 'sort' : k === 'due' ? 'calendar' : 'star',
     run: () => { state.sort = k; prefs.set('sort', k); draw(); }
@@ -75,20 +72,35 @@ export async function renderList(root) {
   draw();
 }
 
-function card(p) {
+// Büyük görselli kart (ızgara görünümü)
+function gridCard(p) {
   const pct = progress(p);
   return `
-  <a class="pcard" href="#/project/${esc(p.id)}">
+  <a class="pcard g" href="#/project/${esc(p.id)}">
+    <div class="pcard-cover" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${coverArt(p.name, p.craft)}
+      <span class="glass-pill ${p.status}">${STATUS[p.status]?.label || ''}</span>
+      ${p.timerStart ? '<span class="live-dot" aria-label="Timer running"></span>' : ''}
+    </div>
+    <div class="pcard-body">
+      <h3>${esc(p.name)}</h3>
+      <p class="tiny">${CRAFT[p.craft]?.label || ''} · ${p.status === 'done' ? 'Finished' : timeAgo(p.lastWorkedAt)}</p>
+      <div class="pfoot">${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}"><i style="width:${pct}%"></i></div><p class="pmeta"><b>Row ${p.counter.rows}</b><span>${pct}%</span></p>`
+        : `<p class="pmeta"><b>Row ${p.counter.rows}</b><span>${fmtDuration(totalTime(p))}</span></p>`}</div>
+    </div>
+  </a>`;
+}
+
+// Kompakt satır (liste görünümü)
+function rowCard(p) {
+  const pct = progress(p);
+  return `
+  <a class="pcard l" href="#/project/${esc(p.id)}">
     <div class="pcard-cover" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${coverArt(p.name, p.craft)}</div>
     <div class="pcard-body">
-      <div class="row">${pill(p.status)}<span class="craft">${icon(CRAFT[p.craft]?.icon || 'yarn')}${CRAFT[p.craft]?.label || ''}</span></div>
       <h3>${esc(p.name)}</h3>
-      <p class="tiny">${esc([p.tool, p.yarn].filter(Boolean).join(' · ') || 'No tools added yet')}</p>
-      ${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}" aria-label="${pct}% of row goal"><i style="width:${pct}%"></i></div>
-        <p class="tiny"><b class="ink">Row ${p.counter.rows}</b> of ${p.counter.goal} · ${pct}%</p>`
-        : `<p class="tiny"><b class="ink">Row ${p.counter.rows}</b></p>`}
-      <p class="tiny">${icon('clock', 'class="ic"')}${timeAgo(p.lastWorkedAt)} · ${fmtDuration(totalTime(p))}${p.timerStart ? ' · <b class="live">Timer on</b>' : ''}</p>
+      <p class="tiny"><span class="sdot ${p.status}"></span>${STATUS[p.status]?.label || ''} · Row ${p.counter.rows}${p.counter.goal ? ` of ${p.counter.goal}` : ''}</p>
     </div>
+    ${pct !== null ? `<span class="ring" style="--p:${pct}"><span>${pct}%</span></span>` : icon('chev', 'class="ic-more"')}
   </a>`;
 }
 

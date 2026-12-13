@@ -71,6 +71,8 @@ async function route() {
 let lastPath = '';
 
 window.addEventListener('hashchange', route);
+// Sayfa kaydırılınca üst başlığın altına ince çizgi
+window.addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 6), { passive: true });
 
 applyTheme();
 
