@@ -11,12 +11,12 @@ body.no-nav #app { padding-bottom: 24px; }
 /* ---------- Proje listesi ---------- */
 .summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
 .summary div { background: var(--surface); border-radius: var(--r); padding: 12px 14px; box-shadow: var(--shadow); display: grid; }
-.summary b { font: 600 22px/1.1 var(--font-display); }
-.summary span { font-size: 13px; color: var(--ink-2); font-weight: 700; }
+.summary b { font: 700 22px/1.15 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.summary span { font-size: 12.5px; color: var(--ink-2); font-weight: 600; }
 .cards { padding-bottom: 84px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .none { padding: 24px 0; text-align: center; }
 .pcard {
-  display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 14px; align-items: start;
+  display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start;
   background: var(--surface); border-radius: var(--r-lg); padding: 12px; box-shadow: var(--shadow);
   color: inherit; text-decoration: none; transition: transform .12s;
 }
@@ -24,13 +24,13 @@ body.no-nav #app { padding-bottom: 24px; }
 .pcard-cover { aspect-ratio: 1; border-radius: var(--r); overflow: hidden; background: var(--surface-2); position: relative; }
 .pcard-cover svg, .pcard-cover img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
 .pcard-body { display: grid; gap: 4px; padding-top: 2px; }
-.pcard h3 { font-size: 19px; margin-top: 4px; overflow-wrap: anywhere; }
-.craft { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.pcard h3 { font-size: 17px; margin-top: 4px; overflow-wrap: anywhere; letter-spacing: -.015em; }
+.craft { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
 .craft svg { width: 16px; height: 16px; }
 .ic { width: 14px; height: 14px; vertical-align: -2px; margin-right: 4px; }
 .live { color: var(--coral-deep); }
-.meter { height: 8px; background: var(--surface-2); border-radius: 9px; overflow: hidden; margin: 6px 0 2px; }
-.meter i { display: block; height: 100%; background: linear-gradient(90deg, var(--coral), var(--sun)); border-radius: 9px; transition: width .3s; }
+.meter { height: 6px; background: var(--surface-2); border-radius: 9px; overflow: hidden; margin: 6px 0 2px; }
+.meter i { display: block; height: 100%; background: var(--coral); border-radius: 9px; transition: width .3s; }
 
 /* ---------- Proje detayı ---------- */
 .hero { position: relative; height: min(42vh, 320px); background: var(--surface-2); overflow: hidden; }
@@ -40,47 +40,47 @@ body.no-nav #app { padding-bottom: 24px; }
 .hero-bar { position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; gap: 8px; padding: max(12px, env(safe-area-inset-top)) 12px 0; max-width: 720px; margin: 0 auto; }
 .detail-body { margin-top: -56px; position: relative; z-index: 2; }
 .title-block { display: grid; gap: 8px; margin-bottom: 14px; }
-.title-block h1 { font-size: clamp(28px, 8vw, 40px); overflow-wrap: anywhere; }
-.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1.5px solid var(--line); margin: 0 -4px 16px; position: sticky; top: 0; z-index: 5; background: var(--bg); }
-.tabs button { min-height: 48px; font-weight: 700; color: var(--ink-3); border-bottom: 3px solid transparent; margin-bottom: -1.5px; font-size: 15px; }
-.tabs button.on { color: var(--ink); border-color: var(--coral); }
+.title-block h1 { font-size: clamp(26px, 7.5vw, 36px); overflow-wrap: anywhere; }
+.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--line); margin: 0 -4px 16px; position: sticky; top: 0; z-index: 5; background: var(--bg); }
+.tabs button { min-height: 48px; font-weight: 600; color: var(--ink-3); border-bottom: 2px solid transparent; margin-bottom: -1px; font-size: 14.5px; }
+.tabs button.on { color: var(--ink); border-color: var(--ink); }
 .tabs b { font-size: 12px; background: var(--surface-2); border-radius: 9px; padding: 1px 6px; color: var(--ink-2); }
 
 /* Sayaç */
 .counter { text-align: center; padding: 20px 18px 18px; }
 .counter-top { display: flex; align-items: center; justify-content: space-between; }
-.counter-top .label { font-weight: 800; color: var(--ink-2); text-transform: none; }
+.counter-top .label { font-weight: 600; font-size: 14px; color: var(--ink-2); }
 .counter-top .btn { min-height: 36px; font-size: 14px; }
 .counter-top .btn svg { width: 16px; height: 16px; }
-.big { display: block; font: 600 clamp(96px, 32vw, 168px)/1 var(--font-display); color: var(--coral-deep); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.big { display: block; font: 700 clamp(96px, 30vw, 160px)/1 var(--font-display); color: var(--ink); letter-spacing: -.05em; font-variant-numeric: tabular-nums; margin-top: 6px; }
 .goal { min-height: 40px; display: grid; align-content: center; justify-items: center; margin: 4px 0 14px; }
 .goal .meter { width: 100%; }
 .tap {
-  width: 100%; min-height: 112px; border-radius: var(--r-lg); background: var(--coral); color: #fff;
+  width: 100%; min-height: 104px; border-radius: var(--r-lg); background: var(--coral); color: #fff;
   display: flex; align-items: center; justify-content: center; gap: 10px;
-  font: 600 34px var(--font-display); box-shadow: 0 14px 30px -14px var(--coral);
+  font: 700 28px var(--font-display); letter-spacing: -.02em; box-shadow: 0 10px 24px -14px var(--coral);
   transition: transform .08s, box-shadow .08s;
 }
-.tap svg { width: 36px; height: 36px; stroke-width: 2.6; }
+.tap svg { width: 30px; height: 30px; stroke-width: 2.4; }
 .tap:active { transform: scale(.97); box-shadow: 0 6px 14px -8px var(--coral); }
 .ctl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .ctl .btn { padding: 0 8px; font-size: 15px; }
 .ctl .btn svg { width: 18px; height: 18px; }
 .mini { display: flex; align-items: center; gap: 12px; }
-.mid { flex: 1; text-align: center; font: 600 52px/1 var(--font-display); font-variant-numeric: tabular-nums; }
-.round { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--sun); color: #1d1b2e; flex: none; }
+.mid { flex: 1; text-align: center; font: 700 48px/1 var(--font-display); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.round { width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--bg); flex: none; }
 .round.soft { background: var(--surface-2); color: var(--ink); }
-.round svg { width: 28px; height: 28px; stroke-width: 2.6; }
+.round svg { width: 24px; height: 24px; stroke-width: 2.4; }
 .round:active { transform: scale(.94); }
 .timer .row { justify-content: space-between; }
-.clock { font: 600 40px/1 var(--font-display); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.clock { font: 700 36px/1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink-2); }
 .clock.live { color: var(--ink); }
 .toggle { display: flex; align-items: center; gap: 14px; cursor: pointer; }
 .toggle > svg { width: 26px; height: 26px; color: var(--ink-2); flex: none; }
 .toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .toggle i { width: 52px; height: 32px; border-radius: 999px; background: var(--line); position: relative; flex: none; transition: background .15s; }
 .toggle i::after { content: ""; position: absolute; left: 4px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.2); transition: transform .15s; }
-.toggle input:checked + i { background: var(--sage); }
+.toggle input:checked + i { background: var(--ink); }
 .toggle input:checked + i::after { transform: translateX(20px); }
 .toggle input:focus-visible + i { outline: 3px solid var(--sun); outline-offset: 2px; }
 
@@ -88,9 +88,9 @@ body.no-nav #app { padding-bottom: 24px; }
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
 .ph, .ph-add { aspect-ratio: 1; border-radius: var(--r); overflow: hidden; position: relative; background: var(--surface-2); }
 .ph img { width: 100%; height: 100%; object-fit: cover; }
-.ph-add { display: grid; place-content: center; justify-items: center; gap: 4px; border: 2px dashed var(--line); background: transparent; color: var(--ink-2); font-weight: 700; font-size: 14px; cursor: pointer; }
+.ph-add { display: grid; place-content: center; justify-items: center; gap: 4px; border: 1.5px dashed var(--ink-3); background: transparent; color: var(--ink-2); font-weight: 700; font-size: 14px; cursor: pointer; }
 .ph-add svg { width: 28px; height: 28px; }
-.ph-badge { position: absolute; left: 6px; top: 6px; z-index: 1; background: var(--ink); color: var(--bg); font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 9px; }
+.ph-badge { position: absolute; left: 6px; top: 6px; z-index: 1; background: var(--ink); color: var(--bg); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 9px; }
 .viewer { width: 100%; max-height: 60dvh; object-fit: contain; border-radius: var(--r); background: var(--surface-2); }
 
 /* Notlar ve bilgiler */
@@ -99,7 +99,7 @@ body.no-nav #app { padding-bottom: 24px; }
 .dl-row { display: grid; grid-template-columns: 24px 110px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 52px; border-bottom: 1px solid var(--line); }
 .dl-row:last-child { border: 0; }
 .dl-row svg { width: 20px; height: 20px; color: var(--ink-3); }
-.dl-row .k { color: var(--ink-2); font-weight: 700; font-size: 14px; }
+.dl-row .k { color: var(--ink-2); font-weight: 600; font-size: 14px; }
 .dl-row .v { overflow-wrap: anywhere; }
 .dl-row .v.none { color: var(--ink-3); }
 
@@ -113,7 +113,7 @@ body.no-nav #app { padding-bottom: 24px; }
 .seg-4 button { font-size: 14px; }
 
 /* ---------- Yakında ---------- */
-.soon-ic { width: 96px; height: 96px; border-radius: 32px; background: var(--coral-soft); color: var(--coral-deep); display: grid; place-items: center; }
+.soon-ic { width: 88px; height: 88px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); color: var(--coral); display: grid; place-items: center; }
 .soon-ic svg { width: 48px; height: 48px; }
 
 @media (min-width: 720px) {

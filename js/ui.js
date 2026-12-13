@@ -56,20 +56,21 @@ export function fmtClock(ms) {
 }
 
 /* ---------- Fotoğrafı olmayan projeler için kapak ---------- */
-// Proje adından sabit bir renk seçer ve iplik desenli bir kapak çizer
-const PALETTES = [['#ff6b57', '#ffd2c9'], ['#3a6fd8', '#cfdcff'], ['#2f8f6b', '#c9efdd'], ['#e0a100', '#ffecb0'], ['#b2437a', '#f7cfe2'], ['#6b55c9', '#ddd5ff']];
+// Proje adından sabit bir renk seçer; yumuşak geçişli zemin, ince örgü dokusu ve baş harfler çizer
+const PALETTES = [['#e9765a', '#b9442c'], ['#5b7fb8', '#2f4f86'], ['#6c9c88', '#3b6b58'], ['#d3a24a', '#9a6d1c'], ['#9b6a8c', '#663f5b'], ['#6b7080', '#3c404c']];
 export function coverArt(name = '', craft = 'crochet') {
   let h = 0; for (const c of name) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const [a, b] = PALETTES[h % PALETTES.length];
-  const rot = h % 60 - 30;
+  const initials = esc((name.trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('') || '·').toUpperCase());
+  const id = 'g' + h.toString(36);
+  const tex = craft === 'knit'
+    ? Array.from({ length: 12 }, (_, i) => `<path d="M${i * 20 - 10} -10 l10 12 l10 -12 M${i * 20 - 10} 14 l10 12 l10 -12 M${i * 20 - 10} 38 l10 12 l10 -12 M${i * 20 - 10} 62 l10 12 l10 -12 M${i * 20 - 10} 86 l10 12 l10 -12 M${i * 20 - 10} 110 l10 12 l10 -12 M${i * 20 - 10} 134 l10 12 l10 -12"/>`).join('')
+    : Array.from({ length: 9 }, (_, r) => Array.from({ length: 11 }, (_, c) => `<circle cx="${c * 20 + (r % 2) * 10}" cy="${r * 18}" r="7"/>`).join('')).join('');
   return `<svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <rect width="200" height="140" fill="${b}"/>
-    <g transform="rotate(${rot} 100 70)" fill="none" stroke="${a}" stroke-width="5" stroke-linecap="round" opacity=".9">
-      ${craft === 'knit'
-        ? [0, 1, 2, 3, 4, 5].map(i => `<path d="M${-20 + i * 44} 0 l22 26 l22 -26 M${-20 + i * 44} 40 l22 26 l22 -26 M${-20 + i * 44} 80 l22 26 l22 -26 M${-20 + i * 44} 120 l22 26 l22 -26"/>`).join('')
-        : [0, 1, 2, 3, 4].map(i => `<circle cx="${30 + i * 40}" cy="70" r="${18 + (i % 2) * 8}"/><path d="M${10 + i * 40} ${30 + (i % 3) * 8} q20 -20 40 0"/>`).join('')}
-    </g>
-    <circle cx="160" cy="36" r="20" fill="${a}"/>
+    <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
+    <rect width="200" height="140" fill="url(#${id})"/>
+    <g fill="none" stroke="#fff" stroke-width="1.4" opacity=".14">${tex}</g>
+    <text x="100" y="86" text-anchor="middle" fill="#fff" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="44" letter-spacing="-1.5" opacity=".96">${initials}</text>
   </svg>`;
 }
 

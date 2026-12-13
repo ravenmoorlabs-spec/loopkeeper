@@ -104,7 +104,7 @@ export async function renderForm(root, id) {
   const save = async e => {
     e?.preventDefault();
     const name = f.name.value.trim();
-    if (!name) { $('#nameErr', root).hidden = false; f.name.focus(); return; }
+    if (!name) { $('#nameErr', root).hidden = false; f.name.classList.add('bad'); f.name.focus(); return; }
     $('#save', root).disabled = true;
     p.name = name;
     p.tool = f.tool.value.trim();
@@ -136,5 +136,9 @@ export async function renderForm(root, id) {
   };
   f.onsubmit = save;
   $('#save', root).onclick = save;
-  f.name.oninput = () => { $('#nameErr', root).hidden = true; };
+  // Ad yazıldıkça kapak önizlemesindeki baş harfler de değişsin (fotoğraf yoksa)
+  f.name.oninput = () => {
+    $('#nameErr', root).hidden = true; f.name.classList.remove('bad');
+    if (!pendingCover && (!p.coverId || removeCover)) $('#coverPrev', root).innerHTML = coverArt(f.name.value || 'New', p.craft);
+  };
 }

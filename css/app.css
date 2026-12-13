@@ -4,35 +4,41 @@
    Uygulamanın her ekranı bu kuralları kullanır; böylece her şey tutarlı görünür.
    ===================================================================== */
 
+/* ---------- 0. Yazı tipi: Inter (uygulamayla birlikte gelir, internet gerekmez) ---------- */
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/inter-Regular.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/inter-Medium.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/inter-SemiBold.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/inter-Bold.woff") format("woff"); }
+
 /* ---------- 1. Tasarım değişkenleri (token) ---------- */
 :root {
   color-scheme: light dark;
-  /* Marka renkleri */
-  --coral: #ff6b57;
-  --coral-deep: light-dark(#e2492f, #ff8a78);
-  --coral-soft: light-dark(#ffe6e0, #4a2621);
-  --sun: #ffc93c;
-  --sun-soft: light-dark(#fff3cf, #47391a);
-  --sage: light-dark(#2f8f6b, #6fd1a8);
-  --sage-soft: light-dark(#dff3ea, #1d3a2f);
-  --sky: light-dark(#3a6fd8, #8fb0ff);
-  --sky-soft: light-dark(#e3ecff, #1f2a47);
-  /* Zemin ve yazı */
-  --bg: light-dark(#fbf6f3, #15111a);
-  --surface: light-dark(#ffffff, #211a27);
-  --surface-2: light-dark(#f4ece7, #2b2232);
-  --ink: light-dark(#1d1b2e, #f6ece8);
-  --ink-2: light-dark(#5e5669, #b7abc1);
-  --ink-3: light-dark(#8d8497, #857a90);
-  --line: light-dark(#ece0d9, #3a2f42);
+  /* Marka: tek vurgu rengi (mercan), geri kalan her şey nötr */
+  --coral: light-dark(#ef5a3c, #ff7254);
+  --coral-deep: light-dark(#d4452a, #ff8b71);
+  --coral-soft: light-dark(#fdeee9, #2e1a16);
+  --sun: #f5b82e;
+  --sun-soft: light-dark(#fdf5e1, #2b2414);
+  --sage: light-dark(#1f8a5f, #4fcf96);
+  --sage-soft: light-dark(#e7f5ee, #12261d);
+  --sky: light-dark(#2f63d6, #7ea2ff);
+  --sky-soft: light-dark(#ebf0fd, #151d33);
+  /* Zemin ve yazı: soğuk nötr griler */
+  --bg: light-dark(#f6f6f7, #0b0b0e);
+  --surface: light-dark(#ffffff, #16161b);
+  --surface-2: light-dark(#f0f0f2, #202027);
+  --ink: light-dark(#111114, #f4f4f6);
+  --ink-2: light-dark(#585863, #a5a5b1);
+  --ink-3: light-dark(#8e8e99, #6e6e7a);
+  --line: light-dark(#e6e6ea, #26262e);
   /* Ölçüler */
-  --r-sm: 10px; --r: 16px; --r-lg: 24px; --r-xl: 32px;
-  --shadow: 0 1px 2px rgba(29,27,46,.06), 0 8px 24px -12px rgba(29,27,46,.18);
-  --shadow-lg: 0 20px 50px -20px rgba(29,27,46,.45);
-  --nav-h: 68px;
+  --r-sm: 8px; --r: 12px; --r-lg: 18px; --r-xl: 26px;
+  --shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(17,17,20,.04);
+  --shadow-lg: 0 24px 48px -16px rgba(17,17,20,.35), 0 0 0 1px rgba(17,17,20,.04);
+  --nav-h: 66px;
   --safe-b: env(safe-area-inset-bottom, 0px);
-  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
-  --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
 }
 :root[data-theme=light] { color-scheme: light; }
 :root[data-theme=dark] { color-scheme: dark; }
@@ -42,10 +48,10 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
-  font: 16px/1.5 var(--font-body); overflow-x: clip;
+  font: 16px/1.5 var(--font-body); overflow-x: clip; font-feature-settings: 'cv11';
   -webkit-tap-highlight-color: transparent;
 }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; margin: 0; letter-spacing: -.025em; }
 p { margin: 0; }
 img { display: block; max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
@@ -62,7 +68,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .page { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; animation: pageIn .22s ease-out; }
 @keyframes pageIn { from { opacity: 0; transform: translateY(6px); } }
 .page-head { display: flex; align-items: center; gap: 12px; padding: 22px 0 14px; }
-.page-head h1 { font-size: 32px; flex: 1; }
+.page-head h1 { font-size: 30px; flex: 1; }
 .stack { display: grid; gap: 12px; }
 .row { display: flex; align-items: center; gap: 10px; }
 .grow { flex: 1; }
@@ -73,14 +79,15 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 /* ---------- 4. Butonlar ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 48px; padding: 0 20px; border-radius: 999px;
-  font-weight: 700; text-decoration: none; transition: transform .1s, background .15s;
+  min-height: 48px; padding: 0 20px; border-radius: var(--r);
+  font-weight: 600; font-size: 15px; text-decoration: none; letter-spacing: -.005em; transition: transform .1s, background .15s;
 }
 .btn:active { transform: scale(.97); }
 .btn svg { width: 20px; height: 20px; flex: none; }
-.btn-primary { background: var(--coral); color: #fff; }
+.btn-primary { background: var(--ink); color: var(--bg); }
+.btn-accent { background: var(--coral); color: #fff; }
 .btn-dark { background: var(--ink); color: var(--bg); }
-.btn-soft { background: var(--surface-2); color: var(--ink); }
+.btn-soft { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
 .btn-ghost { color: var(--ink-2); padding: 0 12px; }
 .btn-danger { background: var(--coral-soft); color: var(--coral-deep); }
 .btn-block { width: 100%; }
@@ -90,21 +97,23 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   color: var(--ink); flex: none;
 }
 .icon-btn svg { width: 22px; height: 22px; }
-.icon-btn.on-photo { background: rgba(20,14,24,.45); color: #fff; backdrop-filter: blur(8px); }
+.icon-btn.on-photo { background: color-mix(in srgb, var(--surface) 78%, transparent); color: var(--ink); backdrop-filter: blur(12px); box-shadow: var(--shadow); }
+.icon-btn.on-photo svg { width: 20px; height: 20px; }
 .fab {
   position: fixed; right: max(16px, calc(50% - 344px)); bottom: calc(var(--nav-h) + var(--safe-b) + 16px);
-  z-index: 20; box-shadow: var(--shadow-lg); min-height: 56px; padding: 0 22px;
+  z-index: 20; box-shadow: var(--shadow-lg); min-height: 54px; padding: 0 20px; border-radius: 16px;
 }
 
 /* ---------- 5. Kartlar, rozetler, çipler ---------- */
 .card { background: var(--surface); border-radius: var(--r-lg); padding: 18px; box-shadow: var(--shadow); }
+.card h3 { font-size: 16px; letter-spacing: -.01em; }
 .card h3 { font-size: 18px; }
 .card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
 .pill {
-  display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px;
-  border-radius: 999px; font-size: 13px; font-weight: 700; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 9px;
+  border-radius: 6px; font-size: 12.5px; font-weight: 700; white-space: nowrap; letter-spacing: .005em;
 }
-.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .st-active { background: var(--coral-soft); color: var(--coral-deep); }
 .st-planned { background: var(--sky-soft); color: var(--sky); }
 .st-paused { background: var(--sun-soft); color: light-dark(#8a6500, #ffd66b); }
@@ -112,8 +121,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 2px 0 4px; margin: 0 -16px; padding-inline: 16px; }
 .chips::-webkit-scrollbar { display: none; }
 .chip {
-  flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: 15px;
-  background: var(--surface); color: var(--ink-2); border: 1.5px solid var(--line);
+  flex: none; min-height: 38px; padding: 0 13px; border-radius: 10px; font-weight: 600; font-size: 14px;
+  background: var(--surface); color: var(--ink-2); border: 1px solid var(--line);
   display: inline-flex; align-items: center; gap: 6px;
 }
 .chip b { font-weight: 700; color: var(--ink-3); font-size: 13px; }
@@ -122,22 +131,23 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ---------- 6. Form öğeleri ---------- */
 .field { display: grid; gap: 6px; }
-.field > span { font-weight: 700; font-size: 14px; color: var(--ink-2); }
+.field > span { font-weight: 600; font-size: 13.5px; color: var(--ink-2); }
 .input, .select, .textarea {
   width: 100%; min-height: 50px; padding: 12px 14px; font-size: 16px;
-  background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r);
-  transition: border-color .15s;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
+  transition: border-color .15s, box-shadow .15s;
 }
-.input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--coral); }
+.input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--ink-2); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 8%, transparent); }
 .textarea { min-height: 140px; resize: vertical; line-height: 1.55; }
 .search { position: relative; }
 .search svg { position: absolute; left: 14px; top: 50%; translate: 0 -50%; width: 20px; color: var(--ink-3); pointer-events: none; }
-.search .input { padding-left: 44px; border-radius: 999px; }
-.seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: var(--surface-2); border-radius: 999px; padding: 4px; gap: 4px; }
-.seg button { min-height: 42px; border-radius: 999px; font-weight: 700; color: var(--ink-2); font-size: 15px; }
+.search .input { padding-left: 44px; min-height: 46px; }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: var(--surface-2); border-radius: var(--r); padding: 3px; gap: 3px; }
+.seg button { min-height: 42px; border-radius: 9px; font-weight: 600; color: var(--ink-2); font-size: 14.5px; }
 .seg button.on { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.err { color: var(--coral-deep); font-size: 14px; font-weight: 700; }
+.err { color: var(--coral-deep); font-size: 14px; font-weight: 600; margin-top: -4px; }
+.input.bad { border-color: var(--coral); box-shadow: 0 0 0 4px var(--coral-soft); }
 
 /* ---------- 7. Alt gezinme çubuğu ---------- */
 .nav {
@@ -149,11 +159,11 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 }
 .nav a {
   display: grid; place-items: center; align-content: center; gap: 3px;
-  color: var(--ink-3); text-decoration: none; font-size: 12px; font-weight: 700;
+  color: var(--ink-3); text-decoration: none; font-size: 11.5px; font-weight: 600;
 }
 .nav a svg { width: 24px; height: 24px; }
-.nav a.on { color: var(--coral-deep); }
-.nav a.on svg { background: var(--coral-soft); border-radius: 999px; width: 52px; padding: 2px 14px; height: 28px; }
+.nav a.on { color: var(--ink); }
+.nav a.on svg { color: var(--coral); }
 
 /* ---------- 8. Alttan açılan pencere (sheet) ve bildirim (toast) ---------- */
 .scrim { position: fixed; inset: 0; z-index: 50; background: rgba(15,10,20,.5); display: flex; align-items: flex-end; justify-content: center; animation: fade .18s; }
@@ -165,7 +175,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 }
 @keyframes up { from { transform: translateY(40px); opacity: 0; } }
 .sheet .grip { width: 40px; height: 5px; border-radius: 9px; background: var(--line); margin: 0 auto 14px; }
-.sheet h2 { font-size: 22px; margin-bottom: 8px; }
+.sheet h2 { font-size: 20px; margin-bottom: 8px; }
 .sheet .acts { display: grid; gap: 10px; margin-top: 18px; }
 .menu-item { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 54px; padding: 0 6px; font-weight: 700; border-radius: var(--r); }
 .menu-item svg { width: 22px; height: 22px; color: var(--ink-2); }
@@ -173,13 +183,13 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .toast-wrap { position: fixed; left: 0; right: 0; bottom: calc(var(--nav-h) + var(--safe-b) + 84px); z-index: 60; display: grid; justify-items: center; pointer-events: none; padding: 0 16px; }
 .toast {
   pointer-events: auto; display: flex; align-items: center; gap: 14px; max-width: 520px;
-  background: var(--ink); color: var(--bg); border-radius: var(--r); padding: 12px 16px; font-weight: 700;
+  background: var(--ink); color: var(--bg); border-radius: var(--r); padding: 12px 16px; font-weight: 600; font-size: 15px;
   box-shadow: var(--shadow-lg); animation: up .2s;
 }
-.toast button { color: var(--sun); font-weight: 800; min-height: 32px; }
+.toast button { color: var(--coral); font-weight: 700; min-height: 32px; }
 
 /* ---------- 9. Boş durum ---------- */
 .empty { text-align: center; padding: 48px 20px; display: grid; gap: 10px; justify-items: center; }
 .empty svg { width: 120px; height: 120px; }
-.empty h2 { font-size: 24px; }
+.empty h2 { font-size: 22px; }
 .empty p { color: var(--ink-2); max-width: 32ch; }
