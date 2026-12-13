@@ -1,0 +1,739 @@
+Cerrar
+Vuelta
+Añadir una vuelta
+−1 vuelta
+Deshacer
+de {goal}
+Siguiente
+vuelta {row}
+Modo concentración
+Toca en cualquier sitio para contar una vuelta
+Concentración
+Contar por voz
+Escuchando — di “siguiente”, “atrás” o “deshacer”
+Permite el micrófono para contar por voz
+Contar por voz requiere Google Chrome en Android
+siguiente, más, vuelta, añadir, arriba, contar, sí, listo, uno
+atrás, menos, abajo, anterior, quitar
+deshacer, ups, cancelar
+Inicio
+Proyectos
+Alijo
+Herramientas
+Estadísticas
+Ajustes
+Atrás
+Cancelar
+Guardar
+Guardar cambios
+Guardado
+Guardando…
+Se guarda automáticamente
+Eliminar
+Quitar
+Renombrar
+Editar
+Añadir
+Hecho
+Continuar
+Siguiente
+Omitir
+Abrir
+Cerrar
+Copiar
+Buscar
+Más
+Menos
+Fijar
+Restablecer
+Restaurar
+Borrar
+Opcional
+Ninguno
+Todos
+Hoy
+Ahora mismo
+Total
+Empezar
+Empieza hoy
+Volver a la app
+Volver a proyectos
+Volver al alijo
+Volver a herramientas
+Más acciones
+Cerrar consejo
+Cambiar vista
+Cada proyecto, bien guardado
+Registra vueltas, tiempo, fotos y notas de todo lo que tienes en el ganchillo o las agujas.
+Cada vuelta, contada
+Un gran botón cuenta vueltas y puntos. ¿Te equivocaste? Deshazlo con un toque.
+Patrones que recuerdan por ti
+Los contadores de repeticiones y los recordatorios te dicen exactamente cuándo aumentar, disminuir o cambiar de color.
+Fotos, notas, tiempo y progreso de cada pieza, guardados en privado en tu teléfono.
+Sin cuentas, sin rastreo, sin anuncios
+Diapositiva {a} de {b}
+Buenos días
+Buenas tardes
+Buenas noches
+Cargando tus proyectos…
+Próximos
+Terminados hace poco
+Vueltas esta semana
+Tiempo esta semana
+Racha de días
+{a}% vs. semana pasada
+Activo {a} de los últimos {b} días
+Entrega {x}
+Entrega en {a} días
+Entrega en {a} días · {b}% hecho
+Entrega hoy
+Entrega mañana
+Atrasado
+Último trabajo
+Empieza tu primer proyecto
+Guarda cada labor en curso, cada pieza terminada y cada idea
+Nuevo proyecto
+Crear proyecto
+Editar proyecto
+Proyecto
+Nombre del proyecto *
+Ponle un nombre a tu proyecto.
+Proyecto no encontrado
+Puede que se haya eliminado.
+Proyecto creado
+Proyecto eliminado
+Proyecto duplicado
+Cambios guardados
+Acciones del proyecto
+Secciones del proyecto
+Notas del proyecto
+Foto del proyecto
+Duplicar
+Marcar como terminado
+Marcar como en curso
+Marcado como en curso
+¡Terminado! Enhorabuena 🎉
+Eliminar proyecto
+¿Eliminar este proyecto?
+“{x}”, su contador, fotos y notas se eliminarán para siempre.
+Esto no se puede deshacer.
+Buscar proyectos
+Buscar nombre, lana, etiqueta…
+Ordenar proyectos
+Ordenar por
+Trabajado recientemente
+Añadido recientemente
+Más nuevos primero
+Nombre (A–Z)
+Filtrar por estado
+Estado
+Planificado
+En curso
+En pausa
+Terminado
+Sin empezar
+Técnica
+Punto
+Ganchillo
+Tipo
+Plano (vueltas)
+En redondo
+Ganchillo
+Agujas
+Lana
+Patrón
+Nombre del patrón o diseñador
+Etiquetas
+Separa las etiquetas con comas.
+regalo, manta, invierno
+Fecha de entrega
+Empezado
+Portada
+Añadir foto de portada
+p. ej. Chaqueta de domingo
+Objetivo de vueltas
+Fijar objetivo
+Vuelta {a}
+Vuelta {a} de {b}
+{x} · Vuelta {a} de {b}
+{x} · Vuelta {a}
+{a} proyectos · {b} en curso
+hace {a} h
+hace {a} días
+{x} · hace {a} h
+{x} · Ahora mismo
+ganchillo de {a} mm
+agujas de {a} mm
+circular de {a} mm
+Contador
+Notas
+Fotos
+Detalles
+Vueltas
+Puntos
+Tiempo
+Temporizador
+Iniciar temporizador
+Pausar temporizador
+Temporizador en marcha
+Sesión guardada
+Añadir un punto
+Quitar un punto
+Añadir una vuelta
+Quitar una vuelta
+Fijar número de vueltas
+¿Restablecer vueltas a {a}?
+Restablecer a {a}
+Los contadores vinculados también se restablecen. Aún puedes deshacerlo.
+Aún puedes deshacerlo.
+Contador restablecido
+Objetivo alcanzado
+tiempo total
+Ayudantes del patrón
+Haz fáciles los patrones complejos.
+<b>Haz fáciles los patrones complejos.</b> Añade un <b>contador</b> para repeticiones o piezas (como “Orejas hechas”), o un <b>recordatorio</b> como “Aumentar cada 6 vueltas”: te avisaremos en la vuelta correcta.
+Toca <b>+ Vuelta</b> cada vez que termines una vuelta. ¿Te equivocaste? <b>Deshacer</b> lo deja todo como estaba.
+Añadir contador
+Añadir recordatorio
+Nuevo contador
+Editar contador
+Eliminar contador
+Este contador se eliminará.
+Contador añadido
+Nombre
+p. ej. Repetición del patrón, Orejas hechas
+Contar hacia arriba
+Repetición
+Piezas
+Longitud de la repetición (vueltas)
+Cuántas piezas (p. ej. 2 orejas)
+Objetivo (opcional)
+Vincular al contador de vueltas
+Sube cuando añades una vuelta
+Vinculado
+Ponle un nombre al contador.
+Fijar valor
+Editar {x}
+Sumar uno
+Restar uno
+Pieza hecha
+Terminar pieza
+de {a} · {b} repetición hecha
+de {a} · {b} repeticiones hechas
+de {a} · hecho
+de {a}
+vueltas · pieza {a} de {b}
+las {a} piezas hechas
+{x}: pieza {a} de {b}
+{a} {x} hechas
+Recordatorio
+Nuevo recordatorio
+Editar recordatorio
+Eliminar recordatorio
+Recordatorio eliminado
+Qué hacer
+p. ej. Aumentar 4 puntos
+Escribe para qué es el recordatorio.
+Cada … vueltas
+Empezando en la vuelta
+Cuántas veces (opcional)
+Déjalo vacío para no poner límite
+Cada {a} vuelta desde la vuelta {b}
+Cada {a} vueltas desde la vuelta {b}
+Cada {a} vuelta desde la vuelta {b} · {c} veces
+Cada {a} vueltas desde la vuelta {b} · {c} veces
+Vuelta {a}: {x}
+{a}.ª vez
+{a}.ª vez
+{a}.ª vez
+{a}.ª vez
+Siguiente:
+Siguiente: {x} · vuelta {a}
+(en {a})
+Vueltas {x} …
+Concentración
+Voz
+Añadir una foto
+Añadir fotos
+Foto
+Fotos añadidas
+Añadiendo {a} foto…
+Añadiendo {a} fotos…
+No se pudo añadir la foto
+No se pudo guardar. Prueba con una foto más pequeña.
+Eliminar foto
+¿Eliminar esta foto?
+Foto eliminada
+Abrir foto
+Quitar foto
+Esta es la foto de portada
+Portada actualizada
+Fotografía tu progreso: la primera foto será la portada.
+Nota guardada
+Número de puntos, cambios, recordatorios…
+Añade tu patrón
+Un PDF o una foto de un patrón en papel. Después síguelo con un resaltador de línea, notas y el contador de vueltas.
+Añadir otro patrón
+Añadiendo patrón…
+No se pudo leer el archivo. Prueba con un PDF o una foto.
+No se pudo abrir este PDF
+PDF · {a} página · {b} nota
+PDF · {a} páginas · {b} nota
+PDF · {a} página · {b} notas
+PDF · {a} páginas · {b} notas
+Foto · {a} notas
+Foto · {a} nota
+Lector de patrones
+Opciones del patrón
+Cerrar patrón
+Página {a} de {b}
+Cargando página…
+Acercar
+Alejar
+Subir
+Bajar
+Línea
+Nota
+Dibujar
+Subir el resaltador una línea
+Bajar el resaltador una línea
+Arrastra la <b>línea amarilla</b> a la vuelta en la que estás, o toca el patrón para moverla. Baja con cada <b>+ Vuelta</b>.
+Toca en cualquier parte del patrón para poner tu nota
+Nueva nota
+Editar nota
+Nota {a}
+Guardar nota
+p. ej. Cambia al color B aquí
+Tamaño del resaltador: pequeño
+Tamaño del resaltador: mediano
+Tamaño del resaltador: grande
+Tamaño del resaltador cambiado
+El resaltador sigue las vueltas: sí
+El resaltador sigue las vueltas: no
+El resaltador avanza con cada vuelta
+El resaltador se queda quieto
+Renombrar patrón
+Eliminar patrón
+¿Eliminar este patrón?
+Se eliminarán el archivo, la posición del resaltador y las notas.
+Patrón eliminado
+Patrón quitado
+¿Quitar este patrón?
+Herramientas de dibujo
+Bolígrafo
+Rotulador
+Borrador
+Deshacer trazo
+Borrar todos los dibujos
+¿Borrar todos los dibujos?
+Se eliminarán todas las marcas de bolígrafo y rotulador de este patrón.
+Fijar la leyenda arriba
+Fijar otra leyenda
+Quitar leyenda fijada
+Leyenda
+Leyenda fijada
+Arrastra sobre la leyenda del gráfico para fijarla
+Arrastra un poco más para seleccionar la leyenda
+rojo
+azul
+verde
+negro
+amarillo
+rosa
+aguamarina
+Lana de tu alijo
+Aún no hay lana vinculada
+Abre una lana de tu alijo y toca “Usar en proyecto”
+Abre una lana y toca <b>Usar en proyecto</b> para reservar ovillos. Siempre verás lo que queda realmente libre.
+Controla cada ovillo y usa las calculadoras de punto
+Buscar lana
+Buscar marca, color, fibra…
+Ordenar lanas
+Más ovillos
+Marca (A–Z)
+Añadir lana
+Editar lana
+Eliminar lana
+¿Eliminar esta lana?
+“{x}” se quitará de tu alijo.
+Lana eliminada
+Añadida al alijo
+Añadir al alijo
+Nombre de la lana
+p. ej. Merino DK
+Marca
+p. ej. Hearthside
+Añade una marca o un nombre de lana.
+Marca, grosor, color
+Color
+Nombre del color
+Color {x}
+Elige cualquier color
+p. ej. Óxido, 2311
+Grosor
+Fibra
+p. ej. 80% lana
+Lote de tinte
+Ovillos
+Por ovillo
+Longitud por ovillo (m)
+Longitud por ovillo (yd)
+Gramos por ovillo
+De la etiqueta, p. ej. 100
+Guardado en
+p. ej. Caja azul, estante 2
+Añadir un ovillo
+Quitar medio ovillo
+Usar en proyecto
+Usar en un proyecto
+Usado en
+Reservar
+Reservado para el proyecto
+Liberar del proyecto
+Devuelto al alijo
+Primero crea un proyecto
+Aún sin usar
+ovillos
+ovillos en el alijo
+{a} ovillo · {b} m
+{a} ovillos · {b} m
+{a} ovillo · {b} yd
+{a} ovillos · {b} yd
+{x} · {a} ovillos
+{x} · {a} ovillo · {b} yd
+{x} · {a} ovillos · {b} yd
+{a} de {b} ovillos en uso
+{a} ovillos
+{a} en uso
+{a} libres
+{a} m libres
+{a} yd libres
+{a} ovillos libres en tu alijo
+{a} m · {b} g
+{a} yd · {b} g
+m necesarios en total
+yd necesarias en total
+en total
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Lista de compra
+Añadir a la lista de compra
+Añadido a la lista de compra
+Añade lana, agujas, botones…
+{a} por comprar
+Comprado
+Borrar lo comprado
+Nada que comprar todavía
+Añade cosas aquí, o abre una lana y elige “Añadir a la lista de compra”.
+Calculadoras y referencias rápidas
+Calculadora de muestra
+Cuántos puntos y vueltas para tu medida
+Aumentar y disminuir repartido
+Instrucciones exactas para repartir cambios en una vuelta
+Sustitución de lana
+Cuántos ovillos de tu lana comprar
+Tallas de agujas y ganchillos
+Tallas métricas, de EE. UU. y del Reino Unido
+Conversor de unidades
+Centímetros, pulgadas, yardas, gramos y onzas
+Términos de ganchillo EE. UU. ↔ R. U.
+No vuelvas a confundir un punto alto con un punto alto doble
+Abreviaturas y símbolos
+Busca cualquier abreviatura o símbolo de gráfico
+Paleta de colores desde una foto
+Saca colores de lana de cualquier imagen
+Mide tu muestra sobre {a} cm.
+Mide tu muestra sobre {a} in.
+Puntos en {a} cm
+Puntos en {a} in
+Vueltas en {a} cm
+Vueltas en {a} in
+Ancho deseado (cm)
+Ancho deseado (in)
+Largo deseado (cm)
+Largo deseado (in)
+puntos para montar
+vueltas por tejer
+Para {a} × {b} cm. Añade los puntos de orillo que pida tu patrón.
+Para {a} × {b} in. Añade los puntos de orillo que pida tu patrón.
+Adaptar un patrón
+¿Tu muestra no coincide con la del patrón? Convierte sus números de puntos.
+Patrón: puntos en {a} cm
+Patrón: puntos en {a} in
+Tú: puntos en {a} cm
+Tú: puntos en {a} in
+Número de puntos en el patrón
+puntos con tu muestra
+Usa esto donde el patrón diga {a} puntos.
+Puntos ahora
+Aumentar {a} puntos repartidos →
+Disminuir {a} puntos repartidos →
+Aumentar {a} p. repartidos
+puntos
+{x} — repetir {a} veces
+M1 = hacer un punto (aumento). K2tog = dos puntos juntos (disminución). En ganchillo, lee “K” como “1 punto en cada uno”, M1 como “2 puntos en el siguiente” y K2tog como “2 juntos”.
+Según el patrón:
+Tu lana:
+Ovillos indicados
+Margen de seguridad
+ovillos por comprar
+{a} ovillos exactos, redondeado con tu margen.
+Cambia por lanas del mismo grosor y comprueba la muestra. Si puedes, compra de un mismo lote.
+Agujas de punto
+Ganchillos
+Las tallas siguen la tabla del Craft Yarn Council. Las marcas pueden variar un poco; la talla métrica es la más fiable.
+Longitud
+Unidades
+Métrico
+Imperial
+El mismo punto puede tener nombres distintos. Mira qué términos usa tu patrón: suele indicarse al principio.
+punto bajo
+punto alto
+punto medio alto
+punto alto doble
+punto alto triple
+punto alto doble (triple)
+punto alto cuádruple
+punto medio alto doble
+punto deslizado
+lazada
+lazada
+saltar
+saltar
+tensión
+muestra
+cerrar
+cerrar
+Símbolos de gráficos de ganchillo
+Sin resultados
+Elige una foto
+Una puesta de sol, una flor, una habitación que te encanta: encontraremos sus colores
+{x} copiado
+No se pudo leer esa foto
+Tu foto
+Alterno
+Aproximadamente
+Principio
+Cerrar — rematar el borde para que no se deshaga
+Color de contraste
+Cadeneta
+Espacio de cadenetas — el hueco bajo una cadeneta
+Montar puntos
+Continuar
+Punto alto (EE. UU.) · treble en términos de R. U.
+Disminución — estrecha la vuelta
+Agujas de doble punta
+Punto alto doble (EE. UU.)
+Solo hebra delantera
+Solo hebra trasera
+Siguiente
+Punto medio alto (EE. UU.) · half treble en R. U.
+Aumento — ensancha la vuelta
+Derecho
+Dos juntos al derecho — disminución inclinada a la derecha
+Tejer por delante y por detrás del mismo punto — un aumento
+Aguja izquierda
+Marcador
+Hacer uno — levanta la hebra entre puntos y téjela
+Hacer uno a la izquierda — aumento inclinado a la izquierda
+Hacer uno a la derecha — aumento inclinado a la derecha
+Color principal
+Anillo mágico — inicio ajustable para tejer en redondo
+Revés
+Dos juntos al revés — una disminución
+Colocar marcador
+Pasar el punto deslizado por encima
+Restante
+Vuelta
+Aguja derecha
+Derecho de la labor — el lado que se ve
+Punto bajo (EE. UU.) · double crochet en R. U.
+Dos puntos bajos juntos — una disminución
+Deslizar
+Punto deslizado
+Pasar marcador
+Espacio
+Deslizar, deslizar, tejer — disminución inclinada a la izquierda
+Punto(s)
+Punto jersey — derecho en el derecho, revés en el revés
+Por la hebra trasera
+Juntos
+Punto alto doble (EE. UU.) · double treble en R. U.
+Revés de la labor — el lado interior
+Con la hebra detrás
+Con la hebra delante
+Lazada
+Disminución invisible — por las hebras delanteras, limpia en amigurumi
+Punto alto en relieve por delante
+Punto alto en relieve por detrás
+Punto puff — varias lazadas sueltas cerradas juntas
+Punto piña — varios puntos sin terminar cerrados juntos
+Picot — pequeño lazo decorativo de cadenetas
+Ochos — puntos cruzados con una aguja auxiliar
+Ocho de 4 delante — 2 p. sujetos delante
+Ocho de 4 detrás — 2 p. sujetos detrás
+Envolver y girar — para vueltas cortas
+Muestra (tensión) — puntos y vueltas en 10 cm / 4 in
+Tus labores, en números
+Tu historial, rachas y copias de seguridad con un toque
+Últimos 7 días
+Últimos 30 días
+Últimos 12 meses
+Por mes
+Todo el tiempo
+Semana
+Mes
+Año
+Tiempo dedicado
+Tiempo por proyecto
+vueltas contadas
+días activos
+racha actual
+racha más larga
+proyectos terminados
+por proyecto terminado
+Actividad de las últimas {a} semanas
+{x}: {a} vueltas
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} vueltas
+{a} min · {b} vueltas
+{a} días
+{a} meses
+día
+días
+vueltas
+lana
+contador
+recordatorio
+labores
+terminados
+Apariencia
+Tema
+Claro
+Oscuro
+Sistema
+Idioma
+Automático (idioma del dispositivo)
+Las traducciones son nuevas: avísanos si algo suena raro.
+Vibración
+Vibra en cada vuelta, más fuerte en los recordatorios
+Mantener la pantalla encendida
+Mientras hay un proyecto abierto
+Imperial (yd, in)
+Métrico (m, cm)
+Para longitudes de lana y herramientas
+Tus datos
+Todo se guarda en privado en este dispositivo. Haz una copia antes de cambiar de teléfono.
+Exportar copia
+{a} proyectos, con fotos y patrones, en un solo archivo
+{a} proyectos, con fotos y patrones, en un solo archivo · Pro
+Preparando copia…
+Copia guardada en tus descargas
+No se pudo crear la copia
+Restaurar desde copia
+Añade proyectos desde un archivo de copia de Loopkeeper
+¿Restaurar {a} proyecto?
+¿Restaurar {a} proyectos?
+Se añadirán junto a tus proyectos actuales.
+Copia restaurada
+Ese archivo no es una copia de Loopkeeper
+Ese archivo es demasiado grande para ser una copia de Loopkeeper
+Quitar proyectos de ejemplo
+¿Quitar los proyectos de ejemplo?
+Solo se quitan los proyectos de ejemplo. Los tuyos se quedan.
+{a} ejemplos por quitar
+Ejemplos quitados
+Volver a mostrar la bienvenida
+Acerca de
+Hecho por Ravenmoor Labs
+Política de privacidad
+Privacidad
+Términos
+Contacto
+No se pudo guardar
+Loopkeeper Pro
+Tienes Loopkeeper Pro
+Pásate a Loopkeeper Pro
+Prueba Loopkeeper Pro gratis {a} días
+Proyectos ilimitados, lector de patrones, alijo y más
+Proyectos ilimitados, lector de patrones, alijo de lana y más
+Haz sitio para todos tus proyectos
+Proyectos ilimitados
+Contadores y recordatorios ilimitados
+Abre patrones PDF con resaltador de vuelta y notas
+Repeticiones, contadores vinculados y avisos para patrones complejos
+Alijo de lana y herramientas
+Estadísticas completas y copias
+Elige un plan
+Anual
+Mensual
+De por vida
+Mejor precio
+Paga una vez, para siempre
+Cancela cuando quieras
+/ mes
+/ año
+{price} / mes
+Empezar prueba gratis de {a} días
+Suscribirse mensualmente
+Gratis {a} días, después {price} al año. Cancela en Google Play antes de que acabe la prueba y no se te cobrará.
+{price} al mes. Se renueva automáticamente hasta que canceles en Google Play.
+Restaurar compras
+Gestionar suscripción
+Las compras funcionan en la versión de Google Play de Loopkeeper
+Abre la versión de Google Play para restaurar compras
+La compra no se completó. Inténtalo de nuevo.
+¡Bienvenida a Loopkeeper Pro!
+El plan gratuito incluye {a} proyectos. Hazte Pro para proyectos ilimitados.
+El plan gratuito incluye {a} contador extra por proyecto.
+El plan gratuito incluye {a} recordatorio por proyecto.
+Las copias de seguridad son parte de Loopkeeper Pro.
+Esta función es parte de Loopkeeper Pro.
+Modo de vista previa (para pruebas)
+El modo de vista previa está activado para pruebas.
+Escuchando…
+Micrófono apagado
+Algo salió mal
+Reintentar
+Página no encontrada
+Contar
+El almacenamiento no está disponible en este navegador; los cambios no se guardarán.
+{a} proyecto, con fotos y patrones, en un solo archivo
+Punto {a}%
+Ganchillo {a}%
+{x} · {y}
+Terminado {x}
+De la etiqueta, p. ej. {a}
+p. ej. {a}% lana
+p. ej. Aumentar {a} puntos
+p. ej. Óxido, {a}
+{x} ✓
+Reserva ovillos para un proyecto y sabrás lo que queda realmente libre
+Puntos para una medida
+Puntos que necesitas
+Activo
+Principal
+Deshacer
+una vez
+en la vuelta {a}
+ovillos libres
+−{a} vuelta
+· {a} min
+· {a} h {b} min
++ Vuelta
+manta
+chaqueta
+gorro
+juguete
+regalo
+Vuelta
+de {a} · faltan {b}

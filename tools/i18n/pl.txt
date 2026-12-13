@@ -1,0 +1,739 @@
+Zamknij
+Rząd
+Dodaj jeden rząd
+−1 rząd
+Cofnij
+z {goal}
+Dalej
+rząd {row}
+Tryb skupienia
+Dotknij gdziekolwiek, aby policzyć rząd
+Skupienie
+Liczenie głosem
+Słucham — powiedz „dalej”, „wstecz” lub „cofnij”
+Zezwól na mikrofon, aby liczyć głosem
+Liczenie głosem wymaga Google Chrome na Androidzie
+dalej, plus, rząd, dodaj, w górę, licz, tak, gotowe, jeden, następny
+wstecz, minus, w dół, poprzedni, usuń
+cofnij, ups, anuluj
+Start
+Projekty
+Zapasy
+Narzędzia
+Statystyki
+Ustawienia
+Wstecz
+Anuluj
+Zapisz
+Zapisz zmiany
+Zapisano
+Zapisywanie…
+Zapisuje się automatycznie
+Usuń
+Usuń
+Zmień nazwę
+Edytuj
+Dodaj
+Gotowe
+Dalej
+Dalej
+Pomiń
+Otwórz
+Zamknij
+Kopiuj
+Szukaj
+Więcej
+Mniej
+Ustaw
+Resetuj
+Przywróć
+Wyczyść
+Opcjonalnie
+Brak
+Wszystkie
+Dziś
+Przed chwilą
+Razem
+Zaczynamy
+Zacznij dziś
+Wróć do aplikacji
+Wróć do projektów
+Wróć do zapasów
+Wróć do narzędzi
+Więcej działań
+Zamknij wskazówkę
+Zmień widok
+Każdy projekt, starannie zapisany
+Śledź rzędy, czas, zdjęcia i notatki wszystkiego, co masz na drutach lub szydełku.
+Każdy rząd policzony
+Jeden duży przycisk liczy rzędy i oczka. Pomyłka? Cofnij jednym dotknięciem.
+Wzory, które pamiętają za ciebie
+Liczniki powtórzeń i przypomnienia mówią dokładnie, kiedy dodać, ująć lub zmienić kolor.
+Zdjęcia, notatki, czas i postęp każdej pracy — prywatnie na twoim telefonie.
+Bez kont, bez śledzenia, bez reklam
+Slajd {a} z {b}
+Dzień dobry
+Dzień dobry
+Dobry wieczór
+Wczytywanie projektów…
+Wkrótce
+Ostatnio ukończone
+Rzędy w tym tygodniu
+Czas w tym tygodniu
+Dni z rzędu
+{a}% wzgl. zeszłego tyg.
+Aktywność w {a} z ostatnich {b} dni
+Termin {x}
+Termin za {a} dni
+Termin za {a} dni · {b}% gotowe
+Termin dziś
+Termin jutro
+Po terminie
+Ostatnia praca
+Zacznij pierwszy projekt
+Zachowaj każdą robótkę w toku, gotową rzecz i pomysł
+Nowy projekt
+Utwórz projekt
+Edytuj projekt
+Projekt
+Nazwa projektu *
+Nadaj projektowi nazwę.
+Nie znaleziono projektu
+Mógł zostać usunięty.
+Utworzono projekt
+Usunięto projekt
+Zduplikowano projekt
+Zapisano zmiany
+Działania projektu
+Sekcje projektu
+Notatki projektu
+Zdjęcie projektu
+Duplikuj
+Oznacz jako ukończony
+Oznacz jako w toku
+Oznaczono jako w toku
+Gotowe! Brawo 🎉
+Usuń projekt
+Usunąć ten projekt?
+„{x}”, jego licznik, zdjęcia i notatki zostaną usunięte na zawsze.
+Tego nie można cofnąć.
+Szukaj projektów
+Szukaj nazwy, włóczki, tagu…
+Sortuj projekty
+Sortuj według
+Ostatnio robione
+Ostatnio dodane
+Najnowsze najpierw
+Nazwa (A–Z)
+Filtruj według stanu
+Stan
+Zaplanowany
+W toku
+Wstrzymany
+Ukończony
+Nierozpoczęty
+Technika
+Na drutach
+Na szydełku
+Rodzaj
+Płasko (rzędy)
+Na okrągło
+Szydełko
+Druty
+Włóczka
+Wzór
+Nazwa wzoru lub projektant
+Tagi
+Oddziel tagi przecinkami.
+prezent, koc, zima
+Termin
+Rozpoczęto
+Okładka
+Dodaj zdjęcie okładki
+np. Niedzielny kardigan
+Cel rzędów
+Ustaw cel
+Rząd {a}
+Rząd {a} z {b}
+{x} · Rząd {a} z {b}
+{x} · Rząd {a}
+{a} projektów · {b} w toku
+{a} godz. temu
+{a} dni temu
+{x} · {a} godz. temu
+{x} · Przed chwilą
+szydełko {a} mm
+druty {a} mm
+druty z żyłką {a} mm
+Licznik
+Notatki
+Zdjęcia
+Szczegóły
+Rzędy
+Oczka
+Czas
+Stoper
+Uruchom stoper
+Wstrzymaj stoper
+Stoper działa
+Sesja zapisana
+Dodaj jedno oczko
+Usuń jedno oczko
+Dodaj jeden rząd
+Usuń jeden rząd
+Ustaw liczbę rzędów
+Zresetować rzędy do {a}?
+Resetuj do {a}
+Powiązane liczniki też się zresetują. Nadal możesz to cofnąć.
+Nadal możesz to cofnąć.
+Licznik zresetowany
+Cel osiągnięty
+łączny czas
+Pomocnicy wzoru
+Ułatw sobie złożone wzory.
+<b>Ułatw sobie złożone wzory.</b> Dodaj <b>licznik</b> powtórzeń lub części (np. „Zrobione uszy”) albo <b>przypomnienie</b> typu „Dodawaj co 6 rzędów” — damy znać we właściwym rzędzie.
+Dotknij <b>+ Rząd</b> za każdym razem, gdy skończysz rząd. Pomyłka? <b>Cofnij</b> przywraca wszystko.
+Dodaj licznik
+Dodaj przypomnienie
+Nowy licznik
+Edytuj licznik
+Usuń licznik
+Ten licznik zostanie usunięty.
+Dodano licznik
+Nazwa
+np. Powtórzenie wzoru, Zrobione uszy
+Licz w górę
+Powtórzenie
+Części
+Długość powtórzenia (rzędy)
+Ile części (np. 2 uszy)
+Cel (opcjonalnie)
+Połącz z licznikiem rzędów
+Rośnie, gdy dodajesz rząd
+Połączony
+Nadaj licznikowi nazwę.
+Ustaw wartość
+Edytuj {x}
+Plus jeden
+Minus jeden
+Część gotowa
+Zakończ część
+z {a} · {b} powtórzenie gotowe
+z {a} · {b} powtórzeń gotowych
+z {a} · gotowe
+z {a}
+rzędy · część {a} z {b}
+wszystkie {a} części gotowe
+{x}: część {a} z {b}
+Wszystkie {a} {x} gotowe
+Przypomnienie
+Nowe przypomnienie
+Edytuj przypomnienie
+Usuń przypomnienie
+Usunięto przypomnienie
+Co zrobić
+np. Dodaj 4 oczka
+Napisz, do czego jest przypomnienie.
+Co … rzędów
+Od rzędu
+Ile razy (opcjonalnie)
+Zostaw puste, aby bez limitu
+Co {a} rząd od rzędu {b}
+Co {a} rzędów od rzędu {b}
+Co {a} rząd od rzędu {b} · {c} razy
+Co {a} rzędów od rzędu {b} · {c} razy
+Rząd {a}: {x}
+{a}. raz
+{a}. raz
+{a}. raz
+{a}. raz
+Następnie:
+Następnie: {x} · rząd {a}
+(za {a})
+Rzędy {x} …
+Skupienie
+Głos
+Dodaj zdjęcie
+Dodaj zdjęcia
+Zdjęcie
+Dodano zdjęcia
+Dodawanie {a} zdjęcia…
+Dodawanie {a} zdjęć…
+Nie udało się dodać zdjęcia
+Nie udało się zapisać. Spróbuj mniejszego zdjęcia.
+Usuń zdjęcie
+Usunąć to zdjęcie?
+Usunięto zdjęcie
+Otwórz zdjęcie
+Usuń zdjęcie
+To jest zdjęcie okładki
+Zaktualizowano okładkę
+Fotografuj postępy — pierwsze zdjęcie zostanie okładką.
+Zapisano notatkę
+Liczby oczek, zmiany, przypomnienia…
+Dodaj swój wzór
+PDF lub zdjęcie papierowego wzoru. Potem podążaj za nim z zakreślaczem linii, notatkami i licznikiem rzędów.
+Dodaj kolejny wzór
+Dodawanie wzoru…
+Nie udało się odczytać pliku. Spróbuj PDF lub zdjęcia.
+Nie udało się otworzyć tego PDF
+PDF · {a} str. · {b} notatka
+PDF · {a} str. · {b} notatka
+PDF · {a} str. · {b} notatek
+PDF · {a} str. · {b} notatek
+Zdjęcie · {a} notatek
+Zdjęcie · {a} notatka
+Czytnik wzorów
+Opcje wzoru
+Zamknij wzór
+Strona {a} z {b}
+Wczytywanie strony…
+Powiększ
+Pomniejsz
+W górę
+W dół
+Linia
+Notatka
+Rysuj
+Zakreślacz o linię w górę
+Zakreślacz o linię w dół
+Przeciągnij <b>żółtą linię</b> do rzędu, na którym jesteś, lub dotknij wzoru, aby ją przesunąć. Przesuwa się przy każdym <b>+ Rząd</b>.
+Dotknij wzoru w dowolnym miejscu, aby dodać notatkę
+Nowa notatka
+Edytuj notatkę
+Notatka {a}
+Zapisz notatkę
+np. Tu zmień na kolor B
+Rozmiar zakreślacza: mały
+Rozmiar zakreślacza: średni
+Rozmiar zakreślacza: duży
+Zmieniono rozmiar zakreślacza
+Zakreślacz podąża za rzędami: wł.
+Zakreślacz podąża za rzędami: wył.
+Zakreślacz przesuwa się z każdym rzędem
+Zakreślacz zostaje w miejscu
+Zmień nazwę wzoru
+Usuń wzór
+Usunąć ten wzór?
+Plik, pozycja zakreślacza i notatki zostaną usunięte.
+Usunięto wzór
+Wzór usunięty
+Usunąć ten wzór?
+Narzędzia rysowania
+Długopis
+Zakreślacz
+Gumka
+Cofnij kreskę
+Wyczyść wszystkie rysunki
+Wyczyścić wszystkie rysunki?
+Wszystkie ślady długopisu i zakreślacza na tym wzorze zostaną usunięte.
+Przypnij legendę u góry
+Przypnij inną legendę
+Usuń przypiętą legendę
+Legenda
+Przypięto legendę
+Przeciągnij po legendzie schematu, aby ją przypiąć
+Przeciągnij trochę dalej, aby zaznaczyć legendę
+czerwony
+niebieski
+zielony
+czarny
+żółty
+różowy
+morski
+Włóczka z twoich zapasów
+Brak połączonej włóczki
+Otwórz włóczkę w zapasach i dotknij „Użyj w projekcie”
+Otwórz włóczkę i dotknij <b>Użyj w projekcie</b>, aby odłożyć motki. Zawsze zobaczysz, co jest naprawdę wolne.
+Śledź każdy motek i korzystaj z kalkulatorów dziewiarskich
+Szukaj włóczki
+Szukaj marki, koloru, włókna…
+Sortuj włóczki
+Najwięcej motków
+Marka (A–Z)
+Dodaj włóczkę
+Edytuj włóczkę
+Usuń włóczkę
+Usunąć tę włóczkę?
+„{x}” zostanie usunięta z zapasów.
+Usunięto włóczkę
+Dodano do zapasów
+Dodaj do zapasów
+Nazwa włóczki
+np. Merino DK
+Marka
+np. Hearthside
+Dodaj markę lub nazwę włóczki.
+Marka, grubość, kolor
+Kolor
+Nazwa koloru
+Kolor {x}
+Wybierz dowolny kolor
+np. Rdza, 2311
+Grubość
+Włókno
+np. 80% wełny
+Partia barwienia
+Motki
+Na motek
+Długość motka (m)
+Długość motka (yd)
+Gramy na motek
+Z etykiety, np. 100
+Przechowywane w
+np. Niebieskie pudło, półka 2
+Dodaj jeden motek
+Usuń pół motka
+Użyj w projekcie
+Użyj w projekcie
+Użyto w
+Odłóż
+Odłożono do projektu
+Zwolnij z projektu
+Wróciło do zapasów
+Najpierw utwórz projekt
+Jeszcze nieużywana
+motki
+motki w zapasach
+{a} motek · {b} m
+{a} motki · {b} m
+{a} motek · {b} yd
+{a} motki · {b} yd
+{x} · {a} motki
+{x} · {a} motek · {b} yd
+{x} · {a} motki · {b} yd
+{a} z {b} motków w użyciu
+{a} motki
+{a} w użyciu
+{a} wolne
+{a} m wolne
+{a} yd wolne
+{a} motków wolnych w zapasach
+{a} m · {b} g
+{a} yd · {b} g
+m potrzeba łącznie
+yd potrzeba łącznie
+łącznie
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Lista zakupów
+Dodaj do listy zakupów
+Dodano do listy zakupów
+Dodaj włóczkę, druty, guziki…
+{a} do kupienia
+Kupione
+Wyczyść kupione
+Na razie nic do kupienia
+Dodaj tu rzeczy albo otwórz włóczkę i wybierz „Dodaj do listy zakupów”.
+Kalkulatory i ściągi
+Kalkulator próbki
+Ile oczek i rzędów na twój wymiar
+Równomierne dodawanie i ujmowanie
+Dokładne instrukcje rozłożenia zmian w rzędzie
+Zamiennik włóczki
+Ile motków twojej włóczki kupić
+Rozmiary drutów i szydełek
+Rozmiary metryczne, US i UK obok siebie
+Przelicznik jednostek
+Centymetry, cale, jardy, gramy i uncje
+Terminy szydełkowe US ↔ UK
+Nigdy więcej nie pomylisz słupka z podwójnym słupkiem
+Skróty i symbole
+Znajdź każdy skrót lub symbol schematu
+Paleta kolorów ze zdjęcia
+Wyciągnij kolory włóczki z dowolnego obrazu
+Zmierz próbkę na {a} cm.
+Zmierz próbkę na {a} cali.
+Oczka na {a} cm
+Oczka na {a} cali
+Rzędy na {a} cm
+Rzędy na {a} cali
+Pożądana szerokość (cm)
+Pożądana szerokość (cale)
+Pożądana długość (cm)
+Pożądana długość (cale)
+oczek do nabrania
+rzędów do przerobienia
+Dla {a} × {b} cm. Dodaj oczka brzegowe, jeśli wymaga ich wzór.
+Dla {a} × {b} cali. Dodaj oczka brzegowe, jeśli wymaga ich wzór.
+Dopasuj wzór
+Twoja próbka różni się od wzoru? Przelicz liczby oczek.
+Wzór: oczka na {a} cm
+Wzór: oczka na {a} cali
+Ty: oczka na {a} cm
+Ty: oczka na {a} cali
+Liczba oczek we wzorze
+oczek przy twojej próbce
+Użyj tego wszędzie, gdzie wzór podaje {a} oczek.
+Oczka teraz
+Dodaj {a} oczek równomiernie →
+Ujmij {a} oczek równomiernie →
+Dodaj {a} o. równomiernie
+oczka
+{x} — powtórz {a} razy
+M1 = dodaj jedno oczko. K2tog = przerób dwa oczka razem na prawo (ujęcie). Na szydełku czytaj „K” jako „1 oczko w każde”, M1 jako „2 oczka w następne”, a K2tog jako „2 razem”.
+Według wzoru:
+Twoja włóczka:
+Motki we wzorze
+Zapas bezpieczeństwa
+motków do kupienia
+Dokładnie {a} motków, zaokrąglone z zapasem.
+Zamieniaj na włóczki tej samej grubości i sprawdź próbkę. Jeśli możesz, kupuj z jednej partii.
+Druty do dziergania
+Szydełka
+Rozmiary według tabeli Craft Yarn Council. Marki mogą się nieco różnić; rozmiar metryczny jest najpewniejszy.
+Długość
+Jednostki
+Metryczne
+Imperialne
+To samo oczko może mieć różne nazwy. Sprawdź, jakich terminów używa twój wzór — zwykle jest to napisane na początku.
+półsłupek
+słupek
+półsłupek nawijany
+słupek podwójny
+słupek potrójny
+słupek podwójny (potrójny)
+słupek poczwórny
+półsłupek podwójny
+oczko ścisłe
+narzut
+narzut
+pomiń
+pomiń
+naprężenie
+próbka
+zamykanie
+zamykanie
+Symbole schematów szydełkowych
+Brak wyników
+Wybierz zdjęcie
+Zachód słońca, kwiat, ulubiony pokój — znajdziemy ich kolory
+Skopiowano {x}
+Nie udało się odczytać tego zdjęcia
+Twoje zdjęcie
+Na przemian
+Około
+Początek
+Zamykanie — zakończ brzeg, żeby się nie pruło
+Kolor kontrastowy
+Oczko łańcuszka
+Łuk z łańcuszka — przestrzeń pod łańcuszkiem
+Nabieranie oczek
+Kontynuuj
+Słupek (US) · treble w terminach UK
+Ujmowanie — zwęża rząd
+Druty pończosznicze
+Słupek podwójny (US)
+Tylko przednia nitka
+Tylko tylna nitka
+Następny
+Półsłupek nawijany (US) · half treble w UK
+Dodawanie — poszerza rząd
+Oczko prawe
+Dwa razem na prawo — ujęcie pochylone w prawo
+Przerób przednią i tylną nitkę tego samego oczka — dodanie
+Lewy drut
+Znacznik
+Dodaj oczko — podnieś nitkę między oczkami i przerób
+Dodanie pochylone w lewo
+Dodanie pochylone w prawo
+Kolor główny
+Magiczne kółko — regulowany początek do robótek w okrążeniach
+Oczko lewe
+Dwa razem na lewo — ujęcie
+Umieść znacznik
+Przełóż zdjęte oczko
+Pozostałe
+Okrążenie
+Prawy drut
+Prawa strona — strona widoczna
+Półsłupek (US) · double crochet w UK
+Dwa półsłupki razem — ujęcie
+Zdejmij
+Oczko ścisłe
+Przełóż znacznik
+Przestrzeń
+Zdejmij, zdejmij, przerób — ujęcie pochylone w lewo
+Oczko/oczka
+Dżersej — prawe na prawej stronie, lewe na lewej
+Przez tylną nitkę
+Razem
+Słupek podwójny (US) · double treble w UK
+Lewa strona — strona wewnętrzna
+Nitka za robótką
+Nitka przed robótką
+Narzut
+Niewidoczne ujęcie — przez przednie nitki, ładne w amigurumi
+Słupek reliefowy z przodu
+Słupek reliefowy z tyłu
+Puff — kilka luźnych pętli przerobionych razem
+Pęczek — kilka niedokończonych oczek przerobionych razem
+Pikotka — mała ozdobna pętelka z łańcuszka
+Warkocz — oczka skrzyżowane drutem pomocniczym
+Warkocz 4 przód — 2 o. z przodu
+Warkocz 4 tył — 2 o. z tyłu
+Owiń i odwróć — do rzędów skróconych
+Próbka (naprężenie) — oczka i rzędy na 10 cm / 4 cale
+Twoje robótki w liczbach
+Twoja historia, serie i kopie zapasowe jednym dotknięciem
+Ostatnie 7 dni
+Ostatnie 30 dni
+Ostatnie 12 miesięcy
+Według miesięcy
+Od początku
+Tydzień
+Miesiąc
+Rok
+Poświęcony czas
+Czas według projektu
+policzone rzędy
+aktywne dni
+obecna seria
+najdłuższa seria
+ukończone projekty
+na ukończony projekt
+Aktywność z ostatnich {a} tygodni
+{x}: {a} rzędów
+{x}: {a} min
+{x}: {a} godz. {b} min
+{a} godz. {b} min
+{a} min
+{a} godz. {b} min · {c} rzędów
+{a} min · {b} rzędów
+{a} dni
+{a} mies.
+dzień
+dni
+rzędy
+włóczka
+licznik
+przypomnienie
+robótki
+ukończone
+Wygląd
+Motyw
+Jasny
+Ciemny
+Systemowy
+Język
+Automatycznie (język urządzenia)
+Tłumaczenia są nowe — daj znać, jeśli coś brzmi dziwnie.
+Wibracje
+Wibruje przy każdym rzędzie, mocniej przy przypomnieniach
+Nie wygaszaj ekranu
+Gdy projekt jest otwarty
+Imperialne (yd, cale)
+Metryczne (m, cm)
+Dla długości włóczki i narzędzi
+Twoje dane
+Wszystko jest przechowywane prywatnie na tym urządzeniu. Zrób kopię zapasową przed zmianą telefonu.
+Eksportuj kopię
+{a} projektów ze zdjęciami i wzorami w jednym pliku
+{a} projektów ze zdjęciami i wzorami w jednym pliku · Pro
+Przygotowywanie kopii…
+Kopia zapisana w pobranych
+Nie udało się utworzyć kopii
+Przywróć z kopii
+Dodaje projekty z pliku kopii Loopkeeper
+Przywrócić {a} projekt?
+Przywrócić {a} projekty?
+Zostaną dodane obok obecnych projektów.
+Kopia przywrócona
+Ten plik nie jest kopią Loopkeeper
+Ten plik jest za duży, by był kopią Loopkeeper
+Usuń przykładowe projekty
+Usunąć przykładowe projekty?
+Usuwane są tylko przykładowe projekty. Twoje zostają.
+{a} przykładów do usunięcia
+Usunięto przykłady
+Pokaż ponownie ekrany powitalne
+O aplikacji
+Stworzone przez Ravenmoor Labs
+Polityka prywatności
+Prywatność
+Warunki
+Kontakt
+Nie udało się zapisać
+Loopkeeper Pro
+Masz Loopkeeper Pro
+Przejdź na Loopkeeper Pro
+Wypróbuj Loopkeeper Pro za darmo przez {a} dni
+Bez limitu projektów, czytnik wzorów, zapasy i więcej
+Bez limitu projektów, czytnik wzorów, zapasy włóczki i więcej
+Miejsce na każdy projekt
+Bez limitu projektów
+Bez limitu liczników i przypomnień
+Otwieraj wzory PDF z zakreślaczem rzędów i notatkami
+Powtórzenia, połączone liczniki i alerty rzędów dla złożonych wzorów
+Zapasy włóczki i narzędzia
+Pełne statystyki i kopie zapasowe
+Wybierz plan
+Roczny
+Miesięczny
+Dożywotni
+Najlepsza cena
+Zapłać raz, korzystaj zawsze
+Anuluj w każdej chwili
+/ mies.
+/ rok
+{price} / mies.
+Rozpocznij {a}-dniowy darmowy okres próbny
+Subskrybuj miesięcznie
+Za darmo przez {a} dni, potem {price} rocznie. Anuluj w Google Play przed końcem okresu próbnego, a nic nie zapłacisz.
+{price} miesięcznie. Odnawia się automatycznie, dopóki nie anulujesz w Google Play.
+Przywróć zakupy
+Zarządzaj subskrypcją
+Zakupy działają w wersji Loopkeeper z Google Play
+Otwórz wersję z Google Play, aby przywrócić zakupy
+Zakup się nie powiódł. Spróbuj ponownie.
+Witamy w Loopkeeper Pro!
+Darmowy plan obejmuje {a} projekty. Przejdź na Pro, by mieć ich bez limitu.
+Darmowy plan obejmuje {a} dodatkowy licznik na projekt.
+Darmowy plan obejmuje {a} przypomnienie na projekt.
+Kopie zapasowe są częścią Loopkeeper Pro.
+Ta funkcja jest częścią Loopkeeper Pro.
+Tryb podglądu (do testów)
+Tryb podglądu jest włączony do testów.
+Słucham…
+Mikrofon wyłączony
+Coś poszło nie tak
+Spróbuj ponownie
+Nie znaleziono strony
+Liczenie
+Pamięć nie jest dostępna w tej przeglądarce, więc zmiany nie zostaną zachowane.
+{a} projekt ze zdjęciami i wzorami w jednym pliku
+Druty {a}%
+Szydełko {a}%
+{x} · {y}
+Ukończono {x}
+Z etykiety, np. {a}
+np. {a}% wełny
+np. Dodaj {a} oczek
+np. Rdza, {a}
+{x} ✓
+Odłóż motki do projektu, a będziesz wiedzieć, co jest naprawdę wolne
+Oczka na wymiar
+Potrzebne oczka
+Aktywne
+Główny
+Cofnij
+raz
+w rzędzie {a}
+wolne motki
+−{a} rząd
+· {a} min
+· {a} godz. {b} min
++ Rząd
+koc
+kardigan
+czapka
+zabawka
+prezent
+Rząd
+z {a} · zostało {b}

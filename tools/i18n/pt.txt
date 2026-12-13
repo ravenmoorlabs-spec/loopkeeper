@@ -1,0 +1,739 @@
+Fechar
+Carreira
+Adicionar uma carreira
+−1 carreira
+Desfazer
+de {goal}
+Próxima
+carreira {row}
+Modo foco
+Toque em qualquer lugar para contar uma carreira
+Foco
+Contagem por voz
+Ouvindo — diga “próxima”, “voltar” ou “desfazer”
+Permita o microfone para contar por voz
+A contagem por voz precisa do Google Chrome no Android
+próxima, mais, carreira, adicionar, cima, contar, sim, pronto, um
+voltar, menos, baixo, anterior, remover
+desfazer, ops, cancelar
+Início
+Projetos
+Estoque
+Ferramentas
+Estatísticas
+Ajustes
+Voltar
+Cancelar
+Salvar
+Salvar alterações
+Salvo
+Salvando…
+Salva automaticamente
+Excluir
+Remover
+Renomear
+Editar
+Adicionar
+Pronto
+Continuar
+Próximo
+Pular
+Abrir
+Fechar
+Copiar
+Buscar
+Mais
+Menos
+Definir
+Redefinir
+Restaurar
+Limpar
+Opcional
+Nenhum
+Todos
+Hoje
+Agora mesmo
+Total
+Começar
+Comece hoje
+Voltar ao app
+Voltar aos projetos
+Voltar ao estoque
+Voltar às ferramentas
+Mais ações
+Fechar dica
+Mudar visualização
+Cada projeto, bem guardado
+Acompanhe carreiras, tempo, fotos e notas de tudo o que está na sua agulha ou no crochê.
+Cada carreira, contada
+Um botão grande conta carreiras e pontos. Errou? Desfaça com um toque.
+Receitas que lembram por você
+Contadores de repetição e lembretes dizem exatamente quando aumentar, diminuir ou trocar de cor.
+Fotos, notas, tempo e progresso de cada peça — guardados com privacidade no seu celular.
+Sem contas, sem rastreamento, sem anúncios
+Slide {a} de {b}
+Bom dia
+Boa tarde
+Boa noite
+Carregando seus projetos…
+Em breve
+Concluídos recentemente
+Carreiras nesta semana
+Tempo nesta semana
+Sequência de dias
+{a}% vs. semana passada
+Ativo em {a} dos últimos {b} dias
+Prazo {x}
+Prazo em {a} dias
+Prazo em {a} dias · {b}% feito
+Prazo hoje
+Prazo amanhã
+Atrasado
+Último trabalho
+Comece seu primeiro projeto
+Guarde cada trabalho em andamento, peça pronta e ideia
+Novo projeto
+Criar projeto
+Editar projeto
+Projeto
+Nome do projeto *
+Dê um nome ao seu projeto.
+Projeto não encontrado
+Talvez tenha sido excluído.
+Projeto criado
+Projeto excluído
+Projeto duplicado
+Alterações salvas
+Ações do projeto
+Seções do projeto
+Notas do projeto
+Foto do projeto
+Duplicar
+Marcar como concluído
+Marcar como em andamento
+Marcado como em andamento
+Concluído! Parabéns 🎉
+Excluir projeto
+Excluir este projeto?
+“{x}”, o contador, as fotos e as notas serão removidos para sempre.
+Isso não pode ser desfeito.
+Buscar projetos
+Buscar nome, fio, etiqueta…
+Ordenar projetos
+Ordenar por
+Trabalhado recentemente
+Adicionado recentemente
+Mais novos primeiro
+Nome (A–Z)
+Filtrar por status
+Status
+Planejado
+Em andamento
+Pausado
+Concluído
+Não iniciado
+Técnica
+Tricô
+Crochê
+Tipo
+Plano (carreiras)
+Em círculo
+Agulha de crochê
+Agulhas
+Fio
+Receita
+Nome da receita ou designer
+Etiquetas
+Separe as etiquetas com vírgulas.
+presente, manta, inverno
+Prazo
+Iniciado
+Capa
+Adicionar foto de capa
+ex.: Casaquinho de domingo
+Meta de carreiras
+Definir meta
+Carreira {a}
+Carreira {a} de {b}
+{x} · Carreira {a} de {b}
+{x} · Carreira {a}
+{a} projetos · {b} em andamento
+há {a} h
+há {a} dias
+{x} · há {a} h
+{x} · Agora mesmo
+agulha de crochê {a} mm
+agulhas {a} mm
+circular {a} mm
+Contador
+Notas
+Fotos
+Detalhes
+Carreiras
+Pontos
+Tempo
+Cronômetro
+Iniciar cronômetro
+Pausar cronômetro
+Cronômetro rodando
+Sessão salva
+Adicionar um ponto
+Remover um ponto
+Adicionar uma carreira
+Remover uma carreira
+Definir número de carreiras
+Redefinir carreiras para {a}?
+Redefinir para {a}
+Contadores vinculados também são redefinidos. Você ainda pode desfazer.
+Você ainda pode desfazer.
+Contador redefinido
+Meta alcançada
+tempo total
+Ajudantes da receita
+Facilite receitas complexas.
+<b>Facilite receitas complexas.</b> Adicione um <b>contador</b> para repetições ou partes (como “Orelhas feitas”), ou um <b>lembrete</b> como “Aumentar a cada 6 carreiras” — avisamos na carreira certa.
+Toque em <b>+ Carreira</b> sempre que terminar uma carreira. Errou? <b>Desfazer</b> deixa tudo como estava.
+Adicionar contador
+Adicionar lembrete
+Novo contador
+Editar contador
+Excluir contador
+Este contador será removido.
+Contador adicionado
+Nome
+ex.: Repetição, Orelhas feitas
+Contar para cima
+Repetição
+Partes
+Tamanho da repetição (carreiras)
+Quantas partes (ex.: 2 orelhas)
+Meta (opcional)
+Vincular ao contador de carreiras
+Sobe quando você adiciona uma carreira
+Vinculado
+Dê um nome ao contador.
+Definir valor
+Editar {x}
+Mais um
+Menos um
+Parte pronta
+Concluir parte
+de {a} · {b} repetição feita
+de {a} · {b} repetições feitas
+de {a} · feito
+de {a}
+carreiras · parte {a} de {b}
+todas as {a} partes prontas
+{x}: parte {a} de {b}
+{a} {x} prontas
+Lembrete
+Novo lembrete
+Editar lembrete
+Excluir lembrete
+Lembrete excluído
+O que fazer
+ex.: Aumentar 4 pontos
+Escreva para que serve o lembrete.
+A cada … carreiras
+Começando na carreira
+Quantas vezes (opcional)
+Deixe vazio para não ter limite
+A cada {a} carreira a partir da carreira {b}
+A cada {a} carreiras a partir da carreira {b}
+A cada {a} carreira a partir da carreira {b} · {c} vezes
+A cada {a} carreiras a partir da carreira {b} · {c} vezes
+Carreira {a}: {x}
+{a}ª vez
+{a}ª vez
+{a}ª vez
+{a}ª vez
+Próximo:
+Próximo: {x} · carreira {a}
+(em {a})
+Carreiras {x} …
+Foco
+Voz
+Adicionar uma foto
+Adicionar fotos
+Foto
+Fotos adicionadas
+Adicionando {a} foto…
+Adicionando {a} fotos…
+Não foi possível adicionar a foto
+Não foi possível salvar. Tente uma foto menor.
+Excluir foto
+Excluir esta foto?
+Foto excluída
+Abrir foto
+Remover foto
+Esta é a foto de capa
+Capa atualizada
+Registre seu progresso — a primeira foto vira a capa.
+Nota salva
+Número de pontos, mudanças, lembretes…
+Adicione sua receita
+PDF ou foto de uma receita em papel. Depois acompanhe com marcador de linha, notas e o contador de carreiras.
+Adicionar outra receita
+Adicionando receita…
+Não foi possível ler o arquivo. Tente um PDF ou uma foto.
+Não foi possível abrir este PDF
+PDF · {a} página · {b} nota
+PDF · {a} páginas · {b} nota
+PDF · {a} página · {b} notas
+PDF · {a} páginas · {b} notas
+Foto · {a} notas
+Foto · {a} nota
+Leitor de receitas
+Opções da receita
+Fechar receita
+Página {a} de {b}
+Carregando página…
+Ampliar
+Reduzir
+Subir
+Descer
+Linha
+Nota
+Desenhar
+Subir o marcador uma linha
+Descer o marcador uma linha
+Arraste a <b>linha amarela</b> até a carreira em que você está, ou toque na receita para movê-la. Ela desce a cada <b>+ Carreira</b>.
+Toque em qualquer lugar da receita para colocar sua nota
+Nova nota
+Editar nota
+Nota {a}
+Salvar nota
+ex.: Trocar para a cor B aqui
+Tamanho do marcador: pequeno
+Tamanho do marcador: médio
+Tamanho do marcador: grande
+Tamanho do marcador alterado
+Marcador segue as carreiras: ligado
+Marcador segue as carreiras: desligado
+O marcador avança a cada carreira
+O marcador fica parado
+Renomear receita
+Excluir receita
+Excluir esta receita?
+O arquivo, a posição do marcador e as notas serão removidos.
+Receita excluída
+Receita removida
+Remover esta receita?
+Ferramentas de desenho
+Caneta
+Marca-texto
+Borracha
+Desfazer traço
+Apagar todos os desenhos
+Apagar todos os desenhos?
+Todas as marcas de caneta e marca-texto desta receita serão removidas.
+Fixar a legenda no topo
+Fixar outra legenda
+Remover legenda fixada
+Legenda
+Legenda fixada
+Arraste sobre a legenda do gráfico para fixá-la
+Arraste um pouco mais para selecionar a legenda
+vermelho
+azul
+verde
+preto
+amarelo
+rosa
+água-marinha
+Fio do seu estoque
+Nenhum fio vinculado ainda
+Abra um fio do estoque e toque em “Usar no projeto”
+Abra um fio e toque em <b>Usar no projeto</b> para reservar novelos. Você sempre verá o que está realmente livre.
+Acompanhe cada novelo e use as calculadoras de tricô
+Buscar fio
+Buscar marca, cor, fibra…
+Ordenar fios
+Mais novelos
+Marca (A–Z)
+Adicionar fio
+Editar fio
+Excluir fio
+Excluir este fio?
+“{x}” será removido do seu estoque.
+Fio excluído
+Adicionado ao estoque
+Adicionar ao estoque
+Nome do fio
+ex.: Merino DK
+Marca
+ex.: Hearthside
+Adicione uma marca ou um nome de fio.
+Marca, espessura, cor
+Cor
+Nome da cor
+Cor {x}
+Escolha qualquer cor
+ex.: Ferrugem, 2311
+Espessura
+Fibra
+ex.: 80% lã
+Lote de tingimento
+Novelos
+Por novelo
+Metragem por novelo (m)
+Metragem por novelo (yd)
+Gramas por novelo
+Da etiqueta, ex.: 100
+Guardado em
+ex.: Caixa azul, prateleira 2
+Adicionar um novelo
+Remover meio novelo
+Usar no projeto
+Usar em um projeto
+Usado em
+Reservar
+Reservado para o projeto
+Liberar do projeto
+Devolvido ao estoque
+Crie um projeto primeiro
+Ainda não usado
+novelos
+novelos no estoque
+{a} novelo · {b} m
+{a} novelos · {b} m
+{a} novelo · {b} yd
+{a} novelos · {b} yd
+{x} · {a} novelos
+{x} · {a} novelo · {b} yd
+{x} · {a} novelos · {b} yd
+{a} de {b} novelos em uso
+{a} novelos
+{a} em uso
+{a} livres
+{a} m livres
+{a} yd livres
+{a} novelos livres no seu estoque
+{a} m · {b} g
+{a} yd · {b} g
+m necessários no total
+yd necessárias no total
+no total
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Lista de compras
+Adicionar à lista de compras
+Adicionado à lista de compras
+Adicione fio, agulhas, botões…
+{a} para comprar
+Comprado
+Limpar itens comprados
+Nada para comprar ainda
+Adicione itens aqui, ou abra um fio e escolha “Adicionar à lista de compras”.
+Calculadoras e referências rápidas
+Calculadora de amostra
+Quantos pontos e carreiras para o seu tamanho
+Aumentar e diminuir distribuindo
+Instruções exatas para distribuir mudanças numa carreira
+Substituição de fio
+Quantos novelos do seu fio comprar
+Tamanhos de agulhas
+Tamanhos métricos, dos EUA e do Reino Unido lado a lado
+Conversor de unidades
+Centímetros, polegadas, jardas, gramas e onças
+Termos de crochê EUA ↔ Reino Unido
+Nunca mais confunda ponto alto com ponto alto duplo
+Abreviações e símbolos
+Encontre qualquer abreviação ou símbolo de gráfico
+Paleta de cores a partir de foto
+Tire cores de fio de qualquer imagem
+Meça sua amostra em {a} cm.
+Meça sua amostra em {a} in.
+Pontos em {a} cm
+Pontos em {a} in
+Carreiras em {a} cm
+Carreiras em {a} in
+Largura desejada (cm)
+Largura desejada (in)
+Comprimento desejado (cm)
+Comprimento desejado (in)
+pontos para montar
+carreiras para tricotar
+Para {a} × {b} cm. Some os pontos de ourela que a receita pedir.
+Para {a} × {b} in. Some os pontos de ourela que a receita pedir.
+Adaptar uma receita
+Sua amostra é diferente da receita? Converta os números de pontos.
+Receita: pontos em {a} cm
+Receita: pontos em {a} in
+Você: pontos em {a} cm
+Você: pontos em {a} in
+Número de pontos na receita
+pontos na sua amostra
+Use isto onde a receita disser {a} pontos.
+Pontos agora
+Aumentar {a} pontos distribuídos →
+Diminuir {a} pontos distribuídos →
+Aumentar {a} p. distribuídos
+pontos
+{x} — repetir {a} vezes
+M1 = fazer um ponto (aumento). K2tog = tricotar dois juntos (diminuição). No crochê, leia “K” como “1 ponto em cada”, M1 como “2 pontos no próximo” e K2tog como “2 juntos”.
+Da receita:
+Seu fio:
+Novelos pedidos
+Margem de segurança
+novelos para comprar
+{a} novelos exatos, arredondado com sua margem.
+Troque por fios da mesma espessura e confira a amostra. Se puder, compre do mesmo lote.
+Agulhas de tricô
+Agulhas de crochê
+Os tamanhos seguem a tabela do Craft Yarn Council. Marcas podem variar um pouco; o tamanho métrico é o mais confiável.
+Comprimento
+Unidades
+Métrico
+Imperial
+O mesmo ponto pode ter nomes diferentes. Veja quais termos a receita usa — costuma estar no começo.
+ponto baixo
+ponto alto
+meio ponto alto
+ponto alto duplo
+ponto alto triplo
+ponto alto duplo (triplo)
+ponto alto quádruplo
+meio ponto alto duplo
+ponto baixíssimo
+laçada
+laçada
+pular
+pular
+tensão
+amostra
+arrematar
+arrematar
+Símbolos de gráficos de crochê
+Nenhum resultado
+Escolha uma foto
+Um pôr do sol, uma flor, um cômodo que você ama — encontramos as cores
+{x} copiado
+Não foi possível ler essa foto
+Sua foto
+Alternado
+Aproximadamente
+Início
+Arrematar — fechar a borda para não desmanchar
+Cor de contraste
+Corrente
+Espaço de correntes — o vão sob uma corrente
+Montar pontos
+Continuar
+Ponto alto (EUA) · treble nos termos do Reino Unido
+Diminuição — estreita a carreira
+Agulhas de duas pontas
+Ponto alto duplo (EUA)
+Só alça da frente
+Só alça de trás
+Seguinte
+Meio ponto alto (EUA) · half treble no Reino Unido
+Aumento — alarga a carreira
+Meia
+Dois juntos em meia — diminuição inclinada à direita
+Tricotar pela frente e por trás do mesmo ponto — um aumento
+Agulha esquerda
+Marcador
+Fazer um — levante o fio entre pontos e tricote
+Fazer um à esquerda — aumento inclinado à esquerda
+Fazer um à direita — aumento inclinado à direita
+Cor principal
+Anel mágico — início ajustável para trabalhar em círculo
+Tricô (purl)
+Dois juntos em tricô — uma diminuição
+Colocar marcador
+Passar o ponto deslizado por cima
+Restante
+Volta
+Agulha direita
+Direito — o lado que aparece
+Ponto baixo (EUA) · double crochet no Reino Unido
+Dois pontos baixos juntos — uma diminuição
+Deslizar
+Ponto baixíssimo
+Passar marcador
+Espaço
+Deslizar, deslizar, tricotar — diminuição inclinada à esquerda
+Ponto(s)
+Ponto meia — meia no direito, tricô no avesso
+Pela alça de trás
+Juntos
+Ponto alto duplo (EUA) · double treble no Reino Unido
+Avesso — o lado de dentro
+Com o fio atrás
+Com o fio na frente
+Laçada
+Diminuição invisível — pelas alças da frente, perfeita no amigurumi
+Ponto alto em relevo pela frente
+Ponto alto em relevo por trás
+Ponto pipoca (puff) — várias laçadas soltas fechadas juntas
+Ponto bolinha — vários pontos incompletos fechados juntos
+Picô — pequena argola decorativa de correntes
+Trança — pontos cruzados com agulha auxiliar
+Trança de 4 frente — 2 p. na frente
+Trança de 4 trás — 2 p. atrás
+Enrolar e virar — para carreiras encurtadas
+Amostra (tensão) — pontos e carreiras em 10 cm / 4 in
+Seu artesanato, em números
+Seu histórico, sequências e backups com um toque
+Últimos 7 dias
+Últimos 30 dias
+Últimos 12 meses
+Por mês
+Todo o período
+Semana
+Mês
+Ano
+Tempo dedicado
+Tempo por projeto
+carreiras contadas
+dias ativos
+sequência atual
+maior sequência
+projetos concluídos
+por projeto concluído
+Atividade nas últimas {a} semanas
+{x}: {a} carreiras
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} carreiras
+{a} min · {b} carreiras
+{a} dias
+{a} meses
+dia
+dias
+carreiras
+fio
+contador
+lembrete
+artesanato
+concluídos
+Aparência
+Tema
+Claro
+Escuro
+Sistema
+Idioma
+Automático (idioma do aparelho)
+As traduções são novas — avise se algo soar estranho.
+Vibração
+Vibra a cada carreira, mais forte nos lembretes
+Manter a tela ligada
+Enquanto um projeto está aberto
+Imperial (yd, in)
+Métrico (m, cm)
+Para metragens e ferramentas
+Seus dados
+Tudo fica guardado com privacidade neste aparelho. Faça um backup antes de trocar de celular.
+Exportar backup
+{a} projetos, com fotos e receitas, em um só arquivo
+{a} projetos, com fotos e receitas, em um só arquivo · Pro
+Preparando backup…
+Backup salvo nos seus downloads
+Não foi possível criar o backup
+Restaurar de backup
+Adiciona projetos de um arquivo de backup do Loopkeeper
+Restaurar {a} projeto?
+Restaurar {a} projetos?
+Eles serão adicionados junto aos seus projetos atuais.
+Backup restaurado
+Esse arquivo não é um backup do Loopkeeper
+Esse arquivo é grande demais para ser um backup do Loopkeeper
+Remover projetos de exemplo
+Remover os projetos de exemplo?
+Só os projetos de exemplo são removidos. Os seus ficam.
+{a} exemplos para remover
+Exemplos removidos
+Mostrar as boas-vindas de novo
+Sobre
+Feito por Ravenmoor Labs
+Política de privacidade
+Privacidade
+Termos
+Contato
+Não foi possível salvar
+Loopkeeper Pro
+Você tem o Loopkeeper Pro
+Assine o Loopkeeper Pro
+Teste o Loopkeeper Pro grátis por {a} dias
+Projetos ilimitados, leitor de receitas, estoque e mais
+Projetos ilimitados, leitor de receitas, estoque de fios e mais
+Abra espaço para todos os projetos
+Projetos ilimitados
+Contadores e lembretes ilimitados
+Abra receitas em PDF com marcador de carreira e notas
+Repetições, contadores vinculados e alertas para receitas complexas
+Estoque de fios e ferramentas
+Estatísticas completas e backups
+Escolha um plano
+Anual
+Mensal
+Vitalício
+Melhor custo
+Pague uma vez, use para sempre
+Cancele quando quiser
+/ mês
+/ ano
+{price} / mês
+Começar teste grátis de {a} dias
+Assinar mensalmente
+Grátis por {a} dias, depois {price} por ano. Cancele no Google Play antes do fim do teste e nada será cobrado.
+{price} por mês. Renova automaticamente até você cancelar no Google Play.
+Restaurar compras
+Gerenciar assinatura
+As compras funcionam na versão do Loopkeeper no Google Play
+Abra a versão do Google Play para restaurar compras
+A compra não foi concluída. Tente novamente.
+Boas-vindas ao Loopkeeper Pro!
+O plano grátis inclui {a} projetos. Assine o Pro para projetos ilimitados.
+O plano grátis inclui {a} contador extra por projeto.
+O plano grátis inclui {a} lembrete por projeto.
+Os backups fazem parte do Loopkeeper Pro.
+Este recurso faz parte do Loopkeeper Pro.
+Modo de prévia (para testes)
+O modo de prévia está ligado para testes.
+Ouvindo…
+Microfone desligado
+Algo deu errado
+Tentar de novo
+Página não encontrada
+Contagem
+O armazenamento não está disponível neste navegador; as alterações não serão mantidas.
+{a} projeto, com fotos e receitas, em um só arquivo
+Tricô {a}%
+Crochê {a}%
+{x} · {y}
+Concluído {x}
+Da etiqueta, ex.: {a}
+ex.: {a}% lã
+ex.: Aumentar {a} pontos
+ex.: Ferrugem, {a}
+{x} ✓
+Reserve novelos para um projeto e saiba o que está realmente livre
+Pontos para um tamanho
+Pontos necessários
+Ativo
+Principal
+Desfazer
+uma vez
+na carreira {a}
+novelos livres
+−{a} carreira
+· {a} min
+· {a} h {b} min
++ Carreira
+manta
+casaco
+gorro
+brinquedo
+presente
+Carreira
+de {a} · faltam {b}

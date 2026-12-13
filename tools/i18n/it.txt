@@ -1,0 +1,739 @@
+Chiudi
+Ferro
+Aggiungi un ferro
+−1 ferro
+Annulla
+di {goal}
+Avanti
+ferro {row}
+Modalità concentrazione
+Tocca ovunque per contare un ferro
+Concentrazione
+Conteggio vocale
+In ascolto — di’ “avanti”, “indietro” o “annulla”
+Consenti il microfono per contare con la voce
+Il conteggio vocale richiede Google Chrome su Android
+avanti, più, ferro, aggiungi, su, conta, sì, fatto, uno, prossimo
+indietro, meno, giù, precedente, togli
+annulla, ops, cancella
+Home
+Progetti
+Scorta
+Strumenti
+Statistiche
+Impostazioni
+Indietro
+Annulla
+Salva
+Salva modifiche
+Salvato
+Salvataggio…
+Salvataggio automatico
+Elimina
+Rimuovi
+Rinomina
+Modifica
+Aggiungi
+Fatto
+Continua
+Avanti
+Salta
+Apri
+Chiudi
+Copia
+Cerca
+Altro
+Meno
+Imposta
+Azzera
+Ripristina
+Svuota
+Facoltativo
+Nessuno
+Tutti
+Oggi
+Proprio ora
+Totale
+Inizia
+Inizia oggi
+Torna all’app
+Torna ai progetti
+Torna alla scorta
+Torna agli strumenti
+Altre azioni
+Chiudi suggerimento
+Cambia vista
+Ogni progetto, custodito con cura
+Tieni traccia di ferri, tempo, foto e note di tutto ciò che hai sui ferri o all’uncinetto.
+Ogni ferro, contato
+Un grande pulsante conta ferri e maglie. Sbagliato? Annulla con un tocco.
+Schemi che ricordano per te
+Contatori di ripetizioni e promemoria ti dicono esattamente quando aumentare, diminuire o cambiare colore.
+Foto, note, tempo e avanzamento di ogni lavoro — salvati in privato sul tuo telefono.
+Niente account, niente tracciamento, niente pubblicità
+Slide {a} di {b}
+Buongiorno
+Buon pomeriggio
+Buonasera
+Caricamento dei progetti…
+In arrivo
+Finiti di recente
+Ferri questa settimana
+Tempo questa settimana
+Giorni di fila
+{a}% vs sett. scorsa
+Attivo {a} degli ultimi {b} giorni
+Scadenza {x}
+Scade tra {a} giorni
+Scade tra {a} giorni · {b}% fatto
+Scade oggi
+Scade domani
+In ritardo
+Ultimo lavoro
+Inizia il tuo primo progetto
+Conserva ogni lavoro in corso, ogni capo finito e ogni idea
+Nuovo progetto
+Crea progetto
+Modifica progetto
+Progetto
+Nome del progetto *
+Dai un nome al tuo progetto.
+Progetto non trovato
+Potrebbe essere stato eliminato.
+Progetto creato
+Progetto eliminato
+Progetto duplicato
+Modifiche salvate
+Azioni del progetto
+Sezioni del progetto
+Note del progetto
+Foto del progetto
+Duplica
+Segna come finito
+Segna come in corso
+Segnato come in corso
+Finito! Brava 🎉
+Elimina progetto
+Eliminare questo progetto?
+“{x}”, il suo contatore, le foto e le note verranno rimossi per sempre.
+Questa azione non si può annullare.
+Cerca progetti
+Cerca nome, filato, etichetta…
+Ordina progetti
+Ordina per
+Lavorati di recente
+Aggiunti di recente
+Più recenti prima
+Nome (A–Z)
+Filtra per stato
+Stato
+Pianificato
+In corso
+In pausa
+Finito
+Non iniziato
+Tecnica
+Maglia
+Uncinetto
+Tipo
+In piano (ferri)
+In tondo
+Uncinetto
+Ferri
+Filato
+Schema
+Nome dello schema o designer
+Etichette
+Separa le etichette con le virgole.
+regalo, coperta, inverno
+Scadenza
+Iniziato
+Copertina
+Aggiungi foto di copertina
+es. Cardigan della domenica
+Obiettivo di ferri
+Imposta un obiettivo
+Ferro {a}
+Ferro {a} di {b}
+{x} · Ferro {a} di {b}
+{x} · Ferro {a}
+{a} progetti · {b} in corso
+{a} h fa
+{a} giorni fa
+{x} · {a} h fa
+{x} · Proprio ora
+uncinetto {a} mm
+ferri {a} mm
+circolare {a} mm
+Contatore
+Note
+Foto
+Dettagli
+Ferri
+Maglie
+Tempo
+Timer
+Avvia timer
+Metti in pausa
+Timer attivo
+Sessione salvata
+Aggiungi una maglia
+Togli una maglia
+Aggiungi un ferro
+Togli un ferro
+Imposta numero di ferri
+Riportare i ferri a {a}?
+Riporta a {a}
+Anche i contatori collegati si azzerano. Puoi ancora annullare.
+Puoi ancora annullare.
+Contatore azzerato
+Obiettivo raggiunto
+tempo totale
+Aiuti per lo schema
+Rendi semplici gli schemi complessi.
+<b>Rendi semplici gli schemi complessi.</b> Aggiungi un <b>contatore</b> per ripetizioni o parti (come “Orecchie fatte”), o un <b>promemoria</b> come “Aumenta ogni 6 ferri” — ti avvisiamo al ferro giusto.
+Tocca <b>+ Ferro</b> ogni volta che finisci un ferro. Sbagliato? <b>Annulla</b> rimette tutto a posto.
+Aggiungi contatore
+Aggiungi promemoria
+Nuovo contatore
+Modifica contatore
+Elimina contatore
+Questo contatore verrà rimosso.
+Contatore aggiunto
+Nome
+es. Ripetizione schema, Orecchie fatte
+Conta in avanti
+Ripetizione
+Parti
+Lunghezza ripetizione (ferri)
+Quante parti (es. 2 orecchie)
+Obiettivo (facoltativo)
+Collega al contatore dei ferri
+Avanza quando aggiungi un ferro
+Collegato
+Dai un nome al contatore.
+Imposta valore
+Modifica {x}
+Più uno
+Meno uno
+Parte finita
+Finisci parte
+di {a} · {b} ripetizione fatta
+di {a} · {b} ripetizioni fatte
+di {a} · fatto
+di {a}
+ferri · parte {a} di {b}
+tutte le {a} parti finite
+{x}: parte {a} di {b}
+{a} {x} finite
+Promemoria
+Nuovo promemoria
+Modifica promemoria
+Elimina promemoria
+Promemoria eliminato
+Cosa fare
+es. Aumenta 4 maglie
+Scrivi a cosa serve il promemoria.
+Ogni … ferri
+A partire dal ferro
+Quante volte (facoltativo)
+Lascia vuoto per nessun limite
+Ogni {a} ferro dal ferro {b}
+Ogni {a} ferri dal ferro {b}
+Ogni {a} ferro dal ferro {b} · {c} volte
+Ogni {a} ferri dal ferro {b} · {c} volte
+Ferro {a}: {x}
+{a}ª volta
+{a}ª volta
+{a}ª volta
+{a}ª volta
+Prossimo:
+Prossimo: {x} · ferro {a}
+(tra {a})
+Ferri {x} …
+Concentrazione
+Voce
+Aggiungi una foto
+Aggiungi foto
+Foto
+Foto aggiunte
+Aggiunta di {a} foto…
+Aggiunta di {a} foto…
+Impossibile aggiungere la foto
+Impossibile salvare. Prova una foto più piccola.
+Elimina foto
+Eliminare questa foto?
+Foto eliminata
+Apri foto
+Rimuovi foto
+Questa è la foto di copertina
+Copertina aggiornata
+Fotografa i progressi — la prima foto diventa la copertina.
+Nota salvata
+Numero di maglie, modifiche, promemoria…
+Aggiungi il tuo schema
+Un PDF o una foto di uno schema cartaceo. Poi seguilo con l’evidenziatore di riga, le note e il contatore dei ferri.
+Aggiungi un altro schema
+Aggiunta dello schema…
+Impossibile leggere il file. Prova un PDF o una foto.
+Impossibile aprire questo PDF
+PDF · {a} pagina · {b} nota
+PDF · {a} pagine · {b} nota
+PDF · {a} pagina · {b} note
+PDF · {a} pagine · {b} note
+Foto · {a} note
+Foto · {a} nota
+Lettore di schemi
+Opzioni dello schema
+Chiudi schema
+Pagina {a} di {b}
+Caricamento pagina…
+Ingrandisci
+Riduci
+Su
+Giù
+Riga
+Nota
+Disegna
+Sposta l’evidenziatore su di una riga
+Sposta l’evidenziatore giù di una riga
+Trascina la <b>linea gialla</b> sul ferro a cui sei, o tocca lo schema per spostarla. Scende a ogni <b>+ Ferro</b>.
+Tocca un punto dello schema per mettere la nota
+Nuova nota
+Modifica nota
+Nota {a}
+Salva nota
+es. Qui passa al colore B
+Dimensione evidenziatore: piccola
+Dimensione evidenziatore: media
+Dimensione evidenziatore: grande
+Dimensione evidenziatore cambiata
+L’evidenziatore segue i ferri: sì
+L’evidenziatore segue i ferri: no
+L’evidenziatore avanza a ogni ferro
+L’evidenziatore resta fermo
+Rinomina schema
+Elimina schema
+Eliminare questo schema?
+Il file, la posizione dell’evidenziatore e le note verranno rimossi.
+Schema eliminato
+Schema rimosso
+Rimuovere questo schema?
+Strumenti di disegno
+Penna
+Evidenziatore
+Gomma
+Annulla tratto
+Cancella tutti i disegni
+Cancellare tutti i disegni?
+Tutti i segni di penna ed evidenziatore su questo schema verranno rimossi.
+Fissa la legenda in alto
+Fissa un’altra legenda
+Rimuovi legenda fissata
+Legenda
+Legenda fissata
+Trascina sulla legenda del grafico per fissarla
+Trascina un po’ di più per selezionare la legenda
+rosso
+blu
+verde
+nero
+giallo
+rosa
+acquamarina
+Filato dalla tua scorta
+Nessun filato collegato
+Apri un filato della scorta e tocca “Usa nel progetto”
+Apri un filato e tocca <b>Usa nel progetto</b> per mettere da parte i gomitoli. Vedrai sempre cosa è davvero libero.
+Tieni traccia di ogni gomitolo e usa i calcolatori per la maglia
+Cerca filato
+Cerca marca, colore, fibra…
+Ordina filati
+Più gomitoli
+Marca (A–Z)
+Aggiungi filato
+Modifica filato
+Elimina filato
+Eliminare questo filato?
+“{x}” verrà rimosso dalla tua scorta.
+Filato eliminato
+Aggiunto alla scorta
+Aggiungi alla scorta
+Nome del filato
+es. Merino DK
+Marca
+es. Hearthside
+Aggiungi una marca o un nome del filato.
+Marca, spessore, colore
+Colore
+Nome del colore
+Colore {x}
+Scegli un colore
+es. Ruggine, 2311
+Spessore
+Fibra
+es. 80% lana
+Bagno di colore
+Gomitoli
+Per gomitolo
+Metraggio per gomitolo (m)
+Metraggio per gomitolo (yd)
+Grammi per gomitolo
+Dall’etichetta, es. 100
+Riposto in
+es. Scatola blu, ripiano 2
+Aggiungi un gomitolo
+Togli mezzo gomitolo
+Usa nel progetto
+Usa in un progetto
+Usato in
+Metti da parte
+Messo da parte per il progetto
+Libera dal progetto
+Restituito alla scorta
+Crea prima un progetto
+Non ancora usato
+gomitoli
+gomitoli in scorta
+{a} gomitolo · {b} m
+{a} gomitoli · {b} m
+{a} gomitolo · {b} yd
+{a} gomitoli · {b} yd
+{x} · {a} gomitoli
+{x} · {a} gomitolo · {b} yd
+{x} · {a} gomitoli · {b} yd
+{a} di {b} gomitoli in uso
+{a} gomitoli
+{a} in uso
+{a} liberi
+{a} m liberi
+{a} yd liberi
+{a} gomitoli liberi nella scorta
+{a} m · {b} g
+{a} yd · {b} g
+m necessari in totale
+yd necessarie in totale
+in totale
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Lista della spesa
+Aggiungi alla lista della spesa
+Aggiunto alla lista della spesa
+Aggiungi filato, ferri, bottoni…
+{a} da comprare
+Comprato
+Togli i comprati
+Niente da comprare per ora
+Aggiungi qui, oppure apri un filato e scegli “Aggiungi alla lista della spesa”.
+Calcolatori e riferimenti rapidi
+Calcolatore del campione
+Quante maglie e ferri per la tua misura
+Aumenti e diminuzioni distribuiti
+Istruzioni esatte per distribuire le variazioni sul ferro
+Sostituzione del filato
+Quanti gomitoli del tuo filato comprare
+Misure di ferri e uncinetti
+Misure metriche, USA e UK a confronto
+Convertitore di unità
+Centimetri, pollici, iarde, grammi e once
+Termini uncinetto USA ↔ UK
+Non confondere mai più maglia alta e maglia alta doppia
+Abbreviazioni e simboli
+Cerca qualsiasi abbreviazione o simbolo di grafico
+Palette di colori da foto
+Estrai i colori del filato da qualsiasi immagine
+Misura il campione su {a} cm.
+Misura il campione su {a} in.
+Maglie su {a} cm
+Maglie su {a} in
+Ferri su {a} cm
+Ferri su {a} in
+Larghezza voluta (cm)
+Larghezza voluta (in)
+Lunghezza voluta (cm)
+Lunghezza voluta (in)
+maglie da avviare
+ferri da lavorare
+Per {a} × {b} cm. Aggiungi le maglie di vivagno richieste dallo schema.
+Per {a} × {b} in. Aggiungi le maglie di vivagno richieste dallo schema.
+Adatta uno schema
+Il tuo campione è diverso dallo schema? Converti il numero di maglie.
+Schema: maglie su {a} cm
+Schema: maglie su {a} in
+Tu: maglie su {a} cm
+Tu: maglie su {a} in
+Numero di maglie nello schema
+maglie con il tuo campione
+Usalo ovunque lo schema dica {a} maglie.
+Maglie ora
+Aumenta {a} maglie distribuite →
+Diminuisci {a} maglie distribuite →
+Aumenta {a} m. distribuite
+maglie
+{x} — ripeti {a} volte
+M1 = crea una maglia (aumento). K2tog = due maglie insieme a diritto (diminuzione). All’uncinetto leggi “K” come “1 maglia in ciascuna”, M1 come “2 maglie nella successiva” e K2tog come “2 insieme”.
+Dallo schema:
+Il tuo filato:
+Gomitoli richiesti
+Margine di sicurezza
+gomitoli da comprare
+Esattamente {a} gomitoli, arrotondati con il tuo margine.
+Sostituisci con filati dello stesso spessore e controlla il campione. Se puoi, compra dallo stesso bagno.
+Ferri da maglia
+Uncinetti
+Le misure seguono la tabella del Craft Yarn Council. Le marche possono variare un po’; la misura metrica è la più affidabile.
+Lunghezza
+Unità
+Metrico
+Imperiale
+La stessa maglia può avere nomi diversi. Controlla quali termini usa lo schema — di solito è scritto all’inizio.
+maglia bassa
+maglia alta
+mezza maglia alta
+maglia alta doppia
+maglia alta tripla
+maglia alta doppia (tripla)
+maglia alta quadrupla
+mezza maglia alta doppia
+maglia bassissima
+gettato
+gettato
+salta
+salta
+tensione
+campione
+chiudere
+chiudere
+Simboli dei grafici all’uncinetto
+Nessun risultato
+Scegli una foto
+Un tramonto, un fiore, una stanza che ami — ne troviamo i colori
+{x} copiato
+Impossibile leggere questa foto
+La tua foto
+Alternato
+Circa
+Inizio
+Chiusura — chiudere il bordo perché non si disfi
+Colore a contrasto
+Catenella
+Spazio di catenelle — il vuoto sotto una catenella
+Avviare le maglie
+Continua
+Maglia alta (USA) · treble nei termini UK
+Diminuzione — restringe il ferro
+Ferri a doppia punta
+Maglia alta doppia (USA)
+Solo asola anteriore
+Solo asola posteriore
+Seguente
+Mezza maglia alta (USA) · half treble in UK
+Aumento — allarga il ferro
+Diritto
+Due insieme a diritto — diminuzione inclinata a destra
+Lavorare davanti e dietro la stessa maglia — un aumento
+Ferro sinistro
+Segnapunti
+Crea una maglia — solleva il filo tra le maglie e lavoralo
+Aumento inclinato a sinistra
+Aumento inclinato a destra
+Colore principale
+Anello magico — avvio regolabile per lavorare in tondo
+Rovescio
+Due insieme a rovescio — una diminuzione
+Metti un segnapunti
+Accavallare la maglia passata
+Rimanente
+Giro
+Ferro destro
+Diritto del lavoro — il lato visibile
+Maglia bassa (USA) · double crochet in UK
+Due maglie basse insieme — una diminuzione
+Passare
+Maglia bassissima
+Passa il segnapunti
+Spazio
+Passa, passa, lavora — diminuzione inclinata a sinistra
+Maglia/e
+Maglia rasata — diritto sul diritto, rovescio sul rovescio
+Nell’asola posteriore
+Insieme
+Maglia alta doppia (USA) · double treble in UK
+Rovescio del lavoro — il lato interno
+Filo dietro
+Filo davanti
+Gettato
+Diminuzione invisibile — nelle asole anteriori, pulita negli amigurumi
+Maglia alta in rilievo davanti
+Maglia alta in rilievo dietro
+Punto puff — più gettati lenti chiusi insieme
+Punto nocciolina — più maglie incomplete chiuse insieme
+Pippiolino — piccolo anello decorativo di catenelle
+Treccia — maglie incrociate con il ferro ausiliario
+Treccia 4 davanti — 2 m. tenute davanti
+Treccia 4 dietro — 2 m. tenute dietro
+Avvolgi e gira — per i ferri accorciati
+Campione (tensione) — maglie e ferri su 10 cm / 4 in
+Il tuo lavoro a maglia, in numeri
+La tua storia, le serie e i backup con un tocco
+Ultimi 7 giorni
+Ultimi 30 giorni
+Ultimi 12 mesi
+Per mese
+Sempre
+Settimana
+Mese
+Anno
+Tempo dedicato
+Tempo per progetto
+ferri contati
+giorni attivi
+serie attuale
+serie più lunga
+progetti finiti
+per progetto finito
+Attività nelle ultime {a} settimane
+{x}: {a} ferri
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} ferri
+{a} min · {b} ferri
+{a} giorni
+{a} mesi
+giorno
+giorni
+ferri
+filato
+contatore
+promemoria
+lavori
+finiti
+Aspetto
+Tema
+Chiaro
+Scuro
+Sistema
+Lingua
+Automatica (lingua del dispositivo)
+Le traduzioni sono nuove — facci sapere se qualcosa suona strano.
+Vibrazione
+Vibra a ogni ferro, più forte per i promemoria
+Schermo sempre acceso
+Mentre un progetto è aperto
+Imperiale (yd, in)
+Metrico (m, cm)
+Per metraggi e strumenti
+I tuoi dati
+Tutto è salvato in privato su questo dispositivo. Fai un backup prima di cambiare telefono.
+Esporta backup
+{a} progetti, con foto e schemi, in un unico file
+{a} progetti, con foto e schemi, in un unico file · Pro
+Preparazione del backup…
+Backup salvato nei download
+Impossibile creare il backup
+Ripristina da backup
+Aggiunge progetti da un file di backup di Loopkeeper
+Ripristinare {a} progetto?
+Ripristinare {a} progetti?
+Verranno aggiunti accanto ai progetti attuali.
+Backup ripristinato
+Questo file non è un backup di Loopkeeper
+Questo file è troppo grande per essere un backup di Loopkeeper
+Rimuovi progetti di esempio
+Rimuovere i progetti di esempio?
+Vengono rimossi solo i progetti di esempio. I tuoi restano.
+{a} esempi da rimuovere
+Esempi rimossi
+Mostra di nuovo il benvenuto
+Informazioni
+Creato da Ravenmoor Labs
+Informativa sulla privacy
+Privacy
+Termini
+Contatti
+Impossibile salvare
+Loopkeeper Pro
+Hai Loopkeeper Pro
+Passa a Loopkeeper Pro
+Prova Loopkeeper Pro gratis per {a} giorni
+Progetti illimitati, lettore di schemi, scorta e altro
+Progetti illimitati, lettore di schemi, scorta di filati e altro
+Spazio per ogni progetto
+Progetti illimitati
+Contatori e promemoria illimitati
+Apri schemi PDF con evidenziatore di riga e note
+Ripetizioni, contatori collegati e avvisi per schemi complessi
+Scorta di filati e strumenti
+Statistiche complete e backup
+Scegli un piano
+Annuale
+Mensile
+A vita
+Più conveniente
+Paghi una volta, tuo per sempre
+Disdici quando vuoi
+/ mese
+/ anno
+{price} / mese
+Inizia la prova gratuita di {a} giorni
+Abbonati mensilmente
+Gratis per {a} giorni, poi {price} all’anno. Disdici su Google Play prima della fine della prova e non ti verrà addebitato nulla.
+{price} al mese. Si rinnova automaticamente finché non disdici su Google Play.
+Ripristina acquisti
+Gestisci abbonamento
+Gli acquisti funzionano nella versione Google Play di Loopkeeper
+Apri la versione Google Play per ripristinare gli acquisti
+L’acquisto non è andato a buon fine. Riprova.
+Benvenuta in Loopkeeper Pro!
+Il piano gratuito include {a} progetti. Passa a Pro per progetti illimitati.
+Il piano gratuito include {a} contatore extra per progetto.
+Il piano gratuito include {a} promemoria per progetto.
+I backup fanno parte di Loopkeeper Pro.
+Questa funzione fa parte di Loopkeeper Pro.
+Modalità anteprima (per i test)
+La modalità anteprima è attiva per i test.
+In ascolto…
+Microfono spento
+Qualcosa è andato storto
+Riprova
+Pagina non trovata
+Conteggio
+In questo browser l’archiviazione non è disponibile, le modifiche non verranno conservate.
+{a} progetto, con foto e schemi, in un unico file
+Maglia {a}%
+Uncinetto {a}%
+{x} · {y}
+Finito {x}
+Dall’etichetta, es. {a}
+es. {a}% lana
+es. Aumenta {a} maglie
+es. Ruggine, {a}
+{x} ✓
+Metti da parte i gomitoli per un progetto e saprai cosa è davvero libero
+Maglie per una misura
+Maglie necessarie
+Attivo
+Principale
+Annulla
+una volta
+al ferro {a}
+gomitoli liberi
+−{a} ferro
+· {a} min
+· {a} h {b} min
++ Ferro
+coperta
+cardigan
+berretto
+giocattolo
+regalo
+Ferro
+di {a} · ne mancano {b}

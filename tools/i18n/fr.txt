@@ -1,0 +1,739 @@
+Fermer
+Rang
+Ajouter un rang
+−1 rang
+Annuler
+sur {goal}
+Suivant
+rang {row}
+Mode concentration
+Touchez n’importe où pour compter un rang
+Concentration
+Comptage vocal
+J’écoute — dites « suivant », « retour » ou « annuler »
+Autorisez le micro pour compter à la voix
+Le comptage vocal nécessite Google Chrome sur Android
+suivant, plus, rang, ajouter, haut, compter, oui, fini, un
+retour, moins, bas, précédent, retirer
+annuler, oups, défaire
+Accueil
+Projets
+Stock
+Outils
+Stats
+Réglages
+Retour
+Annuler
+Enregistrer
+Enregistrer les modifications
+Enregistré
+Enregistrement…
+Enregistrement automatique
+Supprimer
+Retirer
+Renommer
+Modifier
+Ajouter
+OK
+Continuer
+Suivant
+Passer
+Ouvrir
+Fermer
+Copier
+Rechercher
+Plus
+Moins
+Définir
+Réinitialiser
+Restaurer
+Effacer
+Facultatif
+Aucun
+Tous
+Aujourd’hui
+À l’instant
+Total
+Commencer
+Commencez aujourd’hui
+Retour à l’app
+Retour aux projets
+Retour au stock
+Retour aux outils
+Plus d’actions
+Fermer l’astuce
+Changer d’affichage
+Chaque projet, joliment rangé
+Suivez rangs, temps, photos et notes de tout ce qui est sur vos aiguilles ou votre crochet.
+Chaque rang compte
+Un grand bouton compte rangs et mailles. Une erreur ? Annulez d’un geste.
+Des modèles qui se souviennent pour vous
+Compteurs de répétitions et rappels de rang vous disent quand augmenter, diminuer ou changer de couleur.
+Photos, notes, temps et progression de chaque ouvrage — stockés en privé sur votre téléphone.
+Sans compte, sans pistage, sans pub
+Diapo {a} sur {b}
+Bonjour
+Bon après-midi
+Bonsoir
+Chargement de vos projets…
+À venir
+Terminés récemment
+Rangs cette semaine
+Temps cette semaine
+Jours d’affilée
+{a} % vs sem. dernière
+Actif {a} des {b} derniers jours
+Échéance {x}
+Échéance dans {a} jours
+Échéance dans {a} jours · {b} % fait
+Échéance aujourd’hui
+Échéance demain
+En retard
+Dernier travail
+Commencez votre premier projet
+Gardez chaque ouvrage en cours, pièce finie et idée
+Nouveau projet
+Créer le projet
+Modifier le projet
+Projet
+Nom du projet *
+Donnez un nom à votre projet.
+Projet introuvable
+Il a peut-être été supprimé.
+Projet créé
+Projet supprimé
+Projet dupliqué
+Modifications enregistrées
+Actions du projet
+Sections du projet
+Notes du projet
+Photo du projet
+Dupliquer
+Marquer comme terminé
+Marquer comme en cours
+Marqué comme en cours
+Terminé ! Bravo 🎉
+Supprimer le projet
+Supprimer ce projet ?
+« {x} », son compteur, ses photos et ses notes seront supprimés définitivement.
+Cette action est irréversible.
+Rechercher des projets
+Nom, fil, étiquette…
+Trier les projets
+Trier par
+Travaillé récemment
+Ajouté récemment
+Plus récents d’abord
+Nom (A–Z)
+Filtrer par statut
+Statut
+Prévu
+En cours
+En pause
+Terminé
+Pas commencé
+Technique
+Tricot
+Crochet
+Type
+À plat (rangs)
+En rond
+Crochet
+Aiguilles
+Fil
+Modèle
+Nom du modèle ou créateur
+Étiquettes
+Séparez les étiquettes par des virgules.
+cadeau, plaid, hiver
+Échéance
+Commencé
+Couverture
+Ajouter une photo de couverture
+ex. Gilet du dimanche
+Objectif de rangs
+Fixer un objectif
+Rang {a}
+Rang {a} sur {b}
+{x} · Rang {a} sur {b}
+{x} · Rang {a}
+{a} projets · {b} en cours
+il y a {a} h
+il y a {a} jours
+{x} · il y a {a} h
+{x} · À l’instant
+crochet {a} mm
+aiguilles {a} mm
+circulaire {a} mm
+Compteur
+Notes
+Photos
+Détails
+Rangs
+Mailles
+Temps
+Minuteur
+Démarrer le minuteur
+Mettre en pause
+Minuteur en marche
+Séance enregistrée
+Ajouter une maille
+Retirer une maille
+Ajouter un rang
+Retirer un rang
+Définir le nombre de rangs
+Remettre les rangs à {a} ?
+Remettre à {a}
+Les compteurs liés sont aussi remis à zéro. Vous pouvez encore annuler.
+Vous pouvez encore annuler.
+Compteur réinitialisé
+Objectif atteint
+temps total
+Aides au modèle
+Simplifiez les modèles complexes.
+<b>Simplifiez les modèles complexes.</b> Ajoutez un <b>compteur</b> pour les répétitions ou les pièces (comme « Oreilles faites »), ou un <b>rappel</b> comme « Augmenter tous les 6 rangs » — on vous prévient au bon rang.
+Touchez <b>+ Rang</b> à chaque rang terminé. Une erreur ? <b>Annuler</b> remet tout en place.
+Ajouter un compteur
+Ajouter un rappel
+Nouveau compteur
+Modifier le compteur
+Supprimer le compteur
+Ce compteur sera supprimé.
+Compteur ajouté
+Nom
+ex. Motif répété, Oreilles faites
+Compter
+Répétition
+Pièces
+Longueur de la répétition (rangs)
+Combien de pièces (ex. 2 oreilles)
+Objectif (facultatif)
+Lier au compteur de rangs
+Avance quand vous ajoutez un rang
+Lié
+Donnez un nom au compteur.
+Définir la valeur
+Modifier {x}
+Plus un
+Moins un
+Pièce finie
+Terminer la pièce
+sur {a} · {b} répétition faite
+sur {a} · {b} répétitions faites
+sur {a} · fait
+sur {a}
+rangs · pièce {a} sur {b}
+les {a} pièces sont finies
+{x} : pièce {a} sur {b}
+{a} {x} terminées
+Rappel
+Nouveau rappel
+Modifier le rappel
+Supprimer le rappel
+Rappel supprimé
+À faire
+ex. Augmenter 4 mailles
+Écrivez à quoi sert le rappel.
+Tous les … rangs
+À partir du rang
+Combien de fois (facultatif)
+Laissez vide pour sans limite
+Tous les {a} rang à partir du rang {b}
+Tous les {a} rangs à partir du rang {b}
+Tous les {a} rang à partir du rang {b} · {c} fois
+Tous les {a} rangs à partir du rang {b} · {c} fois
+Rang {a} : {x}
+{a}re fois
+{a}e fois
+{a}e fois
+{a}e fois
+Ensuite :
+Ensuite : {x} · rang {a}
+(dans {a})
+Rangs {x} …
+Concentration
+Voix
+Ajouter une photo
+Ajouter des photos
+Photo
+Photos ajoutées
+Ajout de {a} photo…
+Ajout de {a} photos…
+Impossible d’ajouter cette photo
+Enregistrement impossible. Essayez une photo plus petite.
+Supprimer la photo
+Supprimer cette photo ?
+Photo supprimée
+Ouvrir la photo
+Retirer la photo
+C’est la photo de couverture
+Couverture mise à jour
+Photographiez vos progrès — la première photo devient la couverture.
+Note enregistrée
+Nombre de mailles, changements, rappels…
+Ajoutez votre modèle
+Un PDF ou une photo d’un modèle papier. Suivez-le ensuite avec un surligneur de ligne, des notes et le compteur de rangs.
+Ajouter un autre modèle
+Ajout du modèle…
+Impossible de lire ce fichier. Essayez un PDF ou une photo.
+Impossible d’ouvrir ce PDF
+PDF · {a} page · {b} note
+PDF · {a} pages · {b} note
+PDF · {a} page · {b} notes
+PDF · {a} pages · {b} notes
+Photo · {a} notes
+Photo · {a} note
+Lecteur de modèles
+Options du modèle
+Fermer le modèle
+Page {a} sur {b}
+Chargement de la page…
+Zoomer
+Dézoomer
+Haut
+Bas
+Ligne
+Note
+Dessiner
+Monter le surligneur d’une ligne
+Descendre le surligneur d’une ligne
+Faites glisser la <b>ligne jaune</b> jusqu’à votre rang, ou touchez le modèle pour la déplacer. Elle descend à chaque <b>+ Rang</b>.
+Touchez le modèle pour placer votre note
+Nouvelle note
+Modifier la note
+Note {a}
+Enregistrer la note
+ex. Passer à la couleur B ici
+Taille du surligneur : petite
+Taille du surligneur : moyenne
+Taille du surligneur : grande
+Taille du surligneur modifiée
+Le surligneur suit les rangs : oui
+Le surligneur suit les rangs : non
+Le surligneur avance à chaque rang
+Le surligneur reste en place
+Renommer le modèle
+Supprimer le modèle
+Supprimer ce modèle ?
+Le fichier, la position du surligneur et les notes seront supprimés.
+Modèle supprimé
+Modèle retiré
+Retirer ce modèle ?
+Outils de dessin
+Stylo
+Surligneur
+Gomme
+Annuler le trait
+Effacer tous les dessins
+Effacer tous les dessins ?
+Tous les traits de stylo et de surligneur de ce modèle seront supprimés.
+Épingler la légende en haut
+Épingler une autre légende
+Retirer la légende épinglée
+Légende
+Légende épinglée
+Glissez sur la légende de la grille pour l’épingler
+Glissez un peu plus pour sélectionner la légende
+rouge
+bleu
+vert
+noir
+jaune
+rose
+turquoise
+Fil de votre stock
+Aucun fil lié pour l’instant
+Ouvrez un fil de votre stock et touchez « Utiliser dans un projet »
+Ouvrez un fil et touchez <b>Utiliser dans un projet</b> pour réserver des pelotes. Vous verrez toujours ce qui est vraiment libre.
+Suivez chaque pelote et utilisez les calculateurs de tricot
+Rechercher un fil
+Marque, couleur, fibre…
+Trier les fils
+Le plus de pelotes
+Marque (A–Z)
+Ajouter un fil
+Modifier le fil
+Supprimer le fil
+Supprimer ce fil ?
+« {x} » sera retiré de votre stock.
+Fil supprimé
+Ajouté au stock
+Ajouter au stock
+Nom du fil
+ex. Mérinos DK
+Marque
+ex. Hearthside
+Ajoutez une marque ou un nom de fil.
+Marque, grosseur, couleur
+Couleur
+Nom de la couleur
+Couleur {x}
+Choisissez une couleur
+ex. Rouille, 2311
+Grosseur
+Fibre
+ex. 80 % laine
+Bain de teinture
+Pelotes
+Par pelote
+Longueur par pelote (m)
+Longueur par pelote (yd)
+Grammes par pelote
+Sur l’étiquette, ex. 100
+Rangé dans
+ex. Boîte bleue, étagère 2
+Ajouter une pelote
+Retirer une demi-pelote
+Utiliser dans un projet
+Utiliser dans un projet
+Utilisé dans
+Réserver
+Réservé pour le projet
+Libérer du projet
+Remis dans le stock
+Créez d’abord un projet
+Pas encore utilisé
+pelotes
+pelotes en stock
+{a} pelote · {b} m
+{a} pelotes · {b} m
+{a} pelote · {b} yd
+{a} pelotes · {b} yd
+{x} · {a} pelotes
+{x} · {a} pelote · {b} yd
+{x} · {a} pelotes · {b} yd
+{a} pelotes sur {b} utilisées
+{a} pelotes
+{a} utilisées
+{a} libres
+{a} m libres
+{a} yd libres
+{a} pelotes libres dans votre stock
+{a} m · {b} g
+{a} yd · {b} g
+m nécessaires au total
+yd nécessaires au total
+au total
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Liste de courses
+Ajouter à la liste de courses
+Ajouté à la liste de courses
+Ajoutez fil, aiguilles, boutons…
+{a} à acheter
+Acheté
+Effacer les achats
+Rien à acheter pour l’instant
+Ajoutez des articles ici, ou ouvrez un fil et choisissez « Ajouter à la liste de courses ».
+Calculateurs et aide-mémoire
+Calculateur d’échantillon
+Combien de mailles et de rangs pour votre taille
+Augmenter et diminuer régulièrement
+Instructions exactes pour répartir les changements sur un rang
+Substitution de fil
+Combien de pelotes de votre fil acheter
+Tailles d’aiguilles et crochets
+Tailles métriques, US et UK côte à côte
+Convertisseur d’unités
+Centimètres, pouces, yards, grammes et onces
+Termes de crochet US ↔ UK
+Ne confondez plus jamais une bride et une double bride
+Abréviations et symboles
+Trouvez toute abréviation ou tout symbole de grille
+Palette de couleurs depuis une photo
+Extrayez des couleurs de fil de n’importe quelle image
+Mesurez votre échantillon sur {a} cm.
+Mesurez votre échantillon sur {a} po.
+Mailles sur {a} cm
+Mailles sur {a} po
+Rangs sur {a} cm
+Rangs sur {a} po
+Largeur voulue (cm)
+Largeur voulue (po)
+Longueur voulue (cm)
+Longueur voulue (po)
+mailles à monter
+rangs à tricoter
+Pour {a} × {b} cm. Ajoutez les mailles de lisière demandées par le modèle.
+Pour {a} × {b} po. Ajoutez les mailles de lisière demandées par le modèle.
+Adapter un modèle
+Votre échantillon diffère du modèle ? Convertissez ses nombres de mailles.
+Modèle : mailles sur {a} cm
+Modèle : mailles sur {a} po
+Vous : mailles sur {a} cm
+Vous : mailles sur {a} po
+Nombre de mailles du modèle
+mailles avec votre échantillon
+Utilisez ceci là où le modèle indique {a} mailles.
+Mailles actuelles
+Augmenter {a} mailles régulièrement →
+Diminuer {a} mailles régulièrement →
+Augmenter {a} m. régulièrement
+mailles
+{x} — répéter {a} fois
+M1 = faire une maille (augmentation). K2tog = tricoter deux mailles ensemble (diminution). Au crochet, lisez « K » comme « 1 maille dans chaque », M1 comme « 2 mailles dans la suivante » et K2tog comme « 2 ensemble ».
+D’après le modèle :
+Votre fil :
+Pelotes demandées
+Marge de sécurité
+pelotes à acheter
+{a} pelotes exactement, arrondi avec votre marge.
+Remplacez par un fil de même grosseur et vérifiez votre échantillon. Achetez dans un même bain si possible.
+Aiguilles à tricoter
+Crochets
+Les tailles suivent le tableau du Craft Yarn Council. Les marques varient un peu ; la taille métrique est la plus fiable.
+Longueur
+Unités
+Métrique
+Impérial
+Une même maille peut avoir plusieurs noms. Vérifiez les termes de votre modèle — c’est souvent indiqué en haut.
+maille serrée
+bride
+demi-bride
+double bride
+triple bride
+double bride (triple)
+quadruple bride
+demi-double bride
+maille coulée
+jeté
+jeté
+sauter
+sauter
+tension
+échantillon
+rabattre
+rabattre
+Symboles des grilles de crochet
+Aucun résultat
+Choisir une photo
+Un coucher de soleil, une fleur, une pièce que vous aimez — on trouve ses couleurs
+{x} copié
+Impossible de lire cette photo
+Votre photo
+En alternance
+Environ
+Début
+Rabattre — fermer le bord pour que ça ne se défasse pas
+Couleur contrastante
+Maille en l’air
+Arceau — l’espace sous une chaînette
+Monter les mailles
+Continuer
+Bride (US) · treble en termes UK
+Diminution — rétrécit le rang
+Aiguilles double pointe
+Double bride (US)
+Brin avant seulement
+Brin arrière seulement
+Suivant
+Demi-bride (US) · half treble en UK
+Augmentation — élargit le rang
+Maille endroit
+Deux mailles ensemble à l’endroit — diminution inclinée à droite
+Tricoter par le brin avant et arrière de la même maille — une augmentation
+Aiguille gauche
+Marqueur
+Faire une maille — relevez le brin entre deux mailles et tricotez-le
+Augmentation à gauche — inclinée à gauche
+Augmentation à droite — inclinée à droite
+Couleur principale
+Cercle magique — départ réglable pour travailler en rond
+Maille envers
+Deux mailles ensemble à l’envers — une diminution
+Placer un marqueur
+Passer la maille glissée par-dessus
+Restant
+Tour
+Aiguille droite
+Endroit — le côté visible
+Maille serrée (US) · double crochet en UK
+Deux mailles serrées ensemble — une diminution
+Glisser
+Maille coulée
+Glisser le marqueur
+Espace
+Glisser, glisser, tricoter — diminution inclinée à gauche
+Maille(s)
+Jersey — endroit sur l’endroit, envers sur l’envers
+Par le brin arrière
+Ensemble
+Double bride (US) · double treble en UK
+Envers — le côté intérieur
+Fil derrière
+Fil devant
+Jeté
+Diminution invisible — par les brins avant, nette en amigurumi
+Bride en relief avant
+Bride en relief arrière
+Point puff — plusieurs boucles lâches fermées ensemble
+Point boule — plusieurs mailles inachevées fermées ensemble
+Picot — petite boucle décorative de mailles en l’air
+Torsade — mailles croisées avec une aiguille auxiliaire
+Torsade 4 devant — 2 m. tenues devant
+Torsade 4 derrière — 2 m. tenues derrière
+Envelopper et tourner — pour les rangs raccourcis
+Échantillon (tension) — mailles et rangs sur 10 cm / 4 po
+Vos ouvrages, en chiffres
+Votre historique, vos séries et des sauvegardes en un geste
+7 derniers jours
+30 derniers jours
+12 derniers mois
+Par mois
+Depuis le début
+Semaine
+Mois
+Année
+Temps passé
+Temps par projet
+rangs comptés
+jours actifs
+série actuelle
+plus longue série
+projets terminés
+par projet terminé
+Activité des {a} dernières semaines
+{x} : {a} rangs
+{x} : {a} min
+{x} : {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} rangs
+{a} min · {b} rangs
+{a} jours
+{a} mois
+jour
+jours
+rangs
+fil
+compteur
+rappel
+ouvrages
+terminés
+Apparence
+Thème
+Clair
+Sombre
+Système
+Langue
+Automatique (langue de l’appareil)
+Les traductions sont nouvelles — dites-nous si quelque chose sonne faux.
+Vibration
+Vibre à chaque rang, plus fort pour les rappels
+Garder l’écran allumé
+Quand un projet est ouvert
+Impérial (yd, po)
+Métrique (m, cm)
+Pour les longueurs de fil et les outils
+Vos données
+Tout est stocké en privé sur cet appareil. Faites une sauvegarde avant de changer de téléphone.
+Exporter une sauvegarde
+{a} projets, avec photos et modèles, en un seul fichier
+{a} projets, avec photos et modèles, en un seul fichier · Pro
+Préparation de la sauvegarde…
+Sauvegarde enregistrée dans vos téléchargements
+Impossible de créer la sauvegarde
+Restaurer une sauvegarde
+Ajoute les projets d’un fichier de sauvegarde Loopkeeper
+Restaurer {a} projet ?
+Restaurer {a} projets ?
+Ils seront ajoutés à côté de vos projets actuels.
+Sauvegarde restaurée
+Ce fichier n’est pas une sauvegarde Loopkeeper
+Ce fichier est trop volumineux pour être une sauvegarde Loopkeeper
+Retirer les projets d’exemple
+Retirer les projets d’exemple ?
+Seuls les projets d’exemple sont retirés. Les vôtres restent.
+{a} exemples à retirer
+Exemples retirés
+Revoir l’écran d’accueil
+À propos
+Créé par Ravenmoor Labs
+Politique de confidentialité
+Confidentialité
+Conditions
+Contact
+Enregistrement impossible
+Loopkeeper Pro
+Vous avez Loopkeeper Pro
+Passer à Loopkeeper Pro
+Essayez Loopkeeper Pro gratuitement pendant {a} jours
+Projets illimités, lecteur de modèles, stock et plus
+Projets illimités, lecteur de modèles, stock de fils et plus
+De la place pour tous vos projets
+Projets illimités
+Compteurs et rappels illimités
+Ouvrez des modèles PDF avec surligneur de rang et notes
+Répétitions, compteurs liés et alertes de rang pour les modèles complexes
+Stock de fils et outils
+Statistiques complètes et sauvegardes
+Choisissez une offre
+Annuel
+Mensuel
+À vie
+Meilleur prix
+Payez une fois, gardez pour toujours
+Résiliable à tout moment
+/ mois
+/ an
+{price} / mois
+Commencer l’essai gratuit de {a} jours
+S’abonner au mois
+Gratuit pendant {a} jours, puis {price} par an. Résiliez sur Google Play avant la fin de l’essai et vous ne serez pas débité.
+{price} par mois. Renouvelé automatiquement jusqu’à résiliation sur Google Play.
+Restaurer les achats
+Gérer l’abonnement
+Les achats fonctionnent dans la version Google Play de Loopkeeper
+Ouvrez la version Google Play pour restaurer vos achats
+L’achat n’a pas abouti. Veuillez réessayer.
+Bienvenue dans Loopkeeper Pro !
+L’offre gratuite inclut {a} projets. Passez à Pro pour des projets illimités.
+L’offre gratuite inclut {a} compteur supplémentaire par projet.
+L’offre gratuite inclut {a} rappel par projet.
+Les sauvegardes font partie de Loopkeeper Pro.
+Cette fonction fait partie de Loopkeeper Pro.
+Mode aperçu (pour les tests)
+Le mode aperçu est activé pour les tests.
+J’écoute…
+Micro coupé
+Un problème est survenu
+Réessayer
+Page introuvable
+Comptage
+Le stockage n’est pas disponible dans ce navigateur ; les modifications ne seront pas conservées.
+{a} projet, avec photos et modèles, en un seul fichier
+Tricot {a} %
+Crochet {a} %
+{x} · {y}
+Terminé {x}
+Sur l’étiquette, ex. {a}
+ex. {a} % laine
+ex. Augmenter {a} mailles
+ex. Rouille, {a}
+{x} ✓
+Réservez des pelotes pour un projet et sachez ce qui est vraiment libre
+Mailles pour une taille
+Mailles nécessaires
+Actif
+Principal
+Annuler
+une fois
+au rang {a}
+pelotes libres
+−{a} rang
+· {a} min
+· {a} h {b} min
++ Rang
+plaid
+gilet
+bonnet
+jouet
+cadeau
+Rang
+sur {a} · encore {b}

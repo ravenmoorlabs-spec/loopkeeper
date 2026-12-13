@@ -1,0 +1,739 @@
+Schließen
+Reihe
+Eine Reihe hinzufügen
+−1 Reihe
+Rückgängig
+von {goal}
+Weiter
+Reihe {row}
+Fokusmodus
+Tippe irgendwo, um eine Reihe zu zählen
+Fokus
+Sprachzählung
+Ich höre zu — sag „weiter“, „zurück“ oder „rückgängig“
+Erlaube das Mikrofon, um per Sprache zu zählen
+Sprachzählung braucht Google Chrome auf Android
+weiter, plus, reihe, hinzufügen, hoch, zählen, ja, fertig, eins, nächste
+zurück, minus, runter, vorherige, entfernen
+rückgängig, hoppla, abbrechen
+Start
+Projekte
+Vorrat
+Werkzeuge
+Statistik
+Einstellungen
+Zurück
+Abbrechen
+Speichern
+Änderungen speichern
+Gespeichert
+Wird gespeichert…
+Speichert automatisch
+Löschen
+Entfernen
+Umbenennen
+Bearbeiten
+Hinzufügen
+Fertig
+Weiter
+Weiter
+Überspringen
+Öffnen
+Schließen
+Kopieren
+Suchen
+Mehr
+Weniger
+Festlegen
+Zurücksetzen
+Wiederherstellen
+Leeren
+Optional
+Keine
+Alle
+Heute
+Gerade eben
+Gesamt
+Los geht’s
+Heute starten
+Zurück zur App
+Zurück zu den Projekten
+Zurück zum Vorrat
+Zurück zu den Werkzeugen
+Weitere Aktionen
+Tipp schließen
+Ansicht wechseln
+Jedes Projekt, schön aufbewahrt
+Verfolge Reihen, Zeit, Fotos und Notizen für alles auf deinen Nadeln oder an deiner Häkelnadel.
+Jede Reihe zählt
+Ein großer Knopf zählt Reihen und Maschen. Vertan? Mit einem Tipp rückgängig.
+Anleitungen, die sich für dich erinnern
+Wiederholungszähler und Reihen-Erinnerungen sagen dir genau, wann du zu- oder abnehmen oder die Farbe wechseln musst.
+Fotos, Notizen, Zeit und Fortschritt für jedes Stück — privat auf deinem Handy gespeichert.
+Kein Konto, kein Tracking, keine Werbung
+Folie {a} von {b}
+Guten Morgen
+Guten Tag
+Guten Abend
+Deine Projekte werden geladen…
+Demnächst
+Kürzlich fertig
+Reihen diese Woche
+Zeit diese Woche
+Tage in Folge
+{a} % ggü. Vorwoche
+An {a} der letzten {b} Tage aktiv
+Fällig {x}
+Fällig in {a} Tagen
+Fällig in {a} Tagen · {b} % fertig
+Heute fällig
+Morgen fällig
+Überfällig
+Zuletzt bearbeitet
+Starte dein erstes Projekt
+Bewahre jedes angefangene Werk, jedes fertige Stück und jede Idee auf
+Neues Projekt
+Projekt erstellen
+Projekt bearbeiten
+Projekt
+Projektname *
+Gib deinem Projekt einen Namen.
+Projekt nicht gefunden
+Es wurde vielleicht gelöscht.
+Projekt erstellt
+Projekt gelöscht
+Projekt dupliziert
+Änderungen gespeichert
+Projektaktionen
+Projektbereiche
+Projektnotizen
+Projektfoto
+Duplizieren
+Als fertig markieren
+Als in Arbeit markieren
+Als in Arbeit markiert
+Fertig! Gut gemacht 🎉
+Projekt löschen
+Dieses Projekt löschen?
+„{x}“, sein Zähler, Fotos und Notizen werden endgültig entfernt.
+Das kann nicht rückgängig gemacht werden.
+Projekte suchen
+Name, Garn, Schlagwort suchen…
+Projekte sortieren
+Sortieren nach
+Zuletzt bearbeitet
+Zuletzt hinzugefügt
+Neueste zuerst
+Name (A–Z)
+Nach Status filtern
+Status
+Geplant
+In Arbeit
+Pausiert
+Fertig
+Nicht begonnen
+Technik
+Stricken
+Häkeln
+Art
+Flach (Reihen)
+In Runden
+Häkelnadel
+Nadeln
+Garn
+Anleitung
+Name der Anleitung oder Designer:in
+Schlagwörter
+Schlagwörter mit Kommas trennen.
+Geschenk, Decke, Winter
+Fälligkeitsdatum
+Begonnen
+Titelbild
+Titelfoto hinzufügen
+z. B. Sonntagsjacke
+Reihenziel
+Ziel festlegen
+Reihe {a}
+Reihe {a} von {b}
+{x} · Reihe {a} von {b}
+{x} · Reihe {a}
+{a} Projekte · {b} in Arbeit
+vor {a} Std.
+vor {a} Tagen
+{x} · vor {a} Std.
+{x} · Gerade eben
+{a} mm Häkelnadel
+{a} mm Nadeln
+{a} mm Rundnadel
+Zähler
+Notizen
+Fotos
+Details
+Reihen
+Maschen
+Zeit
+Timer
+Timer starten
+Timer pausieren
+Timer läuft
+Sitzung gespeichert
+Eine Masche hinzufügen
+Eine Masche entfernen
+Eine Reihe hinzufügen
+Eine Reihe entfernen
+Reihenzahl festlegen
+Reihen auf {a} zurücksetzen?
+Auf {a} zurücksetzen
+Verknüpfte Zähler werden auch zurückgesetzt. Du kannst es noch rückgängig machen.
+Du kannst es noch rückgängig machen.
+Zähler zurückgesetzt
+Ziel erreicht
+Gesamtzeit
+Anleitungshelfer
+Mach komplexe Anleitungen einfach.
+<b>Mach komplexe Anleitungen einfach.</b> Füge einen <b>Zähler</b> für Wiederholungen oder Teile hinzu (wie „Ohren fertig“) oder eine <b>Erinnerung</b> wie „Alle 6 Reihen zunehmen“ — wir melden uns in der richtigen Reihe.
+Tippe auf <b>+ Reihe</b>, wenn du eine Reihe fertig hast. Vertan? <b>Rückgängig</b> stellt alles wieder her.
+Zähler hinzufügen
+Erinnerung hinzufügen
+Neuer Zähler
+Zähler bearbeiten
+Zähler löschen
+Dieser Zähler wird entfernt.
+Zähler hinzugefügt
+Name
+z. B. Musterwiederholung, Ohren fertig
+Hochzählen
+Wiederholung
+Teile
+Länge der Wiederholung (Reihen)
+Wie viele Teile (z. B. 2 Ohren)
+Ziel (optional)
+Mit dem Reihenzähler verknüpfen
+Zählt mit, wenn du eine Reihe hinzufügst
+Verknüpft
+Gib dem Zähler einen Namen.
+Wert festlegen
+{x} bearbeiten
+Plus eins
+Minus eins
+Teil fertig
+Teil abschließen
+von {a} · {b} Wiederholung fertig
+von {a} · {b} Wiederholungen fertig
+von {a} · fertig
+von {a}
+Reihen · Teil {a} von {b}
+alle {a} Teile fertig
+{x}: Teil {a} von {b}
+Alle {a} {x} fertig
+Erinnerung
+Neue Erinnerung
+Erinnerung bearbeiten
+Erinnerung löschen
+Erinnerung gelöscht
+Was zu tun ist
+z. B. 4 Maschen zunehmen
+Schreib, wofür die Erinnerung ist.
+Alle … Reihen
+Ab Reihe
+Wie oft (optional)
+Leer lassen für unbegrenzt
+Alle {a} Reihe ab Reihe {b}
+Alle {a} Reihen ab Reihe {b}
+Alle {a} Reihe ab Reihe {b} · {c}-mal
+Alle {a} Reihen ab Reihe {b} · {c}-mal
+Reihe {a}: {x}
+{a}. Mal
+{a}. Mal
+{a}. Mal
+{a}. Mal
+Als Nächstes:
+Als Nächstes: {x} · Reihe {a}
+(in {a})
+Reihen {x} …
+Fokus
+Sprache
+Foto hinzufügen
+Fotos hinzufügen
+Foto
+Fotos hinzugefügt
+{a} Foto wird hinzugefügt…
+{a} Fotos werden hinzugefügt…
+Foto konnte nicht hinzugefügt werden
+Speichern fehlgeschlagen. Versuch ein kleineres Foto.
+Foto löschen
+Dieses Foto löschen?
+Foto gelöscht
+Foto öffnen
+Foto entfernen
+Das ist das Titelfoto
+Titelbild aktualisiert
+Halte deinen Fortschritt fest — das erste Foto wird zum Titelbild.
+Notiz gespeichert
+Maschenzahlen, Änderungen, Erinnerungen…
+Füge deine Anleitung hinzu
+Ein PDF oder ein Foto einer Papieranleitung. Folge ihr dann mit Zeilenmarker, Notizen und Reihenzähler.
+Weitere Anleitung hinzufügen
+Anleitung wird hinzugefügt…
+Datei konnte nicht gelesen werden. Versuch ein PDF oder ein Foto.
+Dieses PDF konnte nicht geöffnet werden
+PDF · {a} Seite · {b} Notiz
+PDF · {a} Seiten · {b} Notiz
+PDF · {a} Seite · {b} Notizen
+PDF · {a} Seiten · {b} Notizen
+Foto · {a} Notizen
+Foto · {a} Notiz
+Anleitungsleser
+Anleitungsoptionen
+Anleitung schließen
+Seite {a} von {b}
+Seite wird geladen…
+Vergrößern
+Verkleinern
+Hoch
+Runter
+Linie
+Notiz
+Zeichnen
+Marker eine Zeile hoch
+Marker eine Zeile runter
+Zieh die <b>gelbe Linie</b> zu deiner aktuellen Reihe oder tippe auf die Anleitung, um sie zu verschieben. Sie rückt mit jedem <b>+ Reihe</b> weiter.
+Tippe irgendwo auf die Anleitung, um deine Notiz zu setzen
+Neue Notiz
+Notiz bearbeiten
+Notiz {a}
+Notiz speichern
+z. B. Hier zu Farbe B wechseln
+Markergröße: Klein
+Markergröße: Mittel
+Markergröße: Groß
+Markergröße geändert
+Marker folgt den Reihen: an
+Marker folgt den Reihen: aus
+Der Marker rückt mit jeder Reihe weiter
+Der Marker bleibt stehen
+Anleitung umbenennen
+Anleitung löschen
+Diese Anleitung löschen?
+Datei, Markerposition und Notizen werden entfernt.
+Anleitung gelöscht
+Anleitung entfernt
+Diese Anleitung entfernen?
+Zeichenwerkzeuge
+Stift
+Textmarker
+Radierer
+Strich rückgängig
+Alle Zeichnungen löschen
+Alle Zeichnungen löschen?
+Alle Stift- und Textmarker-Striche auf dieser Anleitung werden entfernt.
+Zeichenerklärung oben anheften
+Andere Zeichenerklärung anheften
+Angeheftete Erklärung entfernen
+Zeichenerklärung
+Zeichenerklärung angeheftet
+Zieh über die Zeichenerklärung, um sie anzuheften
+Zieh etwas weiter, um die Erklärung auszuwählen
+rot
+blau
+grün
+schwarz
+gelb
+rosa
+türkis
+Garn aus deinem Vorrat
+Noch kein Garn verknüpft
+Öffne ein Garn im Vorrat und tippe auf „Im Projekt verwenden“
+Öffne ein Garn und tippe auf <b>Im Projekt verwenden</b>, um Knäuel zu reservieren. So siehst du immer, was wirklich frei ist.
+Behalte jedes Knäuel im Blick und nutze die Strickrechner
+Garn suchen
+Marke, Farbe, Faser suchen…
+Garn sortieren
+Meiste Knäuel
+Marke (A–Z)
+Garn hinzufügen
+Garn bearbeiten
+Garn löschen
+Dieses Garn löschen?
+„{x}“ wird aus deinem Vorrat entfernt.
+Garn gelöscht
+Zum Vorrat hinzugefügt
+Zum Vorrat hinzufügen
+Garnname
+z. B. Merino DK
+Marke
+z. B. Hearthside
+Füge eine Marke oder einen Garnnamen hinzu.
+Marke, Stärke, Farbe
+Farbe
+Farbname
+Farbe {x}
+Beliebige Farbe wählen
+z. B. Rost, 2311
+Stärke
+Faser
+z. B. 80 % Wolle
+Farbpartie
+Knäuel
+Pro Knäuel
+Lauflänge pro Knäuel (m)
+Lauflänge pro Knäuel (yd)
+Gramm pro Knäuel
+Von der Banderole, z. B. 100
+Aufbewahrt in
+z. B. Blaue Kiste, Regal 2
+Ein Knäuel hinzufügen
+Ein halbes Knäuel entfernen
+Im Projekt verwenden
+In einem Projekt verwenden
+Verwendet in
+Reservieren
+Für das Projekt reserviert
+Aus dem Projekt freigeben
+Zurück in den Vorrat
+Erstelle zuerst ein Projekt
+Noch nicht verwendet
+Knäuel
+Knäuel im Vorrat
+{a} Knäuel · {b} m
+{a} Knäuel · {b} m
+{a} Knäuel · {b} yd
+{a} Knäuel · {b} yd
+{x} · {a} Knäuel
+{x} · {a} Knäuel · {b} yd
+{x} · {a} Knäuel · {b} yd
+{a} von {b} Knäueln in Gebrauch
+{a} Knäuel
+{a} in Gebrauch
+{a} frei
+{a} m frei
+{a} yd frei
+{a} Knäuel frei in deinem Vorrat
+{a} m · {b} g
+{a} yd · {b} g
+m insgesamt nötig
+yd insgesamt nötig
+insgesamt
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super Bulky
+Einkaufsliste
+Zur Einkaufsliste hinzufügen
+Zur Einkaufsliste hinzugefügt
+Garn, Nadeln, Knöpfe hinzufügen…
+{a} zu kaufen
+Gekauft
+Gekaufte entfernen
+Noch nichts zu kaufen
+Füge hier Dinge hinzu oder öffne ein Garn und wähle „Zur Einkaufsliste hinzufügen“.
+Rechner und Kurzreferenzen
+Maschenprobe-Rechner
+Wie viele Maschen und Reihen für deine Größe
+Gleichmäßig zu- und abnehmen
+Genaue Anleitung, um Änderungen über eine Reihe zu verteilen
+Garn ersetzen
+Wie viele Knäuel deines Garns du kaufen musst
+Nadel- und Häkelnadelgrößen
+Metrische, US- und UK-Größen nebeneinander
+Einheitenrechner
+Zentimeter, Zoll, Yards, Gramm und Unzen
+Häkelbegriffe US ↔ UK
+Verwechsle nie wieder Stäbchen und Doppelstäbchen
+Abkürzungen und Symbole
+Jede Anleitungsabkürzung oder jedes Diagrammsymbol nachschlagen
+Farbpalette aus einem Foto
+Garnfarben aus jedem Bild ziehen
+Miss deine Maschenprobe über {a} cm.
+Miss deine Maschenprobe über {a} Zoll.
+Maschen auf {a} cm
+Maschen auf {a} Zoll
+Reihen auf {a} cm
+Reihen auf {a} Zoll
+Gewünschte Breite (cm)
+Gewünschte Breite (Zoll)
+Gewünschte Länge (cm)
+Gewünschte Länge (Zoll)
+Maschen anschlagen
+Reihen stricken
+Für {a} × {b} cm. Füge Randmaschen hinzu, die deine Anleitung braucht.
+Für {a} × {b} Zoll. Füge Randmaschen hinzu, die deine Anleitung braucht.
+Anleitung anpassen
+Deine Maschenprobe weicht von der Anleitung ab? Rechne die Maschenzahlen um.
+Anleitung: Maschen auf {a} cm
+Anleitung: Maschen auf {a} Zoll
+Du: Maschen auf {a} cm
+Du: Maschen auf {a} Zoll
+Maschenzahl in der Anleitung
+Maschen bei deiner Maschenprobe
+Verwende das überall, wo die Anleitung {a} Maschen sagt.
+Maschen jetzt
+{a} Maschen gleichmäßig zunehmen →
+{a} Maschen gleichmäßig abnehmen →
+{a} M. gleichmäßig zunehmen
+Maschen
+{x} — {a}-mal wiederholen
+M1 = eine Masche zunehmen. K2tog = zwei Maschen rechts zusammenstricken (Abnahme). Beim Häkeln lies „K“ als „1 Masche in jede“, M1 als „2 Maschen in die nächste“ und K2tog als „2 zusammen abmaschen“.
+Laut Anleitung:
+Dein Garn:
+Angegebene Knäuel
+Sicherheitsreserve
+Knäuel zu kaufen
+Genau {a} Knäuel, aufgerundet mit deiner Reserve.
+Ersetze nur durch Garn gleicher Stärke und prüfe die Maschenprobe. Kauf wenn möglich aus einer Farbpartie.
+Stricknadeln
+Häkelnadeln
+Die Größen folgen der Tabelle des Craft Yarn Council. Marken können leicht abweichen; die metrische Größe ist am zuverlässigsten.
+Länge
+Einheiten
+Metrisch
+Imperial
+Dieselbe Masche kann verschiedene Namen haben. Prüfe, welche Begriffe deine Anleitung nutzt — meist steht es oben.
+feste Masche
+Stäbchen
+halbes Stäbchen
+Doppelstäbchen
+Dreifachstäbchen
+Doppelstäbchen (dreifach)
+Vierfachstäbchen
+halbes Doppelstäbchen
+Kettmasche
+Umschlag
+Umschlag
+überspringen
+überspringen
+Spannung
+Maschenprobe
+abketten
+abketten
+Häkelschrift-Symbole
+Keine Treffer
+Foto auswählen
+Ein Sonnenuntergang, eine Blume, ein Zimmer, das du liebst — wir finden seine Farben
+{x} kopiert
+Dieses Foto konnte nicht gelesen werden
+Dein Foto
+Abwechselnd
+Ungefähr
+Anfang
+Abketten — den Rand schließen, damit nichts aufribbelt
+Kontrastfarbe
+Luftmasche
+Luftmaschenbogen — die Lücke unter einer Luftmaschenkette
+Anschlagen
+Weiter
+Stäbchen (US) · treble in UK-Begriffen
+Abnahme — macht die Reihe schmaler
+Nadelspiel
+Doppelstäbchen (US)
+Nur vorderes Maschenglied
+Nur hinteres Maschenglied
+Folgend
+Halbes Stäbchen (US) · half treble in UK
+Zunahme — macht die Reihe breiter
+Rechts
+Zwei rechts zusammenstricken — rechtsgeneigte Abnahme
+Vorderes und hinteres Maschenglied derselben Masche stricken — eine Zunahme
+Linke Nadel
+Maschenmarkierer
+Masche zunehmen — Querfaden aufnehmen und abstricken
+Links geneigte Zunahme
+Rechts geneigte Zunahme
+Hauptfarbe
+Magischer Ring — verstellbarer Anfang für Runden
+Links
+Zwei links zusammenstricken — eine Abnahme
+Markierer setzen
+Abgehobene Masche überziehen
+Übrig
+Runde
+Rechte Nadel
+Vorderseite — die sichtbare Seite
+Feste Masche (US) · double crochet in UK
+Zwei feste Maschen zusammen abmaschen — eine Abnahme
+Abheben
+Kettmasche
+Markierer abheben
+Zwischenraum
+Abheben, abheben, stricken — linksgeneigte Abnahme
+Masche(n)
+Glatt rechts — Hinreihen rechts, Rückreihen links
+Durchs hintere Maschenglied
+Zusammen
+Doppelstäbchen (US) · double treble in UK
+Rückseite — die Innenseite
+Faden hinter der Arbeit
+Faden vor der Arbeit
+Umschlag
+Unsichtbare Abnahme — durch die vorderen Glieder, sauber bei Amigurumi
+Reliefstäbchen von vorne
+Reliefstäbchen von hinten
+Puff-Masche — mehrere lockere Schlingen zusammen abgemascht
+Noppe — mehrere unfertige Maschen zusammen abgemascht
+Picot — kleine Zierschlinge aus Luftmaschen
+Zopf — Maschen mit Hilfsnadel gekreuzt
+Zopf 4 vorne — 2 M. vor der Arbeit
+Zopf 4 hinten — 2 M. hinter der Arbeit
+Wickeln und wenden — für verkürzte Reihen
+Maschenprobe (Spannung) — Maschen und Reihen auf 10 cm / 4 Zoll
+Dein Handarbeiten in Zahlen
+Dein Verlauf, Serien und Sicherungen mit einem Tipp
+Letzte 7 Tage
+Letzte 30 Tage
+Letzte 12 Monate
+Nach Monat
+Gesamter Zeitraum
+Woche
+Monat
+Jahr
+Aufgewendete Zeit
+Zeit pro Projekt
+gezählte Reihen
+aktive Tage
+aktuelle Serie
+längste Serie
+fertige Projekte
+pro fertigem Projekt
+Aktivität der letzten {a} Wochen
+{x}: {a} Reihen
+{x}: {a} Min.
+{x}: {a} Std. {b} Min.
+{a} Std. {b} Min.
+{a} Min.
+{a} Std. {b} Min. · {c} Reihen
+{a} Min. · {b} Reihen
+{a} Tage
+{a} Monate
+Tag
+Tage
+Reihen
+Garn
+Zähler
+Erinnerung
+Handarbeit
+fertig
+Darstellung
+Design
+Hell
+Dunkel
+System
+Sprache
+Automatisch (Gerätesprache)
+Die Übersetzungen sind neu — sag uns, wenn etwas seltsam klingt.
+Vibration
+Vibriert bei jeder Reihe, stärker bei Erinnerungen
+Bildschirm anlassen
+Solange ein Projekt geöffnet ist
+Imperial (yd, Zoll)
+Metrisch (m, cm)
+Für Garnlängen und Werkzeuge
+Deine Daten
+Alles wird privat auf diesem Gerät gespeichert. Erstelle eine Sicherung, bevor du das Handy wechselst.
+Sicherung exportieren
+{a} Projekte mit Fotos und Anleitungen in einer Datei
+{a} Projekte mit Fotos und Anleitungen in einer Datei · Pro
+Sicherung wird vorbereitet…
+Sicherung in deinen Downloads gespeichert
+Sicherung konnte nicht erstellt werden
+Aus Sicherung wiederherstellen
+Fügt Projekte aus einer Loopkeeper-Sicherungsdatei hinzu
+{a} Projekt wiederherstellen?
+{a} Projekte wiederherstellen?
+Sie werden neben deinen aktuellen Projekten hinzugefügt.
+Sicherung wiederhergestellt
+Diese Datei ist keine Loopkeeper-Sicherung
+Diese Datei ist zu groß für eine Loopkeeper-Sicherung
+Beispielprojekte entfernen
+Beispielprojekte entfernen?
+Nur die Beispielprojekte werden entfernt. Deine eigenen Projekte bleiben.
+{a} Beispiele zum Entfernen
+Beispiele entfernt
+Willkommensbildschirme erneut zeigen
+Über
+Von Ravenmoor Labs
+Datenschutzerklärung
+Datenschutz
+Nutzungsbedingungen
+Kontakt
+Speichern fehlgeschlagen
+Loopkeeper Pro
+Du hast Loopkeeper Pro
+Upgrade auf Loopkeeper Pro
+Teste Loopkeeper Pro {a} Tage kostenlos
+Unbegrenzte Projekte, Anleitungsleser, Vorrat und mehr
+Unbegrenzte Projekte, Anleitungsleser, Garnvorrat und mehr
+Platz für jedes Projekt
+Unbegrenzte Projekte
+Unbegrenzte Zähler und Erinnerungen
+PDF-Anleitungen mit Reihenmarker und Notizen öffnen
+Wiederholungen, verknüpfte Zähler und Reihen-Hinweise für komplexe Anleitungen
+Garnvorrat und Werkzeuge
+Volle Statistik und Sicherungen
+Wähle einen Tarif
+Jährlich
+Monatlich
+Lebenslang
+Bester Preis
+Einmal zahlen, für immer behalten
+Jederzeit kündbar
+/ Monat
+/ Jahr
+{price} / Monat
+{a} Tage kostenlos testen
+Monatlich abonnieren
+{a} Tage kostenlos, danach {price} pro Jahr. Kündige vor Ende der Testphase in Google Play, dann zahlst du nichts.
+{price} pro Monat. Verlängert sich automatisch, bis du in Google Play kündigst.
+Käufe wiederherstellen
+Abo verwalten
+Käufe funktionieren in der Google-Play-Version von Loopkeeper
+Öffne die Google-Play-Version, um Käufe wiederherzustellen
+Der Kauf hat nicht geklappt. Bitte versuch es noch einmal.
+Willkommen bei Loopkeeper Pro!
+Der kostenlose Tarif enthält {a} Projekte. Mit Pro unbegrenzt viele.
+Der kostenlose Tarif enthält {a} zusätzlichen Zähler pro Projekt.
+Der kostenlose Tarif enthält {a} Erinnerung pro Projekt.
+Sicherungen sind Teil von Loopkeeper Pro.
+Diese Funktion ist Teil von Loopkeeper Pro.
+Vorschaumodus (zum Testen)
+Der Vorschaumodus ist zum Testen an.
+Ich höre zu…
+Mikrofon aus
+Etwas ist schiefgelaufen
+Erneut versuchen
+Seite nicht gefunden
+Zählen
+In diesem Browser ist kein Speicher verfügbar, Änderungen werden nicht behalten.
+{a} Projekt mit Fotos und Anleitungen in einer Datei
+Stricken {a} %
+Häkeln {a} %
+{x} · {y}
+Fertig {x}
+Von der Banderole, z. B. {a}
+z. B. {a} % Wolle
+z. B. {a} Maschen zunehmen
+z. B. Rost, {a}
+{x} ✓
+Reserviere Knäuel für ein Projekt, damit du weißt, was wirklich frei ist
+Maschen für eine Größe
+Benötigte Maschen
+Aktiv
+Haupt
+Rückgängig
+einmal
+in Reihe {a}
+Knäuel frei
+−{a} Reihe
+· {a} Min.
+· {a} Std. {b} Min.
++ Reihe
+Decke
+Jacke
+Mütze
+Spielzeug
+Geschenk
+Reihe
+von {a} · noch {b}

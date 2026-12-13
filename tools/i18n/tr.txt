@@ -1,0 +1,739 @@
+Kapat
+Sıra
+Bir sıra ekle
+−1 sıra
+Geri al
+/ {goal}
+Sonraki
+{row}. sıra
+Odak modu
+Sıra saymak için herhangi bir yere dokun
+Odak
+Sesli sayma
+Dinliyorum — “sonraki”, “geri” ya da “geri al” de
+Sesle saymak için mikrofon izni ver
+Sesli sayma için Android’de Google Chrome gerekir
+sonraki, artı, sıra, ekle, yukarı, say, evet, tamam, bir, ileri
+geri, eksi, aşağı, önceki, çıkar
+geri al, hay aksi, iptal, vazgeç
+Ana sayfa
+Projeler
+Stok
+Araçlar
+İstatistik
+Ayarlar
+Geri
+İptal
+Kaydet
+Değişiklikleri kaydet
+Kaydedildi
+Kaydediliyor…
+Otomatik kaydedilir
+Sil
+Kaldır
+Yeniden adlandır
+Düzenle
+Ekle
+Tamam
+Devam
+Sonraki
+Atla
+Aç
+Kapat
+Kopyala
+Ara
+Daha fazla
+Daha az
+Ayarla
+Sıfırla
+Geri yükle
+Temizle
+İsteğe bağlı
+Hiçbiri
+Tümü
+Bugün
+Az önce
+Toplam
+Başlayalım
+Bugün başla
+Uygulamaya dön
+Projelere dön
+Stoğa dön
+Araçlara dön
+Diğer işlemler
+İpucunu kapat
+Görünümü değiştir
+Her proje, özenle saklanır
+Şişindeki ya da tığındaki her iş için sıraları, süreyi, fotoğrafları ve notları takip et.
+Her sıra kayıt altında
+Tek büyük düğme sıraları ve ilmekleri sayar. Hata mı yaptın? Tek dokunuşla geri al.
+Senin yerine hatırlayan kalıplar
+Tekrar sayaçları ve sıra hatırlatmaları ne zaman artırıp eksilteceğini ya da renk değiştireceğini tam olarak söyler.
+Her parça için fotoğraflar, notlar, süre ve ilerleme — telefonunda gizli olarak saklanır.
+Hesap yok, takip yok, reklam yok
+Slayt {a} / {b}
+Günaydın
+İyi günler
+İyi akşamlar
+Projelerin yükleniyor…
+Yaklaşanlar
+Son bitenler
+Bu hafta sıra
+Bu hafta süre
+Gün serisi
+Geçen haftaya göre {a}%
+Son {b} günün {a} günü aktif
+Teslim {x}
+{a} gün içinde teslim
+{a} gün içinde teslim · %{b} bitti
+Teslim bugün
+Teslim yarın
+Gecikti
+Son çalışma
+İlk projeni başlat
+Devam eden her işi, biten her parçayı ve her fikri sakla
+Yeni proje
+Proje oluştur
+Projeyi düzenle
+Proje
+Proje adı *
+Projene bir ad ver.
+Proje bulunamadı
+Silinmiş olabilir.
+Proje oluşturuldu
+Proje silindi
+Proje kopyalandı
+Değişiklikler kaydedildi
+Proje işlemleri
+Proje bölümleri
+Proje notları
+Proje fotoğrafı
+Kopyasını oluştur
+Bitti olarak işaretle
+Devam ediyor olarak işaretle
+Devam ediyor olarak işaretlendi
+Bitti! Tebrikler 🎉
+Projeyi sil
+Bu proje silinsin mi?
+“{x}”, sayacı, fotoğrafları ve notlarıyla birlikte kalıcı olarak silinecek.
+Bu işlem geri alınamaz.
+Projelerde ara
+Ad, iplik, etiket ara…
+Projeleri sırala
+Sıralama
+Son çalışılan
+Son eklenen
+En yeni önce
+Ad (A–Z)
+Duruma göre filtrele
+Durum
+Planlandı
+Devam ediyor
+Duraklatıldı
+Bitti
+Başlanmadı
+Teknik
+Örgü
+Tığ
+Tür
+Düz (sıra sıra)
+Yuvarlak
+Tığ
+Şiş
+İplik
+Kalıp
+Kalıp adı ya da tasarımcı
+Etiketler
+Etiketleri virgülle ayır.
+hediye, battaniye, kış
+Teslim tarihi
+Başlangıç
+Kapak
+Kapak fotoğrafı ekle
+ör. Pazar hırkası
+Sıra hedefi
+Hedef belirle
+{a}. sıra
+Sıra {a} / {b}
+{x} · Sıra {a} / {b}
+{x} · {a}. sıra
+{a} proje · {b} devam ediyor
+{a} sa önce
+{a} gün önce
+{x} · {a} sa önce
+{x} · Az önce
+{a} mm tığ
+{a} mm şiş
+{a} mm misinalı şiş
+Sayaç
+Notlar
+Fotoğraflar
+Ayrıntılar
+Sıra
+İlmek
+Süre
+Zamanlayıcı
+Zamanlayıcıyı başlat
+Zamanlayıcıyı duraklat
+Zamanlayıcı çalışıyor
+Oturum kaydedildi
+Bir ilmek ekle
+Bir ilmek çıkar
+Bir sıra ekle
+Bir sıra çıkar
+Sıra sayısını ayarla
+Sıralar {a} olarak sıfırlansın mı?
+{a} olarak sıfırla
+Bağlı sayaçlar da sıfırlanır. Yine de geri alabilirsin.
+Yine de geri alabilirsin.
+Sayaç sıfırlandı
+Hedefe ulaşıldı
+toplam süre
+Kalıp yardımcıları
+Karmaşık kalıpları kolaylaştır.
+<b>Karmaşık kalıpları kolaylaştır.</b> Tekrarlar ya da parçalar için (“Yapılan kulaklar” gibi) bir <b>sayaç</b> veya “Her 6 sırada bir artır” gibi bir <b>hatırlatma</b> ekle — doğru sırada seni uyaralım.
+Her sırayı bitirdiğinde <b>+ Sıra</b>’ya dokun. Hata mı yaptın? <b>Geri al</b> her şeyi eski haline getirir.
+Sayaç ekle
+Hatırlatma ekle
+Yeni sayaç
+Sayacı düzenle
+Sayacı sil
+Bu sayaç kaldırılacak.
+Sayaç eklendi
+Ad
+ör. Kalıp tekrarı, Yapılan kulaklar
+Yukarı say
+Tekrar
+Parçalar
+Tekrar uzunluğu (sıra)
+Kaç parça (ör. 2 kulak)
+Hedef (isteğe bağlı)
+Sıra sayacına bağla
+Sıra eklediğinde o da artar
+Bağlı
+Sayaca bir ad ver.
+Değeri ayarla
+{x} düzenle
+Bir artır
+Bir azalt
+Parça bitti
+Parçayı bitir
+/ {a} · {b} tekrar bitti
+/ {a} · {b} tekrar bitti
+/ {a} · bitti
+/ {a}
+sıra · parça {a} / {b}
+{a} parçanın hepsi bitti
+{x}: parça {a} / {b}
+{a} {x} tamamlandı
+Hatırlatma
+Yeni hatırlatma
+Hatırlatmayı düzenle
+Hatırlatmayı sil
+Hatırlatma silindi
+Ne yapılacak
+ör. 4 ilmek artır
+Hatırlatmanın ne için olduğunu yaz.
+Her … sırada
+Başlangıç sırası
+Kaç kez (isteğe bağlı)
+Sınırsız için boş bırak
+{b}. sıradan itibaren her {a} sırada
+{b}. sıradan itibaren her {a} sırada
+{b}. sıradan itibaren her {a} sırada · {c} kez
+{b}. sıradan itibaren her {a} sırada · {c} kez
+{a}. sıra: {x}
+{a}. kez
+{a}. kez
+{a}. kez
+{a}. kez
+Sıradaki:
+Sıradaki: {x} · {a}. sıra
+({a} sıra sonra)
+Sıralar {x} …
+Odak
+Ses
+Fotoğraf ekle
+Fotoğraf ekle
+Fotoğraf
+Fotoğraflar eklendi
+{a} fotoğraf ekleniyor…
+{a} fotoğraf ekleniyor…
+Fotoğraf eklenemedi
+Kaydedilemedi. Daha küçük bir fotoğraf dene.
+Fotoğrafı sil
+Bu fotoğraf silinsin mi?
+Fotoğraf silindi
+Fotoğrafı aç
+Fotoğrafı kaldır
+Bu kapak fotoğrafı
+Kapak güncellendi
+İlerlemeni fotoğrafla — ilk fotoğraf kapak olur.
+Not kaydedildi
+İlmek sayıları, değişiklikler, hatırlatmalar…
+Kalıbını ekle
+PDF ya da kâğıt kalıbın fotoğrafı. Sonra satır vurgulayıcı, notlar ve sıra sayacıyla takip et.
+Başka kalıp ekle
+Kalıp ekleniyor…
+Dosya okunamadı. PDF ya da fotoğraf dene.
+Bu PDF açılamadı
+PDF · {a} sayfa · {b} not
+PDF · {a} sayfa · {b} not
+PDF · {a} sayfa · {b} not
+PDF · {a} sayfa · {b} not
+Fotoğraf · {a} not
+Fotoğraf · {a} not
+Kalıp okuyucu
+Kalıp seçenekleri
+Kalıbı kapat
+Sayfa {a} / {b}
+Sayfa yükleniyor…
+Yakınlaştır
+Uzaklaştır
+Yukarı
+Aşağı
+Çizgi
+Not
+Çiz
+Vurgulayıcıyı bir satır yukarı al
+Vurgulayıcıyı bir satır aşağı al
+<b>Sarı çizgiyi</b> bulunduğun sıraya sürükle ya da taşımak için kalıba dokun. Her <b>+ Sıra</b>’da bir satır aşağı iner.
+Notunu koymak için kalıpta herhangi bir yere dokun
+Yeni not
+Notu düzenle
+Not {a}
+Notu kaydet
+ör. Burada B rengine geç
+Vurgulayıcı boyutu: Küçük
+Vurgulayıcı boyutu: Orta
+Vurgulayıcı boyutu: Büyük
+Vurgulayıcı boyutu değişti
+Vurgulayıcı sıraları takip eder: açık
+Vurgulayıcı sıraları takip eder: kapalı
+Vurgulayıcı her sırada ilerler
+Vurgulayıcı yerinde kalır
+Kalıbı yeniden adlandır
+Kalıbı sil
+Bu kalıp silinsin mi?
+Dosya, vurgulayıcı konumu ve notlar kaldırılacak.
+Kalıp silindi
+Kalıp kaldırıldı
+Bu kalıp kaldırılsın mı?
+Çizim araçları
+Kalem
+Fosforlu kalem
+Silgi
+Çizgiyi geri al
+Tüm çizimleri temizle
+Tüm çizimler temizlensin mi?
+Bu kalıptaki tüm kalem ve fosforlu kalem izleri silinecek.
+Sembol açıklamasını üste sabitle
+Başka bir sembol açıklaması sabitle
+Sabitlenen açıklamayı kaldır
+Sembol açıklaması
+Sembol açıklaması sabitlendi
+Sabitlemek için sembol açıklamasının üzerinde sürükle
+Açıklamayı seçmek için biraz daha sürükle
+kırmızı
+mavi
+yeşil
+siyah
+sarı
+pembe
+turkuaz
+Stoğundaki iplikler
+Henüz bağlı iplik yok
+Stoğundan bir iplik aç ve “Projede kullan”a dokun
+Bir iplik aç ve çileleri ayırmak için <b>Projede kullan</b>’a dokun. Gerçekte ne kadar boşta olduğunu hep göreceksin.
+Her çileyi takip et ve örgü hesaplayıcılarını kullan
+İplik ara
+Marka, renk, elyaf ara…
+İplikleri sırala
+En çok çile
+Marka (A–Z)
+İplik ekle
+İpliği düzenle
+İpliği sil
+Bu iplik silinsin mi?
+“{x}” stoğundan kaldırılacak.
+İplik silindi
+Stoğa eklendi
+Stoğa ekle
+İplik adı
+ör. Merino DK
+Marka
+ör. Hearthside
+Bir marka ya da iplik adı ekle.
+Marka, kalınlık, renk
+Renk
+Renk adı
+Renk {x}
+Herhangi bir renk seç
+ör. Kiremit, 2311
+Kalınlık
+Elyaf
+ör. %80 yün
+Boya partisi
+Çile
+Çile başına
+Çile başına uzunluk (m)
+Çile başına uzunluk (yd)
+Çile başına gram
+Etiketten, ör. 100
+Nerede duruyor
+ör. Mavi kutu, 2. raf
+Bir çile ekle
+Yarım çile çıkar
+Projede kullan
+Bir projede kullan
+Kullanıldığı yer
+Ayır
+Proje için ayrıldı
+Projeden serbest bırak
+Stoğa geri bırakıldı
+Önce bir proje oluştur
+Henüz kullanılmadı
+çile
+stoktaki çile
+{a} çile · {b} m
+{a} çile · {b} m
+{a} çile · {b} yd
+{a} çile · {b} yd
+{x} · {a} çile
+{x} · {a} çile · {b} yd
+{x} · {a} çile · {b} yd
+{b} çilenin {a} tanesi kullanımda
+{a} çile
+{a} kullanımda
+{a} boşta
+{a} m boşta
+{a} yd boşta
+Stoğunda {a} çile boşta
+{a} m · {b} g
+{a} yd · {b} g
+m toplam gerekli
+yd toplam gerekli
+toplam
+Dantel (Lace)
+Fingering
+Sport
+DK
+Worsted
+Aran
+Kalın (Bulky)
+Çok kalın (Super bulky)
+Alışveriş listesi
+Alışveriş listesine ekle
+Alışveriş listesine eklendi
+İplik, şiş, düğme ekle…
+{a} alınacak
+Alındı
+Alınanları temizle
+Henüz alınacak bir şey yok
+Buraya ekle ya da bir iplik açıp “Alışveriş listesine ekle”yi seç.
+Hesaplayıcılar ve hızlı başvuru
+Örnek (gauge) hesaplayıcı
+Ölçün için kaç ilmek ve sıra gerekir
+Eşit aralıklarla artırma ve eksiltme
+Değişiklikleri sıraya yaymak için kesin talimatlar
+İplik değiştirme
+Kendi ipliğinden kaç çile alman gerekir
+Şiş ve tığ numaraları
+Metrik, ABD ve İngiltere numaraları yan yana
+Birim çevirici
+Santimetre, inç, yarda, gram ve ons
+ABD ↔ İngiltere tığ terimleri
+Bir daha çift ve üç zincirli karıştırma
+Kısaltmalar ve semboller
+Her kalıp kısaltmasını ya da grafik sembolünü bul
+Fotoğraftan renk paleti
+Herhangi bir resimden iplik renklerini çıkar
+Örnek parçanı {a} cm üzerinden ölç.
+Örnek parçanı {a} inç üzerinden ölç.
+{a} cm’deki ilmek
+{a} inçteki ilmek
+{a} cm’deki sıra
+{a} inçteki sıra
+İstediğin genişlik (cm)
+İstediğin genişlik (inç)
+İstediğin uzunluk (cm)
+İstediğin uzunluk (inç)
+başlanacak ilmek
+örülecek sıra
+{a} × {b} cm için. Kalıbının istediği kenar ilmeklerini ekle.
+{a} × {b} inç için. Kalıbının istediği kenar ilmeklerini ekle.
+Kalıbı uyarla
+Örneğin kalıptan farklı mı? İlmek sayılarını çevir.
+Kalıp: {a} cm’deki ilmek
+Kalıp: {a} inçteki ilmek
+Sen: {a} cm’deki ilmek
+Sen: {a} inçteki ilmek
+Kalıptaki ilmek sayısı
+senin örneğine göre ilmek
+Kalıp {a} ilmek dediği her yerde bunu kullan.
+Şu anki ilmek
+{a} ilmeği eşit aralıklarla artır →
+{a} ilmeği eşit aralıklarla eksilt →
+{a} ilmeği eşit aralıklarla artır
+ilmek
+{x} — {a} kez tekrarla
+M1 = bir ilmek artır. K2tog = iki ilmeği birlikte ör (eksiltme). Tığda “K”yi “her birine 1 ilmek”, M1’i “sonrakine 2 ilmek”, K2tog’u “2’sini birlikte ör” olarak oku.
+Kalıptan:
+Senin ipliğin:
+Kalıbın istediği çile
+Güvenlik payı
+alınacak çile
+Tam olarak {a} çile, payınla yukarı yuvarlandı.
+Aynı kalınlıktaki iplikleri değiştir ve örnek parçayla kontrol et. Mümkünse aynı boya partisinden al.
+Örgü şişleri
+Tığlar
+Numaralar Craft Yarn Council tablosuna göredir. Markalar biraz farklı olabilir; en güvenilir olan metrik numaradır.
+Uzunluk
+Birimler
+Metrik
+İngiliz
+Aynı ilmeğin farklı adları olabilir. Kalıbının hangi terimleri kullandığına bak — genelde en üstte yazar.
+sık iğne
+tek zincirli (çubuk)
+yarım çubuk
+çift zincirli
+üç zincirli
+çift zincirli (üçlü)
+dört zincirli
+yarım çift zincirli
+zincir geçme (kör ilmek)
+iplik atma
+iplik atma
+atla
+atla
+gerginlik
+örnek (gauge)
+ilmek kapama
+ilmek kapama
+Tığ grafik sembolleri
+Eşleşme yok
+Bir fotoğraf seç
+Bir gün batımı, bir çiçek, sevdiğin bir oda — renklerini biz bulalım
+{x} kopyalandı
+Bu fotoğraf okunamadı
+Fotoğrafın
+Dönüşümlü
+Yaklaşık
+Başlangıç
+İlmek kapama — kenar sökülmesin diye bitiş
+Kontrast renk
+Zincir
+Zincir boşluğu — zincirin altındaki aralık
+İlmek başlangıcı (atma)
+Devam et
+Çubuk (ABD) · İngiltere’de treble
+Eksiltme — sırayı daralt
+Çift uçlu şişler
+Çift zincirli (ABD)
+Yalnızca ön ilmek
+Yalnızca arka ilmek
+Takip eden
+Yarım çubuk (ABD) · İngiltere’de half treble
+Artırma — sırayı genişlet
+Düz ilmek
+İki ilmeği birlikte düz ör — sağa yatık eksiltme
+Aynı ilmeğin önünden ve arkasından ör — artırma
+Sol (şiş)
+İşaretleyici
+Bir ilmek artır — ilmekler arasındaki ipi kaldırıp ör
+Sola artırma — sola yatık artırma
+Sağa artırma — sağa yatık artırma
+Ana renk
+Sihirli halka — yuvarlak örgü için ayarlanabilir başlangıç
+Ters ilmek
+İki ilmeği birlikte ters ör — eksiltme
+İşaretleyici tak
+Kaydırılan ilmeği üzerinden geçir
+Kalan
+Tur
+Sağ (şiş)
+Ön yüz — görünen taraf
+Sık iğne (ABD) · İngiltere’de double crochet
+İki sık iğneyi birlikte ör — eksiltme
+Kaydır
+Zincir geçme (kör ilmek)
+İşaretleyiciyi kaydır
+Boşluk
+Kaydır, kaydır, ör — sola yatık eksiltme
+İlmek(ler)
+Jarse — ön yüzde düz, arka yüzde ters
+Arka ilmekten
+Birlikte
+Çift zincirli (ABD) · İngiltere’de double treble
+Ters yüz — iç taraf
+İplik arkadayken
+İplik öndeyken
+İplik atma
+Görünmez eksiltme — ön ilmeklerden, amigurumide düzgün durur
+Ön kabartma çubuk
+Arka kabartma çubuk
+Patlamış mısır (puff) — birlikte çekilen gevşek ilmekler
+Bobble — birlikte kapatılan yarım ilmekler
+Pikot — zincirlerden küçük süs halkası
+Burgu — saç örgüsü şişiyle çaprazlanan ilmekler
+Burgu 4 ön — 2 ilmek önde tutulur
+Burgu 4 arka — 2 ilmek arkada tutulur
+Sar ve dön — kısa sıralar için
+Örnek (gerginlik) — 10 cm / 4 inçteki ilmek ve sıra
+Sayılarla el işin
+El işi geçmişin, serilerin ve tek dokunuşla yedekler
+Son 7 gün
+Son 30 gün
+Son 12 ay
+Aylara göre
+Tüm zamanlar
+Hafta
+Ay
+Yıl
+Harcanan süre
+Projeye göre süre
+sayılan sıra
+aktif gün
+mevcut seri
+en uzun seri
+biten proje
+biten proje başına
+Son {a} haftadaki etkinlik
+{x}: {a} sıra
+{x}: {a} dk
+{x}: {a} sa {b} dk
+{a} sa {b} dk
+{a} dk
+{a} sa {b} dk · {c} sıra
+{a} dk · {b} sıra
+{a} gün
+{a} ay
+gün
+gün
+sıra
+iplik
+sayaç
+hatırlatma
+el işi
+bitti
+Görünüm
+Tema
+Açık
+Koyu
+Sistem
+Dil
+Otomatik (cihaz dili)
+Çeviriler yeni — tuhaf görünen bir şey olursa bize yaz.
+Titreşim
+Her sırada titreşir, hatırlatmalarda daha güçlü
+Ekranı açık tut
+Bir proje açıkken
+İngiliz (yd, inç)
+Metrik (m, cm)
+İplik uzunlukları ve araçlar için
+Verilerin
+Her şey bu cihazda gizli olarak saklanır. Telefon değiştirmeden önce yedek al.
+Yedeği dışa aktar
+{a} proje, fotoğraf ve kalıplarıyla tek dosyada
+{a} proje, fotoğraf ve kalıplarıyla tek dosyada · Pro
+Yedek hazırlanıyor…
+Yedek indirilenlere kaydedildi
+Yedek oluşturulamadı
+Yedekten geri yükle
+Bir Loopkeeper yedek dosyasından proje ekler
+{a} proje geri yüklensin mi?
+{a} proje geri yüklensin mi?
+Mevcut projelerinin yanına eklenecekler.
+Yedek geri yüklendi
+Bu dosya bir Loopkeeper yedeği değil
+Bu dosya Loopkeeper yedeği olamayacak kadar büyük
+Örnek projeleri kaldır
+Örnek projeler kaldırılsın mı?
+Yalnızca örnek projeler kaldırılır. Kendi projelerin kalır.
+Temizlenecek {a} örnek
+Örnekler kaldırıldı
+Karşılama ekranlarını yeniden göster
+Hakkında
+Ravenmoor Labs tarafından yapıldı
+Gizlilik politikası
+Gizlilik
+Koşullar
+İletişim
+Kaydedilemedi
+Loopkeeper Pro
+Loopkeeper Pro kullanıyorsun
+Loopkeeper Pro’ya geç
+Loopkeeper Pro’yu {a} gün ücretsiz dene
+Sınırsız proje, kalıp okuyucu, stok ve daha fazlası
+Sınırsız proje, kalıp okuyucu, iplik stoğu ve daha fazlası
+Her projeye yer aç
+Sınırsız proje
+Sınırsız sayaç ve hatırlatma
+PDF kalıpları satır vurgulayıcı ve notlarla aç
+Karmaşık kalıplar için tekrarlar, bağlı sayaçlar ve sıra uyarıları
+İplik stoğu ve araçlar
+Tüm istatistikler ve yedekler
+Bir plan seç
+Yıllık
+Aylık
+Ömür boyu
+En avantajlı
+Bir kez öde, sonsuza dek kullan
+İstediğin zaman iptal et
+/ ay
+/ yıl
+{price} / ay
+{a} günlük ücretsiz denemeyi başlat
+Aylık abone ol
+{a} gün ücretsiz, sonra yıllık {price}. Deneme bitmeden Google Play’den iptal edersen ücret alınmaz.
+Aylık {price}. Google Play’den iptal edene kadar otomatik yenilenir.
+Satın alımları geri yükle
+Aboneliği yönet
+Satın alımlar Loopkeeper’ın Google Play sürümünde çalışır
+Satın alımları geri yüklemek için Google Play sürümünü aç
+Satın alma tamamlanamadı. Lütfen tekrar dene.
+Loopkeeper Pro’ya hoş geldin!
+Ücretsiz plan {a} proje içerir. Sınırsız proje için Pro’ya geç.
+Ücretsiz plan proje başına {a} ek sayaç içerir.
+Ücretsiz plan proje başına {a} hatırlatma içerir.
+Yedekleme Loopkeeper Pro’nun bir parçasıdır.
+Bu özellik Loopkeeper Pro’nun bir parçasıdır.
+Önizleme modu (test için)
+Önizleme modu test için açık.
+Dinliyorum…
+Mikrofon kapalı
+Bir şeyler ters gitti
+Tekrar dene
+Sayfa bulunamadı
+Sayma
+Bu tarayıcıda depolama kullanılamıyor, değişiklikler saklanmayacak.
+{a} proje, fotoğraf ve kalıplarıyla tek dosyada
+Örgü %{a}
+Tığ %{a}
+{x} · {y}
+Bitti: {x}
+Etiketten, ör. {a}
+ör. %{a} yün
+ör. {a} ilmek artır
+ör. Kiremit, {a}
+{x} ✓
+Gerçekte ne kadar boşta olduğunu bilmek için çileleri bir projeye ayır
+Bir ölçü için ilmek
+Gereken ilmek
+Aktif
+Ana
+Geri al
+bir kez
+{a}. sırada
+boşta çile
+−{a} sıra
+· {a} dk
+· {a} sa {b} dk
++ Sıra
+battaniye
+hırka
+bere
+oyuncak
+hediye
+Sıra
+/ {a} · {b} kaldı

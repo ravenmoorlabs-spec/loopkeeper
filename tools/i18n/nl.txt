@@ -1,0 +1,739 @@
+Sluiten
+Toer
+Eén toer toevoegen
+−1 toer
+Ongedaan maken
+van {goal}
+Volgende
+toer {row}
+Focusmodus
+Tik ergens om een toer te tellen
+Focus
+Tellen met je stem
+Ik luister — zeg “volgende”, “terug” of “ongedaan”
+Sta de microfoon toe om met je stem te tellen
+Tellen met je stem werkt met Google Chrome op Android
+volgende, plus, toer, toevoegen, omhoog, tel, ja, klaar, een, verder
+terug, min, omlaag, vorige, weg
+ongedaan, oeps, annuleer
+Start
+Projecten
+Voorraad
+Hulpmiddelen
+Statistieken
+Instellingen
+Terug
+Annuleren
+Opslaan
+Wijzigingen opslaan
+Opgeslagen
+Opslaan…
+Wordt automatisch opgeslagen
+Verwijderen
+Weghalen
+Hernoemen
+Bewerken
+Toevoegen
+Klaar
+Doorgaan
+Volgende
+Overslaan
+Openen
+Sluiten
+Kopiëren
+Zoeken
+Meer
+Minder
+Instellen
+Resetten
+Herstellen
+Wissen
+Optioneel
+Geen
+Alle
+Vandaag
+Zojuist
+Totaal
+Aan de slag
+Begin vandaag
+Terug naar de app
+Terug naar projecten
+Terug naar voorraad
+Terug naar hulpmiddelen
+Meer acties
+Tip sluiten
+Weergave wisselen
+Elk project, mooi bewaard
+Houd toeren, tijd, foto’s en notities bij van alles op je naalden of haaknaald.
+Elke toer telt
+Eén grote knop telt toeren en steken. Foutje? Met één tik ongedaan.
+Patronen die voor je onthouden
+Herhalingstellers en toerherinneringen zeggen precies wanneer je meerdert, mindert of van kleur wisselt.
+Foto’s, notities, tijd en voortgang van elk werkje — privé opgeslagen op je telefoon.
+Geen account, geen tracking, geen advertenties
+Dia {a} van {b}
+Goedemorgen
+Goedemiddag
+Goedenavond
+Je projecten worden geladen…
+Binnenkort
+Pas klaar
+Toeren deze week
+Tijd deze week
+Dagen op rij
+{a}% t.o.v. vorige week
+Actief op {a} van de laatste {b} dagen
+Klaar op {x}
+Klaar over {a} dagen
+Klaar over {a} dagen · {b}% gedaan
+Vandaag klaar
+Morgen klaar
+Te laat
+Laatst gewerkt
+Begin je eerste project
+Bewaar elk werk in uitvoering, elk af stuk en elk idee
+Nieuw project
+Project maken
+Project bewerken
+Project
+Projectnaam *
+Geef je project een naam.
+Project niet gevonden
+Misschien is het verwijderd.
+Project gemaakt
+Project verwijderd
+Project gedupliceerd
+Wijzigingen opgeslagen
+Projectacties
+Projectonderdelen
+Projectnotities
+Projectfoto
+Dupliceren
+Markeren als klaar
+Markeren als bezig
+Gemarkeerd als bezig
+Klaar! Goed gedaan 🎉
+Project verwijderen
+Dit project verwijderen?
+“{x}”, de teller, foto’s en notities worden definitief verwijderd.
+Dit kan niet ongedaan worden gemaakt.
+Projecten zoeken
+Zoek naam, garen, label…
+Projecten sorteren
+Sorteren op
+Recent aan gewerkt
+Recent toegevoegd
+Nieuwste eerst
+Naam (A–Z)
+Filteren op status
+Status
+Gepland
+Bezig
+Gepauzeerd
+Klaar
+Niet begonnen
+Techniek
+Breien
+Haken
+Soort
+Plat (toeren)
+In het rond
+Haaknaald
+Naalden
+Garen
+Patroon
+Patroonnaam of ontwerper
+Labels
+Scheid labels met komma’s.
+cadeau, deken, winter
+Einddatum
+Begonnen
+Omslag
+Omslagfoto toevoegen
+bijv. Zondagsvest
+Toerdoel
+Doel instellen
+Toer {a}
+Toer {a} van {b}
+{x} · Toer {a} van {b}
+{x} · Toer {a}
+{a} projecten · {b} bezig
+{a} u geleden
+{a} dagen geleden
+{x} · {a} u geleden
+{x} · Zojuist
+haaknaald {a} mm
+naalden {a} mm
+rondbreinaald {a} mm
+Teller
+Notities
+Foto’s
+Details
+Toeren
+Steken
+Tijd
+Timer
+Timer starten
+Timer pauzeren
+Timer loopt
+Sessie opgeslagen
+Eén steek toevoegen
+Eén steek weghalen
+Eén toer toevoegen
+Eén toer weghalen
+Aantal toeren instellen
+Toeren terugzetten naar {a}?
+Terugzetten naar {a}
+Gekoppelde tellers worden ook gereset. Je kunt dit nog ongedaan maken.
+Je kunt dit nog ongedaan maken.
+Teller gereset
+Doel bereikt
+totale tijd
+Patroonhulpjes
+Maak ingewikkelde patronen makkelijk.
+<b>Maak ingewikkelde patronen makkelijk.</b> Voeg een <b>teller</b> toe voor herhalingen of onderdelen (zoals “Oren gemaakt”), of een <b>herinnering</b> zoals “Elke 6 toeren meerderen” — wij seinen je in bij de juiste toer.
+Tik op <b>+ Toer</b> telkens als je een toer af hebt. Foutje? <b>Ongedaan maken</b> zet alles terug.
+Teller toevoegen
+Herinnering toevoegen
+Nieuwe teller
+Teller bewerken
+Teller verwijderen
+Deze teller wordt verwijderd.
+Teller toegevoegd
+Naam
+bijv. Patroonherhaling, Oren gemaakt
+Optellen
+Herhaling
+Onderdelen
+Lengte herhaling (toeren)
+Hoeveel onderdelen (bijv. 2 oren)
+Doel (optioneel)
+Koppelen aan toerenteller
+Telt mee als je een toer toevoegt
+Gekoppeld
+Geef de teller een naam.
+Waarde instellen
+{x} bewerken
+Plus één
+Min één
+Onderdeel klaar
+Onderdeel afronden
+van {a} · {b} herhaling klaar
+van {a} · {b} herhalingen klaar
+van {a} · klaar
+van {a}
+toeren · onderdeel {a} van {b}
+alle {a} onderdelen klaar
+{x}: onderdeel {a} van {b}
+Alle {a} {x} klaar
+Herinnering
+Nieuwe herinnering
+Herinnering bewerken
+Herinnering verwijderen
+Herinnering verwijderd
+Wat te doen
+bijv. 4 steken meerderen
+Schrijf waar de herinnering voor is.
+Elke … toeren
+Vanaf toer
+Hoe vaak (optioneel)
+Leeg laten voor geen limiet
+Elke {a} toer vanaf toer {b}
+Elke {a} toeren vanaf toer {b}
+Elke {a} toer vanaf toer {b} · {c} keer
+Elke {a} toeren vanaf toer {b} · {c} keer
+Toer {a}: {x}
+{a}e keer
+{a}e keer
+{a}e keer
+{a}e keer
+Hierna:
+Hierna: {x} · toer {a}
+(over {a})
+Toeren {x} …
+Focus
+Stem
+Foto toevoegen
+Foto’s toevoegen
+Foto
+Foto’s toegevoegd
+{a} foto toevoegen…
+{a} foto’s toevoegen…
+Foto kon niet worden toegevoegd
+Opslaan mislukt. Probeer een kleinere foto.
+Foto verwijderen
+Deze foto verwijderen?
+Foto verwijderd
+Foto openen
+Foto weghalen
+Dit is de omslagfoto
+Omslag bijgewerkt
+Leg je voortgang vast — de eerste foto wordt de omslag.
+Notitie opgeslagen
+Steekaantallen, wijzigingen, herinneringen…
+Voeg je patroon toe
+Een pdf of een foto van een papieren patroon. Volg het daarna met een regelmarkeerder, notities en de toerenteller.
+Nog een patroon toevoegen
+Patroon toevoegen…
+Bestand kon niet worden gelezen. Probeer een pdf of een foto.
+Deze pdf kon niet worden geopend
+PDF · {a} pagina · {b} notitie
+PDF · {a} pagina’s · {b} notitie
+PDF · {a} pagina · {b} notities
+PDF · {a} pagina’s · {b} notities
+Foto · {a} notities
+Foto · {a} notitie
+Patroonlezer
+Patroonopties
+Patroon sluiten
+Pagina {a} van {b}
+Pagina laden…
+Inzoomen
+Uitzoomen
+Omhoog
+Omlaag
+Lijn
+Notitie
+Tekenen
+Markeerder één regel omhoog
+Markeerder één regel omlaag
+Sleep de <b>gele lijn</b> naar de toer waar je bent, of tik op het patroon om hem te verplaatsen. Hij zakt mee bij elke <b>+ Toer</b>.
+Tik ergens op het patroon om je notitie te plaatsen
+Nieuwe notitie
+Notitie bewerken
+Notitie {a}
+Notitie opslaan
+bijv. Hier naar kleur B wisselen
+Grootte markeerder: klein
+Grootte markeerder: middel
+Grootte markeerder: groot
+Grootte markeerder gewijzigd
+Markeerder volgt toeren: aan
+Markeerder volgt toeren: uit
+De markeerder schuift mee met elke toer
+De markeerder blijft staan
+Patroon hernoemen
+Patroon verwijderen
+Dit patroon verwijderen?
+Het bestand, de markeerderpositie en de notities worden verwijderd.
+Patroon verwijderd
+Patroon weggehaald
+Dit patroon weghalen?
+Tekengereedschap
+Pen
+Markeerstift
+Gum
+Lijn ongedaan maken
+Alle tekeningen wissen
+Alle tekeningen wissen?
+Alle pen- en markeerstiftlijnen op dit patroon worden verwijderd.
+Legenda bovenaan vastzetten
+Andere legenda vastzetten
+Vastgezette legenda weghalen
+Legenda
+Legenda vastgezet
+Sleep over de legenda van het telpatroon om hem vast te zetten
+Sleep iets verder om de legenda te selecteren
+rood
+blauw
+groen
+zwart
+geel
+roze
+turquoise
+Garen uit je voorraad
+Nog geen garen gekoppeld
+Open een garen in je voorraad en tik op “Gebruiken in project”
+Open een garen en tik op <b>Gebruiken in project</b> om bollen te reserveren. Zo zie je altijd wat echt vrij is.
+Houd elke bol bij en gebruik de breicalculators
+Garen zoeken
+Zoek merk, kleur, vezel…
+Garen sorteren
+Meeste bollen
+Merk (A–Z)
+Garen toevoegen
+Garen bewerken
+Garen verwijderen
+Dit garen verwijderen?
+“{x}” wordt uit je voorraad verwijderd.
+Garen verwijderd
+Toegevoegd aan voorraad
+Toevoegen aan voorraad
+Garennaam
+bijv. Merino DK
+Merk
+bijv. Hearthside
+Voeg een merk of garennaam toe.
+Merk, dikte, kleur
+Kleur
+Kleurnaam
+Kleur {x}
+Kies een kleur
+bijv. Roest, 2311
+Dikte
+Vezel
+bijv. 80% wol
+Verfpartij
+Bollen
+Per bol
+Looplengte per bol (m)
+Looplengte per bol (yd)
+Gram per bol
+Van het label, bijv. 100
+Opgeborgen in
+bijv. Blauwe doos, plank 2
+Eén bol toevoegen
+Halve bol weghalen
+Gebruiken in project
+Gebruiken in een project
+Gebruikt in
+Reserveren
+Gereserveerd voor project
+Vrijgeven uit project
+Terug in voorraad
+Maak eerst een project
+Nog niet gebruikt
+bollen
+bollen in voorraad
+{a} bol · {b} m
+{a} bollen · {b} m
+{a} bol · {b} yd
+{a} bollen · {b} yd
+{x} · {a} bollen
+{x} · {a} bol · {b} yd
+{x} · {a} bollen · {b} yd
+{a} van {b} bollen in gebruik
+{a} bollen
+{a} in gebruik
+{a} vrij
+{a} m vrij
+{a} yd vrij
+{a} bollen vrij in je voorraad
+{a} m · {b} g
+{a} yd · {b} g
+m nodig in totaal
+yd nodig in totaal
+in totaal
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Boodschappenlijst
+Op boodschappenlijst zetten
+Op boodschappenlijst gezet
+Garen, naalden, knopen toevoegen…
+{a} te kopen
+Gekocht
+Gekochte items wissen
+Nog niets te kopen
+Voeg hier items toe, of open een garen en kies “Op boodschappenlijst zetten”.
+Rekenhulpen en snelle naslag
+Stekenproef-calculator
+Hoeveel steken en toeren voor jouw maat
+Gelijkmatig meerderen en minderen
+Precieze instructies om wijzigingen over een toer te verdelen
+Garen vervangen
+Hoeveel bollen van jouw garen je moet kopen
+Naald- en haaknaaldmaten
+Metrische, Amerikaanse en Britse maten naast elkaar
+Eenhedenomrekenaar
+Centimeters, inches, yards, grammen en ounces
+Haaktermen VS ↔ VK
+Nooit meer een stokje en dubbel stokje verwarren
+Afkortingen en symbolen
+Zoek elke patroonafkorting of elk telpatroonsymbool op
+Kleurenpalet uit een foto
+Haal garenkleuren uit elke afbeelding
+Meet je stekenproef over {a} cm.
+Meet je stekenproef over {a} inch.
+Steken over {a} cm
+Steken over {a} inch
+Toeren over {a} cm
+Toeren over {a} inch
+Gewenste breedte (cm)
+Gewenste breedte (inch)
+Gewenste lengte (cm)
+Gewenste lengte (inch)
+steken opzetten
+toeren breien
+Voor {a} × {b} cm. Tel de kantsteken op die je patroon vraagt.
+Voor {a} × {b} inch. Tel de kantsteken op die je patroon vraagt.
+Een patroon aanpassen
+Wijkt je stekenproef af van het patroon? Reken de steekaantallen om.
+Patroon: steken over {a} cm
+Patroon: steken over {a} inch
+Jij: steken over {a} cm
+Jij: steken over {a} inch
+Steekaantal in het patroon
+steken met jouw stekenproef
+Gebruik dit overal waar het patroon {a} steken zegt.
+Steken nu
+{a} steken gelijkmatig meerderen →
+{a} steken gelijkmatig minderen →
+{a} st. gelijkmatig meerderen
+steken
+{x} — {a} keer herhalen
+M1 = één steek meerderen. K2tog = twee steken samen recht breien (minderen). Lees bij haken “K” als “1 steek in elke”, M1 als “2 steken in de volgende” en K2tog als “2 samen”.
+Volgens het patroon:
+Jouw garen:
+Benodigde bollen
+Veiligheidsmarge
+bollen te kopen
+Precies {a} bollen, naar boven afgerond met je marge.
+Vervang alleen door garen van dezelfde dikte en controleer je stekenproef. Koop zo mogelijk uit één verfpartij.
+Breinaalden
+Haaknaalden
+De maten volgen de tabel van de Craft Yarn Council. Merken kunnen iets verschillen; de metrische maat is het betrouwbaarst.
+Lengte
+Eenheden
+Metrisch
+Imperiaal
+Dezelfde steek kan verschillende namen hebben. Kijk welke termen je patroon gebruikt — meestal staat het bovenaan.
+vaste
+stokje
+half stokje
+dubbel stokje
+driedubbel stokje
+dubbel stokje (drievoudig)
+vierdubbel stokje
+half dubbel stokje
+halve vaste
+omslag
+omslag
+overslaan
+overslaan
+spanning
+stekenproef
+afkanten
+afkanten
+Symbolen in haakschema’s
+Geen resultaten
+Kies een foto
+Een zonsondergang, een bloem, een kamer waar je van houdt — wij vinden de kleuren
+{x} gekopieerd
+Kon die foto niet lezen
+Jouw foto
+Afwisselend
+Ongeveer
+Begin
+Afkanten — de rand sluiten zodat niets uitrafelt
+Contrastkleur
+Losse
+Lossenboog — de ruimte onder een lossenketting
+Opzetten
+Verder
+Stokje (VS) · treble in Britse termen
+Minderen — maakt de toer smaller
+Breinaalden zonder knop (sokkennaalden)
+Dubbel stokje (VS)
+Alleen voorste lus
+Alleen achterste lus
+Volgende
+Half stokje (VS) · half treble in VK
+Meerderen — maakt de toer breder
+Recht
+Twee samen recht breien — naar rechts hellende mindering
+Voor en achter in dezelfde steek breien — een meerdering
+Linkernaald
+Steekmarkeerder
+Eén meerderen — draad tussen de steken opnemen en breien
+Naar links hellende meerdering
+Naar rechts hellende meerdering
+Hoofdkleur
+Magische ring — verstelbaar begin om in het rond te werken
+Averecht
+Twee samen averecht breien — een mindering
+Markeerder plaatsen
+Afgehaalde steek overhalen
+Resterend
+Toer (rond)
+Rechternaald
+Goede kant — de zichtbare kant
+Vaste (VS) · double crochet in VK
+Twee vasten samen haken — een mindering
+Afhalen
+Halve vaste
+Markeerder overzetten
+Ruimte
+Afhalen, afhalen, breien — naar links hellende mindering
+Steek/steken
+Tricotsteek — recht op de goede kant, averecht op de verkeerde kant
+Door de achterste lus
+Samen
+Dubbel stokje (VS) · double treble in VK
+Verkeerde kant — de binnenkant
+Draad achter het werk
+Draad voor het werk
+Omslag
+Onzichtbare mindering — door de voorste lussen, netjes bij amigurumi
+Reliëfstokje voor
+Reliëfstokje achter
+Puff-steek — meerdere losse lussen samen afgehaakt
+Bobbel — meerdere onvoltooide steken samen afgehaakt
+Picot — klein sierlusje van lossen
+Kabel — steken gekruist met een kabelnaald
+Kabel 4 voor — 2 st. voor het werk
+Kabel 4 achter — 2 st. achter het werk
+Omslaan en keren — voor verkorte toeren
+Stekenproef (spanning) — steken en toeren over 10 cm / 4 inch
+Jouw handwerk in cijfers
+Je geschiedenis, reeksen en back-ups met één tik
+Laatste 7 dagen
+Laatste 30 dagen
+Laatste 12 maanden
+Per maand
+Altijd
+Week
+Maand
+Jaar
+Bestede tijd
+Tijd per project
+getelde toeren
+actieve dagen
+huidige reeks
+langste reeks
+projecten klaar
+per afgerond project
+Activiteit in de laatste {a} weken
+{x}: {a} toeren
+{x}: {a} min
+{x}: {a} u {b} min
+{a} u {b} min
+{a} min
+{a} u {b} min · {c} toeren
+{a} min · {b} toeren
+{a} dagen
+{a} maanden
+dag
+dagen
+toeren
+garen
+teller
+herinnering
+handwerk
+klaar
+Weergave
+Thema
+Licht
+Donker
+Systeem
+Taal
+Automatisch (taal van het apparaat)
+De vertalingen zijn nieuw — laat het ons weten als iets vreemd klinkt.
+Trillen
+Trilt bij elke toer, sterker bij herinneringen
+Scherm aan houden
+Zolang een project open is
+Imperiaal (yd, inch)
+Metrisch (m, cm)
+Voor garenlengtes en hulpmiddelen
+Jouw gegevens
+Alles wordt privé op dit apparaat opgeslagen. Maak een back-up voordat je van telefoon wisselt.
+Back-up exporteren
+{a} projecten, met foto’s en patronen, in één bestand
+{a} projecten, met foto’s en patronen, in één bestand · Pro
+Back-up voorbereiden…
+Back-up opgeslagen in je downloads
+Back-up maken mislukt
+Herstellen uit back-up
+Voegt projecten toe uit een Loopkeeper-back-upbestand
+{a} project herstellen?
+{a} projecten herstellen?
+Ze worden naast je huidige projecten toegevoegd.
+Back-up hersteld
+Dat bestand is geen Loopkeeper-back-up
+Dat bestand is te groot voor een Loopkeeper-back-up
+Voorbeeldprojecten weghalen
+Voorbeeldprojecten weghalen?
+Alleen de voorbeeldprojecten worden verwijderd. Je eigen projecten blijven.
+{a} voorbeelden om op te ruimen
+Voorbeelden weggehaald
+Welkomstschermen opnieuw tonen
+Over
+Gemaakt door Ravenmoor Labs
+Privacybeleid
+Privacy
+Voorwaarden
+Contact
+Opslaan mislukt
+Loopkeeper Pro
+Je hebt Loopkeeper Pro
+Upgrade naar Loopkeeper Pro
+Probeer Loopkeeper Pro {a} dagen gratis
+Onbeperkt projecten, patroonlezer, voorraad en meer
+Onbeperkt projecten, patroonlezer, garenvoorraad en meer
+Ruimte voor elk project
+Onbeperkt projecten
+Onbeperkt tellers en herinneringen
+Open pdf-patronen met toermarkeerder en notities
+Herhalingen, gekoppelde tellers en toermeldingen voor ingewikkelde patronen
+Garenvoorraad en hulpmiddelen
+Volledige statistieken en back-ups
+Kies een abonnement
+Jaarlijks
+Maandelijks
+Levenslang
+Beste deal
+Eén keer betalen, voor altijd
+Altijd opzegbaar
+/ maand
+/ jaar
+{price} / maand
+Start {a} dagen gratis proberen
+Maandelijks abonneren
+{a} dagen gratis, daarna {price} per jaar. Zeg op in Google Play voordat de proefperiode afloopt en je betaalt niets.
+{price} per maand. Wordt automatisch verlengd tot je opzegt in Google Play.
+Aankopen herstellen
+Abonnement beheren
+Aankopen werken in de Google Play-versie van Loopkeeper
+Open de Google Play-versie om aankopen te herstellen
+De aankoop is niet gelukt. Probeer het opnieuw.
+Welkom bij Loopkeeper Pro!
+Het gratis abonnement bevat {a} projecten. Kies Pro voor onbeperkt projecten.
+Het gratis abonnement bevat {a} extra teller per project.
+Het gratis abonnement bevat {a} herinnering per project.
+Back-ups horen bij Loopkeeper Pro.
+Deze functie hoort bij Loopkeeper Pro.
+Voorbeeldmodus (om te testen)
+Voorbeeldmodus staat aan om te testen.
+Ik luister…
+Microfoon uit
+Er ging iets mis
+Opnieuw proberen
+Pagina niet gevonden
+Tellen
+Opslag is niet beschikbaar in deze browser, dus wijzigingen worden niet bewaard.
+{a} project, met foto’s en patronen, in één bestand
+Breien {a}%
+Haken {a}%
+{x} · {y}
+Klaar {x}
+Van het label, bijv. {a}
+bijv. {a}% wol
+bijv. {a} steken meerderen
+bijv. Roest, {a}
+{x} ✓
+Reserveer bollen voor een project zodat je weet wat echt vrij is
+Steken voor een maat
+Benodigde steken
+Actief
+Hoofd
+Ongedaan maken
+één keer
+bij toer {a}
+bollen vrij
+−{a} toer
+· {a} min
+· {a} u {b} min
++ Toer
+deken
+vest
+muts
+speelgoed
+cadeau
+Toer
+van {a} · nog {b}

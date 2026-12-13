@@ -1,0 +1,739 @@
+Zavřít
+Řada
+Přidat jednu řadu
+−1 řada
+Zpět
+z {goal}
+Další
+řada {row}
+Režim soustředění
+Klepněte kamkoli a započítejte řadu
+Soustředění
+Počítání hlasem
+Poslouchám — řekněte „další“, „zpět“ nebo „vrátit“
+Povolte mikrofon pro počítání hlasem
+Počítání hlasem vyžaduje Google Chrome na Androidu
+další, plus, řada, přidat, nahoru, počítej, ano, hotovo, jedna, dál
+zpět, minus, dolů, předchozí, odebrat
+vrátit, jejda, zrušit
+Domů
+Projekty
+Zásoby
+Nástroje
+Statistiky
+Nastavení
+Zpět
+Zrušit
+Uložit
+Uložit změny
+Uloženo
+Ukládání…
+Ukládá se automaticky
+Smazat
+Odebrat
+Přejmenovat
+Upravit
+Přidat
+Hotovo
+Pokračovat
+Další
+Přeskočit
+Otevřít
+Zavřít
+Kopírovat
+Hledat
+Více
+Méně
+Nastavit
+Vynulovat
+Obnovit
+Vymazat
+Nepovinné
+Žádné
+Vše
+Dnes
+Právě teď
+Celkem
+Začít
+Začněte dnes
+Zpět do aplikace
+Zpět na projekty
+Zpět na zásoby
+Zpět na nástroje
+Další akce
+Zavřít tip
+Přepnout zobrazení
+Každý projekt pěkně uložený
+Sledujte řady, čas, fotky a poznámky ke všemu na jehlicích či háčku.
+Každá řada se počítá
+Jedno velké tlačítko počítá řady a oka. Spletli jste se? Vraťte to jedním klepnutím.
+Návody, které si pamatují za vás
+Počítadla opakování a připomínky řad vám řeknou, kdy přidat, ubrat nebo změnit barvu.
+Fotky, poznámky, čas a pokrok každého kousku — soukromě v telefonu.
+Žádné účty, sledování ani reklamy
+Snímek {a} z {b}
+Dobré ráno
+Dobré odpoledne
+Dobrý večer
+Načítání projektů…
+Brzy
+Nedávno dokončené
+Řady tento týden
+Čas tento týden
+Dní v řadě
+{a} % oproti min. týdnu
+Aktivní {a} z posledních {b} dní
+Termín {x}
+Termín za {a} dní
+Termín za {a} dní · {b} % hotovo
+Termín dnes
+Termín zítra
+Po termínu
+Naposledy pracováno
+Začněte první projekt
+Uchovejte každou rozpracovanou práci, hotový kousek i nápad
+Nový projekt
+Vytvořit projekt
+Upravit projekt
+Projekt
+Název projektu *
+Pojmenujte svůj projekt.
+Projekt nenalezen
+Možná byl smazán.
+Projekt vytvořen
+Projekt smazán
+Projekt duplikován
+Změny uloženy
+Akce projektu
+Části projektu
+Poznámky k projektu
+Fotka projektu
+Duplikovat
+Označit jako hotové
+Označit jako rozpracované
+Označeno jako rozpracované
+Hotovo! Skvělá práce 🎉
+Smazat projekt
+Smazat tento projekt?
+„{x}“, jeho počítadlo, fotky a poznámky budou nadobro odstraněny.
+Tuto akci nelze vrátit.
+Hledat projekty
+Hledat název, přízi, štítek…
+Řadit projekty
+Řadit podle
+Nedávno pracováno
+Nedávno přidáno
+Nejnovější první
+Název (A–Z)
+Filtrovat podle stavu
+Stav
+Plánováno
+Rozpracováno
+Pozastaveno
+Hotovo
+Nezačato
+Technika
+Pletení
+Háčkování
+Typ
+Naplocho (řady)
+V kruhu
+Háček
+Jehlice
+Příze
+Návod
+Název návodu nebo autor
+Štítky
+Štítky oddělte čárkami.
+dárek, deka, zima
+Termín
+Začato
+Obálka
+Přidat titulní fotku
+např. Nedělní kardigan
+Cíl řad
+Nastavit cíl
+Řada {a}
+Řada {a} z {b}
+{x} · Řada {a} z {b}
+{x} · Řada {a}
+{a} projektů · {b} rozpracováno
+před {a} h
+před {a} dny
+{x} · před {a} h
+{x} · Právě teď
+háček {a} mm
+jehlice {a} mm
+kruhové jehlice {a} mm
+Počítadlo
+Poznámky
+Fotky
+Podrobnosti
+Řady
+Oka
+Čas
+Stopky
+Spustit stopky
+Pozastavit stopky
+Stopky běží
+Relace uložena
+Přidat jedno oko
+Odebrat jedno oko
+Přidat jednu řadu
+Odebrat jednu řadu
+Nastavit počet řad
+Vynulovat řady na {a}?
+Nastavit na {a}
+Propojená počítadla se také vynulují. Pořád to můžete vrátit.
+Pořád to můžete vrátit.
+Počítadlo vynulováno
+Cíl splněn
+celkový čas
+Pomocníci k návodu
+Usnadněte si složité návody.
+<b>Usnadněte si složité návody.</b> Přidejte <b>počítadlo</b> pro opakování nebo díly (třeba „Hotová ouška“), nebo <b>připomínku</b> jako „Přidat každou 6. řadu“ — ozveme se ve správné řadě.
+Klepněte na <b>+ Řada</b> po každé dokončené řadě. Spletli jste se? <b>Zpět</b> vše vrátí.
+Přidat počítadlo
+Přidat připomínku
+Nové počítadlo
+Upravit počítadlo
+Smazat počítadlo
+Toto počítadlo bude odstraněno.
+Počítadlo přidáno
+Název
+např. Opakování vzoru, Hotová ouška
+Počítat nahoru
+Opakování
+Díly
+Délka opakování (řady)
+Kolik dílů (např. 2 ouška)
+Cíl (nepovinné)
+Propojit s počítadlem řad
+Přičítá se s každou řadou
+Propojeno
+Pojmenujte počítadlo.
+Nastavit hodnotu
+Upravit {x}
+Plus jedna
+Minus jedna
+Díl hotov
+Dokončit díl
+z {a} · {b} opakování hotovo
+z {a} · {b} opakování hotovo
+z {a} · hotovo
+z {a}
+řady · díl {a} z {b}
+všech {a} dílů hotovo
+{x}: díl {a} z {b}
+Hotovo: {x} ({a})
+Připomínka
+Nová připomínka
+Upravit připomínku
+Smazat připomínku
+Připomínka smazána
+Co udělat
+např. Přidat 4 oka
+Napište, k čemu připomínka je.
+Každých … řad
+Od řady
+Kolikrát (nepovinné)
+Nechte prázdné pro bez omezení
+Každou {a}. řadu od řady {b}
+Každých {a} řad od řady {b}
+Každou {a}. řadu od řady {b} · {c}×
+Každých {a} řad od řady {b} · {c}×
+Řada {a}: {x}
+{a}. krát
+{a}. krát
+{a}. krát
+{a}. krát
+Dále:
+Dále: {x} · řada {a}
+(za {a})
+Řady {x} …
+Soustředění
+Hlas
+Přidat fotku
+Přidat fotky
+Fotka
+Fotky přidány
+Přidávání {a} fotky…
+Přidávání {a} fotek…
+Fotku nelze přidat
+Nelze uložit. Zkuste menší fotku.
+Smazat fotku
+Smazat tuto fotku?
+Fotka smazána
+Otevřít fotku
+Odebrat fotku
+Toto je titulní fotka
+Obálka aktualizována
+Fotografujte pokrok — první fotka bude titulní.
+Poznámka uložena
+Počty ok, změny, připomínky…
+Přidejte svůj návod
+PDF nebo fotka papírového návodu. Pak ho sledujte se zvýrazňovačem řádku, poznámkami a počítadlem řad.
+Přidat další návod
+Přidávání návodu…
+Soubor nelze přečíst. Zkuste PDF nebo fotku.
+Toto PDF nelze otevřít
+PDF · {a} strana · {b} poznámka
+PDF · {a} stran · {b} poznámka
+PDF · {a} strana · {b} poznámek
+PDF · {a} stran · {b} poznámek
+Fotka · {a} poznámek
+Fotka · {a} poznámka
+Čtečka návodů
+Možnosti návodu
+Zavřít návod
+Strana {a} z {b}
+Načítání strany…
+Přiblížit
+Oddálit
+Nahoru
+Dolů
+Čára
+Poznámka
+Kreslit
+Posunout zvýrazňovač o řádek nahoru
+Posunout zvýrazňovač o řádek dolů
+Přetáhněte <b>žlutou čáru</b> na řadu, kde jste, nebo klepněte na návod a přesuňte ji. S každou <b>+ Řada</b> se posune dolů.
+Klepněte kamkoli do návodu a umístěte poznámku
+Nová poznámka
+Upravit poznámku
+Poznámka {a}
+Uložit poznámku
+např. Tady změnit na barvu B
+Velikost zvýrazňovače: malá
+Velikost zvýrazňovače: střední
+Velikost zvýrazňovače: velká
+Velikost zvýrazňovače změněna
+Zvýrazňovač sleduje řady: zapnuto
+Zvýrazňovač sleduje řady: vypnuto
+Zvýrazňovač se posouvá s každou řadou
+Zvýrazňovač zůstává na místě
+Přejmenovat návod
+Smazat návod
+Smazat tento návod?
+Soubor, pozice zvýrazňovače a poznámky budou odstraněny.
+Návod smazán
+Návod odebrán
+Odebrat tento návod?
+Kreslicí nástroje
+Pero
+Zvýrazňovač
+Guma
+Vrátit tah
+Vymazat všechny kresby
+Vymazat všechny kresby?
+Všechny tahy pera a zvýrazňovače v tomto návodu budou odstraněny.
+Připnout legendu nahoru
+Připnout jinou legendu
+Odepnout legendu
+Legenda
+Legenda připnuta
+Přejeďte přes legendu schématu a připněte ji
+Táhněte o kousek dál pro výběr legendy
+červená
+modrá
+zelená
+černá
+žlutá
+růžová
+tyrkysová
+Příze z vašich zásob
+Zatím žádná propojená příze
+Otevřete přízi v zásobách a klepněte na „Použít v projektu“
+Otevřete přízi a klepněte na <b>Použít v projektu</b> pro rezervaci klubek. Vždy uvidíte, co je opravdu volné.
+Sledujte každé klubko a používejte pletařské kalkulačky
+Hledat přízi
+Hledat značku, barvu, vlákno…
+Řadit přízi
+Nejvíc klubek
+Značka (A–Z)
+Přidat přízi
+Upravit přízi
+Smazat přízi
+Smazat tuto přízi?
+„{x}“ bude odebrána ze zásob.
+Příze smazána
+Přidáno do zásob
+Přidat do zásob
+Název příze
+např. Merino DK
+Značka
+např. Hearthside
+Přidejte značku nebo název příze.
+Značka, síla, barva
+Barva
+Název barvy
+Barva {x}
+Vyberte libovolnou barvu
+např. Rez, 2311
+Síla
+Vlákno
+např. 80 % vlna
+Barevná šarže
+Klubka
+Na klubko
+Návin na klubko (m)
+Návin na klubko (yd)
+Gramů na klubko
+Z etikety, např. 100
+Uloženo v
+např. Modrá krabice, police 2
+Přidat jedno klubko
+Odebrat půl klubka
+Použít v projektu
+Použít v projektu
+Použito v
+Odložit
+Odloženo pro projekt
+Uvolnit z projektu
+Vráceno do zásob
+Nejdřív vytvořte projekt
+Zatím nepoužito
+klubek
+klubek v zásobách
+{a} klubko · {b} m
+{a} klubek · {b} m
+{a} klubko · {b} yd
+{a} klubek · {b} yd
+{x} · {a} klubek
+{x} · {a} klubko · {b} yd
+{x} · {a} klubek · {b} yd
+{a} z {b} klubek použito
+{a} klubek
+{a} použito
+{a} volné
+{a} m volné
+{a} yd volné
+{a} volných klubek v zásobách
+{a} m · {b} g
+{a} yd · {b} g
+m potřeba celkem
+yd potřeba celkem
+celkem
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Nákupní seznam
+Přidat na nákupní seznam
+Přidáno na nákupní seznam
+Přidejte přízi, jehlice, knoflíky…
+{a} ke koupi
+Koupeno
+Smazat koupené
+Zatím nic ke koupi
+Přidejte položky sem, nebo otevřete přízi a zvolte „Přidat na nákupní seznam“.
+Kalkulačky a rychlé přehledy
+Kalkulačka vzorku
+Kolik ok a řad na vaši velikost
+Rovnoměrné přidávání a ubírání
+Přesný postup, jak rozložit změny v řadě
+Náhrada příze
+Kolik klubek vaší příze koupit
+Velikosti jehlic a háčků
+Metrické, americké a britské velikosti vedle sebe
+Převodník jednotek
+Centimetry, palce, yardy, gramy a unce
+Háčkovací termíny US ↔ UK
+Už nikdy nespleťte dlouhý a dvojitý dlouhý sloupek
+Zkratky a symboly
+Najděte jakoukoli zkratku nebo symbol schématu
+Barevná paleta z fotky
+Vytáhněte barvy příze z jakéhokoli obrázku
+Změřte vzorek na {a} cm.
+Změřte vzorek na {a} palců.
+Ok na {a} cm
+Ok na {a} palců
+Řad na {a} cm
+Řad na {a} palců
+Požadovaná šířka (cm)
+Požadovaná šířka (palce)
+Požadovaná délka (cm)
+Požadovaná délka (palce)
+ok k nahození
+řad k upletení
+Pro {a} × {b} cm. Přidejte krajová oka, pokud je návod vyžaduje.
+Pro {a} × {b} palců. Přidejte krajová oka, pokud je návod vyžaduje.
+Upravit návod
+Váš vzorek se liší od návodu? Přepočítejte počty ok.
+Návod: ok na {a} cm
+Návod: ok na {a} palců
+Vy: ok na {a} cm
+Vy: ok na {a} palců
+Počet ok v návodu
+ok při vašem vzorku
+Použijte to všude, kde návod uvádí {a} ok.
+Ok nyní
+Přidat {a} ok rovnoměrně →
+Ubrat {a} ok rovnoměrně →
+Přidat {a} ok rovnoměrně
+ok
+{x} — opakovat {a}×
+M1 = přidat jedno oko. K2tog = dvě oka spolu hladce (ubírání). U háčkování čtěte „K“ jako „1 oko do každého“, M1 jako „2 oka do dalšího“ a K2tog jako „2 spolu“.
+Podle návodu:
+Vaše příze:
+Klubek v návodu
+Rezerva
+klubek ke koupi
+Přesně {a} klubek, zaokrouhleno s rezervou.
+Nahrazujte přízí stejné síly a zkontrolujte vzorek. Pokud můžete, kupujte z jedné šarže.
+Pletací jehlice
+Háčky
+Velikosti podle tabulky Craft Yarn Council. Značky se mohou mírně lišit; metrická velikost je nejspolehlivější.
+Délka
+Jednotky
+Metrické
+Imperiální
+Stejné oko může mít různé názvy. Zkontrolujte, jaké termíny návod používá — obvykle je to uvedeno nahoře.
+krátký sloupek
+dlouhý sloupek
+polodlouhý sloupek
+dvojitý dlouhý sloupek
+trojitý dlouhý sloupek
+dvojitý dlouhý sloupek (trojitý)
+čtyřnásobný dlouhý sloupek
+polodvojitý sloupek
+pevné oko
+nahození
+nahození
+přeskočit
+přeskočit
+napětí
+vzorek
+uzavřít
+uzavřít
+Symboly háčkovacích schémat
+Žádné výsledky
+Vyberte fotku
+Západ slunce, květina, pokoj, který máte rádi — najdeme jejich barvy
+Zkopírováno {x}
+Tuto fotku nelze přečíst
+Vaše fotka
+Střídavě
+Přibližně
+Začátek
+Uzavření — ukončení okraje, aby se nepáral
+Kontrastní barva
+Řetízkové oko
+Oblouček z řetízku — mezera pod řetízkem
+Nahodit oka
+Pokračovat
+Dlouhý sloupek (US) · treble v britských termínech
+Ubírání — zužuje řadu
+Ponožkové jehlice
+Dvojitý dlouhý sloupek (US)
+Jen přední nitka
+Jen zadní nitka
+Následující
+Polodlouhý sloupek (US) · half treble v UK
+Přidávání — rozšiřuje řadu
+Hladce
+Dvě spolu hladce — ubírání sklopené doprava
+Uplést přední i zadní nitku téhož oka — přidání
+Levá jehlice
+Značka
+Přidat oko — nabrat příčnou nit a uplést ji
+Přidání sklopené doleva
+Přidání sklopené doprava
+Hlavní barva
+Magický kroužek — nastavitelný začátek pro práci v kruhu
+Obrace
+Dvě spolu obrace — ubírání
+Umístit značku
+Přetáhnout sejmuté oko
+Zbývá
+Kolo
+Pravá jehlice
+Lícová strana — viditelná strana
+Krátký sloupek (US) · double crochet v UK
+Dva krátké sloupky spolu — ubírání
+Sejmout
+Pevné oko
+Přesunout značku
+Mezera
+Sejmout, sejmout, uplést — ubírání sklopené doleva
+Oko/oka
+Žerzej — hladce na líci, obrace na rubu
+Za zadní nitku
+Spolu
+Dvojitý dlouhý sloupek (US) · double treble v UK
+Rubová strana — vnitřní strana
+Nit za prací
+Nit před prací
+Nahození
+Neviditelné ubírání — za přední nitky, úhledné u amigurumi
+Reliéfní sloupek zepředu
+Reliéfní sloupek zezadu
+Puff — několik volných smyček stažených spolu
+Pupínek — několik nedokončených ok stažených spolu
+Pikotka — malá ozdobná smyčka z řetízku
+Copánek — oka překřížená pomocnou jehlicí
+Copánek 4 vpředu — 2 oka před prací
+Copánek 4 vzadu — 2 oka za prací
+Obtočit a otočit — pro zkrácené řady
+Vzorek (napětí) — oka a řady na 10 cm / 4 palce
+Vaše ruční práce v číslech
+Historie, série a zálohy jedním klepnutím
+Posledních 7 dní
+Posledních 30 dní
+Posledních 12 měsíců
+Po měsících
+Celkově
+Týden
+Měsíc
+Rok
+Strávený čas
+Čas podle projektu
+napočítaných řad
+aktivních dní
+aktuální série
+nejdelší série
+dokončených projektů
+na dokončený projekt
+Aktivita za posledních {a} týdnů
+{x}: {a} řad
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} řad
+{a} min · {b} řad
+{a} dní
+{a} měsíců
+den
+dní
+řad
+příze
+počítadlo
+připomínka
+ruční práce
+hotovo
+Vzhled
+Motiv
+Světlý
+Tmavý
+Systémový
+Jazyk
+Automaticky (jazyk zařízení)
+Překlady jsou nové — dejte nám vědět, pokud něco zní divně.
+Vibrace
+Zavibruje při každé řadě, silněji u připomínek
+Nechat obrazovku zapnutou
+Když je otevřený projekt
+Imperiální (yd, palce)
+Metrické (m, cm)
+Pro délky příze a nástroje
+Vaše data
+Vše se ukládá soukromě v tomto zařízení. Před výměnou telefonu si udělejte zálohu.
+Exportovat zálohu
+{a} projektů s fotkami a návody v jednom souboru
+{a} projektů s fotkami a návody v jednom souboru · Pro
+Příprava zálohy…
+Záloha uložena do stažených souborů
+Zálohu nelze vytvořit
+Obnovit ze zálohy
+Přidá projekty ze záložního souboru Loopkeeper
+Obnovit {a} projekt?
+Obnovit {a} projektů?
+Budou přidány vedle současných projektů.
+Záloha obnovena
+Tento soubor není záloha Loopkeeper
+Tento soubor je na zálohu Loopkeeper příliš velký
+Odebrat ukázkové projekty
+Odebrat ukázkové projekty?
+Odeberou se jen ukázkové projekty. Vaše zůstanou.
+{a} ukázek k odebrání
+Ukázky odebrány
+Znovu zobrazit uvítání
+O aplikaci
+Vytvořilo Ravenmoor Labs
+Zásady ochrany soukromí
+Soukromí
+Podmínky
+Kontakt
+Nelze uložit
+Loopkeeper Pro
+Máte Loopkeeper Pro
+Přejít na Loopkeeper Pro
+Vyzkoušejte Loopkeeper Pro zdarma na {a} dní
+Neomezené projekty, čtečka návodů, zásoby a další
+Neomezené projekty, čtečka návodů, zásoby příze a další
+Místo pro každý projekt
+Neomezené projekty
+Neomezená počítadla a připomínky
+Otevírejte PDF návody se zvýrazňovačem řady a poznámkami
+Opakování, propojená počítadla a upozornění pro složité návody
+Zásoby příze a nástroje
+Kompletní statistiky a zálohy
+Vyberte tarif
+Roční
+Měsíční
+Doživotní
+Nejvýhodnější
+Zaplaťte jednou, navždy vaše
+Zrušit lze kdykoli
+/ měsíc
+/ rok
+{price} / měsíc
+Začít {a}denní zkušební verzi zdarma
+Předplatit měsíčně
+{a} dní zdarma, pak {price} ročně. Zrušte v Google Play před koncem zkušební doby a nic nezaplatíte.
+{price} měsíčně. Automaticky se obnovuje, dokud nezrušíte v Google Play.
+Obnovit nákupy
+Spravovat předplatné
+Nákupy fungují ve verzi Loopkeeper z Google Play
+Pro obnovení nákupů otevřete verzi z Google Play
+Nákup se nezdařil. Zkuste to znovu.
+Vítejte v Loopkeeper Pro!
+Bezplatný tarif obsahuje {a} projekty. S Pro bez omezení.
+Bezplatný tarif obsahuje {a} další počítadlo na projekt.
+Bezplatný tarif obsahuje {a} připomínku na projekt.
+Zálohy jsou součástí Loopkeeper Pro.
+Tato funkce je součástí Loopkeeper Pro.
+Režim náhledu (pro testování)
+Režim náhledu je zapnutý pro testování.
+Poslouchám…
+Mikrofon vypnutý
+Něco se pokazilo
+Zkusit znovu
+Stránka nenalezena
+Počítání
+Úložiště v tomto prohlížeči není dostupné, změny se neuloží.
+{a} projekt s fotkami a návody v jednom souboru
+Pletení {a} %
+Háčkování {a} %
+{x} · {y}
+Dokončeno {x}
+Z etikety, např. {a}
+např. {a} % vlna
+např. Přidat {a} ok
+např. Rez, {a}
+{x} ✓
+Odložte klubka pro projekt a budete vědět, co je opravdu volné
+Oka pro velikost
+Potřebná oka
+Aktivní
+Hlavní
+Zpět
+jednou
+v řadě {a}
+volných klubek
+−{a} řada
+· {a} min
+· {a} h {b} min
++ Řada
+deka
+kardigan
+čepice
+hračka
+dárek
+Řada
+z {a} · zbývá {b}
