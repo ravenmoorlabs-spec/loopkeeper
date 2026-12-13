@@ -584,3 +584,7 @@ body.scrolled .page-head { box-shadow: 0 1px 0 var(--line); }
 .rd-tip .icon-btn { width: 36px; height: 36px; color: var(--bg); margin-top: -6px; }
 .rd-tip .icon-btn svg { width: 18px; height: 18px; }
 .tip-x, .rd-tip .icon-btn { flex: none; }
+/* Proje sayfasında başlık zaten görünüyor: kapaktaki baş harfleri gizle */
+.hero > svg text { display: none; }
+/* %0 ilerlemede halkanın yuvarlak ucu nokta gibi görünmesin */
+.ring-fill.empty { opacity: 0; }

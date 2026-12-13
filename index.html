@@ -14,6 +14,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Güvenlik politikası: sadece uygulamanın kendi dosyaları çalışabilir, dışarıya bağlantı yok -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Loopkeeper</title>
 <meta name="description" content="Knitting and crochet project studio: row counters, work timer, photos and notes.">
 <link rel="manifest" href="manifest.json">

@@ -60,7 +60,7 @@ function daysAgo(n) {
 }
 // Bitmiş örnek proje (örgü hırka)
 const cardigan = () => newProject({ name: 'Cable-knit cardigan', craft: 'knit', status: 'done', tool: '6 mm needles', yarn: 'Wool blend, aran weight, 9 skeins',
-  pattern: 'Oversized cable cardigan', tags: ['cardigan', 'sample'], startDate: daysAgo(64), finishDate: daysAgo(9),
+  pattern: 'Oversized cable cardigan', tags: ['cardigan'], sample: true, startDate: daysAgo(64), finishDate: daysAgo(9),
   notes: 'Sample project. Cable cross every 8th row.\nAdded 2 cm to the sleeves.',
   counter: { rows: 132, stitches: 0, goal: 132, history: [] }, timeSpent: 41 * 3600000,
   createdAt: Date.now() - 64 * 86400000, lastWorkedAt: Date.now() - 9 * 86400000 });
@@ -73,13 +73,13 @@ export async function seedIfEmpty() {
   const day = 86400000;
   const samples = [
     newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', tool: '5 mm hook', yarn: 'Chunky acrylic, 6 colours',
-      tags: ['blanket', 'sample'], startDate: today(), notes: 'Sample project. Change colour every 4 rows.\nJoin squares with slip stitch.',
+      tags: ['blanket'], sample: true, startDate: today(), notes: 'Sample project. Change colour every 4 rows.\nJoin squares with slip stitch.',
       counter: { rows: 18, stitches: 0, goal: 48, history: [] }, timeSpent: 3.5 * 3600000, lastWorkedAt: Date.now() - 2 * 3600000 }),
     newProject({ name: 'Ribbed beanie', craft: 'knit', status: 'paused', tool: '4.5 mm circular', yarn: 'Merino DK, 1 skein',
-      tags: ['hat', 'sample'], notes: 'Sample project. 2x2 rib for 12 cm, then stockinette.',
+      tags: ['hat'], sample: true, notes: 'Sample project. 2x2 rib for 12 cm, then stockinette.',
       counter: { rows: 34, stitches: 0, goal: 70, history: [] }, timeSpent: 2 * 3600000, lastWorkedAt: Date.now() - 6 * day }),
     newProject({ name: 'Amigurumi bunny', craft: 'crochet', status: 'planned', tool: '3 mm hook', yarn: 'Cotton 4-ply, white and pink',
-      tags: ['toy', 'sample'], notes: 'Sample project. Work in continuous rounds. Mark the first stitch.', createdAt: Date.now() - 9 * day })
+      tags: ['toy'], sample: true, notes: 'Sample project. Work in continuous rounds. Mark the first stitch.', createdAt: Date.now() - 9 * day })
   ];
   samples.push(cardigan());
   for (const s of samples) await putProject(s);
@@ -91,7 +91,7 @@ export async function addCardiganSample() {
   if (prefs.get('sample-cardigan', false)) return;
   prefs.set('sample-cardigan', true);
   const all = await allProjects();
-  if (all.some(p => (p.tags || []).includes('sample')) && !all.some(p => p.name === 'Cable-knit cardigan')) await putProject(cardigan());
+  if (all.some(p => p.sample) && !all.some(p => p.name === 'Cable-knit cardigan')) await putProject(cardigan());
 }
 
 // Örnek projelere gerçek fotoğraflar ekler (samples/ klasöründen) — bir kez çalışır.
@@ -109,7 +109,7 @@ export async function attachSamplePhotos() {
   try {
     for (const p of await allProjects()) {
       const files = SAMPLE_PHOTOS[p.name];
-      if (!files || !(p.tags || []).includes('sample') || p.photoIds.length) continue;
+      if (!files || !p.sample || p.photoIds.length) continue;
       for (const f of files) {
         const res = await fetch(`samples/${f}.jpg`);
         if (!res.ok) throw new Error('offline');
@@ -146,7 +146,7 @@ export async function addSampleCounters() {
   prefs.set('sample-counters-v1', true);
   for (const p of await allProjects()) {
     const make = SAMPLE_COUNTERS[p.name];
-    if (!make || !(p.tags || []).includes('sample') || p.counters?.length || p.reminders?.length) continue;
+    if (!make || !p.sample || p.counters?.length || p.reminders?.length) continue;
     Object.assign(p, make());
     await putProject(p);
   }
@@ -162,7 +162,7 @@ export async function addSampleHistory() {
   const plan = { 'Granny square blanket': [0, 0.8], 'Ribbed beanie': [6, 0.5], 'Cable-knit cardigan': [9, 0.7] };
   for (const p of await allProjects()) {
     const cfg = plan[p.name];
-    if (!cfg || !(p.tags || []).includes('sample') || (p.log && Object.keys(p.log).length)) continue;
+    if (!cfg || !p.sample || (p.log && Object.keys(p.log).length)) continue;
     const [stopDaysAgo, chance] = cfg;
     p.log = {};
     days.forEach((k, i) => {
@@ -176,6 +176,21 @@ export async function addSampleHistory() {
   }
   // Planlanan örnek projeye de yakın bir teslim tarihi
   for (const p of await allProjects()) {
-    if (p.name === 'Amigurumi bunny' && (p.tags || []).includes('sample') && !p.dueDate) { p.dueDate = futureDay(12); await putProject(p); }
+    if (p.name === 'Amigurumi bunny' && p.sample && !p.dueDate) { p.dueDate = futureDay(12); await putProject(p); }
   }
+}
+
+// Eski sürümlerde örnek projeler "sample" etiketiyle işaretleniyordu. Kullanıcı bu etiketi
+// kendi projesine yazarak ücretsiz sınırı aşabiliyordu. Artık gizli bir alan (p.sample) kullanılıyor.
+const SAMPLE_NAMES = ['Granny square blanket', 'Ribbed beanie', 'Amigurumi bunny', 'Cable-knit cardigan'];
+export async function migrateSampleFlag() {
+  if (prefs.get('sample-flag-v1', false)) return;
+  for (const p of await allProjects()) {
+    if (!(p.tags || []).includes('sample')) continue;
+    if (SAMPLE_NAMES.includes(p.name)) p.sample = true;
+    p.tags = p.tags.filter(t => t !== 'sample');
+    for (const m of p.patterns || []) if (m.name === 'Classic Granny Square' && p.sample) m.sample = true;
+    await putProject(p);
+  }
+  prefs.set('sample-flag-v1', true);
 }

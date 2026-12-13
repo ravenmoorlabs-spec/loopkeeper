@@ -39,7 +39,7 @@ export function renderWelcome(root) {
     track.scrollTo({ left: (idx + 1) * track.clientWidth, behavior: 'smooth' });
   };
   $('#skip', root).onclick = done;
-  root.onkeydown = e => {
+  root.firstElementChild.onkeydown = e => {
     if (e.key === 'ArrowRight') track.scrollBy({ left: track.clientWidth, behavior: 'smooth' });
     if (e.key === 'ArrowLeft') track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' });
   };

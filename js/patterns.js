@@ -14,7 +14,14 @@ export async function pdfjs() {
 
 export async function openPdf(blob) {
   const L = await pdfjs();
-  return L.getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
+  // Güvenlik: PDF içindeki kodların çalıştırılmasını ve eval kullanımını kapat
+  const base = new URL('../vendor/pdfjs/', import.meta.url).href;
+  return L.getDocument({
+    data: new Uint8Array(await blob.arrayBuffer()),
+    isEvalSupported: false, enableXfa: false,
+    // Gömülü olmayan yazı tipleri, Japonca/Çince karakterler ve taranmış (siyah-beyaz) kalıplar için
+    standardFontDataUrl: base + 'standard_fonts/', cMapUrl: base + 'cmaps/', cMapPacked: true, wasmUrl: base + 'wasm/'
+  }).promise;
 }
 
 // Bir PDF sayfasını belirli genişlikte tuvale (canvas) çizer
@@ -31,8 +38,11 @@ export async function renderPage(pdf, n, canvas, cssWidth) {
 }
 
 // Projeye kalıp ekler. Proje kaydına sadece bilgi (meta) yazılır; dosyanın kendisi ayrı saklanır.
+export const MAX_PATTERN = 60 * 1024 * 1024;
 export async function importPattern(p, file, name) {
   const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '');
+  if (!isPdf && !/^image\//.test(file.type || '')) throw new Error('type');
+  if (file.size > MAX_PATTERN) throw new Error('size');
   const id = uid();
   let blob = file, thumb, pages = 1, ratio = 1.414;
   if (isPdf) {
@@ -66,8 +76,9 @@ export { getFile };
 export const FREE_PATTERNS = 1;
 export async function canAddPattern() {
   if (isPro()) return true;
-  const own = (await allProjects()).filter(p => !(p.tags || []).includes('sample'));
-  return own.reduce((n, p) => n + (p.patterns?.length || 0), 0) < FREE_PATTERNS;
+  // Bizim eklediğimiz örnek kalıp sayılmaz; kullanıcının eklediği her kalıp sayılır (örnek projeye eklenenler dahil)
+  const all = await allProjects();
+  return all.reduce((n, p) => n + (p.patterns || []).filter(m => !m.sample).length, 0) < FREE_PATTERNS;
 }
 
 // Örnek battaniye projesine örnek kalıbı ekler (bir kez)
@@ -75,13 +86,14 @@ export async function addSamplePattern() {
   const { prefs, putProject } = await import('./db.js');
   if (prefs.get('sample-pattern-v1', false)) return false;
   try {
-    const p = (await allProjects()).find(x => x.name === 'Granny square blanket' && (x.tags || []).includes('sample'));
+    const p = (await allProjects()).find(x => x.name === 'Granny square blanket' && x.sample);
     if (p && !(p.patterns || []).length) {
       const res = await fetch('samples/granny-square-pattern.pdf');
       if (!res.ok) throw new Error('offline');
       const blob = await res.blob();
       const meta = await importPattern(p, new File([blob], 'Classic Granny Square.pdf', { type: 'application/pdf' }), 'Classic Granny Square');
       meta.ruler = { page: 1, y: .62, size: 'm', on: true };
+      meta.sample = true;
       meta.markers = [{ id: uid(), page: 1, x: .78, y: .66, text: 'Remember: ch 1 between clusters on the sides' }];
       p.pattern ||= 'Classic Granny Square';
       await putProject(p);

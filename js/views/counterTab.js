@@ -80,6 +80,7 @@ export function paneCounter(pane, p, save) {
     const L = 2 * Math.PI * 108;
     $('#ringFill', pane).style.strokeDasharray = `${L * (pct || 0) / 100} ${L}`;
     $('#ringFill', pane).classList.toggle('done', pct >= 100);
+    $('#ringFill', pane).classList.toggle('empty', !pct);
     $('#rows', pane).classList.toggle('long', String(c.rows).length > 3);
     $('#goalLine', pane).innerHTML = pct === null ? `<button class="link" id="addGoal">Set a goal</button>` :
       c.rows >= c.goal ? '<b>Goal reached</b>' : `of ${c.goal} · ${c.goal - c.rows} to go`;

@@ -86,7 +86,7 @@ export async function seedYarns() {
   prefs.set('sample-yarn-v1', true);
   if ((await allYarns()).length) return;
   const ps = await allProjects();
-  const pid = n => ps.find(p => p.name === n && (p.tags || []).includes('sample'))?.id;
+  const pid = n => ps.find(p => p.name === n && p.sample)?.id;
   const items = [
     { brand: 'Hearthside', name: 'Chunky', colorName: 'Spice', color: '#e8743b', weight: 'bulky', fiber: '100% acrylic', skeins: 4, metersPerSkein: 144, gramsPerSkein: 100, dyeLot: '4471', location: 'Basket by the sofa', a: [['Granny square blanket', 2]] },
     { brand: 'Hearthside', name: 'Chunky', colorName: 'Denim', color: '#2f5aa8', weight: 'bulky', fiber: '100% acrylic', skeins: 3, metersPerSkein: 144, gramsPerSkein: 100, a: [['Granny square blanket', 2]] },

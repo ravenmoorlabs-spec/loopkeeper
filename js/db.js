@@ -2,6 +2,8 @@
 // localStorage'dan farkı: çok daha büyük veri (fotoğraflar dahil) tutabilir.
 // IndexedDB yoksa (çok nadir) veriler sadece uygulama açıkken bellekte tutulur.
 
+import { cleanProject, cleanYarn } from './sanitize.js';
+
 const DB_NAME = 'loopkeeper-studio';
 const DB_VERSION = 3;
 let dbp = null;
@@ -50,11 +52,13 @@ async function tx(store, mode, fn) {
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 
 /* ---------- Projeler ---------- */
-export const allProjects = () => tx('projects', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
-export const getProject = id => tx('projects', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
+// Okurken ve yazarken her kayıt temizlenir (bkz. sanitize.js)
+export const allProjects = async () => (await tx('projects', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()))).map(cleanProject).filter(Boolean);
+export const getProject = async id => { const p = await tx('projects', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id))); return p ? cleanProject(p) : undefined; };
 export function putProject(p) {
   p.updatedAt = Date.now();
-  return tx('projects', 'readwrite', (s, m) => m ? m.set(p.id, p) : wait(s.put(p)));
+  const clean = cleanProject(p);
+  return tx('projects', 'readwrite', (s, m) => m ? m.set(clean.id, clean) : wait(s.put(clean)));
 }
 export async function deleteProject(id) {
   const photos = await photosFor(id);
@@ -80,6 +84,8 @@ async function shrink(file, max, quality) {
 }
 
 export async function addPhoto(projectId, file) {
+  if (!/^image\//.test(file?.type || '')) throw new Error('Not an image');
+  if (file.size > 40 * 1024 * 1024) throw new Error('Too large');
   const [blob, thumb] = await Promise.all([shrink(file, 1600, .84), shrink(file, 480, .8)]);
   const photo = { id: uid(), projectId, blob, thumb, createdAt: Date.now() };
   await tx('photos', 'readwrite', (s, m) => m ? m.set(photo.id, photo) : wait(s.put(photo)));
@@ -130,7 +136,7 @@ export const deleteFile = id => tx('files', 'readwrite', (s, m) => m ? m.delete(
 export { shrink };
 
 /* ---------- İplik stoku ---------- */
-export const allYarns = () => tx('yarns', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
-export const getYarn = id => tx('yarns', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
-export function putYarn(y) { y.updatedAt = Date.now(); return tx('yarns', 'readwrite', (s, m) => m ? m.set(y.id, y) : wait(s.put(y))); }
+export const allYarns = async () => (await tx('yarns', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()))).map(cleanYarn).filter(Boolean);
+export const getYarn = async id => { const y = await tx('yarns', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id))); return y ? cleanYarn(y) : undefined; };
+export function putYarn(y) { y.updatedAt = Date.now(); const clean = cleanYarn(y); return tx('yarns', 'readwrite', (s, m) => m ? m.set(clean.id, clean) : wait(s.put(clean))); }
 export const deleteYarnRaw = id => tx('yarns', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));

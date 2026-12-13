@@ -20,9 +20,15 @@ export const PLANS = [
 export const FREE = { projects: 3, counters: 1, reminders: 1 };
 
 /* ---------- Pro durumu ---------- */
-// Son bilinen durum telefonda saklanır, böylece internet yokken de Pro açık kalır
-export const isPro = () => !!prefs.get('pro', null) || prefs.get('proPreview', false);
-export const proPlan = () => prefs.get('pro', null)?.sku || (prefs.get('proPreview', false) ? 'preview' : null);
+// GÜVENLİK: Pro yalnızca Google Play üzerinden satın alınabilir ve Play sürümünde geçerlidir.
+//  - Web sürümünde (tarayıcıda) ödeme yolu yoktur; orada Pro her zaman kapalıdır.
+//    Böylece tarayıcı hafızasına elle "pro" yazmak işe yaramaz.
+//  - Play sürümünde her açılışta Google Play'e sorulur; satın alma yoksa kayıt silinir.
+//  - Geliştirici önizlemesi sadece bilgisayardaki test sunucusunda (localhost) çalışır.
+const devHost = () => ['localhost', '127.0.0.1'].includes(location.hostname);
+export const inPlayApp = () => 'getDigitalGoodsService' in window;
+export const isPro = () => (inPlayApp() && !!prefs.get('pro', null)) || (devHost() && prefs.get('proPreview', false));
+export const proPlan = () => (inPlayApp() && prefs.get('pro', null)?.sku) || (devHost() && prefs.get('proPreview', false) ? 'preview' : null);
 
 let service = null;
 async function getService() {
@@ -51,7 +57,8 @@ export async function loadPrices() {
 
 // Uygulama açılırken: Google Play'deki geçerli satın almaları kontrol et
 export async function refreshEntitlement() {
-  const s = await getService(); if (!s) return isPro();
+  const s = await getService();
+  if (!s) { if (!devHost()) prefs.set('pro', null); return isPro(); }
   try {
     const owned = await s.listPurchases();
     const match = owned.find(x => PLANS.some(p => p.sku === x.itemId));
@@ -79,7 +86,7 @@ export async function purchase(sku) {
 }
 
 /* ---------- Sınır kontrolleri ---------- */
-const own = ps => ps.filter(p => !(p.tags || []).includes('sample'));
+const own = ps => ps.filter(p => !p.sample);
 export async function canAddProject() { return isPro() || own(await allProjects()).length < FREE.projects; }
 export const canAddCounter = p => isPro() || (p.counters || []).length < FREE.counters;
 export const canAddReminder = p => isPro() || (p.reminders || []).length < FREE.reminders;

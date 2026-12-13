@@ -106,6 +106,8 @@ export async function renderForm(root, id) {
     const name = f.name.value.trim();
     if (!name) { $('#nameErr', root).hidden = false; f.name.classList.add('bad'); f.name.focus(); return; }
     $('#save', root).disabled = true;
+    // Örnek bir proje yeniden adlandırılırsa artık kullanıcının kendi projesi sayılır
+    if (editing && p.sample && name !== p.name) p.sample = false;
     p.name = name;
     p.tool = f.tool.value.trim();
     p.yarn = f.yarn.value.trim();

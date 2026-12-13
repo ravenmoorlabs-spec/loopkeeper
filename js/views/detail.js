@@ -68,7 +68,9 @@ export async function renderDetail(root, id, tab) {
       const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
         status: 'planned', timeSpent: 0, timerStart: null, lastWorkedAt: null, createdAt: Date.now(), finishDate: '',
         counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] },
-        counters: (p.counters || []).map(k => ({ ...k, id: uid(), value: 0, reps: 0 })), reminders: (p.reminders || []).map(r => ({ ...r, id: uid() })) });
+        counters: (p.counters || []).map(k => ({ ...k, id: uid(), value: 0, reps: 0 })), reminders: (p.reminders || []).map(r => ({ ...r, id: uid() })),
+        // Kopya her zaman kullanıcının kendi projesidir; kalıp dosyaları ve geçmiş aktivite kopyalanmaz
+        sample: false, patterns: [], log: {}, startDate: '', dueDate: '' });
       await putProject(copy); toast('Project duplicated'); location.hash = `#/project/${copy.id}`;
     } },
     { label: 'Delete project', icon: 'trash', danger: true, run: async () => {

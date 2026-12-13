@@ -3,8 +3,9 @@ import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFile
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
+import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '0.9.1';
+export const VERSION = '1.0.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -13,12 +14,21 @@ export function applyTheme(t = prefs.get('theme', 'system')) {
 }
 
 const blobToData = b => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(b); });
-const dataToBlob = async d => (await fetch(d)).blob();
+// Sadece doğrulanmış "data:" adreslerini dosyaya çevirir; internete asla istek atmaz
+function dataToBlob(d) {
+  const i = d.indexOf(',');
+  const type = d.slice(5, d.indexOf(';'));
+  const bin = atob(d.slice(i + 1));
+  const bytes = new Uint8Array(bin.length);
+  for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
+  return new Blob([bytes], { type });
+}
+const MAX_BACKUP = 400 * 1024 * 1024;
 
 export async function renderSettings(root) {
   const theme = prefs.get('theme', 'system');
   const projects = await allProjects();
-  const samples = projects.filter(p => (p.tags || []).includes('sample'));
+  const samples = projects.filter(p => p.sample);
 
   root.innerHTML = `
   <div class="page settings">
@@ -87,9 +97,11 @@ export async function renderSettings(root) {
   };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
-  // Gizli test anahtarı: sürüm satırına 7 kez dokununca Pro önizlemesi açılır/kapanır
+  // Geliştirici test anahtarı: SADECE bilgisayardaki test sunucusunda (localhost) çalışır.
+  // Yayındaki uygulamada hiçbir şey yapmaz, böylece kimse Pro'yu bedavaya açamaz.
   let taps = 0;
   $('#ver', root).onclick = () => {
+    if (!['localhost', '127.0.0.1'].includes(location.hostname)) return;
     if (++taps < 7) return;
     taps = 0; const on = !prefs.get('proPreview', false); prefs.set('proPreview', on);
     toast(on ? 'Pro preview on' : 'Pro preview off'); renderSettings(root);
@@ -123,17 +135,24 @@ export async function renderSettings(root) {
   // Yedekten geri yükle
   $('#import', root).onchange = async e => {
     const f = e.target.files[0]; if (!f) return;
+    if (f.size > MAX_BACKUP) { toast('That file is too large to be a Loopkeeper backup'); e.target.value = ''; return; }
     try {
       const data = JSON.parse(await f.text());
-      if (data.app !== 'loopkeeper' || !Array.isArray(data.projects)) throw new Error('bad');
+      if (!data || data.app !== 'loopkeeper' || !Array.isArray(data.projects)) throw new Error('bad');
+      // Her şeyi temizle ve doğrula; geçersiz kayıtlar atlanır
+      // Yedekten gelen her şey kullanıcının kendi verisi sayılır ("örnek" işareti yedekle taşınamaz → ücretsiz sınır aşılamaz)
+      data.projects = data.projects.slice(0, 2000).map(cleanProject).filter(Boolean).map(p => ({ ...p, sample: false, patterns: p.patterns.map(m => ({ ...m, sample: false })) }));
+      data.yarns = (Array.isArray(data.yarns) ? data.yarns : []).slice(0, 5000).map(cleanYarn).filter(Boolean).map(y => ({ ...y, sample: false }));
+      data.photos = (Array.isArray(data.photos) ? data.photos : []).filter(ph => ph && isId(ph.id) && ownerOk(ph.projectId) && isDataUrl(ph.blob, IMAGE_TYPES) && (!ph.thumb || isDataUrl(ph.thumb, IMAGE_TYPES)));
+      data.files = (Array.isArray(data.files) ? data.files : []).filter(x => x && isId(x.id) && isId(x.projectId) && ['pdf', 'image'].includes(x.type) && isDataUrl(x.blob, PATTERN_TYPES) && (!x.thumb || isDataUrl(x.thumb, IMAGE_TYPES)));
       const existing = new Set((await allProjects()).map(p => p.id));
       const clash = data.projects.filter(p => existing.has(p.id)).length;
       const ok = await confirmSheet({ title: `Restore ${data.projects.length} project${data.projects.length === 1 ? '' : 's'}?`,
         text: clash ? `${clash} already on this phone will be replaced with the backup version.` : 'They will be added next to your current projects.', ok: 'Restore' });
       if (!ok) return;
-      for (const ph of data.photos || []) await putPhotoRaw({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await dataToBlob(ph.blob), thumb: await dataToBlob(ph.thumb || ph.blob) });
-      for (const f of data.files || []) await putFile({ ...f, blob: await dataToBlob(f.blob), thumb: f.thumb ? await dataToBlob(f.thumb) : null });
-      for (const yy of data.yarns || []) await putYarn(yy);
+      for (const ph of data.photos) await putPhotoRaw({ id: ph.id, projectId: ph.projectId, createdAt: Number(ph.createdAt) || Date.now(), blob: dataToBlob(ph.blob), thumb: dataToBlob(ph.thumb || ph.blob) });
+      for (const x of data.files) await putFile({ id: x.id, projectId: x.projectId, type: x.type, name: String(x.name || 'Pattern').slice(0, 60), pages: Math.max(1, Math.min(2000, parseInt(x.pages) || 1)), createdAt: Number(x.createdAt) || Date.now(), blob: dataToBlob(x.blob), thumb: x.thumb ? dataToBlob(x.thumb) : null });
+      for (const yy of data.yarns) await putYarn(yy);
       for (const p of data.projects) await putProject(p);
       toast('Backup restored'); renderSettings(root);
     } catch (err) { toast('That file is not a Loopkeeper backup'); }

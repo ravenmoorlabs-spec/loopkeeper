@@ -13,6 +13,8 @@ const TOOLS = [
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' }
 ];
+// Olayları paylaşılan kapsayıcıya değil, bu sayfanın kendi öğesine bağla (sayfa değişince kendiliğinden temizlenir)
+const page = root => root.firstElementChild;
 const metric = () => prefs.get('units', 'metric') === 'metric';
 const num = el => parseFloat(String(el.value).replace(',', '.'));
 
@@ -77,7 +79,7 @@ function renderTool(root, t) {
     };
     $('#mode', root).onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return;
       $$('#mode button', root).forEach(x => x.classList.toggle('on', x === b)); $('#size', root).hidden = b.dataset.m !== 'size'; $('#adjust', root).hidden = b.dataset.m !== 'adjust'; };
-    root.addEventListener('input', calc); calc();
+    page(root).addEventListener('input', calc); calc();
   }
 
   if (t.id === 'spread') {
@@ -97,7 +99,7 @@ function renderTool(root, t) {
     };
     $('#mode', root).onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return; mode = b.dataset.m;
       $$('#mode button', root).forEach(x => x.classList.toggle('on', x === b)); calc(); };
-    root.addEventListener('input', calc); calc();
+    page(root).addEventListener('input', calc); calc();
   }
 
   if (t.id === 'substitute') {
@@ -117,7 +119,7 @@ function renderTool(root, t) {
       $('#r', root).innerHTML = r ? `<div class="big-res"><div><b>${r.buy}</b><span>skeins to buy</span></div><div><b>${Math.round(r.total).toLocaleString('en-US')}</b><span>${L} needed in total</span></div></div>
         <p class="tiny">${r.exact.toFixed(1)} skeins exactly, rounded up with your margin.</p>` : '<p class="tiny">Fill in all three lengths.</p>';
     };
-    root.addEventListener('input', calc); root.addEventListener('change', calc); calc();
+    page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
   }
 
   if (t.id === 'sizes') {
@@ -151,7 +153,7 @@ function renderTool(root, t) {
         return `<div><b>${r == null ? '—' : (Math.round(r * 100) / 100).toLocaleString('en-US')}</b><span>${u}</span></div>`;
       }).join('');
     });
-    root.addEventListener('input', calc); root.addEventListener('change', calc); calc();
+    page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
   }
 
   if (t.id === 'terms') {

@@ -11,7 +11,7 @@
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
 import { icon } from './icons.js';
 import { $, $$ } from './ui.js';
-import { migrateV1, seedIfEmpty, addCardiganSample, addSampleCounters, addSampleHistory, attachSamplePhotos } from './model.js';
+import { migrateV1, migrateSampleFlag, seedIfEmpty, addCardiganSample, addSampleCounters, addSampleHistory, attachSamplePhotos } from './model.js';
 import { renderList } from './views/list.js';
 import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
@@ -37,7 +37,21 @@ function drawNav(active) {
     `<a href="#/${k}" class="${k === active ? 'on' : ''}" ${k === active ? 'aria-current="page"' : ''}>${icon(k)}<span>${l}</span></a>`).join('');
 }
 
+// Adresteki parçaları güvenle çözer (bozuk adres uygulamayı çökertmesin)
+const dec = v => { try { return decodeURIComponent(v || ''); } catch (e) { return ''; } };
+
+// Bir ekran hata verirse boş sayfa yerine anlaşılır bir mesaj göster
+function showError() {
+  root.innerHTML = `<div class="page"><div class="empty">
+    <h2>Something went wrong</h2><p>This screen couldn’t load. Your projects are safe.</p>
+    <a class="btn btn-primary" href="#/home">Back to home</a></div></div>`;
+}
+
 async function route() {
+  try { await routeInner(); } catch (err) { console.warn('Route failed', err); showError(); }
+}
+
+async function routeInner() {
   if (typeof cleanup === 'function') { try { cleanup(); } catch (e) {} }
   cleanup = null;
   if (!prefs.get('onboarded', false) && location.hash !== '#/welcome') { location.replace('#/welcome'); return; }
@@ -50,12 +64,12 @@ async function route() {
   document.body.classList.toggle('no-nav', $('#nav').hidden);
 
   if (a === 'new') await renderForm(root, null);
-  else if (a === 'project' && c === 'edit') await renderForm(root, decodeURIComponent(b));
-  else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, decodeURIComponent(b), decodeURIComponent(d));
-  else if (a === 'project' && b) cleanup = await renderDetail(root, decodeURIComponent(b), c);
+  else if (a === 'project' && c === 'edit') await renderForm(root, dec(b));
+  else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, dec(b), dec(d));
+  else if (a === 'project' && b) cleanup = await renderDetail(root, dec(b), c);
   else if (a === 'stash' && b === 'new') await renderYarnForm(root, null);
-  else if (a === 'stash' && b && c === 'edit') await renderYarnForm(root, decodeURIComponent(b));
-  else if (a === 'stash' && b) await renderYarn(root, decodeURIComponent(b));
+  else if (a === 'stash' && b && c === 'edit') await renderYarnForm(root, dec(b));
+  else if (a === 'stash' && b) await renderYarn(root, dec(b));
   else if (a === 'stash') await renderStash(root);
   else if (a === 'tools') renderTools(root, b);
   else if (a === 'stats') await renderStats(root);
@@ -73,13 +87,18 @@ async function route() {
 let lastPath = '';
 
 window.addEventListener('hashchange', route);
+// Beklenmeyen hatalar: uygulamayı kilitlemesin
+window.addEventListener('unhandledrejection', e => { console.warn('Unhandled', e.reason); });
 // Sayfa kaydırılınca üst başlığın altına ince çizgi
 window.addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 6), { passive: true });
 
 applyTheme();
 
 (async () => {
+  // Verilerin tarayıcı tarafından silinmemesi için kalıcı depolama iste
+  try { await navigator.storage?.persist?.(); } catch (e) {}
   await migrateV1();
+  await migrateSampleFlag();
   await seedIfEmpty();
   await addCardiganSample();
   await addSampleCounters();
