@@ -7,6 +7,7 @@ import { progress, touch } from '../model.js';
 import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
 import { weekSummary, streak, delta, logActivity } from '../stats.js';
 import { isPro } from '../pro.js';
+import { advanceRows } from '../rows.js';
 
 const DAY = 86400000;
 
@@ -112,12 +113,8 @@ export async function renderHome(root) {
   const quick = $('#quickRow', root);
   if (quick && current) quick.onclick = async () => {
     const p = current, c = p.counter;
-    c.history.push(snapshot(p)); if (c.history.length > 100) c.history.shift();
-    c.rows++; c.stitches = 0;
-    for (const k of p.counters) if (k.linked) step(k, 1);
-    logActivity(p, { rows: 1 }); touch(p);
+    const { hits } = advanceRows(p, 1);
     await putProject(p);
-    const hits = hitsAt(p, c.rows);
     buzz(hits.length ? [60, 80, 60] : 12);
     if (hits.length) toast(`Row ${c.rows}: ${hits[0].r.text}`);
     renderHome(root);

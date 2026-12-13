@@ -5,8 +5,9 @@ import { esc, $, $$, CRAFT, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast
 import { totalTime, newProject } from '../model.js';
 import { paneCounter, stopTimer } from './counterTab.js';
 import { canAddProject } from '../pro.js';
+import { importPattern, removePattern, getFile, canAddPattern } from '../patterns.js';
 
-const TABS = [['counter', 'Counter'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
+const TABS = [['counter', 'Counter'], ['pattern', 'Pattern'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
 
 export async function renderDetail(root, id, tab) {
   const p = await getProject(id);
@@ -47,7 +48,7 @@ export async function renderDetail(root, id, tab) {
     tab = t;
     $$('.tabs button', root).forEach(b => { const on = b.dataset.t === t; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
     const pane = $('#pane', root);
-    cleanup = ({ counter: paneCounter, photos: panePhotos, notes: paneNotes, details: paneDetails })[t](pane, p, save) || (() => {});
+    cleanup = ({ counter: paneCounter, pattern: panePattern, photos: panePhotos, notes: paneNotes, details: paneDetails })[t](pane, p, save) || (() => {});
   };
   $('.tabs', root).onclick = e => { const b = e.target.closest('[data-t]'); if (b) show(b.dataset.t); };
 
@@ -76,6 +77,52 @@ export async function renderDetail(root, id, tab) {
 
   show(tab);
   return () => cleanup();
+}
+
+/* ============ SEKME: KALIP ============ */
+function panePattern(pane, p, save) {
+  const urls = [];
+  const draw = async () => {
+    const list = p.patterns || [];
+    pane.innerHTML = `
+    <div class="stack">
+      ${list.map(m => `
+        <div class="pat">
+          <a class="pat-thumb" href="#/project/${esc(p.id)}/pattern/${esc(m.id)}" data-fid="${esc(m.id)}" aria-label="Open ${esc(m.name)}"></a>
+          <div class="pat-body">
+            <b>${esc(m.name)}</b>
+            <span class="tiny">${m.type === 'pdf' ? `PDF · ${m.pages} page${m.pages === 1 ? '' : 's'}` : 'Photo'}${m.markers?.length ? ` · ${m.markers.length} note${m.markers.length === 1 ? '' : 's'}` : ''}</span>
+            <div class="row" style="margin-top:8px">
+              <a class="btn btn-primary" href="#/project/${esc(p.id)}/pattern/${esc(m.id)}" style="min-height:42px">Open</a>
+              <button class="btn btn-ghost" data-del="${esc(m.id)}" style="min-height:42px">Remove</button>
+            </div>
+          </div>
+        </div>`).join('')}
+      <label class="empty-row pat-add">${icon('upload')}<span><b>${list.length ? 'Add another pattern' : 'Add your pattern'}</b><br>
+        <span class="tiny">PDF or a photo of a paper pattern. Then follow along with a line highlighter, notes and the row counter.</span></span>
+        <input type="file" accept="application/pdf,image/*" class="sr" id="patIn"></label>
+    </div>`;
+    for (const el of $$('[data-fid]', pane)) {
+      const f = await getFile(el.dataset.fid);
+      if (f?.thumb) { const u = URL.createObjectURL(f.thumb); urls.push(u); el.innerHTML = `<img src="${u}" alt="">`; }
+    }
+    $('.pat-add', pane).addEventListener('click', async e => {
+      if (e.target.id === 'patIn') return;
+      if (!(await canAddPattern())) { e.preventDefault(); location.hash = '#/pro/feature'; }
+    });
+    $('#patIn', pane).onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      toast('Adding pattern…');
+      try { const m = await importPattern(p, f); await save(); location.hash = `#/project/${p.id}/pattern/${m.id}`; }
+      catch (err) { toast('Could not read that file. Try a PDF or a photo.'); }
+    };
+    $$('[data-del]', pane).forEach(b => b.onclick = async () => {
+      if (!(await confirmSheet({ title: 'Remove this pattern?', text: 'The file, highlighter position and notes will be removed.', ok: 'Remove', danger: true }))) return;
+      await removePattern(p, b.dataset.del); await save(); toast('Pattern removed'); draw();
+    });
+  };
+  draw();
+  return () => urls.forEach(u => URL.revokeObjectURL(u));
 }
 
 /* ============ SEKME: FOTOĞRAFLAR ============ */

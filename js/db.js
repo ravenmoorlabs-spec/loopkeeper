@@ -3,9 +3,9 @@
 // IndexedDB yoksa (çok nadir) veriler sadece uygulama açıkken bellekte tutulur.
 
 const DB_NAME = 'loopkeeper-studio';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 let dbp = null;
-const memory = { projects: new Map(), photos: new Map() };
+const memory = { projects: new Map(), photos: new Map(), files: new Map() };
 export let persistent = true;
 
 function open() {
@@ -19,6 +19,11 @@ function open() {
         if (!db.objectStoreNames.contains('photos')) {
           const s = db.createObjectStore('photos', { keyPath: 'id' });
           s.createIndex('projectId', 'projectId');
+        }
+        // Sürüm 2: kalıp dosyaları (PDF ve fotoğraf)
+        if (!db.objectStoreNames.contains('files')) {
+          const f = db.createObjectStore('files', { keyPath: 'id' });
+          f.createIndex('projectId', 'projectId');
         }
       };
       req.onsuccess = () => resolve(req.result);
@@ -52,6 +57,7 @@ export function putProject(p) {
 export async function deleteProject(id) {
   const photos = await photosFor(id);
   for (const ph of photos) await deletePhoto(ph.id);
+  for (const f of await filesFor(id)) await deleteFile(f.id);
   return tx('projects', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));
 }
 
@@ -110,3 +116,13 @@ export const prefs = {
 /* ---------- Yedekleme için ham erişim ---------- */
 export const allPhotos = () => tx('photos', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
 export const putPhotoRaw = ph => tx('photos', 'readwrite', (s, m) => m ? m.set(ph.id, ph) : wait(s.put(ph)));
+
+/* ---------- Kalıp dosyaları (PDF / fotoğraf) ---------- */
+// Kayıt: { id, projectId, name, type: 'pdf' | 'image', blob, thumb, pages, createdAt }
+export const putFile = f => tx('files', 'readwrite', (s, m) => m ? m.set(f.id, f) : wait(s.put(f)));
+export const getFile = id => tx('files', 'readonly', (s, m) => m ? m.get(id) : wait(s.get(id)));
+export const filesFor = projectId => tx('files', 'readonly', (s, m) =>
+  m ? [...m.values()].filter(f => f.projectId === projectId) : wait(s.index('projectId').getAll(projectId)));
+export const allFiles = () => tx('files', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
+export const deleteFile = id => tx('files', 'readwrite', (s, m) => m ? m.delete(id) : wait(s.delete(id)));
+export { shrink };

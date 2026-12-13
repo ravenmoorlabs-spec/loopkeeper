@@ -4,6 +4,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
 import { logActivity } from '../stats.js';
+import { advanceRows } from '../rows.js';
 import { canAddCounter, canAddReminder } from '../pro.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder } from '../counters.js';
 
@@ -117,14 +118,10 @@ export function paneCounter(pane, p, save) {
   /* ---------- Ana sıra sayacı ---------- */
   const pushHistory = () => { c.history.push(snapshot(p)); if (c.history.length > 100) c.history.shift(); };
   const moveRows = (dir) => {
-    pushHistory();
-    c.rows = Math.max(0, c.rows + dir);
-    if (dir > 0) c.stitches = 0;
-    for (const k of p.counters) if (k.linked) step(k, dir);
-    logActivity(p, { rows: dir });
-    if (touch(p)) toast('Marked as in progress');
+    const { hits, started } = advanceRows(p, dir);
+    if (started) toast('Marked as in progress');
     save(); drawMain(); drawCounters();
-    if (dir > 0 && hitsAt(p, c.rows).length) buzz([60, 80, 60]); else buzz(dir > 0 ? 12 : 30);
+    buzz(hits.length ? [60, 80, 60] : dir > 0 ? 12 : 30);
   };
   const setRows = n => {
     pushHistory(); c.rows = Math.max(0, n); c.stitches = 0;

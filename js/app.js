@@ -21,6 +21,8 @@ import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
 import { prefs } from './db.js';
 import { renderPaywall } from './views/paywall.js';
+import { renderReader } from './views/reader.js';
+import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
@@ -36,16 +38,17 @@ async function route() {
   if (typeof cleanup === 'function') { try { cleanup(); } catch (e) {} }
   cleanup = null;
   if (!prefs.get('onboarded', false) && location.hash !== '#/welcome') { location.replace('#/welcome'); return; }
-  const [, a = 'home', b, c] = (location.hash || '#/home').split('/');
+  const [, a = 'home', b, c, d] = (location.hash || '#/home').split('/');
   const section = a === 'project' || a === 'new' ? 'projects' : a === 'settings' ? 'home' : a;
   drawNav(section);
-  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro';
+  $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro' || (c === 'pattern' && !!d);
   // Ücretsiz planda proje sınırına gelindiyse ödeme sayfasına yönlendir
   if (a === 'new' && !(await canAddProject())) { location.replace('#/pro/projects'); return; }
   document.body.classList.toggle('no-nav', $('#nav').hidden);
 
   if (a === 'new') await renderForm(root, null);
   else if (a === 'project' && c === 'edit') await renderForm(root, decodeURIComponent(b));
+  else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, decodeURIComponent(b), decodeURIComponent(d));
   else if (a === 'project' && b) cleanup = await renderDetail(root, decodeURIComponent(b), c);
   else if (['stash', 'tools', 'stats'].includes(a)) renderSoon(root, a);
   else if (a === 'projects') await renderList(root);
@@ -74,6 +77,7 @@ applyTheme();
   route();
   // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
   if (await attachSamplePhotos()) route();
+  addSamplePattern();
   // Google Play'deki Pro durumunu kontrol et (Play sürümünde)
   refreshEntitlement();
 })();

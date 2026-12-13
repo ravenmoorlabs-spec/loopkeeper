@@ -1,10 +1,10 @@
 // EKRAN: Ayarlar — görünüm, sayaç tercihleri, yedekleme/geri yükleme, hakkında.
-import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, prefs, persistent } from '../db.js';
+import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 
-export const VERSION = '0.5.0';
+export const VERSION = '0.6.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -55,7 +55,7 @@ export async function renderSettings(root) {
     <h2 class="set-h">Your data</h2>
     <div class="card set-card">
       <p class="tiny set-p">${persistent ? 'Everything is stored privately on this device. Make a backup before changing phones.' : 'Storage is not available in this browser, so changes will not be kept.'}</p>
-      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos, as one file${isPro() ? '' : ' · Pro'}</span></span>${icon('chev', 'class="ic-more"')}</button>
+      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos and patterns, as one file${isPro() ? '' : ' · Pro'}</span></span>${icon('chev', 'class="ic-more"')}</button>
       <label class="set-row link-row">${icon('upload')}<span class="grow"><b>Restore from backup</b><br><span class="tiny">Adds projects from a Loopkeeper backup file</span></span>${icon('chev', 'class="ic-more"')}
         <input type="file" accept=".json,application/json" id="import" class="sr"></label>
       ${samples.length ? `<button class="set-row link-row" id="rmSamples">${icon('trash')}<span class="grow"><b>Remove sample projects</b><br><span class="tiny">${samples.length} sample${samples.length === 1 ? '' : 's'} to clear away</span></span>${icon('chev', 'class="ic-more"')}</button>` : ''}
@@ -95,7 +95,8 @@ export async function renderSettings(root) {
       const data = {
         app: 'loopkeeper', version: 1, exportedAt: new Date().toISOString(),
         projects: await allProjects(),
-        photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) })))
+        photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
+        files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
       };
       const file = new Blob([JSON.stringify(data)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -120,6 +121,7 @@ export async function renderSettings(root) {
         text: clash ? `${clash} already on this phone will be replaced with the backup version.` : 'They will be added next to your current projects.', ok: 'Restore' });
       if (!ok) return;
       for (const ph of data.photos || []) await putPhotoRaw({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await dataToBlob(ph.blob), thumb: await dataToBlob(ph.thumb || ph.blob) });
+      for (const f of data.files || []) await putFile({ ...f, blob: await dataToBlob(f.blob), thumb: f.thumb ? await dataToBlob(f.thumb) : null });
       for (const p of data.projects) await putProject(p);
       toast('Backup restored'); renderSettings(root);
     } catch (err) { toast('That file is not a Loopkeeper backup'); }
