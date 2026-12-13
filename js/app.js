@@ -15,7 +15,8 @@ import { migrateV1, seedIfEmpty, addCardiganSample, addSampleCounters, addSample
 import { renderList } from './views/list.js';
 import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
-import { renderSoon } from './views/soon.js';
+import { renderTools } from './views/tools.js';
+import { renderStats } from './views/statsPage.js';
 import { renderStash, renderYarn, renderYarnForm } from './views/stash.js';
 import { seedYarns } from './yarn.js';
 import { renderHome } from './views/home.js';
@@ -56,7 +57,8 @@ async function route() {
   else if (a === 'stash' && b && c === 'edit') await renderYarnForm(root, decodeURIComponent(b));
   else if (a === 'stash' && b) await renderYarn(root, decodeURIComponent(b));
   else if (a === 'stash') await renderStash(root);
-  else if (['tools', 'stats'].includes(a)) renderSoon(root, a);
+  else if (a === 'tools') renderTools(root, b);
+  else if (a === 'stats') await renderStats(root);
   else if (a === 'projects') await renderList(root);
   else if (a === 'settings') await renderSettings(root);
   else if (a === 'welcome') renderWelcome(root);

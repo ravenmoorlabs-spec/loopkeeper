@@ -61,3 +61,65 @@ export function delta(cur, prev) {
   const pct = Math.round((cur - prev) / prev * 100);
   return (pct >= 0 ? '+' : '−') + Math.abs(pct) + '%';
 }
+
+/* ---------- İstatistik sayfası için ek hesaplar ---------- */
+// Tüm aktif günler kümesi
+function activeSet(projects) {
+  const s = new Set();
+  for (const p of projects) for (const [k, e] of Object.entries(p.log || {})) if (e.r > 0 || e.m > 0) s.add(k);
+  return s;
+}
+// En uzun seri
+export function longestStreak(projects) {
+  const days = [...activeSet(projects)].sort();
+  let best = 0, run = 0, prev = null;
+  for (const k of days) {
+    const [y, m, d] = k.split('-').map(Number);
+    const t = new Date(y, m - 1, d).getTime();
+    run = prev !== null && Math.round((t - prev) / 86400000) === 1 ? run + 1 : 1;
+    best = Math.max(best, run); prev = t;
+  }
+  return best;
+}
+// Belirli günlerde proje bazında toplamlar (çoktan aza)
+export function byProject(projects, keys) {
+  const set = new Set(keys);
+  return projects.map(p => {
+    let r = 0, m = 0;
+    for (const [k, e] of Object.entries(p.log || {})) if (set.has(k)) { r += e.r; m += e.m; }
+    return { p, r, m };
+  }).filter(x => x.r || x.m).sort((a, b) => b.m - a.m || b.r - a.r);
+}
+// Ay anahtarları: son n ay 'YYYY-MM'
+export function lastMonths(n) {
+  const out = [], d = new Date(); d.setDate(1);
+  for (let i = n - 1; i >= 0; i--) { const x = new Date(d.getFullYear(), d.getMonth() - i, 1); out.push(`${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}`); }
+  return out;
+}
+export function totalsByMonth(projects, months) {
+  return months.map(mk => projects.reduce((acc, p) => {
+    for (const [k, e] of Object.entries(p.log || {})) if (k.startsWith(mk)) { acc.r += e.r; acc.m += e.m; }
+    return acc;
+  }, { key: mk, r: 0, m: 0 }));
+}
+// Isı haritası: son `weeks` hafta, Pazartesi başlangıçlı sütunlar → [[{key, r, m, future}] x7] x weeks
+export function heatmap(projects, weeks = 12) {
+  const totals = new Map();
+  for (const p of projects) for (const [k, e] of Object.entries(p.log || {})) {
+    const t = totals.get(k) || { r: 0, m: 0 }; t.r += e.r; t.m += e.m; totals.set(k, t);
+  }
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const dow = (today.getDay() + 6) % 7;                 // Pazartesi = 0
+  const start = new Date(today); start.setDate(today.getDate() - dow - (weeks - 1) * 7);
+  const cols = [];
+  for (let w = 0; w < weeks; w++) {
+    const col = [];
+    for (let d = 0; d < 7; d++) {
+      const x = new Date(start); x.setDate(start.getDate() + w * 7 + d);
+      const key = dayKey(x), t = totals.get(key) || { r: 0, m: 0 };
+      col.push({ key, ...t, future: x > today });
+    }
+    cols.push(col);
+  }
+  return cols;
+}
