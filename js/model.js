@@ -50,6 +50,18 @@ export async function migrateV1() {
   prefs.set('migrated-v1', true);
 }
 
+// n gün önceki yerel tarih (YYYY-MM-DD)
+function daysAgo(n) {
+  const d = new Date(Date.now() - n * 86400000);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+// Bitmiş örnek proje (örgü hırka)
+const cardigan = () => newProject({ name: 'Cable-knit cardigan', craft: 'knit', status: 'done', tool: '6 mm needles', yarn: 'Wool blend, aran weight, 9 skeins',
+  pattern: 'Oversized cable cardigan', tags: ['cardigan', 'sample'], startDate: daysAgo(64), finishDate: daysAgo(9),
+  notes: 'Sample project. Cable cross every 8th row.\nAdded 2 cm to the sleeves.',
+  counter: { rows: 132, stitches: 0, goal: 132, history: [] }, timeSpent: 41 * 3600000,
+  createdAt: Date.now() - 64 * 86400000, lastWorkedAt: Date.now() - 9 * 86400000 });
+
 // İlk açılışta, hiç proje yoksa gösterilecek örnek projeler
 export async function seedIfEmpty() {
   if (prefs.get('seeded', false)) return;
@@ -66,7 +78,17 @@ export async function seedIfEmpty() {
     newProject({ name: 'Amigurumi bunny', craft: 'crochet', status: 'planned', tool: '3 mm hook', yarn: 'Cotton 4-ply, white and pink',
       tags: ['toy', 'sample'], notes: 'Sample project. Work in continuous rounds. Mark the first stitch.', createdAt: Date.now() - 9 * day })
   ];
+  samples.push(cardigan());
   for (const s of samples) await putProject(s);
+  prefs.set('sample-cardigan', true);
+}
+
+// Daha önce örnekleri almış kullanıcılara bitmiş örnek projeyi de ekler (bir kez)
+export async function addCardiganSample() {
+  if (prefs.get('sample-cardigan', false)) return;
+  prefs.set('sample-cardigan', true);
+  const all = await allProjects();
+  if (all.some(p => (p.tags || []).includes('sample')) && !all.some(p => p.name === 'Cable-knit cardigan')) await putProject(cardigan());
 }
 
 // Örnek projelere gerçek fotoğraflar ekler (samples/ klasöründen) — bir kez çalışır.
@@ -74,10 +96,11 @@ export async function seedIfEmpty() {
 const SAMPLE_PHOTOS = {
   'Granny square blanket': ['granny-1', 'granny-2', 'granny-3'],
   'Ribbed beanie': ['beanie-1'],
-  'Amigurumi bunny': ['bunny-1', 'bunny-2', 'bunny-3']
+  'Amigurumi bunny': ['bunny-1', 'bunny-2', 'bunny-3'],
+  'Cable-knit cardigan': ['cardigan-1', 'cardigan-2']
 };
 export async function attachSamplePhotos() {
-  if (prefs.get('sample-photos-v1', false)) return false;
+  if (prefs.get('sample-photos-v2', false)) return false;
   const { addPhoto } = await import('./db.js');
   let changed = false;
   try {
@@ -94,7 +117,7 @@ export async function attachSamplePhotos() {
       await putProject(p);
       changed = true;
     }
-    prefs.set('sample-photos-v1', true);
+    prefs.set('sample-photos-v2', true);
   } catch (e) { /* internet yoksa bir dahaki açılışta tekrar dener */ }
   return changed;
 }

@@ -84,7 +84,7 @@ function card(p) {
       <div class="row">${pill(p.status)}<span class="craft">${icon(CRAFT[p.craft]?.icon || 'yarn')}${CRAFT[p.craft]?.label || ''}</span></div>
       <h3>${esc(p.name)}</h3>
       <p class="tiny">${esc([p.tool, p.yarn].filter(Boolean).join(' · ') || 'No tools added yet')}</p>
-      ${pct !== null ? `<div class="meter" aria-label="${pct}% of row goal"><i style="width:${pct}%"></i></div>
+      ${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}" aria-label="${pct}% of row goal"><i style="width:${pct}%"></i></div>
         <p class="tiny"><b class="ink">Row ${p.counter.rows}</b> of ${p.counter.goal} · ${pct}%</p>`
         : `<p class="tiny"><b class="ink">Row ${p.counter.rows}</b></p>`}
       <p class="tiny">${icon('clock', 'class="ic"')}${timeAgo(p.lastWorkedAt)} · ${fmtDuration(totalTime(p))}${p.timerStart ? ' · <b class="live">Timer on</b>' : ''}</p>

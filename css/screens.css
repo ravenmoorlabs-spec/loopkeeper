@@ -119,3 +119,4 @@ body.no-nav #app { padding-bottom: 24px; }
 @media (min-width: 720px) {
   .hero { border-radius: 0 0 var(--r-xl) var(--r-xl); max-width: 960px; margin: 0 auto; }
 }
+.meter.done i { background: var(--sage); }
