@@ -32,6 +32,7 @@ export async function renderReader(root, projectId, fileId) {
     </header>
     <div class="rd-scroll" id="scroll"><div class="rd-pages" id="pages"></div></div>
     <div class="rd-hint" id="hint" hidden>Tap anywhere on the pattern to place your note</div>
+    ${prefs.get('tip-reader', false) ? '' : `<div class="rd-tip" id="rdTip">${icon('info')}<p>Drag the <b>yellow line</b> to the row you’re on, or tap the pattern to move it. It steps down with every <b>+ Row</b>.</p><button class="icon-btn" data-tip-close="reader" aria-label="Dismiss tip">${icon('close')}</button></div>`}
     <div class="rd-dock">
       <div class="rd-alert" id="alert" aria-live="assertive"></div>
       <div class="rd-tools">

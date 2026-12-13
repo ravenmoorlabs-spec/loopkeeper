@@ -1,7 +1,7 @@
 // SEKME: SAYAÇ — ana sıra sayacı, hatırlatmalar, ek sayaçlar, ilmek sayacı, çalışma süresi.
 import { prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
+import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz, tip } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
 import { logActivity } from '../stats.js';
 import { advanceRows } from '../rows.js';
@@ -21,52 +21,54 @@ export function paneCounter(pane, p, save) {
 
   pane.innerHTML = `
   <div class="stack">
-    <div class="card counter">
-      <div class="counter-top"><span class="label">Rows</span>
-        <button class="btn btn-ghost small" id="setRows">${icon('edit')}Set</button></div>
-      <output class="big" id="rows" aria-live="polite">${c.rows}</output>
-      <div class="goal" id="goalLine"></div>
+    ${tip('counter', 'Tap <b>+ Row</b> each time you finish a row. Made a mistake? <b>Undo</b> puts everything back.')}
+    <div class="card counter2">
+      <div class="ring-wrap">
+        <svg class="ring-svg" viewBox="0 0 240 240" aria-hidden="true">
+          <circle cx="120" cy="120" r="108" class="ring-track"/>
+          <circle cx="120" cy="120" r="108" class="ring-fill" id="ringFill"/>
+        </svg>
+        <div class="ring-center">
+          <span class="ring-label">Row</span>
+          <output class="big" id="rows" aria-live="polite">${c.rows}</output>
+          <span class="ring-sub" id="goalLine"></span>
+        </div>
+      </div>
       <div id="alert" aria-live="assertive"></div>
       <button class="tap" id="plus" aria-label="Add one row">${icon('plus')}<span>Row</span></button>
-      <div class="ctl">
-        <button class="btn btn-soft" id="minus" aria-label="Remove one row">${icon('minus')}1</button>
-        <button class="btn btn-soft" id="undo">${icon('undo')}Undo</button>
-        <button class="btn btn-soft" id="reset">${icon('reset')}Reset</button>
+      <div class="acts4">
+        <button id="minus" aria-label="Remove one row">${icon('minus')}<span>−1 row</span></button>
+        <button id="undo">${icon('undo')}<span>Undo</span></button>
+        <button id="setRows">${icon('edit')}<span>Set</span></button>
+        <button id="reset">${icon('reset')}<span>Reset</span></button>
       </div>
       <p class="next" id="next"></p>
     </div>
 
-    <section class="block">
-      <div class="block-head"><h3>Counters</h3><button class="btn btn-ghost small" id="addCounter">${icon('plus')}Add</button></div>
-      <div class="stack" id="counters"></div>
-    </section>
+    <div class="duo">
+      <div class="card mini-card">
+        <span class="mini-l">Stitches</span>
+        <div class="mini-row">
+          <button class="mbtn soft" id="stMinus" aria-label="Remove one stitch">${icon('minus')}</button>
+          <output class="mini-v" id="st">${c.stitches}</output>
+          <button class="mbtn" id="stPlus" aria-label="Add one stitch">${icon('plus')}</button>
+        </div>
+      </div>
+      <div class="card mini-card">
+        <span class="mini-l">Timer <span class="tiny" id="total"></span></span>
+        <div class="mini-row">
+          <output class="mini-v clock" id="clock">0:00</output>
+          <button class="mbtn ${p.timerStart ? '' : 'accent'}" id="timerBtn" aria-label="${p.timerStart ? 'Pause timer' : 'Start timer'}">${p.timerStart ? icon('pause') : icon('play')}</button>
+        </div>
+      </div>
+    </div>
 
     <section class="block">
-      <div class="block-head"><h3>Reminders</h3><button class="btn btn-ghost small" id="addReminder">${icon('plus')}Add</button></div>
+      <div class="block-head"><h3>Pattern helpers</h3>
+        <div class="row" style="gap:0"><button class="btn btn-ghost small" id="addCounter">${icon('plus')}Counter</button><button class="btn btn-ghost small" id="addReminder">${icon('plus')}Reminder</button></div></div>
+      <div class="stack" id="counters"></div>
       <div class="stack" id="reminders"></div>
     </section>
-
-    <div class="card">
-      <div class="card-head"><h3 class="grow">Stitches</h3><span class="tiny">Resets each new row</span></div>
-      <div class="mini">
-        <button class="round soft" id="stMinus" aria-label="Remove one stitch">${icon('minus')}</button>
-        <output class="mid" id="st">${c.stitches}</output>
-        <button class="round" id="stPlus" aria-label="Add one stitch">${icon('plus')}</button>
-      </div>
-    </div>
-
-    <div class="card timer">
-      <div class="card-head"><h3 class="grow">Work timer</h3><span class="tiny" id="total"></span></div>
-      <div class="row">
-        <output class="clock" id="clock">0:00</output>
-        <button class="btn ${p.timerStart ? 'btn-primary' : 'btn-accent'}" id="timerBtn">${p.timerStart ? icon('pause') + 'Pause' : icon('play') + 'Start'}</button>
-      </div>
-    </div>
-
-    <label class="card toggle">
-      ${icon('screen')}<span class="grow"><b>Keep screen on</b><br><span class="tiny">While this project is open</span></span>
-      <input type="checkbox" id="awake" ${prefs.get('keepAwake', true) ? 'checked' : ''}><i></i>
-    </label>
   </div>`;
 
   /* ---------- Çizim ---------- */
@@ -75,8 +77,12 @@ export function paneCounter(pane, p, save) {
     $('#st', pane).textContent = c.stitches;
     $('#undo', pane).disabled = !c.history.length;
     const pct = progress(p);
-    $('#goalLine', pane).innerHTML = pct === null ? `<button class="link" id="addGoal">Set a row goal</button>` :
-      `<div class="meter ${pct >= 100 ? 'done' : ''}"><i style="width:${pct}%"></i></div><p class="tiny">${c.rows >= c.goal ? '<b class="ink">Goal reached!</b>' : `${c.goal - c.rows} rows to go`} · ${pct}% of ${c.goal}</p>`;
+    const L = 2 * Math.PI * 108;
+    $('#ringFill', pane).style.strokeDasharray = `${L * (pct || 0) / 100} ${L}`;
+    $('#ringFill', pane).classList.toggle('done', pct >= 100);
+    $('#rows', pane).classList.toggle('long', String(c.rows).length > 3);
+    $('#goalLine', pane).innerHTML = pct === null ? `<button class="link" id="addGoal">Set a goal</button>` :
+      c.rows >= c.goal ? '<b>Goal reached</b>' : `of ${c.goal} · ${c.goal - c.rows} to go`;
     const g = $('#addGoal', pane); if (g) g.onclick = askGoal;
 
     // Bu sıradaki hatırlatmalar (büyük uyarı) ve sıradaki hatırlatma
@@ -99,8 +105,11 @@ export function paneCounter(pane, p, save) {
         <button class="round sm soft" data-act="minus" aria-label="Minus one">${icon('minus')}</button>
         <button class="round sm" data-act="plus" aria-label="Plus one">${icon('plus')}</button>
       </div>`).join('') :
-      `<button class="empty-row" id="emptyCounter">${icon('plus')}<span><b>Add a counter</b><br><span class="tiny">For pattern repeats, parts like “Ears made”, or anything else</span></span></button>`;
+      (p.reminders.length ? '' : `<div class="helper-empty">
+        <p><b>Make complex patterns easy.</b> Add a <b>counter</b> for repeats or parts (like “Ears made”), or a <b>reminder</b> such as “Increase every 6 rows” — we’ll flag the right row.</p>
+        <div class="row"><button class="btn btn-soft" id="emptyCounter">${icon('plus')}Counter</button><button class="btn btn-soft" id="emptyReminder">${icon('plus')}Reminder</button></div></div>`);
     $('#emptyCounter', pane)?.addEventListener('click', () => editCounter());
+    $('#emptyReminder', pane)?.addEventListener('click', () => editReminder());
   };
 
   const drawReminders = () => {
@@ -110,10 +119,11 @@ export function paneCounter(pane, p, save) {
         <span class="grow"><b>${esc(r.text)}</b><br><span class="tiny">${reminderRule(r)}</span></span>
         ${icon('more', 'class="ic-more"')}
       </button>`).join('') :
-      `<button class="empty-row" id="emptyReminder">${icon('plus')}<span><b>Add a reminder</b><br><span class="tiny">E.g. “Increase” every 6 rows — we’ll flag the right row</span></span></button>`;
+      '';
     $('#emptyReminder', pane)?.addEventListener('click', () => editReminder());
   };
   const drawAll = () => { drawMain(); drawCounters(); drawReminders(); };
+  const drawHelpers = () => { drawCounters(); drawReminders(); };
 
   /* ---------- Ana sıra sayacı ---------- */
   const pushHistory = () => { c.history.push(snapshot(p)); if (c.history.length > 100) c.history.shift(); };
@@ -176,7 +186,7 @@ export function paneCounter(pane, p, save) {
     { label: 'Reset to 0', icon: 'reset', run: () => { k.value = 0; k.reps = 0; save(); drawCounters(); toast('Counter reset'); } },
     { label: 'Delete counter', icon: 'trash', danger: true, run: async () => {
       if (!(await confirmSheet({ title: `Delete “${k.name}”?`, text: 'This counter will be removed.', ok: 'Delete', danger: true }))) return;
-      p.counters = p.counters.filter(x => x !== k); save(); drawCounters();
+      p.counters = p.counters.filter(x => x !== k); save(); drawHelpers();
     } }
   ]);
 
@@ -210,7 +220,7 @@ export function paneCounter(pane, p, save) {
       k.linked = $('#cLinked', el).checked;
       if (k.mode === 'repeat' && k.value > k.size) k.value = k.size;
       if (isNew) p.counters.push(k); else Object.assign(p.counters.find(x => x.id === k.id), k);
-      save(); drawCounters(); s.close(); toast(isNew ? 'Counter added' : 'Counter saved');
+      save(); drawHelpers(); s.close(); toast(isNew ? 'Counter added' : 'Counter saved');
     };
   }
 
@@ -220,7 +230,7 @@ export function paneCounter(pane, p, save) {
     const r = p.reminders.find(x => x.id === b.dataset.id); if (!r) return;
     actionMenu(r.text, [
       { label: 'Edit reminder', icon: 'edit', run: () => editReminder(r) },
-      { label: 'Delete reminder', icon: 'trash', danger: true, run: () => { p.reminders = p.reminders.filter(x => x !== r); save(); drawReminders(); drawMain(); toast('Reminder deleted'); } }
+      { label: 'Delete reminder', icon: 'trash', danger: true, run: () => { p.reminders = p.reminders.filter(x => x !== r); save(); drawHelpers(); drawMain(); toast('Reminder deleted'); } }
     ]);
   });
 
@@ -255,7 +265,7 @@ export function paneCounter(pane, p, save) {
       const x = read();
       if (!x.text) { $('#rErr', el).hidden = false; $('#rText', el).focus(); return; }
       if (isNew) p.reminders.push(x); else Object.assign(p.reminders.find(y => y.id === x.id), x);
-      save(); drawReminders(); drawMain(); s.close(); toast(isNew ? 'Reminder added' : 'Reminder saved');
+      save(); drawHelpers(); drawMain(); s.close(); toast(isNew ? 'Reminder added' : 'Reminder saved');
     };
   }
   $('#addCounter', pane).onclick = () => editCounter();
@@ -266,24 +276,24 @@ export function paneCounter(pane, p, save) {
     const run = p.timerStart ? Date.now() - p.timerStart : 0;
     $('#clock', pane).textContent = fmtClock(run);
     $('#clock', pane).classList.toggle('live', !!p.timerStart);
-    $('#total', pane).textContent = 'Total ' + fmtDuration(totalTime(p));
+    $('#total', pane).textContent = '· ' + fmtDuration(totalTime(p));
   };
   $('#timerBtn', pane).onclick = e => {
     if (p.timerStart) { stopTimer(p); toast('Session saved'); }
     else { p.timerStart = Date.now(); touch(p); }
-    e.currentTarget.className = 'btn ' + (p.timerStart ? 'btn-primary' : 'btn-accent');
-    e.currentTarget.innerHTML = p.timerStart ? icon('pause') + 'Pause' : icon('play') + 'Start';
+    e.currentTarget.className = 'mbtn ' + (p.timerStart ? '' : 'accent');
+    e.currentTarget.innerHTML = p.timerStart ? icon('pause') : icon('play');
+    e.currentTarget.setAttribute('aria-label', p.timerStart ? 'Pause timer' : 'Start timer');
     save(); tick();
   };
   const iv = setInterval(tick, 500);
 
   /* ---------- Ekranı açık tut ---------- */
   let lock = null;
-  const want = () => $('#awake', pane)?.checked;
+  const want = () => prefs.get('keepAwake', true);
   const acquire = async () => { try { if (want() && !lock && 'wakeLock' in navigator && document.visibilityState === 'visible') { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } } catch (e) {} };
   const release = () => { try { lock?.release(); } catch (e) {} lock = null; };
   const onVis = () => { if (document.visibilityState === 'visible') acquire(); };
-  $('#awake', pane).onchange = e => { prefs.set('keepAwake', e.target.checked); e.target.checked ? acquire() : release(); };
   document.addEventListener('visibilitychange', onVis);
   acquire();
 

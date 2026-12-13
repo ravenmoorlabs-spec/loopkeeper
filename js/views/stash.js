@@ -1,7 +1,7 @@
 // EKRANLAR: İplik stoku — liste, iplik detayı ve ekleme/düzenleme formu.
 import { allYarns, getYarn, putYarn, deleteYarnRaw, allProjects, addPhoto, deletePhoto, photoUrl, prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, toast, sheet, confirmSheet, actionMenu } from '../ui.js';
+import { esc, $, $$, toast, sheet, confirmSheet, actionMenu, tip } from '../ui.js';
 import { WEIGHTS, weightLabel, PRESET_COLORS, newYarn, fmtLen, lenToInput, inputToLen, allocated, available, totalLen, totalGrams,
   fmtSkeins, displayName, pruneAllocations, canAddYarn, yarnArt, units } from '../yarn.js';
 
@@ -29,6 +29,7 @@ export async function renderStash(root) {
       <div><b>${Math.round(free * 10) / 10}</b><span>skeins free</span></div>
     </section>
     <div class="stack">
+      ${tip('stash', 'Open a yarn and tap <b>Use in project</b> to set skeins aside. You’ll always see what’s really free.')}
       <label class="search"><span class="sr">Search yarn</span>${icon('search')}
         <input class="input" id="q" type="search" placeholder="Search brand, colour, fibre…" autocomplete="off"></label>
       <div class="chips" id="wf"></div>

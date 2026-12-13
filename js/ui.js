@@ -122,3 +122,15 @@ export function actionMenu(title, items) {
 
 // Kısa titreşim (destekleyen telefonlarda)
 export const buzz = (ms = 12) => { if (!prefs.get('haptics', true)) return; try { navigator.vibrate?.(ms); } catch (e) {} };
+
+/* ---------- İpucu kartı (bir kez gösterilir, kapatılabilir) ---------- */
+export function tip(key, html) {
+  if (prefs.get('tip-' + key, false)) return '';
+  return `<div class="tip" data-tip="${key}"><span class="tip-ic">${icon('info')}</span><p>${html}</p>
+    <button class="icon-btn tip-x" data-tip-close="${key}" aria-label="Dismiss tip">${icon('close')}</button></div>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-tip-close]'); if (!b) return;
+  prefs.set('tip-' + b.dataset.tipClose, true);
+  (b.closest('.tip') || b.closest('.rd-tip'))?.remove();
+});
