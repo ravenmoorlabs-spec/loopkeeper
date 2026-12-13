@@ -313,7 +313,7 @@ body.no-nav #app { padding-bottom: 24px; }
 .pat-add { cursor: pointer; }
 
 /* ---------- Kalıp okuyucu ---------- */
-.reader { position: fixed; inset: 0; z-index: 35; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; background: light-dark(#e9e9ec, #050507); }
+.reader { position: fixed; inset: 0; z-index: 35; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; background: light-dark(#e9e9ec, #050507); }
 .rd-bar { display: flex; align-items: center; gap: 2px; padding: max(6px, env(safe-area-inset-top)) 6px 6px; background: var(--surface); border-bottom: 1px solid var(--line); }
 .rd-title { display: grid; line-height: 1.25; padding: 0 4px; }
 .rd-title b { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -652,3 +652,42 @@ body.no-scroll { overflow: hidden; }
 .shop-row.done span { text-decoration: line-through; color: var(--ink-3); }
 .shop-row .icon-btn { width: 36px; height: 36px; color: var(--ink-3); }
 .shop-row .icon-btn svg { width: 18px; height: 18px; }
+.pieces { display: flex; gap: 5px; margin-top: 6px; }
+.pieces i { width: 18px; height: 8px; border-radius: 4px; background: var(--line); }
+.pieces i.on { background: var(--sage); }
+.pieces i.cur { background: var(--coral); }
+.pdone { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 10px; border-radius: 20px; background: var(--sage-soft, #e3efe6); color: var(--sage-deep, #2f6b45); font: 600 13px/1 inherit; border: 0; }
+.pdone svg { width: 16px; height: 16px; }
+.ccard:has(.pdone) { flex-wrap: wrap; }
+
+/* ---------- Kalıp üzerine çizim ve sabit anahtar ---------- */
+.rd-ink { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.inking .rd-page { touch-action: none; cursor: crosshair; }
+.picking .rd-page { touch-action: none; cursor: row-resize; }
+.inking .rd-tools, .inking .rd-count { display: none; }
+.ink-bar { padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); }
+.ink-row { display: flex; align-items: center; gap: 6px; }
+.ink-t { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: transparent; border: 0; color: var(--ink-2); }
+.ink-t.on { background: var(--ink); color: var(--bg); }
+.ink-t:disabled { opacity: .35; }
+.ink-t svg { width: 22px; height: 22px; }
+.ink-sep { width: 1px; height: 26px; background: var(--line); margin: 0 2px; }
+.ink-colors { display: flex; gap: 6px; }
+.ink-c { width: 28px; height: 28px; border-radius: 50%; background: var(--c); border: 0; box-shadow: inset 0 0 0 2px rgba(0,0,0,.08); }
+.ink-c.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--c); }
+.ink-done { min-height: 40px; padding: 0 14px; }
+.rd-sel { position: absolute; left: 0; right: 0; background: rgba(62,99,221,.18); border: 2px solid #3e63dd; z-index: 3; pointer-events: none; }
+.rd-key { background: var(--surface); box-shadow: 0 2px 8px rgba(0,0,0,.12); z-index: 4; }
+.rd-key-h { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 0 14px; background: none; border: 0; color: var(--ink); font: 600 13.5px/1 inherit; }
+.rd-key-h svg { width: 16px; height: 16px; }
+.rd-key-h svg:last-child { rotate: -90deg; transition: rotate .2s; }
+.rd-key.closed .rd-key-h svg:last-child { rotate: 90deg; }
+.rd-key-body { max-height: 26vh; overflow: auto; background: #fff; }
+.rd-key.closed .rd-key-body { display: none; }
+.rd-key canvas { display: block; width: 100%; height: auto; }
+.reader > .rd-bar { grid-row: 1; } .reader > .rd-key { grid-row: 2; } .reader > .rd-scroll { grid-row: 3; } .reader > .rd-dock { grid-row: 4; }
+.rd-tools { gap: 6px; }
+.rd-tool { flex-direction: column; gap: 2px; min-width: 46px; min-height: 46px; padding: 4px 6px; font-size: 10.5px; letter-spacing: .01em; }
+.rd-tool svg { width: 19px; height: 19px; }
+.rd-next { max-width: 34%; font-size: 11.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.rd-hint { pointer-events: none; }

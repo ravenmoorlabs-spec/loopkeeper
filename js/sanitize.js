@@ -55,7 +55,7 @@ export function cleanProject(p) {
     },
     counters: list(p.counters, 50, k => k && typeof k === 'object' && {
       id: idOr(k.id, newId), name: str(k.name, 40) || 'Counter', value: int(k.value, 0, 1e6),
-      mode: oneOf(k.mode, ['free', 'repeat'], 'free'), size: int(k.size, 1, 999, 4), reps: int(k.reps, 0, 1e6),
+      mode: oneOf(k.mode, ['free', 'repeat', 'part'], 'free'), size: int(k.size, 1, 999, 4), reps: int(k.reps, 0, 1e6),
       goal: int(k.goal, 0, 99999), linked: bool(k.linked)
     }),
     reminders: list(p.reminders, 50, r => r && typeof r === 'object' && {
@@ -66,6 +66,12 @@ export function cleanProject(p) {
       pages: int(m.pages, 1, 2000, 1), ratio: num(m.ratio, .1, 10, 1.414),
       ruler: { page: int(m.ruler?.page, 1, 2000, 1), y: num(m.ruler?.y, 0, 1, .1), size: oneOf(m.ruler?.size, ['s', 'm', 'l'], 'm'), on: m.ruler?.on !== false },
       markers: list(m.markers, 200, k => k && typeof k === 'object' && { id: idOr(k.id, newId), page: int(k.page, 1, 2000, 1), x: num(k.x, 0, 1, .5), y: num(k.y, 0, 1, .5), text: str(k.text, 300) }),
+      drawings: list(m.drawings, 600, s => s && typeof s === 'object' && Array.isArray(s.pts) && {
+        id: idOr(s.id, newId), page: int(s.page, 1, 2000, 1), tool: oneOf(s.tool, ['pen', 'hl'], 'pen'),
+        color: /^#[0-9a-f]{6}$/i.test(s.color) ? s.color : '#e5484d',
+        pts: s.pts.slice(0, 3000).map(v => num(v, 0, 1, 0)).slice(0, s.pts.length - (s.pts.length % 2))
+      }),
+      key: m.key && typeof m.key === 'object' ? { page: int(m.key.page, 1, 2000, 1), y: num(m.key.y, 0, 1, 0), h: num(m.key.h, .01, 1, .1), open: m.key.open !== false } : null,
       zoom: oneOf(m.zoom, [1, 1.4, 2], 1), follow: m.follow !== false, addedAt: time(m.addedAt) ?? Date.now(), sample: bool(m.sample)
     }),
     timeSpent: num(p.timeSpent, 0, 1e12), timerStart: time(p.timerStart),

@@ -7,6 +7,7 @@ import { uid } from './db.js';
     { id, name, value, mode: 'free' | 'repeat', size, reps, goal, linked }
       mode 'free'   → serbest sayaç (0, 1, 2, 3 …), istenirse hedefi (goal) olur
       mode 'repeat' → 1'den size'a kadar sayar, sonra 1'e döner ve reps (tamamlanan tekrar) artar
+      mode 'part'   → parça sayacı (ör. Kulak ×2): value = parçadaki sıra, reps = biten parça, size = kaç parça
       linked        → true ise ana sıra sayacı artınca o da artar
   Hatırlatma:
     { id, text, every, from, times }
@@ -40,8 +41,13 @@ export function step(c, dir) {
   }
 }
 
+// Parça bitti: sonraki parçaya geç (sıra sıfırlanır)
+export function finishPart(c) { if (c.reps < c.size) { c.reps++; c.value = 0; } }
+export const partsDone = c => c.mode === 'part' && c.reps >= c.size;
+
 // Ekranda gösterilecek kısa açıklama: "3 / 8 · 2 repeats done"
 export function counterLabel(c) {
+  if (c.mode === 'part') return partsDone(c) ? `all ${c.size} pieces done` : `rows · piece ${c.reps + 1} of ${c.size}`;
   if (c.mode === 'repeat') return `of ${c.size} · ${c.reps} repeat${c.reps === 1 ? '' : 's'} done`;
   if (c.goal > 0) return `of ${c.goal}${c.value >= c.goal ? ' · done' : ''}`;
   return '';

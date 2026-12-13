@@ -8,7 +8,7 @@ import { advanceRows } from '../rows.js';
 import { openFocus, voiceButton } from './focus.js';
 import { t } from '../i18n.js';
 import { canAddCounter, canAddReminder } from '../pro.js';
-import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder } from '../counters.js';
+import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder , finishPart, partsDone } from '../counters.js';
 
 // 1 → 1st, 2 → 2nd, 3 → 3rd, 4 → 4th …
 const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
@@ -107,8 +107,10 @@ export function paneCounter(pane, p, save) {
         <button class="ccard-main" data-act="menu" aria-label="Edit ${esc(k.name)}">
           <span class="ccard-name">${esc(k.name)}${k.linked ? `<span class="tagx">${icon('link')}Linked</span>` : ''}</span>
           <span class="ccard-val"><b>${k.value}</b> <span class="tiny">${counterLabel(k)}</span></span>
+          ${k.mode === 'part' ? `<span class="pieces">${Array.from({ length: Math.min(k.size, 12) }, (_, i) => `<i class="${i < k.reps ? 'on' : i === k.reps ? 'cur' : ''}"></i>`).join('')}</span>` : ''}
           ${k.mode === 'repeat' ? `<span class="dots">${Array.from({ length: Math.min(k.size, 24) }, (_, i) => `<i class="${i < k.value ? 'on' : ''}"></i>`).join('')}</span>` : ''}
         </button>
+        ${k.mode === 'part' && !partsDone(k) ? `<button class="pdone" data-act="piece" aria-label="Finish piece">${icon('check')}<span>Piece done</span></button>` : ''}
         <button class="round sm soft" data-act="minus" aria-label="Minus one">${icon('minus')}</button>
         <button class="round sm" data-act="plus" aria-label="Plus one">${icon('plus')}</button>
       </div>`).join('') :
@@ -183,10 +185,11 @@ export function paneCounter(pane, p, save) {
   $('#counters', pane).onclick = e => {
     const b = e.target.closest('[data-act]'); if (!b) return;
     const k = p.counters.find(x => x.id === b.closest('[data-id]').dataset.id); if (!k) return;
-    if (b.dataset.act === 'plus') { step(k, 1); touch(p); buzz(10); }
+    if (b.dataset.act === 'piece') { c.history.push(snapshot(p)); finishPart(k); buzz([40, 60, 40]); toast(partsDone(k) ? `All ${k.size} ${k.name} done` : `${k.name}: piece ${k.reps + 1} of ${k.size}`); }
+    else if (b.dataset.act === 'plus') { step(k, 1); touch(p); buzz(10); }
     else if (b.dataset.act === 'minus') { step(k, -1); buzz(25); }
     else return counterMenu(k);
-    save(); drawCounters();
+    save(); if (b.dataset.act === 'piece') drawAll(); else drawCounters();
   };
   const counterMenu = k => actionMenu(k.name, [
     { label: 'Edit counter', icon: 'edit', run: () => editCounter(k) },
@@ -208,8 +211,8 @@ export function paneCounter(pane, p, save) {
       <div class="stack">
         <label class="field"><span>Name</span><input class="input" id="cName" maxlength="40" value="${esc(k.name)}" placeholder="e.g. Pattern repeat, Ears made"></label>
         <div class="field"><span>Type</span>
-          <div class="seg" id="cMode"><button type="button" data-v="free" class="${k.mode === 'free' ? 'on' : ''}">Count up</button><button type="button" data-v="repeat" class="${k.mode === 'repeat' ? 'on' : ''}">Repeat</button></div></div>
-        <label class="field" id="sizeF"><span>Repeat length (rows)</span><input class="input" id="cSize" type="number" inputmode="numeric" min="1" max="999" value="${k.size}"></label>
+          <div class="seg" id="cMode"><button type="button" data-v="free" class="${k.mode === 'free' ? 'on' : ''}">Count up</button><button type="button" data-v="repeat" class="${k.mode === 'repeat' ? 'on' : ''}">Repeat</button><button type="button" data-v="part" class="${k.mode === 'part' ? 'on' : ''}">Parts</button></div></div>
+        <label class="field" id="sizeF"><span id="sizeL">Repeat length (rows)</span><input class="input" id="cSize" type="number" inputmode="numeric" min="1" max="999" value="${k.size}"></label>
         <label class="field" id="goalF"><span>Goal (optional)</span><input class="input" id="cGoal" type="number" inputmode="numeric" min="0" max="99999" value="${k.goal || ''}" placeholder="e.g. 2"></label>
         <label class="card toggle flat">${icon('link')}<span class="grow"><b>Link to row counter</b><br><span class="tiny">Moves up when you add a row</span></span>
           <input type="checkbox" id="cLinked" ${k.linked ? 'checked' : ''}><i></i></label>
@@ -217,7 +220,7 @@ export function paneCounter(pane, p, save) {
       </div>
       <div class="acts"><button class="btn btn-primary" data-ok>${isNew ? 'Add counter' : 'Save'}</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: 'Counter' });
     const el = s.el;
-    const syncMode = () => { $('#sizeF', el).hidden = k.mode !== 'repeat'; $('#goalF', el).hidden = k.mode === 'repeat'; };
+    const syncMode = () => { $('#sizeF', el).hidden = k.mode === 'free'; $('#goalF', el).hidden = k.mode !== 'free'; $('#sizeL', el).textContent = k.mode === 'part' ? 'How many pieces (e.g. 2 ears)' : 'Repeat length (rows)'; };
     $('#cMode', el).onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; k.mode = b.dataset.v; $$('#cMode button', el).forEach(x => x.classList.toggle('on', x === b)); syncMode(); };
     syncMode();
     $('[data-no]', el).onclick = s.close;
@@ -229,6 +232,7 @@ export function paneCounter(pane, p, save) {
       k.goal = Math.max(0, parseInt($('#cGoal', el).value) || 0);
       k.linked = $('#cLinked', el).checked;
       if (k.mode === 'repeat' && k.value > k.size) k.value = k.size;
+      if (k.mode === 'part' && k.reps > k.size) k.reps = k.size;
       if (isNew) p.counters.push(k); else Object.assign(p.counters.find(x => x.id === k.id), k);
       save(); drawHelpers(); s.close(); toast(isNew ? 'Counter added' : 'Counter saved');
     };

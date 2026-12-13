@@ -9,6 +9,8 @@ import { advanceRows } from '../rows.js';
 import { openPdf, renderPage, getFile, removePattern } from '../patterns.js';
 import { voiceButton } from './focus.js';
 import { t } from '../i18n.js';
+import { startInk, drawInk } from './ink.js';
+import { isPro } from '../pro.js';
 
 const SIZES = { s: 26, m: 40, l: 60 };       // vurgulayıcı yüksekliği (px, %100 yakınlaştırmada)
 const ZOOMS = [1, 1.4, 2];
@@ -32,17 +34,19 @@ export async function renderReader(root, projectId, fileId) {
       <button class="icon-btn" id="zoomIn" aria-label="Zoom in">${icon('plus')}</button>
       <button class="icon-btn" id="menu" aria-label="Pattern options">${icon('more')}</button>
     </header>
+    <div class="rd-key" id="key" hidden><button class="rd-key-h" id="keyToggle" aria-expanded="true">${icon('pin')}<b>Chart key</b><span class="grow"></span>${icon('chev')}</button><div class="rd-key-body"><canvas id="keyCv"></canvas></div></div>
     <div class="rd-scroll" id="scroll"><div class="rd-pages" id="pages"></div></div>
     <div class="rd-hint" id="hint" hidden>Tap anywhere on the pattern to place your note</div>
     ${prefs.get('tip-reader', false) ? '' : `<div class="rd-tip" id="rdTip">${icon('info')}<p>Drag the <b>yellow line</b> to the row you’re on, or tap the pattern to move it. It steps down with every <b>+ Row</b>.</p><button class="icon-btn" data-tip-close="reader" aria-label="Dismiss tip">${icon('close')}</button></div>`}
     <div class="rd-dock">
       <div class="rd-alert" id="alert" aria-live="assertive"></div>
       <div class="rd-tools">
-        <button class="rd-tool" id="lineUp" aria-label="Highlighter up one line">${icon('back', 'style="rotate:90deg"')}</button>
-        <button class="rd-tool" id="lineDown" aria-label="Highlighter down one line">${icon('back', 'style="rotate:-90deg"')}</button>
-        <button class="rd-tool ${meta.ruler.on ? 'on' : ''}" id="rulerBtn" aria-pressed="${meta.ruler.on}">${icon('edit')}<span>Line</span></button>
+        <button class="rd-tool" id="lineUp" aria-label="Highlighter up one line">${icon('back', 'style="rotate:90deg"')}<span>Up</span></button>
+        <button class="rd-tool" id="lineDown" aria-label="Highlighter down one line">${icon('back', 'style="rotate:-90deg"')}<span>Down</span></button>
+        <button class="rd-tool ${meta.ruler.on ? 'on' : ''}" id="rulerBtn" aria-pressed="${meta.ruler.on}">${icon('marker')}<span>Line</span></button>
         <button class="rd-tool" id="noteBtn" aria-pressed="false">${icon('note')}<span>Note</span></button>
-        <button class="rd-tool" id="rdMic" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
+        <button class="rd-tool" id="drawBtn">${icon('pen')}<span>Draw</span></button>
+        <button class="rd-tool" id="rdMic" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}<span>Voice</span></button>
         <span class="grow"></span>
         <span class="rd-next tiny" id="next"></span>
       </div>
@@ -75,6 +79,7 @@ export async function renderReader(root, projectId, fileId) {
       </div>`).join('');
     rendered.clear();
     drawOverlay();
+    $$('.rd-page', pagesEl).forEach(el => drawInk(el, meta.drawings, +el.dataset.n, sizes[+el.dataset.n - 1]));
     if (pdf) observe();
   };
   let io = null;
@@ -214,6 +219,54 @@ export async function renderReader(root, projectId, fileId) {
     drawOverlay(); save();
   };
   $('#noteBtn', root).onclick = () => setNoteMode(!noteMode);
+
+  /* ---------- Çizim ---------- */
+  meta.drawings ||= [];
+  $('#drawBtn', root).onclick = () => {
+    setNoteMode(false); keyMode(false);
+    const ink = startInk({ root: $('.reader', root), pagesEl, meta, ratioOf: n => sizes[n - 1], onChange: () => save() });
+    $('#drawBtn', root).classList.add('on');
+    ink.onClose(() => $('#drawBtn', root).classList.remove('on'));
+  };
+
+  /* ---------- Sabit sembol/anahtar şeridi (Pro) ---------- */
+  let picking = false, sel = null;
+  const keyMode = on => {
+    picking = on; $('.reader', root).classList.toggle('picking', on);
+    $('#hint', root).hidden = !on && !noteMode; if (on) $('#hint', root).textContent = 'Drag over the chart key or legend to pin it';
+    else { $('#hint', root).textContent = 'Tap anywhere on the pattern to place your note'; sel?.remove(); sel = null; }
+  };
+  pagesEl.addEventListener('pointerdown', e => {
+    if (!picking) return; const el = e.target.closest('.rd-page'); if (!el) return;
+    e.preventDefault(); e.stopPropagation(); el.setPointerCapture?.(e.pointerId);
+    const r = el.getBoundingClientRect(), y0 = (e.clientY - r.top) / r.height;
+    sel?.remove(); sel = document.createElement('div'); sel.className = 'rd-sel'; el.appendChild(sel);
+    const upd = ev => { const y = Math.max(0, Math.min(1, (ev.clientY - r.top) / r.height)); const a = Math.min(y0, y), b = Math.max(y0, y); sel.style.top = a * 100 + '%'; sel.style.height = Math.max(.01, b - a) * 100 + '%'; sel.dataset.a = a; sel.dataset.b = b; };
+    upd(e);
+    const mv = ev => upd(ev);
+    const fin = () => {
+      el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', fin);
+      const a = +sel.dataset.a, b = +sel.dataset.b;
+      if (b - a < .02) { toast('Drag a bit further to select the key'); sel.remove(); sel = null; return; }
+      meta.key = { page: +el.dataset.n, y: +a.toFixed(4), h: +(b - a).toFixed(4), open: true }; save(); keyMode(false); drawKey(); toast('Chart key pinned');
+    };
+    el.addEventListener('pointermove', mv); el.addEventListener('pointerup', fin);
+  }, true);
+  pagesEl.addEventListener('click', e => { if (picking) e.stopPropagation(); }, true);
+  async function drawKey() {
+    const box = $('#key', root);
+    if (!meta.key || !isPro()) { box.hidden = true; return; }
+    box.hidden = false; box.classList.toggle('closed', !meta.key.open); $('#keyToggle', root).setAttribute('aria-expanded', !!meta.key.open);
+    const W = box.clientWidth || scroll.clientWidth, src = document.createElement('canvas');
+    try {
+      if (pdf) await renderPage(pdf, meta.key.page, src, W);
+      else { const im = new Image(); im.src = imgUrl; await im.decode(); src.width = im.naturalWidth; src.height = im.naturalHeight; src.getContext('2d').drawImage(im, 0, 0); }
+    } catch (e) { box.hidden = true; return; }
+    const sy = meta.key.y * src.height, sh = Math.max(1, meta.key.h * src.height);
+    const cv = $('#keyCv', root); cv.width = src.width; cv.height = Math.round(sh);
+    cv.getContext('2d').drawImage(src, 0, sy, src.width, sh, 0, 0, src.width, sh);
+  }
+  $('#keyToggle', root).onclick = () => { meta.key.open = !meta.key.open; save(); drawKey(); };
   const setZoom = z => {
     const frac = scroll.scrollTop / Math.max(1, scroll.scrollHeight);
     zoom = z; meta.zoom = z; layout(); save();
@@ -229,6 +282,15 @@ export async function renderReader(root, projectId, fileId) {
     { label: meta.follow ? 'Highlighter follows rows: on' : 'Highlighter follows rows: off', icon: 'link', run: () => {
       meta.follow = !meta.follow; save(); toast(meta.follow ? 'Highlighter moves with each row' : 'Highlighter stays put');
     } },
+    { label: meta.key ? 'Pin a different chart key' : 'Pin chart key at the top', icon: 'pin', run: () => {
+      if (!isPro()) { location.hash = '#/pro/feature'; return; }
+      setNoteMode(false); keyMode(true);
+    } },
+    ...(meta.key ? [{ label: 'Remove pinned key', icon: 'close', run: () => { meta.key = null; save(); drawKey(); } }] : []),
+    ...(meta.drawings.length ? [{ label: 'Clear all drawings', icon: 'eraser', danger: true, run: async () => {
+      if (!(await confirmSheet({ title: 'Clear all drawings?', text: 'Every pen and highlighter mark on this pattern will be removed.', ok: 'Clear', danger: true }))) return;
+      meta.drawings = []; save(); layout();
+    } }] : []),
     { label: 'Rename pattern', icon: 'note', run: () => {
       const s = sheet(`<h2>Rename pattern</h2><input class="input" maxlength="60" value="${esc(meta.name)}">
         <div class="acts"><button class="btn btn-primary" data-ok>Save</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: 'Rename' });
@@ -260,7 +322,7 @@ export async function renderReader(root, projectId, fileId) {
   const onVis = () => { if (document.visibilityState === 'visible') acquire(); };
   document.addEventListener('visibilitychange', onVis); acquire();
 
-  layout(); drawCount();
+  layout(); drawCount(); drawKey();
   $('#zoomOut', root).disabled = zoom === ZOOMS[0]; $('#zoomIn', root).disabled = zoom === ZOOMS[ZOOMS.length - 1];
   // Kaldığın satıra git
   requestAnimationFrame(() => { const b = $('.rd-band', pagesEl); if (b) scroll.scrollTop = b.offsetTop + b.parentElement.offsetTop - scroll.clientHeight / 3; });
