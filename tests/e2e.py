@@ -1,0 +1,442 @@
+"""Loopkeeper end-to-end and adversarial test suite.
+Run: python3 e2e.py [filter]   (server must be serving the repo on :8765)
+Every test gets a fresh browser context (empty storage)."""
+import asyncio, json, sys, re, base64, os, traceback
+from playwright.async_api import async_playwright
+
+B = 'http://localhost:8765/index.html'
+EXT = 'http://lk.test:8765/index.html'          # same app on a non-dev hostname
+RESULTS = []
+SHOTS = '/tmp/e2e'
+os.makedirs(SHOTS, exist_ok=True)
+JPG = '/tmp/shots/yarn.jpg'
+PDF = '/home/claude/lk-repo/samples/granny-square-pattern.pdf'
+
+INIT = """
+window.__csp = []; window.__errs = [];
+document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI));
+"""
+
+class Ctx:
+    def __init__(self, browser, onboarded=True, pro=False, size=(390, 844), scheme='light', host=B, offline_ok=False):
+        self.browser, self.onboarded, self.pro, self.size, self.scheme, self.host = browser, onboarded, pro, size, scheme, host
+        self.errors, self.external = [], []
+    async def __aenter__(self):
+        self.ctx = await self.browser.new_context(viewport={'width': self.size[0], 'height': self.size[1]}, device_scale_factor=2,
+                                                  is_mobile=True, has_touch=True, color_scheme=self.scheme, accept_downloads=True)
+        init = INIT
+        if self.onboarded: init += "localStorage.setItem('lks-onboarded','true');"
+        if self.pro: init += "localStorage.setItem('lks-proPreview','true');"
+        await self.ctx.add_init_script(init)
+        self.pg = await self.ctx.new_page()
+        self.pg.on('pageerror', lambda e: self.errors.append('PAGEERROR ' + str(e)))
+        self.pg.on('console', lambda m: self.errors.append('CONSOLE ' + m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
+        def req(r):
+            u = r.url
+            if not (u.startswith('http://localhost') or u.startswith('http://lk.test') or u.startswith('data:') or u.startswith('blob:')):
+                self.external.append(u)
+        self.pg.on('request', req)
+        return self
+    async def __aexit__(self, *a):
+        await self.ctx.close()
+    async def go(self, h='', wait=600):
+        await self.pg.goto(self.host + h); await self.pg.wait_for_timeout(wait)
+    async def boot(self):
+        await self.go('', 3500)
+    async def text(self, sel): return (await self.pg.text_content(sel) or '').strip()
+    async def count(self, sel): return await self.pg.locator(sel).count()
+    async def hash(self): return await self.pg.evaluate('location.hash')
+    async def csp(self): return await self.pg.evaluate('window.__csp')
+    async def shot(self, name): await self.pg.screenshot(path=f'{SHOTS}/{name}.png')
+    async def open_project(self, name):
+        await self.go('#/projects', 700)
+        await self.pg.fill('#q', name); await self.pg.wait_for_timeout(250)
+        await self.pg.click('.pcard'); await self.pg.wait_for_selector('#plus, .tap', timeout=5000)
+    async def new_project(self, name, extra=None):
+        await self.go('#/new', 600)
+        if '#/pro' in await self.hash(): return False
+        await self.pg.fill('[name=name]', name)
+        if extra: await extra(self.pg)
+        await self.pg.click('#save'); await self.pg.wait_for_selector('#plus', timeout=5000)
+        return True
+
+def check(cond, msg):
+    if not cond: raise AssertionError(msg)
+
+TESTS = []
+def test(fn): TESTS.append(fn); return fn
+
+# ------------------------------------------------------------------ ONBOARDING / HOME
+@test
+async def onboarding(b):
+    async with Ctx(b, onboarded=False) as c:
+        await c.go('', 1500)
+        check('#/welcome' in await c.hash(), 'welcome not shown on first run')
+        await c.pg.click('#next'); await c.pg.wait_for_timeout(700); await c.pg.click('#next'); await c.pg.wait_for_timeout(700)
+        check('Get started' in await c.text('#next'), 'last slide button')
+        await c.pg.click('#next'); await c.pg.wait_for_selector('.home', timeout=5000)
+        await c.pg.reload(); await c.pg.wait_for_timeout(1500)
+        check('#/welcome' not in await c.hash(), 'welcome shown again after finishing')
+        return c.errors
+
+@test
+async def home_dashboard(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/home', 1200)
+        check(await c.count('.kpi') == 3, 'home KPIs')
+        check(await c.count('.bars .bar') == 7, '7-day chart bars')
+        r0 = int(await c.text('.cont-num'))
+        await c.pg.click('#quickRow'); await c.pg.wait_for_timeout(600)
+        check(int(await c.text('.cont-num')) == r0 + 1, 'quick +Row on home')
+        await c.pg.click('[data-m=m]'); await c.pg.wait_for_timeout(200)
+        await c.shot('home')
+        return c.errors
+
+# ------------------------------------------------------------------ PROJECTS
+@test
+async def projects_list(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/projects', 900)
+        check(await c.count('.pcard.g') == 4, 'grid shows 4 samples')
+        await c.pg.click('#viewBtn'); await c.pg.wait_for_timeout(300)
+        check(await c.count('.pcard.l') == 4, 'list view')
+        await c.pg.reload(); await c.pg.wait_for_timeout(900)
+        check(await c.count('.pcard.l') == 4, 'list view remembered')
+        await c.pg.fill('#q', 'beanie'); await c.pg.wait_for_timeout(250)
+        check(await c.count('.pcard') == 1, 'search')
+        await c.pg.fill('#q', ''); await c.pg.click('[data-f=done]'); await c.pg.wait_for_timeout(250)
+        check(await c.count('.pcard') == 1, 'filter finished')
+        return c.errors
+
+@test
+async def project_crud(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/new')
+        await c.pg.click('#save'); await c.pg.wait_for_timeout(200)
+        check(await c.pg.is_visible('#nameErr'), 'empty name error shown')
+        await c.pg.fill('[name=name]', 'Test shawl'); await c.pg.click('#craft [data-v=knit]'); await c.pg.fill('[name=goal]', '1000000000')
+        await c.pg.fill('[name=tags]', 'gift, Gift, lace'); await c.pg.click('#save'); await c.pg.wait_for_selector('#plus')
+        check('Test shawl' in await c.text('.hero-title h1'), 'created')
+        check('99999' in await c.text('#goalLine'), 'goal clamped to 99999: ' + await c.text('#goalLine'))
+        # edit -> finished
+        await c.pg.click('a[aria-label="Edit project"]'); await c.pg.wait_for_selector('#f')
+        await c.pg.fill('[name=name]', 'Test shawl 2'); await c.pg.click('#status [data-v=done]'); await c.pg.click('#save'); await c.pg.wait_for_selector('#plus')
+        check('Finished' in await c.text('.hero-title'), 'status finished')
+        await c.pg.click('[data-t=details]'); await c.pg.wait_for_timeout(300)
+        check('—' not in (await c.text('.dl')).split('Finished')[1][:20], 'finish date set')
+        check('gift, lace' in await c.text('.dl'), 'tags deduped')
+        # duplicate & delete
+        await c.pg.click('#more'); await c.pg.click('text=Duplicate'); await c.pg.wait_for_timeout(700)
+        check('(copy)' in await c.text('.hero-title h1'), 'duplicate')
+        await c.pg.click('#more'); await c.pg.click('text=Delete project'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(700)
+        check('#/projects' in await c.hash(), 'deleted -> list')
+        return c.errors
+
+# ------------------------------------------------------------------ COUNTER
+@test
+async def counter_flows(b):
+    async with Ctx(b, pro=True) as c:
+        await c.boot(); await c.open_project('Granny')
+        rows = lambda: c.text('#rows')
+        check(await rows() == '18', 'start 18')
+        await c.pg.click('#plus'); await c.pg.click('#plus'); await c.pg.wait_for_timeout(200)
+        check(await rows() == '20', '+2')
+        check('Change colour' in await c.text('#alert'), 'reminder at row 20')
+        check('row 24' in await c.text('#next'), 'next reminder 24')
+        await c.pg.click('#minus'); check(await rows() == '19', '-1')
+        await c.pg.click('#undo'); check(await rows() == '20', 'undo')
+        await c.pg.click('#reset'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(200)
+        check(await rows() == '0', 'reset')
+        await c.pg.click('#undo'); check(await rows() == '20', 'undo reset')
+        await c.pg.click('#setRows'); await c.pg.fill('.sheet input', '30'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(200)
+        check(await rows() == '30', 'set rows')
+        await c.pg.click('#stPlus'); await c.pg.click('#stPlus'); check(await c.text('#st') == '2', 'stitches')
+        await c.pg.click('#plus'); check(await c.text('#st') == '0', 'stitches reset on new row')
+        await c.pg.click('#timerBtn'); await c.pg.wait_for_timeout(2300); await c.pg.click('#timerBtn')
+        # add repeat counter linked
+        await c.pg.click('#addCounter'); await c.pg.fill('#cName', 'Rep'); await c.pg.click('#cMode [data-v=repeat]'); await c.pg.fill('#cSize', '3')
+        await c.pg.click('label:has(#cLinked)'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(300)
+        for _ in range(4): await c.pg.click('#plus')
+        txt = await c.text('#counters')
+        check('Rep' in txt and '1 of 3 · 1 repeat done' in txt, 'repeat counter wraps: ' + txt)
+        await c.pg.reload(); await c.pg.wait_for_selector('#plus'); await c.pg.wait_for_timeout(300)
+        check(await rows() == '35', 'persisted rows after reload: ' + await rows())
+        await c.shot('counter')
+        return c.errors
+
+# ------------------------------------------------------------------ PHOTOS & NOTES
+@test
+async def photos_notes(b):
+    async with Ctx(b) as c:
+        await c.boot(); ok = await c.new_project('Photo test')
+        await c.pg.click('[data-t=photos]'); await c.pg.set_input_files('#phIn', JPG); await c.pg.wait_for_timeout(1500)
+        check(await c.count('.ph') == 1, 'photo added')
+        check(await c.count('#hero > img') == 1, 'became cover')
+        # non-image is rejected
+        await c.pg.set_input_files('#phIn', {'name': 'x.txt', 'mimeType': 'text/plain', 'buffer': b'hello'}); await c.pg.wait_for_timeout(800)
+        check(await c.count('.ph') == 1, 'text file rejected as photo')
+        await c.pg.click('.ph'); await c.pg.click('[data-del]'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(600)
+        check(await c.count('.ph') == 0, 'photo deleted')
+        await c.pg.click('[data-t=notes]'); await c.pg.fill('#notes', 'hello notes'); await c.pg.wait_for_timeout(900)
+        await c.pg.reload(); await c.pg.wait_for_selector('#plus'); await c.pg.click('[data-t=notes]')
+        check(await c.pg.input_value('#notes') == 'hello notes', 'notes persisted')
+        return c.errors
+
+# ------------------------------------------------------------------ PATTERN READER
+@test
+async def pattern_reader(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.open_project('Granny'); await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(700)
+        check(await c.count('.pat') == 1, 'sample pattern listed')
+        await c.pg.click('.pat .btn-primary'); await c.pg.wait_for_selector('.rd-page canvas', timeout=8000); await c.pg.wait_for_timeout(2000)
+        check(await c.count('.rd-page') == 2, '2 pages')
+        w = await c.pg.evaluate("document.querySelector('.rd-page canvas').width")
+        check(w > 100, 'canvas rendered')
+        y0 = await c.pg.evaluate("document.querySelector('.rd-band').offsetTop")
+        await c.pg.click('#plus'); await c.pg.wait_for_timeout(400)
+        y1 = await c.pg.evaluate("document.querySelector('.rd-band').offsetTop")
+        check(y1 > y0, 'highlighter follows row')
+        await c.pg.click('#noteBtn'); box = await c.pg.locator('.rd-page >> nth=0').bounding_box()
+        await c.pg.mouse.click(box['x'] + 100, box['y'] + 200); await c.pg.fill('.sheet textarea', 'note!'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(300)
+        check(await c.count('.rd-pin') == 2, 'note added')
+        await c.pg.click('#zoomIn'); await c.pg.wait_for_timeout(800)
+        await c.shot('reader')
+        await c.pg.reload(); await c.pg.wait_for_selector('.rd-page'); await c.pg.wait_for_timeout(1200)
+        check(await c.count('.rd-pin') == 2, 'notes persist')
+        # free limit: own pattern 1 ok, 2nd -> paywall ; wrong file type rejected
+        ok = await c.new_project('Own')
+        await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(300)
+        await c.pg.set_input_files('#patIn', {'name': 'evil.html', 'mimeType': 'text/html', 'buffer': b'<script>alert(1)</script>'}); await c.pg.wait_for_timeout(800)
+        check(await c.count('.pat') == 0, 'html file rejected as pattern')
+        await c.pg.set_input_files('#patIn', JPG); await c.pg.wait_for_selector('.rd-page img', timeout=8000)
+        await c.pg.click('.rd-bar a'); await c.pg.wait_for_timeout(700)
+        await c.pg.click('.pat-add'); await c.pg.wait_for_timeout(700)
+        check('#/pro' in await c.hash(), '2nd pattern needs Pro')
+        return c.errors
+
+# ------------------------------------------------------------------ STASH
+@test
+async def stash(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/stash', 900)
+        check(await c.count('.ycard') == 6, '6 sample yarns')
+        await c.pg.fill('#q', 'cotton'); await c.pg.wait_for_timeout(200); check(await c.count('.ycard') == 2, 'search yarn')
+        await c.go('#/stash/new'); await c.pg.click('#save'); await c.pg.wait_for_timeout(200)
+        check(await c.pg.is_visible('#nameErr'), 'yarn validation')
+        await c.pg.fill('[name=brand]', 'Test'); await c.pg.fill('[name=skeins]', '2'); await c.pg.fill('[name=len]', '100')
+        await c.pg.click('#save'); await c.pg.wait_for_selector('.qty')
+        check(await c.text('.qty-num b') == '2', 'created with 2 skeins')
+        await c.pg.click('#inc'); check(await c.text('.qty-num b') == '3', 'inc')
+        await c.pg.click('#dec'); check(await c.text('.qty-num b') == '2.5', 'dec half')
+        await c.pg.click('#use'); await c.pg.fill('#sk', '1'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(400)
+        check(await c.count('[data-rm]') == 1, 'allocated')
+        await c.pg.click('[data-rm]'); await c.pg.wait_for_timeout(300); check(await c.count('[data-rm]') == 0, 'released')
+        await c.pg.evaluate("localStorage.setItem('lks-units','\"imperial\"')"); await c.go('#/stash', 700)
+        check('yd' in await c.text('.summary'), 'imperial units')
+        return c.errors
+
+# ------------------------------------------------------------------ TOOLS & STATS
+@test
+async def tools_free_and_pro(b):
+    async with Ctx(b) as c:
+        await c.boot()
+        for t in ['sizes', 'convert', 'terms']:
+            await c.go('#/tools/' + t, 400); check('#/pro' not in await c.hash(), f'{t} free')
+        for t in ['gauge', 'spread', 'substitute']:
+            await c.go('#/tools/' + t, 400); check('#/pro' in await c.hash(), f'{t} locked')
+        await c.go('#/stats', 600); await c.pg.click('[data-p=year]'); await c.pg.wait_for_timeout(300)
+        check('#/pro' in await c.hash(), 'stats year locked')
+    async with Ctx(b, pro=True) as c:
+        await c.boot()
+        await c.go('#/tools/spread'); await c.pg.fill('#cur', '80'); await c.pg.fill('#tgt', '72'); await c.pg.wait_for_timeout(200)
+        check('Decrease 8' in await c.text('#r'), 'spread decrease')
+        await c.go('#/tools/gauge'); check('110' in await c.text('#r1'), 'gauge 22/10cm x 50cm = 110')
+        await c.go('#/tools/substitute'); check('8' in await c.text('#r'), 'substitute 8 skeins')
+        for p in ['week', 'month', 'year', 'all']:
+            await c.go('#/stats', 500); await c.pg.click(f'[data-p={p}]'); await c.pg.wait_for_timeout(300)
+            check(await c.count('#bars .bar') > 0, f'stats {p} bars')
+        return c.errors
+
+# ------------------------------------------------------------------ SETTINGS / BACKUP
+@test
+async def settings_backup(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/settings')
+        await c.pg.click('#theme [data-v=dark]'); check(await c.pg.evaluate('document.documentElement.dataset.theme') == 'dark', 'theme dark')
+        await c.pg.click('#theme [data-v=system]')
+        await c.pg.click('#export'); await c.pg.wait_for_timeout(400); check('#/pro' in await c.hash(), 'export locked when free')
+    async with Ctx(b, pro=True) as c:
+        await c.boot(); await c.go('#/settings')
+        async with c.pg.expect_download() as dl: await c.pg.click('#export')
+        d = await dl.value; await d.save_as('/tmp/e2e/backup.json')
+        data = json.load(open('/tmp/e2e/backup.json'))
+        check(len(data['projects']) == 4 and len(data['photos']) >= 9 and len(data['yarns']) == 6 and len(data['files']) == 1, 'backup contents')
+        await c.pg.click('#rmSamples'); await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(1000)
+        await c.go('#/projects'); check(await c.count('.pcard') == 0, 'samples removed')
+        await c.go('#/settings'); await c.pg.set_input_files('#import', '/tmp/e2e/backup.json'); await c.pg.wait_for_timeout(600)
+        await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(2500)
+        await c.go('#/projects', 1000); check(await c.count('.pcard') == 4, 'restored 4 projects')
+        check(await c.count('.pcard img') >= 4, 'restored cover photos')
+        return c.errors
+
+@test
+async def paywall(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/pro/projects', 800)
+        check('3 projects' in await c.text('.pw-reason'), 'reason text')
+        await c.pg.click('[data-sku=pro_monthly]'); check('monthly' in (await c.text('#buy')).lower(), 'cta follows plan')
+        await c.pg.click('#buy'); await c.pg.wait_for_timeout(300); check('Google Play' in await c.text('.toast'), 'web cannot buy')
+        await c.shot('paywall')
+        return c.errors
+
+# ------------------------------------------------------------------ SECURITY
+XSS = '<img src=x onerror="window.__pwned=1">'
+def evil_backup():
+    jpg = base64.b64encode(open(JPG, 'rb').read()).decode()
+    return {
+        'app': 'loopkeeper', 'version': 1,
+        'projects': [
+            {'id': 'evil1', 'name': XSS, 'status': '"><img src=x onerror="window.__pwned=2">', 'craft': '"><svg onload="window.__pwned=3">',
+             'tool': XSS, 'yarn': XSS, 'pattern': XSS, 'tags': [XSS], 'notes': XSS, 'sample': True,
+             'counter': {'rows': '<svg onload="window.__pwned=4">', 'stitches': 'x', 'goal': '"><img src=x onerror=window.__pwned=5>', 'history': ['bad']},
+             'counters': [{'id': 'c"x', 'name': XSS, 'value': '<b>', 'mode': 'evil', 'size': -5, 'linked': 'yes'}],
+             'reminders': [{'text': XSS, 'every': 0, 'from': -3, 'times': 'x'}],
+             'patterns': [{'id': 'pp1', 'name': XSS, 'type': 'pdf', 'ruler': {'size': '"><img>'}, 'markers': [{'text': XSS, 'x': 'a', 'y': 2}]}],
+             'coverId': 'ph"1', 'photoIds': ['ok1', '"><img src=x>'], 'log': {'2026-12-01': {'r': '<x>', 'm': 'y'}, '<x>': 1},
+             'dueDate': '"><img src=x onerror=window.__pwned=6>', 'startDate': 'not-a-date'},
+        ],
+        'yarns': [{'id': 'y1', 'brand': XSS, 'color': 'red;background:url(https://evil.example/x)', 'weight': '"><img>', 'skeins': '<b>',
+                   'allocations': [{'projectId': 'evil1', 'skeins': 'NaN'}], 'sample': True}],
+        'photos': [
+            {'id': 'ok1', 'projectId': 'evil1', 'blob': 'data:image/jpeg;base64,' + jpg, 'thumb': 'data:image/jpeg;base64,' + jpg},
+            {'id': 'bad1', 'projectId': 'evil1', 'blob': 'https://evil.example/track.png'},
+            {'id': 'bad2', 'projectId': 'evil1', 'blob': 'data:text/html;base64,PHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0Pg=='},
+        ],
+        'files': [{'id': 'pp1', 'projectId': 'evil1', 'type': 'pdf', 'blob': 'javascript:alert(1)'}],
+    }
+
+@test
+async def security_malicious_backup(b):
+    json.dump(evil_backup(), open('/tmp/e2e/evil.json', 'w'))
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/settings')
+        await c.pg.set_input_files('#import', '/tmp/e2e/evil.json'); await c.pg.wait_for_timeout(500)
+        await c.pg.click('[data-ok]'); await c.pg.wait_for_timeout(1500)
+        pages = ['#/home', '#/projects', '#/project/evil1', '#/project/evil1/pattern', '#/project/evil1/details', '#/project/evil1/edit',
+                 '#/stash', '#/stash/y1', '#/stash/y1/edit', '#/stats', '#/project/evil1/pattern/pp1']
+        for h in pages:
+            await c.go(h, 700)
+        await c.go('#/projects', 400); await c.pg.click('#viewBtn'); await c.pg.wait_for_timeout(400)
+        pwned = await c.pg.evaluate('window.__pwned')
+        check(pwned is None, f'XSS executed: {pwned}')
+        check(await c.pg.locator('img[src="x"]').count() == 0, 'injected <img> present in DOM')
+        check(not any('evil.example' in u for u in c.external), 'external request made: ' + str(c.external))
+        await c.go('#/project/evil1', 600)
+        check(await c.text('#rows') == '0', 'rows sanitized to 0')
+        await c.shot('evil-detail')
+        # restored projects are never "samples" -> they count toward the free limit
+        await c.new_project('A'); await c.new_project('B')
+        await c.go('#/new', 600); check('#/pro' in await c.hash(), 'imported sample flag not trusted (limit reached)')
+        return [e for e in c.errors if 'Route failed' not in e]
+
+@test
+async def security_pro_bypass(b):
+    async with Ctx(b, host=EXT) as c:          # non-dev hostname, like the real site
+        await c.go('', 3500)
+        # 1) hand-written Pro flag in storage must not unlock on the web version
+        await c.pg.evaluate("localStorage.setItem('lks-pro', JSON.stringify({sku:'pro_lifetime'}))")
+        await c.go('#/tools/gauge', 600); check('#/pro' in await c.hash(), 'fake storage flag unlocked Pro')
+        # 2) secret 7-tap switch must do nothing outside localhost
+        await c.go('#/settings', 600)
+        for _ in range(8): await c.pg.click('#ver')
+        await c.go('#/tools/spread', 600); check('#/pro' in await c.hash(), '7-tap switch unlocked Pro on production host')
+        # 3) "sample" tag trick
+        for n in ['P1', 'P2', 'P3']: await c.new_project(n)
+        await c.go('#/projects', 600); await c.pg.fill('#q', 'P1'); await c.pg.wait_for_timeout(200); await c.pg.click('.pcard')
+        await c.pg.wait_for_selector('#plus'); await c.pg.click('a[aria-label="Edit project"]'); await c.pg.wait_for_selector('#f')
+        await c.pg.fill('[name=tags]', 'sample'); await c.pg.click('#save'); await c.pg.wait_for_selector('#plus')
+        await c.go('#/new', 600); check('#/pro' in await c.hash(), 'sample tag bypassed project limit')
+        # 4) duplicating a sample project at the limit
+        await c.open_project('Ribbed'); await c.pg.click('#more'); await c.pg.click('text=Duplicate'); await c.pg.wait_for_timeout(600)
+        check('#/pro' in await c.hash(), 'duplicating a sample bypassed the limit')
+        # 5) adding patterns to a sample project
+        await c.open_project('Ribbed'); await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(300)
+        await c.pg.set_input_files('#patIn', JPG); await c.pg.wait_for_timeout(2500)
+        await c.go('#/project', 300); await c.open_project('Amigurumi'); await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(300)
+        await c.pg.click('.pat-add'); await c.pg.wait_for_timeout(600)
+        check('#/pro' in await c.hash(), 'patterns on sample projects bypassed the pattern limit')
+        return c.errors
+
+@test
+async def security_hash_fuzz(b):
+    async with Ctx(b) as c:
+        await c.boot()
+        for h in ['#/project/%E0%A4%A', '#/project/../../etc', '#/stash/%3Cscript%3E', '#/tools/nope', '#/pro/%3Cimg%20src=x%20onerror=window.__pwned=1%3E',
+                  '#/project/x/pattern/y', '#/stash/zzz/edit', '#/%00', '#/project/' + 'a' * 5000, '#/stats/../home', '#/']:
+            await c.go(h, 500)
+            body = await c.text('#app')
+            check(len(body) > 0, f'blank screen on {h}')
+        check(await c.pg.evaluate('window.__pwned') is None, 'XSS via hash')
+        return c.errors
+
+@test
+async def security_csp_and_network(b):
+    async with Ctx(b, pro=True) as c:
+        await c.boot()
+        for h in ['#/home', '#/projects', '#/stash', '#/tools', '#/tools/gauge', '#/stats', '#/settings', '#/pro']:
+            await c.go(h, 600)
+        await c.open_project('Granny'); await c.pg.click('[data-t=pattern]'); await c.pg.wait_for_timeout(400)
+        await c.pg.click('.pat .btn-primary'); await c.pg.wait_for_selector('.rd-page canvas'); await c.pg.wait_for_timeout(1500)
+        v = await c.csp()
+        check(not v, 'CSP violations: ' + str(v))
+        check(not c.external, 'external requests: ' + str(c.external))
+        return c.errors
+
+# ------------------------------------------------------------------ LAYOUT / THEMES / OFFLINE
+@test
+async def layout_sizes(b):
+    for size in [(320, 568), (412, 915), (820, 1180)]:
+        for scheme in ['light', 'dark']:
+            async with Ctx(b, size=size, scheme=scheme) as c:
+                await c.boot()
+                for h in ['#/home', '#/projects', '#/stash', '#/tools', '#/stats', '#/settings', '#/pro']:
+                    await c.go(h, 500)
+                    over = await c.pg.evaluate('document.documentElement.scrollWidth - innerWidth')
+                    check(over <= 1, f'horizontal overflow {over}px on {h} at {size}')
+                await c.open_project('Granny')
+                over = await c.pg.evaluate('document.documentElement.scrollWidth - innerWidth')
+                check(over <= 1, f'overflow on project at {size}')
+                if size == (320, 568): await c.shot(f'small-{scheme}')
+                if c.errors: return c.errors
+    return []
+
+@test
+async def offline(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.pg.reload(); await c.pg.wait_for_timeout(2500)   # let the service worker cache
+        await c.ctx.set_offline(True)
+        await c.pg.reload(); await c.pg.wait_for_timeout(2500)
+        check(await c.count('.home, .pcard, .kpi') > 0, 'app did not load offline')
+        await c.open_project('Granny'); await c.pg.click('#plus')
+        await c.ctx.set_offline(False)
+        return c.errors
+
+async def main():
+    flt = sys.argv[1] if len(sys.argv) > 1 else ''
+    async with async_playwright() as p:
+        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox', '--host-resolver-rules=MAP lk.test 127.0.0.1'])
+        for t in TESTS:
+            if flt and flt not in t.__name__: continue
+            try:
+                errs = await asyncio.wait_for(t(b), 180)
+                errs = [e for e in (errs or []) if 'accounts.google' not in e]
+                RESULTS.append((t.__name__, 'PASS' if not errs else 'WARN', errs[:4]))
+            except Exception as e:
+                RESULTS.append((t.__name__, 'FAIL', [str(e)[:300]]))
+        await b.close()
+    w = max(len(n) for n, _, _ in RESULTS)
+    for n, s, d in RESULTS:
+        print(f'{s:4} {n.ljust(w)}  {"; ".join(d) if d else ""}')
+    print(f"\n{sum(s == 'PASS' for _, s, _ in RESULTS)}/{len(RESULTS)} passed")
+
+asyncio.run(main())
