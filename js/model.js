@@ -52,6 +52,7 @@ export async function migrateV1() {
   prefs.set('migrated-v1', true);
 }
 
+const futureDay = n => daysAgo(-n);
 // n gün önceki yerel tarih (YYYY-MM-DD)
 function daysAgo(n) {
   const d = new Date(Date.now() - n * 86400000);
@@ -148,5 +149,33 @@ export async function addSampleCounters() {
     if (!make || !(p.tags || []).includes('sample') || p.counters?.length || p.reminders?.length) continue;
     Object.assign(p, make());
     await putProject(p);
+  }
+}
+
+// Örnek projelere geçmiş aktivite ekler, böylece ana ekrandaki grafik ilk açılışta boş görünmez (bir kez)
+export async function addSampleHistory() {
+  if (prefs.get('sample-log-v1', false)) return;
+  prefs.set('sample-log-v1', true);
+  const { lastDays } = await import('./stats.js');
+  const days = lastDays(28);
+  let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  const plan = { 'Granny square blanket': [0, 0.8], 'Ribbed beanie': [6, 0.5], 'Cable-knit cardigan': [9, 0.7] };
+  for (const p of await allProjects()) {
+    const cfg = plan[p.name];
+    if (!cfg || !(p.tags || []).includes('sample') || (p.log && Object.keys(p.log).length)) continue;
+    const [stopDaysAgo, chance] = cfg;
+    p.log = {};
+    days.forEach((k, i) => {
+      const ago = days.length - 1 - i;
+      if (ago < stopDaysAgo || (ago === 0) || rnd() > chance) return;
+      const recent = ago < 7;   // bu hafta biraz daha yoğun olsun
+      p.log[k] = { r: (recent ? 4 : 1) + Math.floor(rnd() * (recent ? 6 : 4)), m: ((recent ? 40 : 10) + Math.floor(rnd() * (recent ? 60 : 20))) * 60000 };
+    });
+    if (p.name === 'Granny square blanket' && !p.dueDate) p.dueDate = futureDay(24);
+    await putProject(p);
+  }
+  // Planlanan örnek projeye de yakın bir teslim tarihi
+  for (const p of await allProjects()) {
+    if (p.name === 'Amigurumi bunny' && (p.tags || []).includes('sample') && !p.dueDate) { p.dueDate = futureDay(12); await putProject(p); }
   }
 }

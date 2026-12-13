@@ -3,13 +3,14 @@ import { prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
+import { logActivity } from '../stats.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder } from '../counters.js';
 
 // 1 → 1st, 2 → 2nd, 3 → 3rd, 4 → 4th …
 const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 
 export function stopTimer(p) {
-  if (p.timerStart) { p.timeSpent += Date.now() - p.timerStart; p.timerStart = null; }
+  if (p.timerStart) { const ms = Date.now() - p.timerStart; p.timeSpent += ms; logActivity(p, { ms }); p.timerStart = null; }
 }
 
 export function paneCounter(pane, p, save) {
@@ -119,6 +120,7 @@ export function paneCounter(pane, p, save) {
     c.rows = Math.max(0, c.rows + dir);
     if (dir > 0) c.stitches = 0;
     for (const k of p.counters) if (k.linked) step(k, dir);
+    logActivity(p, { rows: dir });
     if (touch(p)) toast('Marked as in progress');
     save(); drawMain(); drawCounters();
     if (dir > 0 && hitsAt(p, c.rows).length) buzz([60, 80, 60]); else buzz(dir > 0 ? 12 : 30);
@@ -130,7 +132,12 @@ export function paneCounter(pane, p, save) {
   };
   $('#plus', pane).onclick = () => moveRows(1);
   $('#minus', pane).onclick = () => moveRows(-1);
-  $('#undo', pane).onclick = () => { const h = c.history.pop(); if (!h) return; restore(p, h); save(); drawAll(); };
+  $('#undo', pane).onclick = () => {
+    const h = c.history.pop(); if (!h) return;
+    const before = c.rows; restore(p, h);
+    if (c.rows < before) logActivity(p, { rows: c.rows - before });
+    save(); drawAll();
+  };
   $('#reset', pane).onclick = async () => {
     const linked = p.counters.filter(k => k.linked).length;
     if (!(await confirmSheet({ title: 'Reset rows to 0?', text: `${linked ? 'Linked counters reset too. ' : ''}You can still undo this.`, ok: 'Reset' }))) return;

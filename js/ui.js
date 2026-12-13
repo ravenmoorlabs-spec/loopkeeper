@@ -1,6 +1,7 @@
 // ARAYÜZ YARDIMCILARI: Her ekranın kullandığı ortak parçalar
 // (güvenli metin, bildirimler, alttan açılan pencereler, tarih/süre biçimleri).
 import { icon } from './icons.js';
+import { prefs } from './db.js';
 
 // Kullanıcının yazdığı metni HTML içine güvenle koymak için (kod çalıştırılamasın)
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -120,4 +121,4 @@ export function actionMenu(title, items) {
 }
 
 // Kısa titreşim (destekleyen telefonlarda)
-export const buzz = (ms = 12) => { try { navigator.vibrate?.(ms); } catch (e) {} };
+export const buzz = (ms = 12) => { if (!prefs.get('haptics', true)) return; try { navigator.vibrate?.(ms); } catch (e) {} };

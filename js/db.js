@@ -106,3 +106,7 @@ export const prefs = {
   get(k, d) { try { const v = localStorage.getItem('lks-' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('lks-' + k, JSON.stringify(v)); } catch (e) {} }
 };
+
+/* ---------- Yedekleme için ham erişim ---------- */
+export const allPhotos = () => tx('photos', 'readonly', (s, m) => m ? [...m.values()] : wait(s.getAll()));
+export const putPhotoRaw = ph => tx('photos', 'readwrite', (s, m) => m ? m.set(ph.id, ph) : wait(s.put(ph)));

@@ -1,0 +1,179 @@
+// EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
+// devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
+import { allProjects, putProject, photoUrl } from '../db.js';
+import { icon } from '../icons.js';
+import { esc, $, $$, coverArt, fmtDuration, fmtDate, timeAgo, toast, buzz } from '../ui.js';
+import { progress, touch } from '../model.js';
+import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
+import { weekSummary, streak, delta, logActivity } from '../stats.js';
+
+const DAY = 86400000;
+
+function greeting() {
+  const h = new Date().getHours();
+  return h < 5 ? 'Good night' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
+}
+// Teslim tarihine kalan gün (yerel tarih)
+function daysUntil(s) {
+  const [y, m, d] = s.split('-').map(Number);
+  const t = new Date(); t.setHours(0, 0, 0, 0);
+  return Math.round((new Date(y, m - 1, d) - t) / DAY);
+}
+
+export async function renderHome(root) {
+  const projects = (await allProjects()).map(normalize);
+  const byRecent = [...projects].sort((a, b) => (b.lastWorkedAt || 0) - (a.lastWorkedAt || 0));
+  const current = byRecent.find(p => p.status === 'active') || byRecent.find(p => p.status !== 'done');
+  const active = byRecent.filter(p => p.status === 'active' && p !== current);
+  const due = projects.filter(p => p.dueDate && p.status !== 'done' && daysUntil(p.dueDate) <= 45).sort((a, b) => a.dueDate.localeCompare(b.dueDate));
+  const finished = projects.filter(p => p.status === 'done').sort((a, b) => (b.finishDate || '').localeCompare(a.finishDate || '')).slice(0, 6);
+  const wk = weekSummary(projects);
+  const st = streak(projects);
+  const dateLine = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+
+  root.innerHTML = `
+  <div class="page home">
+    <header class="home-head">
+      <div class="grow"><p class="eyebrow">${dateLine}</p><h1>${greeting()}</h1></div>
+      <a class="icon-btn framed" href="#/settings" aria-label="Settings">${icon('settings')}</a>
+    </header>
+
+    ${current ? continueCard(current) : `
+      <div class="card start-card"><h2>Start something new</h2><p class="muted">Create a project to count rows, time your sessions and keep photos and notes together.</p>
+      <a class="btn btn-accent" href="#/new">${icon('plus')}New project</a></div>`}
+
+    <section class="kpis">
+      ${kpi('Rows this week', wk.rows.toLocaleString('en-US'), delta(wk.rows, wk.prevRows))}
+      ${kpi('Time this week', fmtShort(wk.ms), delta(wk.ms, wk.prevMs))}
+      ${kpi('Day streak', st, st ? (st === 1 ? 'day' : 'days') : 'Start today', true)}
+    </section>
+
+    <section class="card chart-card">
+      <div class="card-head"><h3 class="grow">Last 7 days</h3>
+        <div class="seg seg-sm" id="metric"><button class="on" data-m="r">Rows</button><button data-m="m">Time</button></div></div>
+      <div class="bars" id="bars"></div>
+      <p class="tiny" id="chartNote"></p>
+    </section>
+
+    ${active.length ? `
+    <section class="sec">
+      <div class="sec-head"><h2>In progress</h2><a href="#/projects" class="more">All projects ${icon('chev')}</a></div>
+      <div class="rail">${active.map(railCard).join('')}</div>
+    </section>` : ''}
+
+    ${due.length ? `
+    <section class="sec">
+      <div class="sec-head"><h2>Coming up</h2></div>
+      <div class="card list-card">${due.map(dueRow).join('')}</div>
+    </section>` : ''}
+
+    ${finished.length ? `
+    <section class="sec">
+      <div class="sec-head"><h2>Recently finished</h2></div>
+      <div class="rail">${finished.map(railCard).join('')}</div>
+    </section>` : ''}
+  </div>`;
+
+  // Kapak fotoğraflarını yükle
+  for (const el of $$('[data-cover]', root)) {
+    const url = await photoUrl(el.dataset.cover, el.dataset.size || 'thumb');
+    if (url) el.insertAdjacentHTML('afterbegin', `<img src="${url}" alt="">`);
+  }
+
+  // Grafik
+  let metric = 'r';
+  const drawBars = () => {
+    const vals = wk.days.map(d => metric === 'r' ? d.r : d.m);
+    const max = Math.max(1, ...vals);
+    $('#bars', root).innerHTML = wk.days.map((d, i) => {
+      const [y, m, dd] = d.key.split('-').map(Number);
+      const label = new Date(y, m - 1, dd).toLocaleDateString('en-US', { weekday: 'short' }).slice(0, 2);
+      const v = vals[i], h = Math.round(v / max * 100);
+      const txt = metric === 'r' ? v : (v ? fmtShort(v) : '');
+      return `<div class="bar ${i === 6 ? 'today' : ''}" title="${label}: ${metric === 'r' ? v + ' rows' : fmtDuration(v)}">
+        <span class="bv">${v ? txt : ''}</span><i style="height:${Math.max(h, v ? 6 : 2)}%"></i><span class="bl">${i === 6 ? 'Today' : label}</span></div>`;
+    }).join('');
+    $('#chartNote', root).textContent = wk.activeDays ? `Active on ${wk.activeDays} of the last 7 days` : 'Count a row or start the timer to fill this chart';
+  };
+  $('#metric', root).onclick = e => {
+    const b = e.target.closest('[data-m]'); if (!b) return;
+    metric = b.dataset.m; $$('#metric button', root).forEach(x => x.classList.toggle('on', x === b)); drawBars();
+  };
+  drawBars();
+
+  // "Kaldığın yerden devam" kartındaki hızlı + Row
+  const quick = $('#quickRow', root);
+  if (quick && current) quick.onclick = async () => {
+    const p = current, c = p.counter;
+    c.history.push(snapshot(p)); if (c.history.length > 100) c.history.shift();
+    c.rows++; c.stitches = 0;
+    for (const k of p.counters) if (k.linked) step(k, 1);
+    logActivity(p, { rows: 1 }); touch(p);
+    await putProject(p);
+    const hits = hitsAt(p, c.rows);
+    buzz(hits.length ? [60, 80, 60] : 12);
+    if (hits.length) toast(`Row ${c.rows}: ${hits[0].r.text}`);
+    renderHome(root);
+  };
+}
+
+function fmtShort(ms) {
+  const m = Math.round(ms / 60000);
+  if (m < 60) return m + 'm';
+  const h = m / 60;
+  return (h < 10 ? h.toFixed(1).replace('.0', '') : Math.round(h)) + 'h';
+}
+
+function kpi(label, value, sub, flame) {
+  const good = sub.startsWith('+') || sub === 'New';
+  const bad = sub.startsWith('−');
+  return `<div class="kpi">
+    <span class="kpi-l">${flame ? icon('flame', 'class="flame"') : ''}${label}</span>
+    <b>${esc(value)}</b>
+    <span class="kpi-d ${good ? 'up' : bad ? 'down' : ''}">${esc(sub)}${good || bad ? ' vs last wk' : ''}</span>
+  </div>`;
+}
+
+function continueCard(p) {
+  const pct = progress(p);
+  const nx = nextAfter(p, p.counter.rows);
+  const hit = hitsAt(p, p.counter.rows)[0];
+  return `
+  <section class="cont">
+    <a class="cont-media" href="#/project/${esc(p.id)}" ${p.coverId ? `data-cover="${esc(p.coverId)}" data-size="full"` : ''} aria-label="Open ${esc(p.name)}">
+      ${p.coverId ? '' : coverArt(p.name, p.craft)}
+      <div class="cont-shade"></div>
+      <div class="cont-top"><span class="chip-glass">${icon('play')}Continue</span>${p.timerStart ? `<span class="chip-glass live">${icon('clock')}Timer on</span>` : ''}</div>
+      <div class="cont-text"><h2>${esc(p.name)}</h2><p>${esc([p.tool, timeAgo(p.lastWorkedAt)].filter(Boolean).join(' · '))}</p></div>
+    </a>
+    <div class="cont-body">
+      <div class="cont-row">
+        <div><span class="tiny">Row</span><b class="cont-num">${p.counter.rows}</b>${p.counter.goal ? `<span class="tiny"> / ${p.counter.goal}</span>` : ''}</div>
+        <button class="btn btn-accent cont-plus" id="quickRow">${icon('plus')}Row</button>
+      </div>
+      ${pct !== null ? `<div class="meter"><i style="width:${pct}%"></i></div>` : ''}
+      ${hit ? `<p class="cont-note hot">${icon('info', 'class="ic"')}Now: <b>${esc(hit.r.text)}</b></p>` :
+        nx ? `<p class="cont-note">${icon('clock', 'class="ic"')}Next: <b>${esc(nx.r.text)}</b> at row ${nx.row}</p>` : ''}
+    </div>
+  </section>`;
+}
+
+function railCard(p) {
+  const pct = progress(p);
+  return `<a class="rcard" href="#/project/${esc(p.id)}">
+    <div class="rcard-img" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${p.coverId ? '' : coverArt(p.name, p.craft)}</div>
+    <b>${esc(p.name)}</b>
+    <span class="tiny">${p.status === 'done' ? `Finished ${fmtDate(p.finishDate)}` : pct !== null ? `${pct}% · row ${p.counter.rows}` : `Row ${p.counter.rows}`}</span>
+  </a>`;
+}
+
+function dueRow(p) {
+  const n = daysUntil(p.dueDate);
+  const when = n < 0 ? `${-n} day${n === -1 ? '' : 's'} overdue` : n === 0 ? 'Due today' : n === 1 ? 'Due tomorrow' : `Due in ${n} days`;
+  const pct = progress(p);
+  return `<a class="due-row" href="#/project/${esc(p.id)}">
+    <span class="due-date ${n < 0 ? 'late' : n <= 7 ? 'soon' : ''}"><b>${p.dueDate.slice(8)}</b>${new Date(p.dueDate + 'T12:00').toLocaleDateString('en-US', { month: 'short' })}</span>
+    <span class="grow"><b>${esc(p.name)}</b><br><span class="tiny">${when}${pct !== null ? ` · ${pct}% done` : ''}</span></span>
+    ${icon('chev', 'class="ic-more"')}
+  </a>`;
+}
