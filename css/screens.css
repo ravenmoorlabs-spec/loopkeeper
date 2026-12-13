@@ -78,7 +78,7 @@ body.no-nav #app { padding-bottom: 24px; }
 .toggle { display: flex; align-items: center; gap: 14px; cursor: pointer; }
 .toggle > svg { width: 26px; height: 26px; color: var(--ink-2); flex: none; }
 .toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.toggle i { width: 52px; height: 32px; border-radius: 999px; background: var(--line); position: relative; flex: none; transition: background .15s; }
+.toggle i { width: 52px; height: 32px; border-radius: 999px; background: color-mix(in srgb, var(--ink-3) 55%, transparent); position: relative; flex: none; transition: background .15s; }
 .toggle i::after { content: ""; position: absolute; left: 4px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.2); transition: transform .15s; }
 .toggle input:checked + i { background: var(--ink); }
 .toggle input:checked + i::after { transform: translateX(20px); }
@@ -120,3 +120,43 @@ body.no-nav #app { padding-bottom: 24px; }
   .hero { border-radius: 0 0 var(--r-xl) var(--r-xl); max-width: 960px; margin: 0 auto; }
 }
 .meter.done i { background: var(--sage); }
+
+/* ---------- 2. aşama: hatırlatma uyarısı, ek sayaçlar, hatırlatma listesi ---------- */
+.alert {
+  display: flex; gap: 12px; align-items: flex-start; text-align: left;
+  background: var(--sun-soft); color: var(--ink); border-radius: var(--r); padding: 12px 14px; margin-bottom: 12px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sun) 45%, transparent); animation: pop .25s ease-out;
+}
+@keyframes pop { from { transform: scale(.96); opacity: 0; } }
+.alert svg { width: 22px; height: 22px; flex: none; color: light-dark(#a66f00, var(--sun)); margin-top: 1px; }
+.alert b { display: block; font-size: 16px; }
+.alert span { font-size: 13px; color: var(--ink-2); font-weight: 600; }
+.next { font-size: 14px; color: var(--ink-2); margin-top: 12px; min-height: 0; }
+.next:empty { display: none; }
+.next b { color: var(--ink); }
+
+.block { display: grid; gap: 10px; margin-top: 6px; }
+.block-head { display: flex; align-items: center; justify-content: space-between; padding: 0 2px; }
+.block-head h3 { font-size: 17px; }
+.block-head .btn { min-height: 36px; padding: 0 8px; font-size: 14px; color: var(--ink); }
+.block-head .btn svg { width: 18px; height: 18px; }
+
+.ccard { display: flex; align-items: center; gap: 8px; background: var(--surface); border-radius: var(--r-lg); padding: 10px 10px 10px 16px; box-shadow: var(--shadow); }
+.ccard-main { flex: 1; display: grid; gap: 2px; text-align: left; padding: 4px 0; min-height: 52px; }
+.ccard-name { font-weight: 600; font-size: 14px; color: var(--ink-2); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ccard-val b { font: 700 28px/1.1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.tagx { display: inline-flex; align-items: center; gap: 3px; font-size: 11.5px; font-weight: 600; color: var(--sky); background: var(--sky-soft); border-radius: 5px; padding: 1px 6px; }
+.tagx svg { width: 12px; height: 12px; }
+.dots { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line); }
+.dots i.on { background: var(--coral); box-shadow: none; }
+.round.sm { width: 48px; height: 48px; }
+.round.sm svg { width: 20px; height: 20px; }
+
+.empty-row { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 14px 16px; border-radius: var(--r-lg); border: 1.5px dashed var(--line); color: var(--ink); }
+.empty-row > svg { width: 22px; height: 22px; color: var(--ink-3); flex: none; }
+.rrow { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--surface); border-radius: var(--r-lg); padding: 12px 12px 12px 14px; box-shadow: var(--shadow); min-height: 60px; }
+.rdot { width: 36px; height: 36px; border-radius: 10px; background: var(--sun-soft); color: light-dark(#a66f00, var(--sun)); display: grid; place-items: center; flex: none; }
+.rdot svg { width: 18px; height: 18px; }
+.ic-more { width: 20px; height: 20px; color: var(--ink-3); flex: none; }
+.toggle.flat { box-shadow: none; background: var(--surface-2); padding: 14px; }

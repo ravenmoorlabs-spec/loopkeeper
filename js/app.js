@@ -7,7 +7,7 @@
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
 import { icon } from './icons.js';
 import { $, $$ } from './ui.js';
-import { migrateV1, seedIfEmpty, addCardiganSample, attachSamplePhotos } from './model.js';
+import { migrateV1, seedIfEmpty, addCardiganSample, addSampleCounters, attachSamplePhotos } from './model.js';
 import { renderList } from './views/list.js';
 import { renderForm } from './views/form.js';
 import { renderDetail } from './views/detail.js';
@@ -50,6 +50,7 @@ window.addEventListener('hashchange', route);
   await migrateV1();
   await seedIfEmpty();
   await addCardiganSample();
+  await addSampleCounters();
   route();
   // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
   if (await attachSamplePhotos()) route();

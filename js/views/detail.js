@@ -1,8 +1,9 @@
 // EKRAN: Proje detayı — sayaç, çalışma süresi, fotoğraflar, notlar ve bilgiler.
-import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, prefs, uid } from '../db.js';
+import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, uid } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, STATUS, CRAFT, pill, fmtDate, fmtDuration, fmtClock, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, buzz, today } from '../ui.js';
-import { totalTime, progress, touch, newProject } from '../model.js';
+import { esc, $, $$, CRAFT, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, today } from '../ui.js';
+import { totalTime, newProject } from '../model.js';
+import { paneCounter, stopTimer } from './counterTab.js';
 
 const TABS = [['counter', 'Counter'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
 
@@ -60,7 +61,8 @@ export async function renderDetail(root, id, tab) {
     { label: 'Duplicate', icon: 'copy', run: async () => {
       const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
         status: 'planned', timeSpent: 0, timerStart: null, lastWorkedAt: null, createdAt: Date.now(), finishDate: '',
-        counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] } });
+        counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] },
+        counters: (p.counters || []).map(k => ({ ...k, id: uid(), value: 0, reps: 0 })), reminders: (p.reminders || []).map(r => ({ ...r, id: uid() })) });
       await putProject(copy); toast('Project duplicated'); location.hash = `#/project/${copy.id}`;
     } },
     { label: 'Delete project', icon: 'trash', danger: true, run: async () => {
@@ -72,119 +74,6 @@ export async function renderDetail(root, id, tab) {
 
   show(tab);
   return () => cleanup();
-}
-
-/* ============ SEKME: SAYAÇ ============ */
-function stopTimer(p) {
-  if (p.timerStart) { p.timeSpent += Date.now() - p.timerStart; p.timerStart = null; }
-}
-
-function paneCounter(pane, p, save) {
-  const c = p.counter;
-  pane.innerHTML = `
-  <div class="stack">
-    <div class="card counter">
-      <div class="counter-top"><span class="label">Rows</span>
-        <button class="btn btn-ghost small" id="setRows">${icon('edit')}Set</button></div>
-      <output class="big" id="rows" aria-live="polite">${c.rows}</output>
-      <div class="goal" id="goalLine"></div>
-      <button class="tap" id="plus" aria-label="Add one row">${icon('plus')}<span>Row</span></button>
-      <div class="ctl">
-        <button class="btn btn-soft" id="minus" aria-label="Remove one row">${icon('minus')}1</button>
-        <button class="btn btn-soft" id="undo">${icon('undo')}Undo</button>
-        <button class="btn btn-soft" id="reset">${icon('reset')}Reset</button>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-head"><h3 class="grow">Stitches</h3><span class="tiny">Resets each new row</span></div>
-      <div class="mini">
-        <button class="round soft" id="stMinus" aria-label="Remove one stitch">${icon('minus')}</button>
-        <output class="mid" id="st">${c.stitches}</output>
-        <button class="round" id="stPlus" aria-label="Add one stitch">${icon('plus')}</button>
-      </div>
-    </div>
-
-    <div class="card timer">
-      <div class="card-head"><h3 class="grow">Work timer</h3><span class="tiny" id="total"></span></div>
-      <div class="row">
-        <output class="clock" id="clock">0:00</output>
-        <button class="btn ${p.timerStart ? 'btn-dark' : 'btn-primary'}" id="timerBtn">${p.timerStart ? icon('pause') + 'Pause' : icon('play') + 'Start'}</button>
-      </div>
-    </div>
-
-    <label class="card toggle">
-      ${icon('screen')}<span class="grow"><b>Keep screen on</b><br><span class="tiny">While this project is open</span></span>
-      <input type="checkbox" id="awake" ${prefs.get('keepAwake', true) ? 'checked' : ''}><i></i>
-    </label>
-  </div>`;
-
-  const draw = () => {
-    $('#rows', pane).textContent = c.rows;
-    $('#st', pane).textContent = c.stitches;
-    $('#undo', pane).disabled = !c.history.length;
-    const pct = progress(p);
-    $('#goalLine', pane).innerHTML = pct === null ? `<button class="link" id="addGoal">Set a row goal</button>` :
-      `<div class="meter"><i style="width:${pct}%"></i></div><p class="tiny">${c.rows >= c.goal ? '<b class="ink">Goal reached!</b>' : `${c.goal - c.rows} rows to go`} · ${pct}% of ${c.goal}</p>`;
-    const g = $('#addGoal', pane); if (g) g.onclick = askGoal;
-  };
-
-  const setRows = (n, buzzMs = 12) => {
-    c.history.push([c.rows, c.stitches]); if (c.history.length > 100) c.history.shift();
-    c.rows = Math.max(0, n); c.stitches = 0;
-    if (touch(p)) toast('Marked as in progress');
-    save(); draw(); buzz(buzzMs);
-  };
-  $('#plus', pane).onclick = () => setRows(c.rows + 1);
-  $('#minus', pane).onclick = () => setRows(c.rows - 1, 30);
-  $('#undo', pane).onclick = () => { const h = c.history.pop(); if (!h) return; [c.rows, c.stitches] = h; save(); draw(); };
-  $('#reset', pane).onclick = async () => {
-    if (await confirmSheet({ title: 'Reset rows to 0?', text: 'You can still undo this.', ok: 'Reset' })) setRows(0, 40);
-  };
-  $('#stPlus', pane).onclick = () => { c.stitches++; touch(p); save(); draw(); buzz(8); };
-  $('#stMinus', pane).onclick = () => { c.stitches = Math.max(0, c.stitches - 1); save(); draw(); };
-
-  // Sayıyı elle girme / hedef koyma
-  const askNumber = (title, value, onOk) => {
-    const s = sheet(`<h2>${esc(title)}</h2><input class="input" type="number" inputmode="numeric" min="0" max="99999" value="${value || ''}">
-      <div class="acts"><button class="btn btn-primary" data-ok>Save</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: title });
-    const inp = $('input', s.el);
-    const ok = () => { onOk(Math.max(0, parseInt(inp.value) || 0)); s.close(); };
-    $('[data-ok]', s.el).onclick = ok;
-    inp.onkeydown = e => { if (e.key === 'Enter') ok(); };
-    $('[data-no]', s.el).onclick = s.close;
-  };
-  const askGoal = () => askNumber('Row goal', c.goal, n => { c.goal = n; save(); draw(); });
-  $('#setRows', pane).onclick = () => askNumber('Set row count', c.rows, n => setRows(n));
-
-  // Çalışma süresi sayacı
-  const tick = () => {
-    const run = p.timerStart ? Date.now() - p.timerStart : 0;
-    $('#clock', pane).textContent = fmtClock(run);
-    $('#clock', pane).classList.toggle('live', !!p.timerStart);
-    $('#total', pane).textContent = 'Total ' + fmtDuration(totalTime(p));
-  };
-  $('#timerBtn', pane).onclick = e => {
-    if (p.timerStart) { stopTimer(p); toast('Session saved'); }
-    else { p.timerStart = Date.now(); touch(p); }
-    e.currentTarget.className = 'btn ' + (p.timerStart ? 'btn-dark' : 'btn-primary');
-    e.currentTarget.innerHTML = p.timerStart ? icon('pause') + 'Pause' : icon('play') + 'Start';
-    save(); tick();
-  };
-  const iv = setInterval(tick, 500);
-
-  // Ekranı açık tut (Wake Lock)
-  let lock = null;
-  const want = () => $('#awake', pane)?.checked;
-  const acquire = async () => { try { if (want() && !lock && 'wakeLock' in navigator && document.visibilityState === 'visible') { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } } catch (e) {} };
-  const release = () => { try { lock?.release(); } catch (e) {} lock = null; };
-  const onVis = () => { if (document.visibilityState === 'visible') acquire(); };
-  $('#awake', pane).onchange = e => { prefs.set('keepAwake', e.target.checked); e.target.checked ? acquire() : release(); };
-  document.addEventListener('visibilitychange', onVis);
-  acquire();
-
-  draw(); tick();
-  return () => { clearInterval(iv); release(); document.removeEventListener('visibilitychange', onVis); };
 }
 
 /* ============ SEKME: FOTOĞRAFLAR ============ */

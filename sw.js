@@ -4,13 +4,13 @@
 //     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v5';
+const CACHE = 'loopkeeper-v6';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
   './fonts/inter-Regular.woff', './fonts/inter-Medium.woff', './fonts/inter-SemiBold.woff', './fonts/inter-Bold.woff',
   './js/app.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
-  './js/views/list.js', './js/views/form.js', './js/views/detail.js', './js/views/soon.js'
+  './js/counters.js', './js/views/list.js', './js/views/form.js', './js/views/detail.js', './js/views/counterTab.js', './js/views/soon.js'
 ];
 
 self.addEventListener('install', e => {

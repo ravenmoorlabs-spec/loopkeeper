@@ -1,6 +1,7 @@
 // VERİ MODELİ: Bir projenin hangi bilgileri tuttuğu ve bu bilgilerle yapılan hesaplar.
 import { uid, putProject, allProjects, prefs } from './db.js';
 import { today } from './ui.js';
+import { newCounter, newReminder } from './counters.js';
 
 // Yeni boş proje
 export function newProject(fields = {}) {
@@ -12,6 +13,7 @@ export function newProject(fields = {}) {
     notes: '',
     coverId: null, photoIds: [],
     counter: { rows: 0, stitches: 0, goal: 0, history: [] },
+    counters: [], reminders: [],
     timeSpent: 0, timerStart: null,
     createdAt: Date.now(), updatedAt: Date.now(), lastWorkedAt: null,
     ...fields
@@ -120,4 +122,31 @@ export async function attachSamplePhotos() {
     prefs.set('sample-photos-v2', true);
   } catch (e) { /* internet yoksa bir dahaki açılışta tekrar dener */ }
   return changed;
+}
+
+// Örnek projelere ek sayaç ve hatırlatma örnekleri ekler (bir kez)
+const SAMPLE_COUNTERS = {
+  'Granny square blanket': () => ({
+    counters: [newCounter({ name: 'Colour stripe', mode: 'repeat', size: 4, value: 2, reps: 4, linked: true }),
+               newCounter({ name: 'Squares joined', goal: 24, value: 9 })],
+    reminders: [newReminder({ text: 'Change colour', every: 4, from: 4 })]
+  }),
+  'Ribbed beanie': () => ({
+    counters: [newCounter({ name: 'Rib pattern (2x2)', mode: 'repeat', size: 2, value: 2, reps: 16, linked: true })],
+    reminders: [newReminder({ text: 'Crown decrease round', every: 2, from: 56, times: 7 })]
+  }),
+  'Amigurumi bunny': () => ({
+    counters: [newCounter({ name: 'Ears made', goal: 2 }), newCounter({ name: 'Arms made', goal: 2 })],
+    reminders: [newReminder({ text: 'Increase 6 sts evenly', every: 1, from: 1, times: 6 })]
+  })
+};
+export async function addSampleCounters() {
+  if (prefs.get('sample-counters-v1', false)) return;
+  prefs.set('sample-counters-v1', true);
+  for (const p of await allProjects()) {
+    const make = SAMPLE_COUNTERS[p.name];
+    if (!make || !(p.tags || []).includes('sample') || p.counters?.length || p.reminders?.length) continue;
+    Object.assign(p, make());
+    await putProject(p);
+  }
 }
