@@ -38,7 +38,7 @@ export async function renderStash(root) {
     </div>
     <div class="ygrid" id="grid"></div>` : `
     <div class="empty">
-      <div class="yarn-hero">${yarnArt('#e8743b')}</div>
+      <div class="empty-photo"><img src="img/photos/empty-stash.jpg" alt=""></div>
       <h2>Build your yarn stash</h2>
       <p>Keep every skein with its colour, weight, dye lot and length — and see what’s free for your next project.</p>
       <a class="btn btn-primary" href="#/stash/new">${icon('plus')}Add yarn</a>
@@ -276,7 +276,7 @@ export function renderShop(root) {
       <form class="shop-add" id="add"><input class="input" id="txt" maxlength="120" placeholder="Add yarn, needles, buttons…" autocomplete="off"><button class="btn btn-primary" aria-label="Add">${icon('plus')}</button></form>
       ${l.length ? `<div class="card list-card shop">${open.map(row).join('')}${done.length ? `<p class="set-h" style="margin:14px 0 4px">Bought</p>${done.map(row).join('')}` : ''}</div>
         ${done.length ? `<button class="btn btn-ghost btn-block" id="clear" style="margin-top:8px">Clear bought items</button>` : ''}`
-        : `<div class="empty"><div class="soon-ic">${icon('cart')}</div><h2>Nothing to buy yet</h2><p>Add items here, or open a yarn and choose “Add to shopping list”.</p></div>`}
+        : `<div class="empty"><div class="empty-photo"><img src="img/photos/empty-shop.jpg" alt=""></div><h2>Nothing to buy yet</h2><p>Add items here, or open a yarn and choose “Add to shopping list”.</p></div>`}
     </div>`;
     $('#add', root).onsubmit = e => { e.preventDefault(); const v = $('#txt', root).value.trim(); if (!v) return; shopAdd(v); draw(); $('#txt', root).focus(); };
     $$('[data-id]', root).forEach(cb => cb.onchange = () => { const l2 = shopGet(); const it = l2.find(x => x.id === cb.dataset.id); if (it) it.done = cb.checked; shopSet(l2); draw(); });

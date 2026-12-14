@@ -33,6 +33,7 @@ export function renderTools(root, id) {
     <header class="page-head"><div class="grow"><h1>Tools</h1><p class="sub">Calculators and quick references</p></div></header>
     <div class="tgrid">${TOOLS.map(t => `
       <a class="tcard t-${t.tone}" href="#/tools/${t.id}">
+        <span class="tcard-img"><img src="img/photos/tool-${t.id}.jpg" alt="" loading="lazy" decoding="async"></span>
         <span class="tcard-ic">${icon(t.ic)}</span>
         ${t.pro && !isPro() ? `<span class="lock">${icon('star')}Pro</span>` : ''}
         <b>${t.title}</b><span class="tiny">${t.text}</span>
@@ -48,6 +49,7 @@ function shell(root, t, body) {
       <a class="icon-btn" href="#/tools" aria-label="Back to tools">${icon('back')}</a>
       <h1 class="h-sm grow">${t.title}</h1>
     </header>
+    <div class="tool-hero"><img src="img/photos/tool-${t.id}.jpg" alt="" decoding="async"><span>${t.text}</span></div>
     ${body}
   </div>`;
 }

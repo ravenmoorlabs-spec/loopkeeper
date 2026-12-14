@@ -107,10 +107,7 @@ function rowCard(p) {
 
 function emptyState() {
   return `<div class="empty">
-    <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="var(--coral-soft)"/>
-      <circle cx="56" cy="62" r="30" fill="var(--coral)"/>
-      <path d="M30 52c14 0 30 8 38 30M40 36c14 6 26 20 30 40M68 34c6 8 10 20 8 36" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
-      <path d="M84 80c10 6 12 16 6 24" stroke="var(--coral)" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+    <div class="empty-photo"><img src="img/photos/empty-projects.jpg" alt=""></div>
     <h2>Start your first project</h2>
     <p>Track rows, time, photos and notes for everything on your hook or needles.</p>
     <a class="btn btn-primary" href="#/new">${icon('plus')}New project</a>

@@ -63,22 +63,11 @@ function shade(hex, k) {   // k<0 koyulaştırır, k>0 açar
   r = Math.round((t - r) * p + r); g = Math.round((t - g) * p + g); b = Math.round((t - b) * p + b);
   return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
 }
+// Gerçek bir yumak fotoğrafı, ipliğin rengine boyanır (fotoğraf: Steve A Johnson, Unsplash)
 export function yarnArt(color = '#e8743b') {
   const c = /^#[0-9a-f]{6}$/i.test(color) ? color : '#e8743b';
-  const dark = shade(c, -.28), light = shade(c, .25), bg = shade(c, .82);
-  return `<svg viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <rect width="160" height="120" fill="${bg}"/>
-    <ellipse cx="82" cy="104" rx="40" ry="6" fill="${esc(dark)}" opacity=".18"/>
-    <circle cx="80" cy="60" r="38" fill="${c}"/>
-    <g fill="none" stroke="${dark}" stroke-width="2.2" stroke-linecap="round" opacity=".55">
-      <path d="M46 44c18 4 40 18 50 48"/><path d="M52 32c18 8 34 24 42 54"/><path d="M64 25c14 10 26 28 30 56"/>
-      <path d="M44 64c20-6 44-2 62 14"/><path d="M48 80c18-10 40-12 58-4"/>
-    </g>
-    <g fill="none" stroke="${light}" stroke-width="2" stroke-linecap="round" opacity=".7">
-      <path d="M58 36c10 2 22 8 30 18"/><path d="M50 52c10-2 22 0 32 6"/>
-    </g>
-    <path d="M110 78c10 6 18 6 26 0" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>
-  </svg>`;
+  return `<span class="yball" style="--c:${c};--bg:${shade(c, .84)}" aria-hidden="true"><i></i>` +
+    `<img src="img/yarn-shade.png" alt="" draggable="false"><img src="img/yarn-hl.png" alt="" draggable="false"></span>`;
 }
 
 /* ---------- Örnek stok ---------- */

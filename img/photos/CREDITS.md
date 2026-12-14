@@ -1,0 +1,18 @@
+# Photo credits
+
+All photos are from Unsplash and used under the Unsplash License (free for commercial use, no permission needed).
+
+| File | Photographer | Source |
+|---|---|---|
+| ../yarn-shade.png, ../yarn-hl.png, ../yarn-mask.png (re-coloured) | Steve A Johnson | https://unsplash.com/photos/8VO-UxlJ-Lw |
+| tool-gauge.jpg | Patricia Serna | https://unsplash.com/photos/zPZ9vqqDNBA |
+| tool-spread.jpg | Marina Ermakova | https://unsplash.com/photos/M0-gDti0RYM |
+| tool-substitute.jpg | Philip Myrtorp | https://unsplash.com/photos/SLEPTFiCtnI |
+| tool-sizes.jpg | Edz Norton | https://unsplash.com/photos/9rStyyFGKQA |
+| tool-convert.jpg | Siora Photography | https://unsplash.com/photos/cixohzDpNIo |
+| tool-terms.jpg | Alex Preusser | https://unsplash.com/photos/OgOFDnCNGls |
+| tool-glossary.jpg | Monia Bachetti | https://unsplash.com/photos/Ii6fRwPV1WM |
+| tool-palette.jpg | K8 | https://unsplash.com/photos/uYf_C34PAao |
+| empty-projects.jpg | Ursula Castillo | https://unsplash.com/photos/aLfHUE8o5Xc |
+| empty-stash.jpg | Nynne Schrøder | https://unsplash.com/photos/nMdC42MrwN8 |
+| empty-shop.jpg | Karina L | https://unsplash.com/photos/d1yqso_6tns |
