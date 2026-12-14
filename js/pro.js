@@ -7,8 +7,14 @@
 //    ve satın alma butonu "Google Play sürümünde" uyarısı verir.
 //  - Ürün kimlikleri (SKU) Play Console'da aynen bu adlarla oluşturulmalı.
 import { prefs, allProjects } from './db.js';
+import { locale } from './i18n.js';
 
 const BILLING = 'https://play.google.com/billing';
+// ONAY SUNUCUSU: Google Play, onaylanmayan (acknowledge) satın almaları 3 gün içinde iade eder.
+// Onay, Google Play Developer API ile sunucudan yapılır. Ücretsiz bir Google Apps Script web uygulaması
+// kullanıyoruz (kodu: tools/play-ack/Code.gs). Yayınlanan web uygulamasının adresi buraya yazılır.
+export const ACK_URL = '';
+const ACK_HOSTS = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/;
 
 export const PLANS = [
   { sku: 'pro_yearly',   kind: 'subs',   label: 'Yearly',   price: '$19.99', per: '/ year', note: '7-day free trial', monthly: '$1.67 / month', best: true },
@@ -47,22 +53,38 @@ export async function loadPrices() {
     return PLANS.map(p => {
       const d = details.find(x => x.itemId === p.sku);
       if (!d) return p;
-      const price = new Intl.NumberFormat(undefined, { style: 'currency', currency: d.price.currency }).format(d.price.value);
+      const price = new Intl.NumberFormat(locale(), { style: 'currency', currency: d.price.currency }).format(d.price.value);
       let monthly = p.monthly;
-      if (p.sku === 'pro_yearly') monthly = new Intl.NumberFormat(undefined, { style: 'currency', currency: d.price.currency }).format(d.price.value / 12) + ' / month';
+      if (p.sku === 'pro_yearly') monthly = new Intl.NumberFormat(locale(), { style: 'currency', currency: d.price.currency }).format(d.price.value / 12) + ' / month';
       return { ...p, price, monthly };
     });
   } catch (e) { return PLANS; }
 }
 
-// Uygulama açılırken: Google Play'deki geçerli satın almaları kontrol et
+// Satın almayı sunucuya gönderip Google Play'de onaylatır. Başarısız olursa bir sonraki açılışta tekrar denenir.
+export async function acknowledge(sku, token) {
+  if (!ACK_HOSTS.test(ACK_URL) || !token) return false;
+  try {
+    // text/plain: tarayıcı ön-izin (CORS preflight) istemez, Apps Script doğrudan kabul eder
+    const r = await fetch(ACK_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ sku, token }), redirect: 'follow',
+      signal: AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined });
+    const j = await r.json();
+    if (j && j.ok) { const done = prefs.get('acked', []); if (!done.includes(token)) prefs.set('acked', [...done.slice(-20), token]); return true; }
+  } catch (e) { /* ağ yok: sonra tekrar denenecek */ }
+  return false;
+}
+
+// Uygulama açılırken: Google Play'deki geçerli satın almaları kontrol et ve onaylanmamışları onaylat
 export async function refreshEntitlement() {
   const s = await getService();
   if (!s) { if (!devHost()) prefs.set('pro', null); return isPro(); }
   try {
-    const owned = await s.listPurchases();
-    const match = owned.find(x => PLANS.some(p => p.sku === x.itemId));
+    const owned = (await s.listPurchases()).filter(x => PLANS.some(p => p.sku === x.itemId));
+    const match = owned[0];
     prefs.set('pro', match ? { sku: match.itemId, checkedAt: Date.now() } : null);
+    const acked = prefs.get('acked', []);
+    for (const x of owned) if (!acked.includes(x.purchaseToken)) acknowledge(x.itemId, x.purchaseToken);
   } catch (e) { /* çevrimdışı: son bilinen durumu koru */ }
   return isPro();
 }
@@ -75,11 +97,12 @@ export async function purchase(sku) {
     const req = new PaymentRequest([{ supportedMethods: BILLING, data: { sku } }],
       { total: { label: 'Total', amount: { currency: 'USD', value: '0' } } });   // tutar Google Play'den gelir, bu alan yok sayılır
     const res = await req.show();
-    await res.complete('success');
-    // NOT: Google Play, onaylanmayan satın almaları 3 gün içinde iade eder.
-    // Play Console'da test satın almasıyla onay (acknowledge) adımı mutlaka doğrulanmalı.
+    const token = res.details && res.details.purchaseToken;
+    // Kullanıcı ödemeyi yaptı: Pro hemen açılır. Onay arka planda yapılır; olmazsa sonraki açılışta tekrar denenir.
     prefs.set('pro', { sku, purchasedAt: Date.now() });
-    return { ok: true };
+    const acked = await acknowledge(sku, token);
+    try { await res.complete('success'); } catch (e) { /* ödeme ekranı zaten kapandı */ }
+    return { ok: true, acked };
   } catch (e) {
     return { ok: false, reason: e?.name === 'AbortError' ? 'cancelled' : 'error' };
   }

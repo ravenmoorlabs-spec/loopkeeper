@@ -560,6 +560,127 @@ async def offline(b):
         await c.ctx.set_offline(False)
         return c.errors
 
+# ------------------------------------------------------------------ GOOGLE PLAY BILLING (mocked Digital Goods + PaymentRequest)
+BILL_MOCK = r'''
+window.__owned = JSON.parse(sessionStorage.getItem('__owned') || '[]');
+window.__pay = 'ok'; window.__shown = []; window.__completed = [];
+window.getDigitalGoodsService = async (m) => {
+  if (m !== 'https://play.google.com/billing') throw new Error('bad method');
+  return {
+    getDetails: async ids => ids.map(id => ({ itemId: id, title: id,
+      price: { currency: 'TRY', value: { pro_yearly: '699.99', pro_monthly: '139.99', pro_lifetime: '1399.99' }[id] } })),
+    listPurchases: async () => window.__owned,
+  };
+};
+window.PaymentRequest = class {
+  constructor(methods, details) { this.m = methods; this.d = details; }
+  async show() {
+    const sku = this.m[0].data.sku; window.__shown.push(sku);
+    if (this.m[0].supportedMethods !== 'https://play.google.com/billing') throw new Error('method');
+    if (window.__pay === 'cancel') throw new DOMException('User closed', 'AbortError');
+    if (window.__pay === 'error') throw new DOMException('Billing unavailable', 'NotSupportedError');
+    const tok = 'tok_' + sku + '_' + Date.now();
+    window.__owned = [{ itemId: sku, purchaseToken: tok }];
+    sessionStorage.setItem('__owned', JSON.stringify(window.__owned));
+    return { details: { purchaseToken: tok }, complete: async s => window.__completed.push(s) };
+  }
+};'''
+ACK = 'https://script.google.com/macros/s/TESTDEPLOYMENT123/exec'
+def patched_pro():
+    src = open('/home/claude/lk-repo/js/pro.js').read()
+    assert "export const ACK_URL = '';" in src
+    return src.replace("export const ACK_URL = '';", f"export const ACK_URL = '{ACK}';")
+
+@test
+async def billing(b):
+    acks = []
+    async with Ctx(b, host=EXT) as c:          # non-dev hostname: no preview shortcuts
+        await c.ctx.add_init_script(BILL_MOCK)
+        async def pro_js(route):
+            await route.fulfill(status=200, content_type='text/javascript', body=patched_pro())
+        await c.ctx.route('**/js/pro.js*', pro_js)
+        async def ack(route):
+            req = route.request; data = json.loads(req.post_data or '{}'); acks.append(data)
+            check(req.headers.get('content-type','').startswith('text/plain'), 'ack sent as simple request (no CORS preflight)')
+            await route.fulfill(status=200, content_type='application/json', body='{"ok":true,"active":true}',
+                                headers={'Access-Control-Allow-Origin': '*'})
+        await c.ctx.route('https://script.google.com/**', ack)
+        await c.boot()
+        # 1) free user, Play prices in local currency
+        await c.go('#/pro', 1200)
+        prices = await c.pg.locator('.plan-price b').all_text_contents()
+        check(len(prices) == 3 and all('699' in p or '139' in p or '1.399' in p or '1,399' in p for p in prices), 'Play prices shown: %s' % prices)
+        check('699' in await c.text('#fine'), 'trial fine print uses Play price')
+        # 2) cancel -> no Pro, no error toast
+        await c.pg.evaluate("window.__pay='cancel'"); await c.pg.click('#buy'); await c.pg.wait_for_timeout(500)
+        check(await c.pg.evaluate("localStorage.getItem('lks-pro')") in (None, 'null'), 'cancel does not grant Pro')
+        check('didn’t go through' not in (await c.pg.text_content('body')), 'no error toast on cancel')
+        # 3) billing error -> error toast, no Pro
+        await c.pg.evaluate("window.__pay='error'"); await c.pg.click('#buy'); await c.pg.wait_for_timeout(500)
+        check('didn’t go through' in (await c.pg.text_content('body')), 'error toast on failure')
+        check(await c.pg.evaluate("localStorage.getItem('lks-pro')") in (None, 'null'), 'error does not grant Pro')
+        # 4) pick monthly and buy -> Pro, acknowledged, PaymentRequest completed
+        await c.pg.wait_for_timeout(3500)
+        await c.pg.click('[data-sku=pro_monthly]'); check('Subscribe monthly' in await c.text('#buy'), 'monthly CTA')
+        await c.pg.evaluate("window.__pay='ok'"); await c.pg.click('#buy'); await c.pg.wait_for_timeout(1500)
+        check(await c.pg.evaluate("window.__shown.at(-1)") == 'pro_monthly', 'monthly sku sent to Play')
+        check(await c.pg.evaluate("window.__completed") == ['success'], 'payment sheet completed')
+        check(len(acks) == 1 and acks[0]['sku'] == 'pro_monthly' and acks[0]['token'].startswith('tok_pro_monthly'), 'acknowledged: %s' % acks)
+        check('#/home' in await c.hash(), 'back home after purchase')
+        check('pro_monthly' in (await c.pg.evaluate("localStorage.getItem('lks-pro')") or ''), 'Pro stored')
+        # Pro unlocks limits: 4th own project allowed
+        for i in range(4):
+            check(await c.new_project('Pro test %d' % i), 'pro can add project %d' % i)
+        # 5) relaunch: entitlement still valid, NOT acknowledged twice
+        await c.boot(); await c.go('#/pro', 800)
+        check('You’re on Loopkeeper Pro' in await c.pg.text_content('body'), 'still Pro after relaunch')
+        check(len(acks) == 1, 'no duplicate acknowledgement: %d' % len(acks))
+        # 6) subscription ends (cancelled/refunded) -> Pro removed on next launch
+        await c.pg.evaluate("sessionStorage.setItem('__owned','[]')")
+        await c.boot(); await c.go('#/pro', 1000)
+        check(await c.count('#buy') == 1, 'Pro removed when Play no longer lists the purchase')
+        await c.go('#/new', 600); check('#/pro' in await c.hash(), 'free limit back in force')
+        # 7) restore on a new phone: purchase exists but unacknowledged locally -> restore + ack retry
+        await c.pg.evaluate("sessionStorage.setItem('__owned', JSON.stringify([{itemId:'pro_lifetime', purchaseToken:'tok_restore_1'}])); localStorage.removeItem('lks-acked')")
+        await c.boot(); await c.go('#/pro', 1000)
+        check('You’re on Loopkeeper Pro' in await c.pg.text_content('body'), 'restored on launch')
+        check(any(a['token'] == 'tok_restore_1' for a in acks), 'pending purchase acknowledged on launch')
+        # 8) unknown product from Play is ignored
+        await c.pg.evaluate("sessionStorage.setItem('__owned', JSON.stringify([{itemId:'coins_100', purchaseToken:'x'}]))")
+        await c.boot(); await c.go('#/pro', 1000)
+        check(await c.count('#buy') == 1, 'unknown sku does not grant Pro')
+        # 9) Restore button
+        await c.pg.evaluate("window.__owned=[{itemId:'pro_yearly', purchaseToken:'tok_r2'}]")
+        await c.pg.click('#restore'); await c.pg.wait_for_timeout(1200)
+        check('Pro restored' in await c.pg.text_content('body'), 'restore button works')
+        await c.shot('billing')
+        c.external = [u for u in c.external if not u.startswith('https://script.google.com')]
+        return c.errors
+    
+@test
+async def billing_offline_ack(b):
+    """Ack server unreachable: user keeps Pro, ack retried on next launch."""
+    async with Ctx(b, host=EXT) as c:
+        await c.ctx.add_init_script(BILL_MOCK)
+        async def pro_js(route):
+            await route.fulfill(status=200, content_type='text/javascript', body=patched_pro())
+        await c.ctx.route('**/js/pro.js*', pro_js)
+        state = {'up': False, 'n': 0}
+        async def ack(route):
+            state['n'] += 1
+            if not state['up']: await route.abort(); return
+            await route.fulfill(status=200, content_type='application/json', body='{"ok":true}', headers={'Access-Control-Allow-Origin': '*'})
+        await c.ctx.route('https://script.google.com/**', ack)
+        await c.boot(); await c.go('#/pro', 1000)
+        await c.pg.click('[data-sku=pro_lifetime]'); await c.pg.click('#buy'); await c.pg.wait_for_timeout(1500)
+        check('pro_lifetime' in (await c.pg.evaluate("localStorage.getItem('lks-pro')") or ''), 'Pro granted even if ack server down')
+        check(await c.pg.evaluate("localStorage.getItem('lks-acked')") in (None, 'null', '[]'), 'not marked acked')
+        state['up'] = True
+        await c.boot(); await c.pg.wait_for_timeout(800)
+        check('tok_pro_lifetime' in (await c.pg.evaluate("localStorage.getItem('lks-acked')") or ''), 'ack retried and recorded on next launch')
+        c.external = []
+        return [e for e in c.errors if 'script.google.com' not in e and 'Failed to fetch' not in e]
+
 async def main():
     flt = sys.argv[1] if len(sys.argv) > 1 else ''
     async with async_playwright() as p:
