@@ -779,3 +779,36 @@ Good night
 ~Super Bulky
 Unnamed yarn
 Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.
+Project planner
+What to make, how many stitches to start, how long it gets
+What are you making?
+Bath scrubber (lif)
+Dish scrubber
+Coaster
+Cushion cover
+Scarf
+Shawl
+Baby blanket
+Blanket
+Custom size
+Width (cm)
+Width (in)
+Length (cm)
+Length (in)
+Stitch
+I know my gauge
+Garter stitch (knit every row)
+Stockinette (knit one row, purl one row)
+Single crochet
+Double crochet
+stitches to start
+of yarn
+Cast on {a} stitches.
+Chain {a}, then work into the 2nd chain from the hook.
+Keep going for about {a} rows.
+How long will it be?
+Rows done so far
+{a} rows ≈ {b} cm
+{a} rows ≈ {b} in
+These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.
+Start this project

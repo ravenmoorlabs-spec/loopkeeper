@@ -779,3 +779,36 @@ Puuvilla 4-säikeinen
 Erikoispaksu
 Nimetön lanka
 Jokainen kerros, jokainen silmukka, jokainen kerä — kaikki neule- ja virkkausprojektisi yhdessä paikassa, ilman tiliä ja mainoksia.
+Projektisuunnittelija
+Mitä teet, montako silmukkaa luot ja kuinka pitkä siitä tulee
+Mitä teet?
+Kylpypesusieni
+Tiskirätti
+Lasinalunen
+Tyynynpäällinen
+Kaulaliina
+Huivi
+Vauvanpeitto
+Peitto
+Oma koko
+Leveys (cm)
+Leveys (tuumaa)
+Pituus (cm)
+Pituus (tuumaa)
+Silmukka
+Tiedän neuletiheyteni
+Ainaoikea (kaikki kerrokset oikein)
+Sileä neule (kerros oikein, kerros nurin)
+Kiinteä silmukka
+Pylväs
+silmukkaa luotavaksi
+lankaa
+Luo {a} silmukkaa.
+Virkkaa {a} ketjusilmukkaa ja aloita koukusta lukien 2. ketjusilmukkaan.
+Jatka noin {a} kerrosta.
+Kuinka pitkä siitä tulee?
+Tähän mennessä tehdyt kerrokset
+{a} kerrosta ≈ {b} cm
+{a} kerrosta ≈ {b} tuumaa
+Nämä ovat arvioita keskivertoneulojalle. Neulo pieni mallitilkku ja syötä omat mittasi tarkkoja lukuja varten.
+Aloita tämä projekti

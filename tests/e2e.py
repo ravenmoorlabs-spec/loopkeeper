@@ -376,6 +376,26 @@ async def languages(b):
         check('Projects' in await c.text('nav'), 'auto falls back to English in an English browser')
         return c.errors
 
+@test
+async def project_planner(b):
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/tools/planner', 800)
+        check('#/pro' not in await c.hash(), 'planner is free')
+        big = await c.pg.locator('.pl-big b').all_inner_texts()
+        check(big[0] == '27' and big[1] == '77', f'scrubber knit plan {big}')
+        await c.pg.fill('#plDone', '35'); await c.pg.wait_for_timeout(200)
+        check('10' in await c.text('#plLen'), 'rows to cm')
+        await c.pg.click('#plCraft [data-c=crochet]'); await c.pg.wait_for_timeout(200)
+        check('21' in await c.text('.pl-how'), 'crochet chain = stitches + 1')
+        await c.pg.click('#plOwn'); await c.pg.fill('#plS10', '20'); await c.pg.fill('#plR10', '20'); await c.pg.wait_for_timeout(200)
+        big = await c.pg.locator('.pl-big b').all_inner_texts()
+        check(big[0] == '30' and big[1] == '44', f'own gauge {big}')
+        await c.pg.click('[data-item=blanket]'); await c.pg.wait_for_timeout(200)
+        check(await c.pg.input_value('#plW') == '130', 'template size')
+        await c.pg.click('[data-item=scrubber]'); await c.pg.click('#plStart'); await c.pg.wait_for_timeout(1000)
+        check('#/project/' in await c.hash() and '/ 44' in (await c.text('.counter2')), 'project created with row goal')
+        return c.errors
+
 # ------------------------------------------------------------------ SETTINGS / BACKUP
 @test
 async def settings_backup(b):

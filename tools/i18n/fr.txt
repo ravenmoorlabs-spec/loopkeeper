@@ -779,3 +779,36 @@ Coton 4 fils
 Très épais
 Fil sans nom
 Chaque rang, chaque maille, chaque pelote — tous vos projets de tricot et de crochet au même endroit, sans compte ni pub.
+Planificateur de projet
+Quoi tricoter, combien de mailles monter, quelle longueur
+Que fabriquez-vous ?
+Gant de bain
+Lavette
+Dessous de verre
+Housse de coussin
+Écharpe
+Châle
+Couverture bébé
+Plaid
+Taille personnalisée
+Largeur (cm)
+Largeur (po)
+Longueur (cm)
+Longueur (po)
+Point
+Je connais mon échantillon
+Point mousse (tout à l’endroit)
+Jersey (un rang endroit, un rang envers)
+Maille serrée
+Bride
+mailles à monter
+de fil
+Montez {a} mailles.
+Faites {a} mailles en l’air, puis piquez dans la 2e maille depuis le crochet.
+Continuez environ {a} rangs.
+Quelle longueur ?
+Rangs faits jusqu’ici
+{a} rangs ≈ {b} cm
+{a} rangs ≈ {b} po
+Ce sont des estimations pour une tricoteuse moyenne. Tricotez un petit échantillon et saisissez votre mesure pour des chiffres exacts.
+Commencer ce projet

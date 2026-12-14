@@ -779,3 +779,36 @@ Algodão 4 fios
 Extra grosso
 Fio sem nome
 Cada carreira, cada ponto, cada novelo — todos os seus projetos de tricô e crochê num só lugar, sem conta e sem anúncios.
+Planejador de projetos
+O que fazer, com quantos pontos começar e quanto vai medir
+O que você vai fazer?
+Bucha de banho
+Bucha de cozinha
+Porta-copos
+Capa de almofada
+Cachecol
+Xale
+Manta de bebê
+Manta
+Tamanho personalizado
+Largura (cm)
+Largura (in)
+Comprimento (cm)
+Comprimento (in)
+Ponto
+Sei a minha amostra
+Ponto tricô (meia em todas as carreiras)
+Ponto meia (uma carreira meia, uma tricô)
+Ponto baixo
+Ponto alto
+pontos para começar
+de fio
+Monte {a} pontos.
+Faça {a} correntes e comece na 2ª corrente a partir da agulha.
+Continue por cerca de {a} carreiras.
+Quanto vai medir?
+Carreiras feitas até agora
+{a} carreiras ≈ {b} cm
+{a} carreiras ≈ {b} in
+São estimativas para uma tricoteira média. Faça uma pequena amostra e informe sua própria medida para números exatos.
+Começar este projeto

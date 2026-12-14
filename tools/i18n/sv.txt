@@ -779,3 +779,36 @@ Bomull 4-trådig
 Extra tjock
 Namnlöst garn
 Varje varv, varje maska, varje nystan — alla dina stick- och virkprojekt på ett ställe, utan konto och utan reklam.
+Projektplanerare
+Vad du gör, hur många maskor du lägger upp och hur långt det blir
+Vad gör du?
+Badsvamp
+Disktrasa
+Glasunderlägg
+Kuddfodral
+Halsduk
+Sjal
+Babyfilt
+Filt
+Egen storlek
+Bredd (cm)
+Bredd (tum)
+Längd (cm)
+Längd (tum)
+Maska
+Jag vet min stickfasthet
+Rätstickning (räta varje varv)
+Slätstickning (ett varv rätt, ett avigt)
+Fast maska
+Stolpe
+maskor att lägga upp
+garn
+Lägg upp {a} maskor.
+Virka {a} luftmaskor och börja i 2:a luftmaskan från nålen.
+Fortsätt cirka {a} varv.
+Hur långt blir det?
+Varv gjorda hittills
+{a} varv ≈ {b} cm
+{a} varv ≈ {b} tum
+Det här är uppskattningar för en genomsnittlig stickare. Sticka en liten provlapp och fyll i dina egna mått för exakta siffror.
+Starta det här projektet

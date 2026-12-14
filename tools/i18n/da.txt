@@ -779,3 +779,36 @@ Bomuld 4-trådet
 Ekstra tyk
 Garn uden navn
 Hver pind, hver maske, hvert nøgle — alle dine strikke- og hækleprojekter ét sted, uden konto og uden reklamer.
+Projektplanlægger
+Hvad du laver, hvor mange masker du slår op, og hvor langt det bliver
+Hvad laver du?
+Badesvamp
+Karklud
+Bordskåner
+Pudebetræk
+Halstørklæde
+Sjal
+Babytæppe
+Tæppe
+Egen størrelse
+Bredde (cm)
+Bredde (tommer)
+Længde (cm)
+Længde (tommer)
+Mønster
+Jeg kender min strikkefasthed
+Retstrik (ret på alle pinde)
+Glatstrik (en pind ret, en vrang)
+Fastmaske
+Stangmaske
+masker at slå op
+garn
+Slå {a} masker op.
+Hækl {a} luftmasker og begynd i 2. luftmaske fra nålen.
+Fortsæt ca. {a} pinde.
+Hvor langt bliver det?
+Pinde strikket indtil nu
+{a} pinde ≈ {b} cm
+{a} pinde ≈ {b} tommer
+Det er skøn for en gennemsnitlig strikker. Strik en lille prøve og indtast dine egne mål for præcise tal.
+Start dette projekt

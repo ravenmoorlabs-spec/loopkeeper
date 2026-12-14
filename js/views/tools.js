@@ -5,9 +5,15 @@ import { prefs } from '../db.js';
 import { isPro } from '../pro.js';
 import { TERMS as GLOSS, SYMBOLS } from '../glossary.js';
 import { td } from '../i18n.js';
+import { plan, PLAN_ITEMS, STITCHES } from '../calc.js';
+import { WEIGHTS } from '../yarn.js';
+import { newProject } from '../model.js';
+import { putProject } from '../db.js';
+import { canAddProject } from '../pro.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
+  { id: 'planner', title: 'Project planner', text: 'What to make, how many stitches to start, how long it gets', ic: 'needles', tone: 'sun' },
   { id: 'gauge', title: 'Gauge calculator', text: 'How many stitches and rows for your size', ic: 'grid', pro: true, tone: 'coral' },
   { id: 'spread', title: 'Increase & decrease evenly', text: 'Exact instructions to spread changes across a row', ic: 'sort', pro: true, tone: 'sky' },
   { id: 'substitute', title: 'Yarn substitution', text: 'How many skeins of your yarn to buy', ic: 'yarn', pro: true, tone: 'sage' },
@@ -160,6 +166,80 @@ function renderTool(root, t) {
       }).join('');
     });
     page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
+  }
+
+  if (t.id === 'planner') {
+    const m = metric(), U = m ? 'cm' : 'in', toCm = v => m ? v : v * 2.54, fromCm = v => m ? v : v / 2.54;
+    const st = { item: 'scrubber', craft: 'knit', stitch: 'garter', weight: 'worsted', own: false };
+    const fmt = v => (Math.round(v * 10) / 10).toLocaleString();
+    shell(root, t, `
+      <h2 class="set-h">What are you making?</h2>
+      <div class="chips pl-items">${PLAN_ITEMS.map(i => `<button class="chip ${i.id === st.item ? 'on' : ''}" data-item="${i.id}">${esc(i.label)}</button>`).join('')}</div>
+      <div class="seg" id="plCraft" style="margin-top:14px"><button class="on" data-c="knit">Knitting</button><button data-c="crochet">Crochet</button></div>
+      <div class="card form-card" style="margin-top:12px">
+        <div class="two">
+          <label class="field"><span>Width (${U})</span><input class="input" id="plW" inputmode="decimal"></label>
+          <label class="field"><span>Length (${U})</span><input class="input" id="plH" inputmode="decimal"></label>
+        </div>
+        <label class="field"><span>Weight</span><select class="input" id="plWt">${WEIGHTS.map(([k, l]) => `<option value="${k}">${esc(l)}</option>`).join('')}</select></label>
+        <label class="field"><span>Stitch</span><select class="input" id="plSt"></select></label>
+        <label class="switch-row"><input type="checkbox" id="plOwn"><span>I know my gauge</span></label>
+        <div class="two" id="plGauge" hidden>
+          <label class="field"><span>${m ? 'Stitches in 10 cm' : 'Stitches in 4 in'}</span><input class="input" id="plS10" inputmode="decimal"></label>
+          <label class="field"><span>${m ? 'Rows in 10 cm' : 'Rows in 4 in'}</span><input class="input" id="plR10" inputmode="decimal"></label>
+        </div>
+      </div>
+      <div class="pl-result" id="plOut"></div>
+      <h2 class="set-h">How long will it be?</h2>
+      <div class="card form-card"><label class="field"><span>Rows done so far</span><input class="input" id="plDone" inputmode="numeric" placeholder="0"></label><p class="pl-len" id="plLen"></p></div>
+      <p class="tiny" style="margin:12px 2px 18px">These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.</p>
+      <button class="btn btn-primary btn-block" id="plStart" style="margin-bottom:24px">${icon('plus')} Start this project</button>`);
+    const P = page(root);
+    const fillStitches = () => { $('#plSt', P).innerHTML = Object.entries(STITCHES).filter(([, v]) => v.craft === st.craft).map(([k, v]) => `<option value="${k}" ${k === st.stitch ? 'selected' : ''}>${esc(v.label)}</option>`).join(''); };
+    const pickItem = id => {
+      const it = PLAN_ITEMS.find(i => i.id === id); st.item = id; st.stitch = it[st.craft]; st.weight = it.weight;
+      $('#plW', P).value = fmt(fromCm(it.w)); $('#plH', P).value = fmt(fromCm(it.h)); $('#plWt', P).value = it.weight;
+      $$('[data-item]', P).forEach(b => b.classList.toggle('on', b.dataset.item === id)); fillStitches(); calc();
+    };
+    let last = null;
+    const calc = () => {
+      const w = toCm(num($('#plW', P))), h = toCm(num($('#plH', P)));
+      if (!(w > 0 && h > 0)) { $('#plOut', P).innerHTML = ''; last = null; return; }
+      const k = m ? 1 : 10 / (4 * 2.54);     // 4 inçlik örneği 10 cm'ye çevir
+      last = plan({ craft: st.craft, stitch: st.stitch, weight: st.weight, w, h,
+        sts10: st.own ? num($('#plS10', P)) * k : 0, rows10: st.own ? num($('#plR10', P)) * k : 0 });
+      const yarn = m ? `${last.meters} m` : `${Math.ceil(last.meters * 1.094)} yd`;
+      $('#plOut', P).innerHTML = `
+        <div class="pl-big"><b>${last.stitches}</b><span>stitches to start</span></div>
+        <div class="pl-big"><b>${last.rows}</b><span>rows to work</span></div>
+        <div class="pl-big"><b>≈ ${yarn}</b><span>of yarn</span></div>
+        <div class="pl-how">${icon('book')}<p>${st.craft === 'knit'
+          ? `<span>Cast on ${last.stitches} stitches.</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`
+          : `<span>Chain ${last.chain}, then work into the 2nd chain from the hook.</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`}</p></div>`;
+      showLen();
+    };
+    const showLen = () => {
+      const n = parseInt($('#plDone', P).value, 10);
+      $('#plLen', P).innerHTML = last && n > 0 ? `<b>${n} rows ≈ ${fmt(fromCm(last.cmAt(n)))} ${U}</b>` : '';
+    };
+    $('.pl-items', P).onclick = e => { const b = e.target.closest('[data-item]'); if (b) pickItem(b.dataset.item); };
+    $('#plCraft', P).onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; st.craft = b.dataset.c;
+      $$('#plCraft button', P).forEach(x => x.classList.toggle('on', x === b)); st.stitch = PLAN_ITEMS.find(i => i.id === st.item)[st.craft]; fillStitches(); calc(); };
+    $('#plWt', P).onchange = e => { st.weight = e.target.value; calc(); };
+    $('#plSt', P).onchange = e => { st.stitch = e.target.value; calc(); };
+    $('#plOwn', P).onchange = e => { st.own = e.target.checked; $('#plGauge', P).hidden = !st.own; calc(); };
+    ['#plW', '#plH', '#plS10', '#plR10'].forEach(s => $(s, P).oninput = calc);
+    $('#plDone', P).oninput = showLen;
+    $('#plStart', P).onclick = async () => {
+      if (!last) return;
+      if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
+      const it = PLAN_ITEMS.find(i => i.id === st.item);
+      const p = newProject({ name: td(it.label), craft: st.craft === 'knit' ? 'knit' : 'crochet', status: 'planned',
+        notes: `${$('#plOut', P).innerText.replace(/\n+/g, ' · ')}`,
+        counter: { rows: 0, stitches: 0, goal: last.rows, history: [] } });
+      await putProject(p); toast(td('Project created')); location.hash = `#/project/${p.id}`;
+    };
+    pickItem(st.item);
   }
 
   if (t.id === 'glossary') {

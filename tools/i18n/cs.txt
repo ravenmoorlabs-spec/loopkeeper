@@ -779,3 +779,36 @@ Bavlna 4vláknová
 Extra silná
 Příze bez názvu
 Každá řada, každé oko, každé klubko — všechny vaše pletací a háčkovací projekty na jednom místě, bez účtu a bez reklam.
+Plánovač projektu
+Co vyrobit, kolik ok nahodit a jak dlouhé to bude
+Co vyrábíte?
+Mycí žínka do koupelny
+Houbička na nádobí
+Podtácek
+Povlak na polštář
+Šála
+Šátek
+Dětská deka
+Deka
+Vlastní rozměr
+Šířka (cm)
+Šířka (palce)
+Délka (cm)
+Délka (palce)
+Vzor
+Znám svůj vzorek
+Vroubkový vzor (každá řada hladce)
+Žerzej (řada hladce, řada obrace)
+Krátký sloupek
+Dlouhý sloupek
+ok k nahození
+příze
+Nahoďte {a} ok.
+Uháčkujte {a} řetízkových ok a začněte do 2. oka od háčku.
+Pokračujte asi {a} řad.
+Jak dlouhé to bude?
+Zatím upletených řad
+{a} řad ≈ {b} cm
+{a} řad ≈ {b} palců
+Jde o odhady pro průměrnou pletařku. Upleťte malý vzorek a zadejte vlastní hodnoty pro přesná čísla.
+Začít tento projekt

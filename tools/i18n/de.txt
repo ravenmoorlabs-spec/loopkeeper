@@ -779,3 +779,36 @@ Baumwolle 4-fädig
 Extra dick
 Garn ohne Namen
 Jede Reihe, jede Masche, jedes Knäuel — all deine Strick- und Häkelprojekte an einem Ort, ohne Konto, ohne Werbung.
+Projektplaner
+Was du machst, wie viele Maschen du anschlägst, wie lang es wird
+Was machst du?
+Badeschwamm
+Spüllappen
+Untersetzer
+Kissenbezug
+Schal
+Tuch
+Babydecke
+Decke
+Eigene Größe
+Breite (cm)
+Breite (Zoll)
+Länge (cm)
+Länge (Zoll)
+Muster
+Ich kenne meine Maschenprobe
+Kraus rechts (jede Reihe rechts)
+Glatt rechts (eine Reihe rechts, eine links)
+Feste Masche
+Stäbchen
+Maschen zum Anschlagen
+Garn
+Schlage {a} Maschen an.
+Häkle {a} Luftmaschen und beginne in der 2. Luftmasche ab der Nadel.
+Arbeite etwa {a} Reihen.
+Wie lang wird es?
+Bisher gestrickte Reihen
+{a} Reihen ≈ {b} cm
+{a} Reihen ≈ {b} Zoll
+Das sind Schätzwerte für durchschnittliches Stricken. Strick eine kleine Maschenprobe und gib deine Werte ein, um genaue Zahlen zu bekommen.
+Dieses Projekt starten

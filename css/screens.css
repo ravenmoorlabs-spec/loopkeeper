@@ -733,3 +733,16 @@ body.no-scroll { overflow: hidden; }
 [data-theme="dark"] .nav a svg.nicon { filter: saturate(.5) brightness(.9) opacity(.8); }
 [data-theme="dark"] .nav a.on svg.nicon { filter: none; }
 @media (prefers-reduced-motion: reduce) { .nav a svg.nicon { transition: none; } }
+
+/* ---------- Proje planlayıcı ---------- */
+.pl-items { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
+.switch-row { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; }
+.switch-row input { width: 22px; height: 22px; accent-color: var(--coral); }
+.pl-result { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 4px; }
+.pl-big { background: var(--surface); box-shadow: var(--shadow); border-radius: var(--r); padding: 14px 10px; text-align: center; display: grid; gap: 4px; }
+.pl-big b { font-size: 26px; line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--coral-deep); }
+.pl-big span { font-size: 12.5px; color: var(--ink-2); line-height: 1.25; }
+.pl-how { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; background: var(--sun-soft, #fff6db); border-radius: var(--r); padding: 12px 14px; }
+.pl-how svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: #b88a00; }
+.pl-how p { margin: 0; line-height: 1.45; font-size: 14.5px; }
+.pl-len { margin: 6px 2px 0; font-size: 17px; color: var(--coral-deep); min-height: 1em; }

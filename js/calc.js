@@ -85,3 +85,43 @@ export function convert(kind, value, from, to) {
   if (!(a && b) || !isFinite(value)) return null;
   return value * a / b;
 }
+
+/* ================= PROJE PLANLAYICI =================
+   "Lif öreceğim, kaç ilmekle başlayayım, kaç sıra öreyim, kaç cm olur?" sorularının cevabı.
+   Ortalama örnek (gauge) değerleri Craft Yarn Council tablolarının orta noktalarıdır: 10 cm'deki ilmek. */
+export const AVG_GAUGE = {
+  knit:    { lace: 34, fingering: 28, sport: 24, dk: 22, worsted: 18, aran: 17, bulky: 13, superbulky: 9 },
+  crochet: { lace: 32, fingering: 26, sport: 19, dk: 16, worsted: 13, aran: 12, bulky: 10, superbulky: 8 }
+};
+// İlmek türüne göre 10 cm'deki sıra = ilmek × oran; iplik payı = ilmek genişliğinin kaç katı iplik harcandığı
+export const STITCHES = {
+  garter:      { craft: 'knit', label: 'Garter stitch (knit every row)', rows: 1.95, use: 4.2 },
+  stockinette: { craft: 'knit', label: 'Stockinette (knit one row, purl one row)', rows: 1.35, use: 4.0 },
+  sc:          { craft: 'crochet', label: 'Single crochet', rows: 1.1, use: 9 },
+  dc:          { craft: 'crochet', label: 'Double crochet', rows: 0.55, use: 12 }
+};
+// Hazır ölçüler (cm). Lif ve bulaşık lifi için sık örülen, dayanıklı ilmekler önerilir.
+export const PLAN_ITEMS = [
+  { id: 'scrubber', label: 'Bath scrubber (lif)', w: 15, h: 22, knit: 'garter', crochet: 'sc', weight: 'worsted' },
+  { id: 'dish', label: 'Dish scrubber', w: 12, h: 12, knit: 'garter', crochet: 'sc', weight: 'worsted' },
+  { id: 'coaster', label: 'Coaster', w: 10, h: 10, knit: 'garter', crochet: 'sc', weight: 'worsted' },
+  { id: 'cushion', label: 'Cushion cover', w: 40, h: 40, knit: 'stockinette', crochet: 'sc', weight: 'aran' },
+  { id: 'scarf', label: 'Scarf', w: 20, h: 160, knit: 'garter', crochet: 'dc', weight: 'aran' },
+  { id: 'shawl', label: 'Shawl', w: 60, h: 180, knit: 'stockinette', crochet: 'dc', weight: 'dk' },
+  { id: 'baby', label: 'Baby blanket', w: 75, h: 90, knit: 'garter', crochet: 'dc', weight: 'dk' },
+  { id: 'blanket', label: 'Blanket', w: 130, h: 170, knit: 'garter', crochet: 'dc', weight: 'aran' },
+  { id: 'custom', label: 'Custom size', w: 20, h: 20, knit: 'garter', crochet: 'sc', weight: 'worsted' }
+];
+/* plan({ craft, stitch, weight, w, h, sts10?, rows10? }) → başlangıç ilmeği, sıra sayısı, iplik metresi
+   sts10/rows10 verilirse kişinin kendi örneği kullanılır. */
+export function plan({ craft = 'knit', stitch, weight = 'worsted', w, h, sts10, rows10 }) {
+  const st = STITCHES[stitch] || STITCHES[craft === 'knit' ? 'garter' : 'sc'];
+  const s10 = sts10 > 0 ? sts10 : (AVG_GAUGE[craft] || AVG_GAUGE.knit)[weight] || 18;
+  const r10 = rows10 > 0 ? rows10 : s10 * st.rows;
+  const stitches = Math.max(1, Math.round(w * s10 / 10));
+  const rows = Math.max(1, Math.round(h * r10 / 10));
+  const meters = Math.ceil(stitches * rows * (10 / s10) * st.use / 100 * 1.1);   // +%10 pay
+  return { stitches, rows, meters, sts10: s10, rows10: Math.round(r10 * 10) / 10,
+    chain: craft === 'crochet' ? stitches + 1 : 0,
+    cmAt: n => Math.round(n / r10 * 10 * 10) / 10 };      // n sıra kaç cm eder
+}

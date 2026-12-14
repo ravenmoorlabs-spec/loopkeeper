@@ -779,3 +779,36 @@ Bomull 4-trådet
 Ekstra tykk
 Garn uten navn
 Hver omgang, hver maske, hvert nøste — alle strikke- og hekleprosjektene dine på ett sted, uten konto og uten reklame.
+Prosjektplanlegger
+Hva du lager, hvor mange masker du legger opp og hvor langt det blir
+Hva lager du?
+Badesvamp
+Oppvaskklut
+Glassbrikke
+Putetrekk
+Skjerf
+Sjal
+Babyteppe
+Teppe
+Egen størrelse
+Bredde (cm)
+Bredde (tommer)
+Lengde (cm)
+Lengde (tommer)
+Mønster
+Jeg vet strikkefastheten min
+Rillestrikk (rett på alle pinner)
+Glattstrikk (en pinne rett, en vrang)
+Fastmaske
+Stav
+masker å legge opp
+garn
+Legg opp {a} masker.
+Hekle {a} luftmasker og begynn i 2. luftmaske fra nålen.
+Fortsett ca. {a} omganger.
+Hvor langt blir det?
+Omganger strikket så langt
+{a} omganger ≈ {b} cm
+{a} omganger ≈ {b} tommer
+Dette er anslag for en gjennomsnittlig strikker. Strikk en liten prøvelapp og skriv inn dine egne mål for nøyaktige tall.
+Start dette prosjektet

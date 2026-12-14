@@ -779,3 +779,36 @@ Cotone 4 capi
 Extra grosso
 Filato senza nome
 Ogni ferro, ogni maglia, ogni gomitolo — tutti i tuoi progetti a maglia e all’uncinetto in un unico posto, senza account e senza pubblicità.
+Pianificatore di progetti
+Cosa fare, quante maglie avviare, quanto sarà lungo
+Cosa stai facendo?
+Spugna da bagno
+Spugna per i piatti
+Sottobicchiere
+Fodera per cuscino
+Sciarpa
+Scialle
+Copertina per neonato
+Coperta
+Misura personalizzata
+Larghezza (cm)
+Larghezza (in)
+Lunghezza (cm)
+Lunghezza (in)
+Punto
+Conosco il mio campione
+Punto legaccio (sempre a diritto)
+Maglia rasata (un ferro diritto, uno rovescio)
+Maglia bassa
+Maglia alta
+maglie da avviare
+di filato
+Avvia {a} maglie.
+Fai {a} catenelle e inizia nella 2ª catenella dall’uncinetto.
+Prosegui per circa {a} ferri.
+Quanto sarà lungo?
+Ferri fatti finora
+{a} ferri ≈ {b} cm
+{a} ferri ≈ {b} in
+Sono stime per una magliaia media. Fai un piccolo campione e inserisci la tua misura per numeri esatti.
+Inizia questo progetto

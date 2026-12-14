@@ -779,3 +779,36 @@ Pamuk 4 Kat
 Ekstra Kalın
 Adsız iplik
 Her sıra, her ilmek, her yumak — örgü ve tığ projelerin tek bir yerde, hesap açmadan, reklamsız.
+Proje planlayıcı
+Ne öreceğin, kaç ilmekle başlayacağın, kaç cm olacağı
+Ne örüyorsun?
+Banyo lifi
+Bulaşık lifi
+Bardak altlığı
+Yastık kılıfı
+Atkı
+Şal
+Bebek battaniyesi
+Battaniye
+Özel ölçü
+Genişlik (cm)
+Genişlik (inç)
+Uzunluk (cm)
+Uzunluk (inç)
+İlmek türü
+Kendi örneğimi biliyorum
+Haraşo (her sıra düz)
+Jarse (bir sıra düz, bir sıra ters)
+Sık iğne
+Çubuk
+ilmekle başla
+iplik
+{a} ilmek başlat.
+{a} zincir çek, sonra tığdan 2. zincire örmeye başla.
+Yaklaşık {a} sıra ör.
+Kaç cm olacak?
+Şu ana kadar örülen sıra
+{a} sıra ≈ {b} cm
+{a} sıra ≈ {b} inç
+Bunlar ortalama bir örücüye göre tahmindir. Kesin sayılar için küçük bir örnek ör ve kendi ölçünü gir.
+Bu projeye başla

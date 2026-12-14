@@ -779,3 +779,36 @@ Algodón 4 hebras
 Extra grueso
 Lana sin nombre
 Cada vuelta, cada punto, cada ovillo: todos tus proyectos de punto y ganchillo en un solo lugar, sin cuenta y sin anuncios.
+Planificador de proyectos
+Qué tejer, con cuántos puntos empezar y cuánto medirá
+¿Qué vas a tejer?
+Esponja de baño
+Estropajo de cocina
+Posavasos
+Funda de cojín
+Bufanda
+Chal
+Manta de bebé
+Manta
+Medida personalizada
+Ancho (cm)
+Ancho (in)
+Largo (cm)
+Largo (in)
+Punto
+Conozco mi muestra
+Punto bobo (todo del derecho)
+Punto jersey (una vuelta derecho, una revés)
+Punto bajo
+Punto alto
+puntos para empezar
+de lana
+Monta {a} puntos.
+Teje {a} cadenetas y empieza en la 2.ª cadeneta desde el ganchillo.
+Sigue unas {a} vueltas.
+¿Cuánto medirá?
+Vueltas tejidas hasta ahora
+{a} vueltas ≈ {b} cm
+{a} vueltas ≈ {b} in
+Son estimaciones para una tejedora media. Teje una muestra pequeña e introduce tu propia medida para tener cifras exactas.
+Empezar este proyecto

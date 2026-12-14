@@ -16,3 +16,4 @@ All photos are from Unsplash and used under the Unsplash License (free for comme
 | empty-projects.jpg | Ursula Castillo | https://unsplash.com/photos/aLfHUE8o5Xc |
 | empty-stash.jpg | Nynne Schrøder | https://unsplash.com/photos/nMdC42MrwN8 |
 | empty-shop.jpg | Karina L | https://unsplash.com/photos/d1yqso_6tns |
+| tool-planner.jpg | Shelter | https://unsplash.com/photos/g3-0bNJzf-M |

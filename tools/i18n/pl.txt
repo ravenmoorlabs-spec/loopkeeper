@@ -779,3 +779,36 @@ Bawełna 4-nitkowa
 Bardzo gruba
 Włóczka bez nazwy
 Każdy rząd, każde oczko, każdy motek — wszystkie projekty na drutach i szydełku w jednym miejscu, bez konta i bez reklam.
+Planer projektu
+Co zrobić, ile oczek nabrać i jak długie wyjdzie
+Co robisz?
+Myjka do kąpieli
+Zmywak do naczyń
+Podkładka pod kubek
+Poszewka na poduszkę
+Szalik
+Chusta
+Kocyk dla dziecka
+Koc
+Własny wymiar
+Szerokość (cm)
+Szerokość (cale)
+Długość (cm)
+Długość (cale)
+Ścieg
+Znam swoją próbkę
+Ścieg francuski (każdy rząd na prawo)
+Dżersej (rząd na prawo, rząd na lewo)
+Półsłupek
+Słupek
+oczek na początek
+włóczki
+Nabierz {a} oczek.
+Zrób {a} oczek łańcuszka i zacznij w 2. oczku od szydełka.
+Rób około {a} rzędów.
+Jak długie wyjdzie?
+Zrobione rzędy
+{a} rzędów ≈ {b} cm
+{a} rzędów ≈ {b} cali
+To szacunki dla przeciętnej dziewiarki. Zrób małą próbkę i wpisz swoje wymiary, by mieć dokładne liczby.
+Zacznij ten projekt

@@ -779,3 +779,36 @@ Katoen 4-draads
 Extra dik
 Naamloos garen
 Elke toer, elke steek, elke bol — al je brei- en haakprojecten op één plek, zonder account, zonder advertenties.
+Projectplanner
+Wat je maakt, met hoeveel steken je begint, hoe lang het wordt
+Wat ga je maken?
+Badspons
+Vaatdoekje
+Onderzetter
+Kussenhoes
+Sjaal
+Omslagdoek
+Babydeken
+Deken
+Eigen maat
+Breedte (cm)
+Breedte (inch)
+Lengte (cm)
+Lengte (inch)
+Steek
+Ik ken mijn stekenproef
+Ribbelsteek (elke toer recht)
+Tricotsteek (een toer recht, een averecht)
+Vaste
+Stokje
+steken om op te zetten
+garen
+Zet {a} steken op.
+Haak {a} lossen en begin in de 2e losse vanaf de haaknaald.
+Ga ongeveer {a} toeren door.
+Hoe lang wordt het?
+Toeren tot nu toe
+{a} toeren ≈ {b} cm
+{a} toeren ≈ {b} inch
+Dit zijn schattingen voor een gemiddelde breister. Brei een kleine stekenproef en vul je eigen maat in voor exacte cijfers.
+Start dit project

@@ -779,3 +779,36 @@ Katun 4 ply
 Ekstra tebal
 Benang tanpa nama
 Setiap baris, setiap tusukan, setiap gulungan — semua proyek rajut dan rendamu di satu tempat, tanpa akun, tanpa iklan.
+Perencana proyek
+Mau membuat apa, berapa tusukan awal, dan berapa panjangnya nanti
+Kamu mau membuat apa?
+Spons mandi
+Spons cuci piring
+Tatakan gelas
+Sarung bantal
+Syal
+Selendang
+Selimut bayi
+Selimut
+Ukuran sendiri
+Lebar (cm)
+Lebar (inci)
+Panjang (cm)
+Panjang (inci)
+Tusukan
+Saya tahu gauge saya
+Garter (rajut setiap baris)
+Stockinette (satu baris rajut, satu baris purl)
+Tusuk tunggal
+Tusuk tiang
+tusukan untuk mulai
+benang
+Buat {a} tusukan awal.
+Buat {a} rantai, lalu mulai di rantai ke-2 dari hakpen.
+Lanjutkan sekitar {a} baris.
+Berapa panjangnya nanti?
+Baris yang sudah dikerjakan
+{a} baris ≈ {b} cm
+{a} baris ≈ {b} inci
+Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu sendiri untuk angka yang tepat.
+Mulai proyek ini
