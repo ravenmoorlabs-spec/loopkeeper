@@ -814,3 +814,4 @@ Ce sont des estimations pour une tricoteuse moyenne. Tricotez un petit échantil
 Commencer ce projet
 Nouveau vs sem. dernière
 Impossible de joindre Google Play. Fermez Loopkeeper, rouvrez-le et réessayez.
+{price} une seule fois. Sans abonnement : Pro est à vous pour toujours.

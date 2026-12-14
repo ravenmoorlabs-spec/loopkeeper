@@ -814,3 +814,4 @@ Son estimaciones para una tejedora media. Teje una muestra pequeña e introduce 
 Empezar este proyecto
 Nuevo vs. semana pasada
 No se pudo conectar con Google Play. Cierra Loopkeeper, vuelve a abrirlo e inténtalo de nuevo.
+{price} una sola vez. Sin suscripción: Pro es tuyo para siempre.

@@ -814,3 +814,4 @@ Das sind Schätzwerte für durchschnittliches Stricken. Strick eine kleine Masch
 Dieses Projekt starten
 Neu ggü. Vorwoche
 Google Play ist nicht erreichbar. Schließe Loopkeeper, öffne es erneut und versuche es noch einmal.
+Einmalig {price}. Kein Abo – Pro gehört dir für immer.

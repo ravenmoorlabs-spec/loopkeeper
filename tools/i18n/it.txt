@@ -814,3 +814,4 @@ Sono stime per una magliaia media. Fai un piccolo campione e inserisci la tua mi
 Inizia questo progetto
 Nuovo vs sett. scorsa
 Impossibile raggiungere Google Play. Chiudi Loopkeeper, riaprilo e riprova.
+{price} una tantum. Nessun abbonamento: Pro è tuo per sempre.

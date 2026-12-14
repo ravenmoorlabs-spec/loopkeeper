@@ -122,6 +122,7 @@ export async function purchase(sku) {
     try { await res.complete('success'); } catch (e) { /* ödeme ekranı zaten kapandı */ }
     return { ok: true, acked };
   } catch (e) {
+    try { prefs.set('lastPurchaseError', { at: new Date().toISOString(), sku, name: e?.name, message: String(e?.message || e).slice(0, 300) }); } catch (x) {}
     return { ok: false, reason: e?.name === 'AbortError' ? 'cancelled' : (!pricesLive || /clientAppUnavailable/i.test(String(e?.message))) ? 'unreachable' : 'error' };
   }
 }
@@ -141,6 +142,6 @@ export async function billingDebug() {
     try { out.details = await s.getDetails(PLANS.map(p => p.sku)); } catch (e) { out.detailsError = e.name + ': ' + e.message; }
     try { out.purchases = (await s.listPurchases()).map(x => ({ itemId: x.itemId, token: (x.purchaseToken || '').slice(0, 12) + '…' })); } catch (e) { out.purchasesError = e.name + ': ' + e.message; }
   } catch (e) { out.serviceError = (e && e.name) + ': ' + (e && e.message); }
-  out.proPref = prefs.get('pro', null); out.acked = prefs.get('acked', []).length;
+  out.proPref = prefs.get('pro', null); out.lastPurchaseError = prefs.get('lastPurchaseError', null); out.acked = prefs.get('acked', []).length;
   return out;
 }

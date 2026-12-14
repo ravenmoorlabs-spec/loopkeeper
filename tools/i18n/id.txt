@@ -814,3 +814,4 @@ Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu 
 Mulai proyek ini
 Baru vs minggu lalu
 Tidak dapat terhubung ke Google Play. Tutup Loopkeeper, buka lagi, lalu coba sekali lagi.
+{price} sekali bayar. Tanpa langganan — Pro jadi milikmu selamanya.

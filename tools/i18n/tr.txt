@@ -814,3 +814,4 @@ Bunlar ortalama bir örücüye göre tahmindir. Kesin sayılar için küçük bi
 Bu projeye başla
 Geçen haftaya göre yeni
 Google Play’e ulaşılamadı. Loopkeeper’ı kapatıp yeniden aç ve bir kez daha dene.
+Tek seferlik {price}. Abonelik yok, Pro sonsuza dek senin.

@@ -815,6 +815,7 @@ export default {
  "Start this project": "Aloita tämä projekti",
  "New vs last wk": "Uusi vs. viime viikko",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Playhin ei saatu yhteyttä. Sulje Loopkeeper, avaa se uudelleen ja yritä vielä kerran.",
+ "{price} once. No subscription — Pro is yours to keep.": "{price} kertamaksuna. Ei tilausta – Pro on sinun pysyvästi.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

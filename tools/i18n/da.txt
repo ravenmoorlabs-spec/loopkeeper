@@ -814,3 +814,4 @@ Det er skøn for en gennemsnitlig strikker. Strik en lille prøve og indtast din
 Start dette projekt
 Nyt ift. sidste uge
 Kunne ikke få forbindelse til Google Play. Luk Loopkeeper, åbn den igen, og prøv en gang til.
+{price} én gang. Intet abonnement – Pro er dit for altid.

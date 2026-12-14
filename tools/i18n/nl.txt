@@ -814,3 +814,4 @@ Dit zijn schattingen voor een gemiddelde breister. Brei een kleine stekenproef e
 Start dit project
 Nieuw t.o.v. vorige week
 Google Play is niet bereikbaar. Sluit Loopkeeper, open het opnieuw en probeer het nog eens.
+Eenmalig {price}. Geen abonnement – Pro is voor altijd van jou.
