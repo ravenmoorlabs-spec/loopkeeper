@@ -815,3 +815,7 @@ Start this project
 New vs last wk
 Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.
 {price} once. No subscription — Pro is yours to keep.
+Yearly plan · active
+Monthly plan · active
+Lifetime plan · active
+Change or cancel in Google Play

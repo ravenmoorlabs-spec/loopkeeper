@@ -815,3 +815,7 @@ Aloita tämä projekti
 Uusi vs. viime viikko
 Google Playhin ei saatu yhteyttä. Sulje Loopkeeper, avaa se uudelleen ja yritä vielä kerran.
 {price} kertamaksuna. Ei tilausta – Pro on sinun pysyvästi.
+Vuositilaus · voimassa
+Kuukausitilaus · voimassa
+Elinikäinen · voimassa
+Muuta tai peru Google Playssa

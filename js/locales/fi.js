@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Uusi vs. viime viikko",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Playhin ei saatu yhteyttä. Sulje Loopkeeper, avaa se uudelleen ja yritä vielä kerran.",
  "{price} once. No subscription — Pro is yours to keep.": "{price} kertamaksuna. Ei tilausta – Pro on sinun pysyvästi.",
+ "Yearly plan · active": "Vuositilaus · voimassa",
+ "Monthly plan · active": "Kuukausitilaus · voimassa",
+ "Lifetime plan · active": "Elinikäinen · voimassa",
+ "Change or cancel in Google Play": "Muuta tai peru Google Playssa",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

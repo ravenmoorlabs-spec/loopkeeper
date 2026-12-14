@@ -815,3 +815,7 @@ Start dette prosjektet
 Nytt mot forrige uke
 Fikk ikke kontakt med Google Play. Lukk Loopkeeper, åpne appen igjen og prøv en gang til.
 {price} én gang. Ingen abonnement – Pro er ditt for alltid.
+Årsplan · aktiv
+Månedsplan · aktiv
+Livstidsplan · aktiv
+Endre eller avslutt i Google Play

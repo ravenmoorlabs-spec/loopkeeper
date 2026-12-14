@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Baru vs minggu lalu",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Tidak dapat terhubung ke Google Play. Tutup Loopkeeper, buka lagi, lalu coba sekali lagi.",
  "{price} once. No subscription — Pro is yours to keep.": "{price} sekali bayar. Tanpa langganan — Pro jadi milikmu selamanya.",
+ "Yearly plan · active": "Paket tahunan · aktif",
+ "Monthly plan · active": "Paket bulanan · aktif",
+ "Lifetime plan · active": "Paket seumur hidup · aktif",
+ "Change or cancel in Google Play": "Ubah atau batalkan di Google Play",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

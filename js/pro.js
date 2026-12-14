@@ -88,8 +88,9 @@ export async function acknowledge(sku, token) {
       body: JSON.stringify({ sku, token }), redirect: 'follow',
       signal: AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined });
     const j = await r.json();
+    try { prefs.set('lastAck', { at: new Date().toISOString(), sku, http: r.status, resp: JSON.stringify(j).slice(0, 400) }); } catch (x) {}
     if (j && j.ok) { const done = prefs.get('acked', []); if (!done.includes(token)) prefs.set('acked', [...done.slice(-20), token]); return true; }
-  } catch (e) { /* ağ yok: sonra tekrar denenecek */ }
+  } catch (e) { try { prefs.set('lastAck', { at: new Date().toISOString(), sku, error: String(e?.name) + ': ' + String(e?.message).slice(0, 200) }); } catch (x) {} }
   return false;
 }
 
@@ -142,6 +143,6 @@ export async function billingDebug() {
     try { out.details = await s.getDetails(PLANS.map(p => p.sku)); } catch (e) { out.detailsError = e.name + ': ' + e.message; }
     try { out.purchases = (await s.listPurchases()).map(x => ({ itemId: x.itemId, token: (x.purchaseToken || '').slice(0, 12) + '…' })); } catch (e) { out.purchasesError = e.name + ': ' + e.message; }
   } catch (e) { out.serviceError = (e && e.name) + ': ' + (e && e.message); }
-  out.proPref = prefs.get('pro', null); out.lastPurchaseError = prefs.get('lastPurchaseError', null); out.acked = prefs.get('acked', []).length;
+  out.proPref = prefs.get('pro', null); out.lastPurchaseError = prefs.get('lastPurchaseError', null); out.lastAck = prefs.get('lastAck', null); out.acked = prefs.get('acked', []).length;
   return out;
 }

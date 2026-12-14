@@ -815,3 +815,7 @@ Starta det här projektet
 Nytt mot förra veckan
 Det gick inte att nå Google Play. Stäng Loopkeeper, öppna appen igen och försök en gång till.
 {price} en gång. Ingen prenumeration – Pro är ditt för alltid.
+Årsplan · aktiv
+Månadsplan · aktiv
+Livstidsplan · aktiv
+Ändra eller avsluta i Google Play

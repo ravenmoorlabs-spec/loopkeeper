@@ -815,3 +815,7 @@ Empezar este proyecto
 Nuevo vs. semana pasada
 No se pudo conectar con Google Play. Cierra Loopkeeper, vuelve a abrirlo e inténtalo de nuevo.
 {price} una sola vez. Sin suscripción: Pro es tuyo para siempre.
+Plan anual · activo
+Plan mensual · activo
+Plan de por vida · activo
+Cámbialo o cancélalo en Google Play

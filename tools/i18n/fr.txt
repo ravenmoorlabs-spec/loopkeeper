@@ -815,3 +815,7 @@ Commencer ce projet
 Nouveau vs sem. dernière
 Impossible de joindre Google Play. Fermez Loopkeeper, rouvrez-le et réessayez.
 {price} une seule fois. Sans abonnement : Pro est à vous pour toujours.
+Forfait annuel · actif
+Forfait mensuel · actif
+Forfait à vie · actif
+Modifiez ou annulez dans Google Play

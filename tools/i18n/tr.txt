@@ -815,3 +815,7 @@ Bu projeye başla
 Geçen haftaya göre yeni
 Google Play’e ulaşılamadı. Loopkeeper’ı kapatıp yeniden aç ve bir kez daha dene.
 Tek seferlik {price}. Abonelik yok, Pro sonsuza dek senin.
+Yıllık plan · etkin
+Aylık plan · etkin
+Ömür boyu plan · etkin
+Google Play’den değiştir veya iptal et

@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "较上周：新增",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "无法连接 Google Play。请关闭 Loopkeeper，重新打开后再试一次。",
  "{price} once. No subscription — Pro is yours to keep.": "一次性 {price}。无需订阅，Pro 永久归你所有。",
+ "Yearly plan · active": "年度方案 · 已生效",
+ "Monthly plan · active": "月度方案 · 已生效",
+ "Lifetime plan · active": "终身方案 · 已生效",
+ "Change or cancel in Google Play": "在 Google Play 中更改或取消",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

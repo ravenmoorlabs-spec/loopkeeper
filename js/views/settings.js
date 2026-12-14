@@ -40,8 +40,8 @@ export async function renderSettings(root) {
 
     ${isPro() ? `
     <div class="card set-card pro-on">
-      <div class="set-row">${icon('star')}<span class="grow"><b>Loopkeeper Pro</b><br><span class="tiny">${proPlan() === 'preview' ? 'Preview mode (for testing)' : (PLANS.find(p => p.sku === proPlan())?.label || 'Active') + ' plan · active'}</span></span></div>
-      ${proPlan() !== 'preview' ? `<a class="set-row link-row" href="https://play.google.com/store/account/subscriptions">${icon('settings')}<span class="grow"><b>Manage subscription</b><br><span class="tiny">Change or cancel in Google Play</span></span>${icon('chev', 'class="ic-more"')}</a>` : ''}
+      <div class="set-row">${icon('star')}<span class="grow"><b>Loopkeeper Pro</b><br><span class="tiny">${proPlan() === 'preview' ? 'Preview mode (for testing)' : ({ pro_yearly: 'Yearly plan · active', pro_monthly: 'Monthly plan · active', pro_lifetime: 'Lifetime plan · active' }[proPlan()] || 'Active')}</span></span></div>
+      ${proPlan() === 'pro_yearly' || proPlan() === 'pro_monthly' ? `<a class="set-row link-row" href="https://play.google.com/store/account/subscriptions?package=com.ravenmoorlabs.loopkeeper">${icon('settings')}<span class="grow"><b>Manage subscription</b><br><span class="tiny">Change or cancel in Google Play</span></span>${icon('chev', 'class="ic-more"')}</a>` : ''}
     </div>` : `
     <a class="pro-card" href="#/pro">
       <span class="pro-card-ic">${icon('star')}</span>

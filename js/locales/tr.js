@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Geçen haftaya göre yeni",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play’e ulaşılamadı. Loopkeeper’ı kapatıp yeniden aç ve bir kez daha dene.",
  "{price} once. No subscription — Pro is yours to keep.": "Tek seferlik {price}. Abonelik yok, Pro sonsuza dek senin.",
+ "Yearly plan · active": "Yıllık plan · etkin",
+ "Monthly plan · active": "Aylık plan · etkin",
+ "Lifetime plan · active": "Ömür boyu plan · etkin",
+ "Change or cancel in Google Play": "Google Play’den değiştir veya iptal et",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

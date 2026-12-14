@@ -815,3 +815,7 @@ Dieses Projekt starten
 Neu ggü. Vorwoche
 Google Play ist nicht erreichbar. Schließe Loopkeeper, öffne es erneut und versuche es noch einmal.
 Einmalig {price}. Kein Abo – Pro gehört dir für immer.
+Jahresabo · aktiv
+Monatsabo · aktiv
+Lebenslang · aktiv
+In Google Play ändern oder kündigen

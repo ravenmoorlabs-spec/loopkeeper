@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Nowe vs zeszły tydzień",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Nie udało się połączyć z Google Play. Zamknij Loopkeeper, otwórz ponownie i spróbuj jeszcze raz.",
  "{price} once. No subscription — Pro is yours to keep.": "Jednorazowo {price}. Bez subskrypcji – Pro zostaje z Tobą na zawsze.",
+ "Yearly plan · active": "Plan roczny · aktywny",
+ "Monthly plan · active": "Plan miesięczny · aktywny",
+ "Lifetime plan · active": "Plan dożywotni · aktywny",
+ "Change or cancel in Google Play": "Zmień lub anuluj w Google Play",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

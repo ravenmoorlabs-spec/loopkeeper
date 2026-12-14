@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "先週比：新規",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play に接続できませんでした。Loopkeeper を閉じて開き直し、もう一度お試しください。",
  "{price} once. No subscription — Pro is yours to keep.": "買い切り {price}。サブスクリプションなし、Pro をずっと使えます。",
+ "Yearly plan · active": "年額プラン・有効",
+ "Monthly plan · active": "月額プラン・有効",
+ "Lifetime plan · active": "買い切りプラン・有効",
+ "Change or cancel in Google Play": "Google Play で変更・解約",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

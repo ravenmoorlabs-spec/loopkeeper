@@ -815,3 +815,7 @@ Zacznij ten projekt
 Nowe vs zeszły tydzień
 Nie udało się połączyć z Google Play. Zamknij Loopkeeper, otwórz ponownie i spróbuj jeszcze raz.
 Jednorazowo {price}. Bez subskrypcji – Pro zostaje z Tobą na zawsze.
+Plan roczny · aktywny
+Plan miesięczny · aktywny
+Plan dożywotni · aktywny
+Zmień lub anuluj w Google Play

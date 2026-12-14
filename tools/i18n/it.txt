@@ -815,3 +815,7 @@ Inizia questo progetto
 Nuovo vs sett. scorsa
 Impossibile raggiungere Google Play. Chiudi Loopkeeper, riaprilo e riprova.
 {price} una tantum. Nessun abbonamento: Pro è tuo per sempre.
+Piano annuale · attivo
+Piano mensile · attivo
+Piano a vita · attivo
+Modifica o annulla su Google Play

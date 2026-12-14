@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Nieuw t.o.v. vorige week",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play is niet bereikbaar. Sluit Loopkeeper, open het opnieuw en probeer het nog eens.",
  "{price} once. No subscription — Pro is yours to keep.": "Eenmalig {price}. Geen abonnement – Pro is voor altijd van jou.",
+ "Yearly plan · active": "Jaarabonnement · actief",
+ "Monthly plan · active": "Maandabonnement · actief",
+ "Lifetime plan · active": "Levenslang · actief",
+ "Change or cancel in Google Play": "Wijzig of annuleer in Google Play",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

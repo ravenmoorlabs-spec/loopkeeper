@@ -816,6 +816,10 @@ export default {
  "New vs last wk": "Nyt ift. sidste uge",
  "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Kunne ikke få forbindelse til Google Play. Luk Loopkeeper, åbn den igen, og prøv en gang til.",
  "{price} once. No subscription — Pro is yours to keep.": "{price} én gang. Intet abonnement – Pro er dit for altid.",
+ "Yearly plan · active": "Årsplan · aktiv",
+ "Monthly plan · active": "Månedsplan · aktiv",
+ "Lifetime plan · active": "Livstidsplan · aktiv",
+ "Change or cancel in Google Play": "Skift eller opsig i Google Play",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
