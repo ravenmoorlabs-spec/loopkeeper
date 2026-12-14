@@ -774,6 +774,11 @@ export default {
  "Basket by the sofa": "소파 옆 바구니",
  "Drawer 2": "서랍 2",
  "Leftover from the cardigan.": "카디건 하고 남은 실.",
+ "Chunky": "굵은 실",
+ "Merino DK": "메리노 DK",
+ "Cotton 4-ply": "면 4합",
+ "Super Bulky": "아주 굵은 실",
+ "Unnamed yarn": "이름 없는 실",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -809,6 +814,10 @@ export default {
   "Acrylic and wool",
   "Basket by the sofa",
   "Drawer 2",
-  "Leftover from the cardigan."
+  "Leftover from the cardigan.",
+  "Chunky",
+  "Merino DK",
+  "Cotton 4-ply",
+  "Super Bulky"
  ]
 };

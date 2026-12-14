@@ -774,6 +774,11 @@ export default {
  "Basket by the sofa": "Panier près du canapé",
  "Drawer 2": "Tiroir 2",
  "Leftover from the cardigan.": "Reste du gilet.",
+ "Chunky": "Épais",
+ "Merino DK": "Mérinos DK",
+ "Cotton 4-ply": "Coton 4 fils",
+ "Super Bulky": "Très épais",
+ "Unnamed yarn": "Fil sans nom",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -809,6 +814,10 @@ export default {
   "Acrylic and wool",
   "Basket by the sofa",
   "Drawer 2",
-  "Leftover from the cardigan."
+  "Leftover from the cardigan.",
+  "Chunky",
+  "Merino DK",
+  "Cotton 4-ply",
+  "Super Bulky"
  ]
 };

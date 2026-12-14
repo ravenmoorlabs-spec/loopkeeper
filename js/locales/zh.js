@@ -774,6 +774,11 @@ export default {
  "Basket by the sofa": "沙发旁的篮子",
  "Drawer 2": "抽屉 2",
  "Leftover from the cardigan.": "开衫剩下的线。",
+ "Chunky": "粗线",
+ "Merino DK": "美利奴 DK",
+ "Cotton 4-ply": "4 股棉线",
+ "Super Bulky": "超粗线",
+ "Unnamed yarn": "未命名线材",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -809,6 +814,10 @@ export default {
   "Acrylic and wool",
   "Basket by the sofa",
   "Drawer 2",
-  "Leftover from the cardigan."
+  "Leftover from the cardigan.",
+  "Chunky",
+  "Merino DK",
+  "Cotton 4-ply",
+  "Super Bulky"
  ]
 };

@@ -1,5 +1,5 @@
 // İPLİK MODELİ: iplik kalınlıkları, uzunluk hesapları, birimler ve projelere ayırma.
-import { locale } from './i18n.js';
+import { locale , td } from './i18n.js';
 import { uid, allYarns, putYarn, prefs, allProjects } from './db.js';
 import { isPro } from './pro.js';
 import { esc } from './ui.js';
@@ -39,7 +39,8 @@ export const available = y => round(Math.max(0, y.skeins - allocated(y)));
 export const totalLen = y => y.skeins * (y.metersPerSkein || 0);
 export const totalGrams = y => y.skeins * (y.gramsPerSkein || 0);
 export const fmtSkeins = n => (Math.round(n * 100) / 100).toString().replace(/\.0+$/, '') + (n === 1 ? ' skein' : ' skeins');
-export const displayName = y => [y.brand, y.name].filter(Boolean).join(' ') || 'Unnamed yarn';
+// Örnek ipliklerin ürün adı seçili dile çevrilir; marka adı (Cloudspun vb.) olduğu gibi kalır
+export const displayName = y => [y.brand, y.name && td(y.name)].filter(Boolean).join(' ') || 'Unnamed yarn';
 
 // Silinmiş projelere ait ayırmaları temizler
 export async function pruneAllocations(yarns) {

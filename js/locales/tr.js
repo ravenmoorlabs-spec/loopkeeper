@@ -774,6 +774,11 @@ export default {
  "Basket by the sofa": "Kanepenin yanındaki sepet",
  "Drawer 2": "2. çekmece",
  "Leftover from the cardigan.": "Hırkadan artan.",
+ "Chunky": "Kalın",
+ "Merino DK": "Merino DK",
+ "Cotton 4-ply": "Pamuk 4 Kat",
+ "Super Bulky": "Ekstra Kalın",
+ "Unnamed yarn": "Adsız iplik",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -809,6 +814,10 @@ export default {
   "Acrylic and wool",
   "Basket by the sofa",
   "Drawer 2",
-  "Leftover from the cardigan."
+  "Leftover from the cardigan.",
+  "Chunky",
+  "Merino DK",
+  "Cotton 4-ply",
+  "Super Bulky"
  ]
 };
