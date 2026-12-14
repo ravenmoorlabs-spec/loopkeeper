@@ -210,7 +210,7 @@ html.no-splash #splash { display: none; }
 .sp-head { transform-origin: 110px 124px; animation: sp-nod 1.4s ease-in-out infinite alternate; }
 .sp-strand { animation: sp-wiggle .7s ease-in-out infinite alternate; transform-origin: 128px 168px; }
 .sp-ball { transform-origin: 172px 188px; animation: sp-roll 2.2s linear infinite; }
-.sp-hearts path { transform-box: fill-box; transform-origin: center; animation: sp-float 1.8s ease-in-out infinite alternate; }
+.sp-hearts path { transform-box: fill-box !important; transform-origin: center; animation: sp-float 1.8s ease-in-out infinite alternate; }
 .sp-hearts path:nth-child(3) { animation-delay: .9s; } .sp-hearts path:nth-child(4) { animation-delay: 1.3s; }
 .sp-hearts path:nth-child(2) { animation-delay: .5s; }
 @keyframes sp-pop { from { opacity: 0; transform: scale(.85); } }
@@ -223,5 +223,9 @@ html.no-splash #splash { display: none; }
 @keyframes sp-grow { from { transform: scaleY(.15); } }
 @keyframes sp-roll { to { transform: rotate(-360deg); } }
 @keyframes sp-float { to { transform: translateY(-10px) scale(1.2); } }
-@media (prefers-reduced-motion: reduce) { #splash *, #splash { animation: none !important; transition: none !important; } }
+/* Açılış sahnesi kısa ve yumuşak olduğu için, telefonda animasyonlar kısılmış olsa da oynar */
+#splash svg * { transform-box: view-box; }
+.sp-strand-l { transform-origin: 92px 84px; animation: sp-sway 1.6s ease-in-out infinite alternate; }
+.sp-strand-r { transform-origin: 128px 84px; animation: sp-sway 1.6s .3s ease-in-out infinite alternate-reverse; }
+@keyframes sp-sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
 @media (prefers-color-scheme: dark) { #splash { background: radial-gradient(circle at 50% 40%, #2a1d1a, #140e0d 70%); } .sp-name { color: #fbe7df; } }
