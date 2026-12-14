@@ -611,6 +611,9 @@ async def billing(b):
                                 headers={'Access-Control-Allow-Origin': '*'})
         await c.ctx.route('https://script.google.com/**', ack)
         await c.boot()
+        # real Chrome rejects PaymentRequest if CSP connect-src lacks the Play billing method URL
+        csp = await c.pg.evaluate("document.querySelector('meta[http-equiv=Content-Security-Policy]').content")
+        check('https://play.google.com' in csp.split('connect-src')[1].split(';')[0], 'CSP connect-src must allow https://play.google.com (PaymentRequest)')
         # 1) free user, Play prices in local currency
         await c.go('#/pro', 1200)
         prices = await c.pg.locator('.plan-price b').all_text_contents()
