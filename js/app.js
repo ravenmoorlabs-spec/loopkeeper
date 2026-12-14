@@ -29,13 +29,14 @@ import { renderReader } from './views/reader.js';
 import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
+import { NAV_ICONS } from './navicons.js';
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
 const root = $('#app');
 let cleanup = null;
 
 function drawNav(active) {
   $('#nav').innerHTML = NAV.map(([k, l]) =>
-    `<a href="#/${k}" class="${k === active ? 'on' : ''}" ${k === active ? 'aria-current="page"' : ''}>${icon(k)}<span>${l}</span></a>`).join('');
+    `<a href="#/${k}" class="${k === active ? 'on' : ''}" ${k === active ? 'aria-current="page"' : ''}>${NAV_ICONS[k] || icon(k)}<span>${l}</span></a>`).join('');
 }
 
 // Adresteki parçaları güvenle çözer (bozuk adres uygulamayı çökertmesin)
