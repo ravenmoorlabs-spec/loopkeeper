@@ -30,12 +30,11 @@ import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
 import { NAV_ICONS } from './navicons.js';
-// Açılış animasyonu: en az ~4 sn görünür, dokununca hemen kapanır; testlerde ve aynı oturumda tekrar gösterilmez
+// Açılış animasyonu: en az ~4 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
 const SPLASH_AT = performance.now();
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
-  let seen = false; try { seen = sessionStorage.getItem('lks-splash') === '1'; sessionStorage.setItem('lks-splash', '1'); } catch (e) {}
-  if (navigator.webdriver || seen) { sp.remove(); return; }
+  if (navigator.webdriver) { sp.remove(); return; }
   sp.addEventListener('click', () => closeSplash(sp));
   setTimeout(() => closeSplash(sp), 7000);   // açılışta bir sorun olsa bile ekranı kapatmasın
 })();
@@ -133,4 +132,13 @@ applyTheme();
 })();
 
 // İnternetsiz çalışma (service worker)
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  // Yeni sürüm yüklendiğinde sayfayı bir kez yenile: kullanıcı eski sürümde takılı kalmasın
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloaded) return;
+    reloaded = true; location.reload();
+  });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+}

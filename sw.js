@@ -4,7 +4,7 @@
 //     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v23';
+const CACHE = 'loopkeeper-v24';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -16,7 +16,7 @@ const CORE = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))));
   self.skipWaiting();
 });
 
@@ -40,7 +40,8 @@ self.addEventListener('fetch', e => {
   if (url.origin !== location.origin) return;
 
   // Kendi dosyalarımız: ağ öncelikli, olmazsa önbellek
-  e.respondWith(fetch(req).then(res => {
+  // no-cache: sunucuya her seferinde 'değişti mi?' diye sorulur, eski sürüm tarayıcı önbelleğinde takılı kalmaz
+  e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
     if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));
