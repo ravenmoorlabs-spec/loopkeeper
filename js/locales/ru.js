@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Это оценки для среднего вязания. Свяжите небольшой образец и введите свою плотность для точных чисел.",
  "Start this project": "Начать этот проект",
  "New vs last wk": "Новое к прошлой неделе",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Не удалось связаться с Google Play. Закройте Loopkeeper, откройте снова и повторите попытку.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

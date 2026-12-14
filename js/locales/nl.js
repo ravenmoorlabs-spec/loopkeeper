@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Dit zijn schattingen voor een gemiddelde breister. Brei een kleine stekenproef en vul je eigen maat in voor exacte cijfers.",
  "Start this project": "Start dit project",
  "New vs last wk": "Nieuw t.o.v. vorige week",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play is niet bereikbaar. Sluit Loopkeeper, open het opnieuw en probeer het nog eens.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

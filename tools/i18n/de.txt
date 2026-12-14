@@ -813,3 +813,4 @@ Bisher gestrickte Reihen
 Das sind Schätzwerte für durchschnittliches Stricken. Strick eine kleine Maschenprobe und gib deine Werte ein, um genaue Zahlen zu bekommen.
 Dieses Projekt starten
 Neu ggü. Vorwoche
+Google Play ist nicht erreichbar. Schließe Loopkeeper, öffne es erneut und versuche es noch einmal.

@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "평균적인 뜨개 기준의 예상치예요. 작은 스와치를 떠서 내 게이지를 입력하면 정확한 숫자가 나와요.",
  "Start this project": "이 프로젝트 시작하기",
  "New vs last wk": "지난주 대비 신규",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play에 연결할 수 없습니다. Loopkeeper를 닫았다가 다시 열고 한 번 더 시도하세요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

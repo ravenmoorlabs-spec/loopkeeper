@@ -46,19 +46,37 @@ async function getService() {
 export const billingAvailable = async () => !!(await getService());
 
 // Google Play'deki gerçek (yerel para birimli) fiyatları getirir
+// Chrome bazen ödeme köprüsüne ilk denemede ulaşamıyor (ör. güncellemeden hemen sonra): birkaç kez dene
+const wait = ms => new Promise(r => setTimeout(r, ms));
+async function retry(fn, delays = [0, 1200, 3000]) {
+  let err;
+  for (const d of delays) { if (d) await wait(d); try { return await fn(); } catch (e) { err = e; } }
+  throw err;
+}
+export let pricesLive = false;
+
+// Google Play'deki gerçek (yerel para birimli) fiyatları getirir
 export async function loadPrices() {
   const s = await getService(); if (!s) return PLANS;
+  const fmt = (v, cur) => new Intl.NumberFormat(locale(), { style: 'currency', currency: cur }).format(v);
+  const build = details => PLANS.map(p => {
+    const d = details.find(x => x.itemId === p.sku);
+    if (!d || !d.price) return p;
+    const price = fmt(d.price.value, d.price.currency);
+    let monthly = p.monthly;
+    if (p.sku === 'pro_yearly') monthly = fmt(d.price.value / 12, d.price.currency) + ' / month';
+    return { ...p, price, monthly };
+  });
   try {
-    const details = await s.getDetails(PLANS.map(p => p.sku));
-    return PLANS.map(p => {
-      const d = details.find(x => x.itemId === p.sku);
-      if (!d) return p;
-      const price = new Intl.NumberFormat(locale(), { style: 'currency', currency: d.price.currency }).format(d.price.value);
-      let monthly = p.monthly;
-      if (p.sku === 'pro_yearly') monthly = new Intl.NumberFormat(locale(), { style: 'currency', currency: d.price.currency }).format(d.price.value / 12) + ' / month';
-      return { ...p, price, monthly };
-    });
-  } catch (e) { return PLANS; }
+    const details = await retry(() => s.getDetails(PLANS.map(p => p.sku)));
+    const plain = details.map(d => ({ itemId: d.itemId, price: d.price && { value: d.price.value, currency: d.price.currency } }));
+    prefs.set('lastPrices', plain); pricesLive = true;
+    return build(plain);
+  } catch (e) {
+    // Son bilinen Play fiyatlarını göster (yoksa varsayılanlar)
+    pricesLive = false;
+    return build(prefs.get('lastPrices', []) || []);
+  }
 }
 
 // Satın almayı sunucuya gönderip Google Play'de onaylatır. Başarısız olursa bir sonraki açılışta tekrar denenir.
@@ -80,7 +98,7 @@ export async function refreshEntitlement() {
   const s = await getService();
   if (!s) { if (!devHost()) prefs.set('pro', null); return isPro(); }
   try {
-    const owned = (await s.listPurchases()).filter(x => PLANS.some(p => p.sku === x.itemId));
+    const owned = (await retry(() => s.listPurchases())).filter(x => PLANS.some(p => p.sku === x.itemId));
     const match = owned[0];
     prefs.set('pro', match ? { sku: match.itemId, checkedAt: Date.now() } : null);
     const acked = prefs.get('acked', []);
@@ -104,7 +122,7 @@ export async function purchase(sku) {
     try { await res.complete('success'); } catch (e) { /* ödeme ekranı zaten kapandı */ }
     return { ok: true, acked };
   } catch (e) {
-    return { ok: false, reason: e?.name === 'AbortError' ? 'cancelled' : 'error' };
+    return { ok: false, reason: e?.name === 'AbortError' ? 'cancelled' : (!pricesLive || /clientAppUnavailable/i.test(String(e?.message))) ? 'unreachable' : 'error' };
   }
 }
 

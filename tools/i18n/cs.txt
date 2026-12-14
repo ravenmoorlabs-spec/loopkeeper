@@ -813,3 +813,4 @@ Zatím upletených řad
 Jde o odhady pro průměrnou pletařku. Upleťte malý vzorek a zadejte vlastní hodnoty pro přesná čísla.
 Začít tento projekt
 Nové oproti min. týdnu
+Nepodařilo se spojit s Google Play. Zavřete Loopkeeper, znovu jej otevřete a zkuste to znovu.

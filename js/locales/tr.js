@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Bunlar ortalama bir örücüye göre tahmindir. Kesin sayılar için küçük bir örnek ör ve kendi ölçünü gir.",
  "Start this project": "Bu projeye başla",
  "New vs last wk": "Geçen haftaya göre yeni",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play’e ulaşılamadı. Loopkeeper’ı kapatıp yeniden aç ve bir kez daha dene.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

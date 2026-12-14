@@ -686,6 +686,25 @@ async def billing_offline_ack(b):
         c.external = []
         return [e for e in c.errors if 'script.google.com' not in e and 'Failed to fetch' not in e]
 
+@test
+async def billing_flaky_bridge(b):
+    """Chrome's billing bridge fails at first (clientAppUnavailable): app retries, then caches prices."""
+    flaky = BILL_MOCK.replace("getDetails: async ids =>", "getDetails: async ids => { if ((window.__fails = (window.__fails ?? +sessionStorage.getItem('__failN') ?? 0)) > 0) { window.__fails--; sessionStorage.setItem('__failN', window.__fails); throw new DOMException('clientAppUnavailable', 'OperationError'); } return (") .replace("price: { currency: 'TRY', value: { pro_yearly: '699.99', pro_monthly: '139.99', pro_lifetime: '1399.99' }[id] } })),", "price: { currency: 'TRY', value: { pro_yearly: '699.99', pro_monthly: '139.99', pro_lifetime: '1399.99' }[id] } }))); },")
+    async with Ctx(b, host=EXT) as c:
+        await c.ctx.add_init_script("if (!sessionStorage.getItem('__failN')) sessionStorage.setItem('__failN','2');")
+        await c.ctx.add_init_script(flaky)
+        await c.boot(); await c.go('#/pro', 6000)
+        prices = await c.pg.locator('.plan-price b').all_text_contents()
+        check(any('699' in p for p in prices), 'retried and got Play prices: %s' % prices)
+        # bridge completely down later: cached Play prices still shown, purchase explains what to do
+        await c.pg.evaluate("sessionStorage.setItem('__failN','99')")
+        await c.pg.reload(); await c.pg.wait_for_timeout(7500)
+        prices = await c.pg.locator('.plan-price b').all_text_contents()
+        check(any('699' in p for p in prices), 'cached Play prices when bridge down: %s' % prices)
+        await c.pg.evaluate("window.__pay='error'"); await c.pg.click('#buy'); await c.pg.wait_for_timeout(600)
+        check('reach Google Play' in await c.pg.text_content('body'), 'helpful message when Play unreachable')
+        return c.errors
+
 async def main():
     flt = sys.argv[1] if len(sys.argv) > 1 else ''
     async with async_playwright() as p:

@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "São estimativas para uma tricoteira média. Faça uma pequena amostra e informe sua própria medida para números exatos.",
  "Start this project": "Começar este projeto",
  "New vs last wk": "Novo vs. semana passada",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Não foi possível acessar o Google Play. Feche o Loopkeeper, abra-o de novo e tente outra vez.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

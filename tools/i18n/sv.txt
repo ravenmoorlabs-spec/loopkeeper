@@ -813,3 +813,4 @@ Varv gjorda hittills
 Det här är uppskattningar för en genomsnittlig stickare. Sticka en liten provlapp och fyll i dina egna mått för exakta siffror.
 Starta det här projektet
 Nytt mot förra veckan
+Det gick inte att nå Google Play. Stäng Loopkeeper, öppna appen igen och försök en gång till.

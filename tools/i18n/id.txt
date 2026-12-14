@@ -813,3 +813,4 @@ Baris yang sudah dikerjakan
 Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu sendiri untuk angka yang tepat.
 Mulai proyek ini
 Baru vs minggu lalu
+Tidak dapat terhubung ke Google Play. Tutup Loopkeeper, buka lagi, lalu coba sekali lagi.

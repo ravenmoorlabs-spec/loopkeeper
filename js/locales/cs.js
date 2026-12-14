@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Jde o odhady pro průměrnou pletařku. Upleťte malý vzorek a zadejte vlastní hodnoty pro přesná čísla.",
  "Start this project": "Začít tento projekt",
  "New vs last wk": "Nové oproti min. týdnu",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Nepodařilo se spojit s Google Play. Zavřete Loopkeeper, znovu jej otevřete a zkuste to znovu.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

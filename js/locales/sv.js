@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Det här är uppskattningar för en genomsnittlig stickare. Sticka en liten provlapp och fyll i dina egna mått för exakta siffror.",
  "Start this project": "Starta det här projektet",
  "New vs last wk": "Nytt mot förra veckan",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Det gick inte att nå Google Play. Stäng Loopkeeper, öppna appen igen och försök en gång till.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

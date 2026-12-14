@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu sendiri untuk angka yang tepat.",
  "Start this project": "Mulai proyek ini",
  "New vs last wk": "Baru vs minggu lalu",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Tidak dapat terhubung ke Google Play. Tutup Loopkeeper, buka lagi, lalu coba sekali lagi.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -813,3 +813,4 @@ Tähän mennessä tehdyt kerrokset
 Nämä ovat arvioita keskivertoneulojalle. Neulo pieni mallitilkku ja syötä omat mittasi tarkkoja lukuja varten.
 Aloita tämä projekti
 Uusi vs. viime viikko
+Google Playhin ei saatu yhteyttä. Sulje Loopkeeper, avaa se uudelleen ja yritä vielä kerran.

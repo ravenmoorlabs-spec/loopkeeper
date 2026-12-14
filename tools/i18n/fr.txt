@@ -813,3 +813,4 @@ Rangs faits jusqu’ici
 Ce sont des estimations pour une tricoteuse moyenne. Tricotez un petit échantillon et saisissez votre mesure pour des chiffres exacts.
 Commencer ce projet
 Nouveau vs sem. dernière
+Impossible de joindre Google Play. Fermez Loopkeeper, rouvrez-le et réessayez.

@@ -813,3 +813,4 @@ Ferri fatti finora
 Sono stime per una magliaia media. Fai un piccolo campione e inserisci la tua misura per numeri esatti.
 Inizia questo progetto
 Nuovo vs sett. scorsa
+Impossibile raggiungere Google Play. Chiudi Loopkeeper, riaprilo e riprova.

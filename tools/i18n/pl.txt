@@ -813,3 +813,4 @@ Zrobione rzędy
 To szacunki dla przeciętnej dziewiarki. Zrób małą próbkę i wpisz swoje wymiary, by mieć dokładne liczby.
 Zacznij ten projekt
 Nowe vs zeszły tydzień
+Nie udało się połączyć z Google Play. Zamknij Loopkeeper, otwórz ponownie i spróbuj jeszcze raz.

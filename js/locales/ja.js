@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "平均的な編み手を基準にした目安です。小さなスワッチを編んで自分のゲージを入力すると正確な数字になります。",
  "Start this project": "このプロジェクトを始める",
  "New vs last wk": "先週比：新規",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Play に接続できませんでした。Loopkeeper を閉じて開き直し、もう一度お試しください。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

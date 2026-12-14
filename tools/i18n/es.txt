@@ -813,3 +813,4 @@ Vueltas tejidas hasta ahora
 Son estimaciones para una tejedora media. Teje una muestra pequeña e introduce tu propia medida para tener cifras exactas.
 Empezar este proyecto
 Nuevo vs. semana pasada
+No se pudo conectar con Google Play. Cierra Loopkeeper, vuelve a abrirlo e inténtalo de nuevo.

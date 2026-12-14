@@ -83,6 +83,7 @@ export async function renderPaywall(root, reason) {
     const r = await purchase(sel);
     $('#buy', root).disabled = false;
     if (r.ok) { toast('Welcome to Loopkeeper Pro!'); location.hash = '#/home'; }
+    else if (r.reason === 'unreachable') toast('Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.');
     else if (r.reason !== 'cancelled') toast('The purchase didn’t go through. Please try again.');
   };
 

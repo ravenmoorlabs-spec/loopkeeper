@@ -813,3 +813,4 @@ Kaç cm olacak?
 Bunlar ortalama bir örücüye göre tahmindir. Kesin sayılar için küçük bir örnek ör ve kendi ölçünü gir.
 Bu projeye başla
 Geçen haftaya göre yeni
+Google Play’e ulaşılamadı. Loopkeeper’ı kapatıp yeniden aç ve bir kez daha dene.

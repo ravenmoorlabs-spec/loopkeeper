@@ -814,6 +814,7 @@ export default {
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Nämä ovat arvioita keskivertoneulojalle. Neulo pieni mallitilkku ja syötä omat mittasi tarkkoja lukuja varten.",
  "Start this project": "Aloita tämä projekti",
  "New vs last wk": "Uusi vs. viime viikko",
+ "Couldn’t reach Google Play. Close Loopkeeper, open it again and try once more.": "Google Playhin ei saatu yhteyttä. Sulje Loopkeeper, avaa se uudelleen ja yritä vielä kerran.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
