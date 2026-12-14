@@ -393,7 +393,7 @@ async def project_planner(b):
         await c.pg.click('[data-item=blanket]'); await c.pg.wait_for_timeout(200)
         check(await c.pg.input_value('#plW') == '130', 'template size')
         await c.pg.click('[data-item=scrubber]'); await c.pg.click('#plStart'); await c.pg.wait_for_timeout(1000)
-        check('#/project/' in await c.hash() and '/ 44' in (await c.text('.counter2')), 'project created with row goal')
+        check('#/project/' in await c.hash() and 'of 44' in (await c.text('.counter2')), 'project created with row goal')
         return c.errors
 
 # ------------------------------------------------------------------ SETTINGS / BACKUP
