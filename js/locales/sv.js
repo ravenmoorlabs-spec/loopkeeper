@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Bomull 4-trådig",
  "Super Bulky": "Extra tjock",
  "Unnamed yarn": "Namnlöst garn",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Varje varv, varje maska, varje nystan — alla dina stick- och virkprojekt på ett ställe, utan konto och utan reklam.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

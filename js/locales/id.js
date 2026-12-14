@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Katun 4 ply",
  "Super Bulky": "Ekstra tebal",
  "Unnamed yarn": "Benang tanpa nama",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Setiap baris, setiap tusukan, setiap gulungan — semua proyek rajut dan rendamu di satu tempat, tanpa akun, tanpa iklan.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

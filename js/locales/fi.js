@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Puuvilla 4-säikeinen",
  "Super Bulky": "Erikoispaksu",
  "Unnamed yarn": "Nimetön lanka",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Jokainen kerros, jokainen silmukka, jokainen kerä — kaikki neule- ja virkkausprojektisi yhdessä paikassa, ilman tiliä ja mainoksia.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Algodón 4 hebras",
  "Super Bulky": "Extra grueso",
  "Unnamed yarn": "Lana sin nombre",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Cada vuelta, cada punto, cada ovillo: todos tus proyectos de punto y ganchillo en un solo lugar, sin cuenta y sin anuncios.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

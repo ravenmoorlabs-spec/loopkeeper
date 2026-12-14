@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "4 股棉线",
  "Super Bulky": "超粗线",
  "Unnamed yarn": "未命名线材",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "每一行、每一针、每一团线 — 你所有的棒针和钩针项目都在一处，无需账号，没有广告。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

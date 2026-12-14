@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Cotone 4 capi",
  "Super Bulky": "Extra grosso",
  "Unnamed yarn": "Filato senza nome",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Ogni ferro, ogni maglia, ogni gomitolo — tutti i tuoi progetti a maglia e all’uncinetto in un unico posto, senza account e senza pubblicità.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

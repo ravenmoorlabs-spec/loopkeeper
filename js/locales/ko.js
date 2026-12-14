@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "면 4합",
  "Super Bulky": "아주 굵은 실",
  "Unnamed yarn": "이름 없는 실",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "모든 단, 모든 코, 모든 실타래 — 대바늘과 코바늘 프로젝트를 한곳에서. 계정도 광고도 없이.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Бавовна 4 складення",
  "Super Bulky": "Дуже товста",
  "Unnamed yarn": "Пряжа без назви",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Кожен ряд, кожна петля, кожен моток — усі ваші проєкти спицями й гачком в одному місці, без акаунта й реклами.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

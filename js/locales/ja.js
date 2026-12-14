@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "コットン 4本撚り",
  "Super Bulky": "超極太",
  "Unnamed yarn": "名前のない毛糸",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "すべての段、すべての目、すべての毛糸玉 — 棒針とかぎ針のプロジェクトをひとつの場所に。アカウント不要、広告なし。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

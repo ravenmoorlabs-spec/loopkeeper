@@ -30,7 +30,7 @@ import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
 import { NAV_ICONS } from './navicons.js';
-// Açılış animasyonu: en az ~4 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
+// Açılış animasyonu: en az ~3 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
 const SPLASH_AT = performance.now();
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
@@ -41,7 +41,7 @@ const SPLASH_AT = performance.now();
 function closeSplash(sp) { if (!sp.isConnected || sp.classList.contains('out')) return; sp.classList.add('out'); setTimeout(() => sp.remove(), 500); }
 function hideSplash() {
   const sp = document.getElementById('splash'); if (!sp) return;
-  setTimeout(() => closeSplash(sp), Math.max(0, 4200 - (performance.now() - SPLASH_AT)));
+  setTimeout(() => closeSplash(sp), Math.max(0, 3200 - (performance.now() - SPLASH_AT)));
 }
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
 const root = $('#app');

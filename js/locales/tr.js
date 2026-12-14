@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Pamuk 4 Kat",
  "Super Bulky": "Ekstra Kalın",
  "Unnamed yarn": "Adsız iplik",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Her sıra, her ilmek, her yumak — örgü ve tığ projelerin tek bir yerde, hesap açmadan, reklamsız.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

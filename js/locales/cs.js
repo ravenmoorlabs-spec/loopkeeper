@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Bavlna 4vláknová",
  "Super Bulky": "Extra silná",
  "Unnamed yarn": "Příze bez názvu",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Každá řada, každé oko, každé klubko — všechny vaše pletací a háčkovací projekty na jednom místě, bez účtu a bez reklam.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

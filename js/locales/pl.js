@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Bawełna 4-nitkowa",
  "Super Bulky": "Bardzo gruba",
  "Unnamed yarn": "Włóczka bez nazwy",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Każdy rząd, każde oczko, każdy motek — wszystkie projekty na drutach i szydełku w jednym miejscu, bez konta i bez reklam.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -779,6 +779,7 @@ export default {
  "Cotton 4-ply": "Katoen 4-draads",
  "Super Bulky": "Extra dik",
  "Unnamed yarn": "Naamloos garen",
+ "Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.": "Elke toer, elke steek, elke bol — al je brei- en haakprojecten op één plek, zonder account, zonder advertenties.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
