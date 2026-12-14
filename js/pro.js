@@ -113,3 +113,16 @@ const own = ps => ps.filter(p => !p.sample);
 export async function canAddProject() { return isPro() || own(await allProjects()).length < FREE.projects; }
 export const canAddCounter = p => isPro() || (p.counters || []).length < FREE.counters;
 export const canAddReminder = p => isPro() || (p.reminders || []).length < FREE.reminders;
+
+// Tanılama: Ayarlar'da sürüm satırına 5 kez dokununca gösterilir (destek için)
+export async function billingDebug() {
+  const out = { ua: navigator.userAgent, hasDGAPI: 'getDigitalGoodsService' in window, hasPR: 'PaymentRequest' in window, ack: !!ACK_URL };
+  try {
+    const s = await window.getDigitalGoodsService(BILLING);
+    out.service = !!s;
+    try { out.details = await s.getDetails(PLANS.map(p => p.sku)); } catch (e) { out.detailsError = e.name + ': ' + e.message; }
+    try { out.purchases = (await s.listPurchases()).map(x => ({ itemId: x.itemId, token: (x.purchaseToken || '').slice(0, 12) + '…' })); } catch (e) { out.purchasesError = e.name + ': ' + e.message; }
+  } catch (e) { out.serviceError = (e && e.name) + ': ' + (e && e.message); }
+  out.proPref = prefs.get('pro', null); out.acked = prefs.get('acked', []).length;
+  return out;
+}

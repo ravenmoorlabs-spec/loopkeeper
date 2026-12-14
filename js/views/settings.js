@@ -6,7 +6,7 @@ import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.1.0';
+export const VERSION = '1.1.1';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -103,8 +103,15 @@ export async function renderSettings(root) {
   // Geliştirici test anahtarı: SADECE bilgisayardaki test sunucusunda (localhost) çalışır.
   // Yayındaki uygulamada hiçbir şey yapmaz, böylece kimse Pro'yu bedavaya açamaz.
   let taps = 0;
-  $('#ver', root).onclick = () => {
-    if (!['localhost', '127.0.0.1'].includes(location.hostname)) return;
+  $('#ver', root).onclick = async () => {
+    if (!['localhost', '127.0.0.1'].includes(location.hostname)) {
+      // Canlı sürümde 5 dokunuş: ödeme sistemi tanılama bilgisi (yalnızca okur, hiçbir şeyi değiştirmez)
+      if (++taps < 5) return; taps = 0;
+      const { billingDebug } = await import('../pro.js');
+      const info = JSON.stringify(await billingDebug(), null, 1);
+      sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:60vh;overflow:auto;user-select:text">${esc(info)}</pre>`, { label: 'Diagnostics' });
+      return;
+    }
     if (++taps < 7) return;
     taps = 0; const on = !prefs.get('proPreview', false); prefs.set('proPreview', on);
     toast(on ? 'Pro preview on' : 'Pro preview off'); renderSettings(root);
