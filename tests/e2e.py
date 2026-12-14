@@ -705,6 +705,15 @@ async def billing_flaky_bridge(b):
         check('reach Google Play' in await c.pg.text_content('body'), 'helpful message when Play unreachable')
         return c.errors
 
+
+@test
+async def billing_csp_allows_play(b):
+    """Regression: the real PaymentRequest for Play Billing must not be blocked by our CSP."""
+    async with Ctx(b) as c:
+        await c.boot()
+        r = await c.pg.evaluate("""()=>{try{new PaymentRequest([{supportedMethods:'https://play.google.com/billing',data:{sku:'pro_lifetime'}}],{total:{label:'T',amount:{currency:'USD',value:'0'}}});return 'ok'}catch(e){return e.name+': '+e.message}}""")
+        check(r == 'ok', 'PaymentRequest blocked: ' + r)
+        return c.errors
 async def main():
     flt = sys.argv[1] if len(sys.argv) > 1 else ''
     async with async_playwright() as p:
