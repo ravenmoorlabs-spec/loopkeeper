@@ -487,7 +487,10 @@ async def security_pro_bypass(b):
         await c.go('#/tools/gauge', 600); check('#/pro' in await c.hash(), 'fake storage flag unlocked Pro')
         # 2) secret 7-tap switch must do nothing outside localhost
         await c.go('#/settings', 600)
-        for _ in range(8): await c.pg.click('#ver')
+        for _ in range(5): await c.pg.click('#ver')
+        await c.pg.wait_for_selector('.sheet pre'); check('hasDGAPI' in await c.text('.sheet pre'), 'diagnostics sheet shown')
+        await c.pg.keyboard.press('Escape'); await c.pg.wait_for_timeout(300)
+        for _ in range(3): await c.pg.click('#ver')
         await c.go('#/tools/spread', 600); check('#/pro' in await c.hash(), '7-tap switch unlocked Pro on production host')
         # 3) "sample" tag trick
         for n in ['P1', 'P2', 'P3']: await c.new_project(n)
