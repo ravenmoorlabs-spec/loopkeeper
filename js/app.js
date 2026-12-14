@@ -30,18 +30,20 @@ import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
 import { NAV_ICONS } from './navicons.js';
-// Açılış animasyonu: en az ~3 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
+// Açılış animasyonu: en az ~2 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
 const SPLASH_AT = performance.now();
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
-  if (navigator.webdriver) { sp.remove(); return; }
+  // Yeni sürüm yüzünden sayfa kendini yenilediyse animasyonu ikinci kez gösterme
+  let skip = false; try { skip = sessionStorage.getItem('lks-skip-splash') === '1'; sessionStorage.removeItem('lks-skip-splash'); } catch (e) {}
+  if (navigator.webdriver || skip) { sp.remove(); return; }
   sp.addEventListener('click', () => closeSplash(sp));
   setTimeout(() => closeSplash(sp), 7000);   // açılışta bir sorun olsa bile ekranı kapatmasın
 })();
 function closeSplash(sp) { if (!sp.isConnected || sp.classList.contains('out')) return; sp.classList.add('out'); setTimeout(() => sp.remove(), 500); }
 function hideSplash() {
   const sp = document.getElementById('splash'); if (!sp) return;
-  setTimeout(() => closeSplash(sp), Math.max(0, 3200 - (performance.now() - SPLASH_AT)));
+  setTimeout(() => closeSplash(sp), Math.max(0, 2200 - (performance.now() - SPLASH_AT)));
 }
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
 const root = $('#app');
@@ -138,7 +140,9 @@ if ('serviceWorker' in navigator) {
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!hadController || reloaded) return;
-    reloaded = true; location.reload();
+    reloaded = true;
+    try { sessionStorage.setItem('lks-skip-splash', '1'); } catch (e) {}
+    location.reload();
   });
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
 }
