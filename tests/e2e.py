@@ -588,8 +588,10 @@ window.PaymentRequest = class {
 ACK = 'https://script.google.com/macros/s/TESTDEPLOYMENT123/exec'
 def patched_pro():
     src = open('/home/claude/lk-repo/js/pro.js').read()
-    assert "export const ACK_URL = '';" in src
-    return src.replace("export const ACK_URL = '';", f"export const ACK_URL = '{ACK}';")
+    import re as _re
+    out, n = _re.subn(r"export const ACK_URL = '[^']*';", f"export const ACK_URL = '{ACK}';", src)
+    assert n == 1
+    return out
 
 @test
 async def billing(b):

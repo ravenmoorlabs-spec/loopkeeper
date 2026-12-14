@@ -13,7 +13,7 @@ const BILLING = 'https://play.google.com/billing';
 // ONAY SUNUCUSU: Google Play, onaylanmayan (acknowledge) satın almaları 3 gün içinde iade eder.
 // Onay, Google Play Developer API ile sunucudan yapılır. Ücretsiz bir Google Apps Script web uygulaması
 // kullanıyoruz (kodu: tools/play-ack/Code.gs). Yayınlanan web uygulamasının adresi buraya yazılır.
-export const ACK_URL = '';
+export const ACK_URL = 'https://script.google.com/macros/s/AKfycbzNjSZxxJqDiBcc2KdGx6nFJONBpTpOS6pYClo2GhgvA17K4RwD8e6rsHUX9wdGGOnIvg/exec';
 const ACK_HOSTS = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/;
 
 export const PLANS = [
