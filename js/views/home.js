@@ -1,5 +1,5 @@
 // EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
-import { locale } from '../i18n.js';
+import { locale, td } from '../i18n.js';
 // devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
 import { allProjects, putProject, photoUrl } from '../db.js';
 import { icon } from '../icons.js';
@@ -135,7 +135,7 @@ function kpi(label, value, sub, flame) {
   return `<div class="kpi">
     <span class="kpi-l">${flame ? icon('flame', 'class="flame"') : ''}${label}</span>
     <b>${esc(value)}</b>
-    <span class="kpi-d ${good ? 'up' : bad ? 'down' : ''}">${esc(sub)}${good || bad ? ' vs last wk' : ''}</span>
+    <span class="kpi-d ${good ? 'up' : bad ? 'down' : ''}">${esc(sub === 'New' ? td('New vs last wk') : sub + (good || bad ? ' vs last wk' : ''))}</span>
   </div>`;
 }
 
@@ -149,7 +149,7 @@ function continueCard(p) {
       ${p.coverId ? '' : coverArt(p.name, p.craft)}
       <div class="cont-shade"></div>
       <div class="cont-top"><span class="chip-glass">${icon('play')}Continue</span>${p.timerStart ? `<span class="chip-glass live">${icon('clock')}Timer on</span>` : ''}</div>
-      <div class="cont-text"><h2>${esc(p.name)}</h2><p>${esc([p.tool, timeAgo(p.lastWorkedAt)].filter(Boolean).join(' · '))}</p></div>
+      <div class="cont-text"><h2>${esc(p.name)}</h2><p>${esc([p.tool && td(p.tool), timeAgo(p.lastWorkedAt)].filter(Boolean).join(' · '))}</p></div>
     </a>
     <div class="cont-body">
       <div class="cont-row">

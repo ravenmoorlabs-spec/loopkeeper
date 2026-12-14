@@ -812,3 +812,4 @@ Vueltas tejidas hasta ahora
 {a} vueltas ≈ {b} in
 Son estimaciones para una tejedora media. Teje una muestra pequeña e introduce tu propia medida para tener cifras exactas.
 Empezar este proyecto
+Nuevo vs. semana pasada

@@ -1,5 +1,5 @@
 // ARAYÜZ YARDIMCILARI: Her ekranın kullandığı ortak parçalar
-import { locale } from './i18n.js';
+import { locale, td } from './i18n.js';
 // (güvenli metin, bildirimler, alttan açılan pencereler, tarih/süre biçimleri).
 import { icon } from './icons.js';
 import { prefs } from './db.js';
@@ -33,14 +33,16 @@ export function fmtDate(s) {
   return new Date(y, m - 1, d).toLocaleDateString(locale(), { month: 'short', day: 'numeric', year: 'numeric' });
 }
 export function timeAgo(t) {
-  if (!t) return 'Not started';
+  if (!t) return td('Not started');
   const s = (Date.now() - t) / 1000;
-  if (s < 60) return 'Just now';
-  if (s < 3600) return `${Math.floor(s / 60)} min ago`;
-  if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  if (s < 60) return td('Just now');
+  // Tarayıcının kendi çevirisi: "2 saat önce", "dün", "vor 3 Tagen"… her dilde doğru
+  let rtf; try { rtf = new Intl.RelativeTimeFormat(locale(), { numeric: 'auto' }); } catch (e) { rtf = null; }
+  const cap = x => x.charAt(0).toLocaleUpperCase(locale()) + x.slice(1);
+  if (s < 3600) return rtf ? cap(rtf.format(-Math.floor(s / 60), 'minute')) : `${Math.floor(s / 60)} min ago`;
+  if (s < 86400) return rtf ? cap(rtf.format(-Math.floor(s / 3600), 'hour')) : `${Math.floor(s / 3600)} h ago`;
   const d = Math.floor(s / 86400);
-  if (d === 1) return 'Yesterday';
-  if (d < 30) return `${d} days ago`;
+  if (d < 30) return rtf ? cap(rtf.format(-d, 'day')) : (d === 1 ? 'Yesterday' : `${d} days ago`);
   return new Date(t).toLocaleDateString(locale(), { month: 'short', day: 'numeric' });
 }
 // milisaniye → "2 h 15 min"

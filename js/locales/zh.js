@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} 行 ≈ {b} 英寸",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "这些是按普通编织者估算的数值。织一小块样片并输入自己的密度，即可得到准确数字。",
  "Start this project": "开始这个项目",
+ "New vs last wk": "较上周：新增",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

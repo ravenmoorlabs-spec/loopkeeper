@@ -812,3 +812,4 @@ Zrobione rzędy
 {a} rzędów ≈ {b} cali
 To szacunki dla przeciętnej dziewiarki. Zrób małą próbkę i wpisz swoje wymiary, by mieć dokładne liczby.
 Zacznij ten projekt
+Nowe vs zeszły tydzień

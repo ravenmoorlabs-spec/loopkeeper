@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} varv ≈ {b} tum",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Det här är uppskattningar för en genomsnittlig stickare. Sticka en liten provlapp och fyll i dina egna mått för exakta siffror.",
  "Start this project": "Starta det här projektet",
+ "New vs last wk": "Nytt mot förra veckan",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

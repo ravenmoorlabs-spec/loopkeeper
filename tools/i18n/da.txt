@@ -812,3 +812,4 @@ Pinde strikket indtil nu
 {a} pinde ≈ {b} tommer
 Det er skøn for en gennemsnitlig strikker. Strik en lille prøve og indtast dine egne mål for præcise tal.
 Start dette projekt
+Nyt ift. sidste uge

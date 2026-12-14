@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} řad ≈ {b} palců",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Jde o odhady pro průměrnou pletařku. Upleťte malý vzorek a zadejte vlastní hodnoty pro přesná čísla.",
  "Start this project": "Začít tento projekt",
+ "New vs last wk": "Nové oproti min. týdnu",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -812,3 +812,4 @@ Rangs faits jusqu’ici
 {a} rangs ≈ {b} po
 Ce sont des estimations pour une tricoteuse moyenne. Tricotez un petit échantillon et saisissez votre mesure pour des chiffres exacts.
 Commencer ce projet
+Nouveau vs sem. dernière

@@ -812,3 +812,4 @@ Zatím upletených řad
 {a} řad ≈ {b} palců
 Jde o odhady pro průměrnou pletařku. Upleťte malý vzorek a zadejte vlastní hodnoty pro přesná čísla.
 Začít tento projekt
+Nové oproti min. týdnu

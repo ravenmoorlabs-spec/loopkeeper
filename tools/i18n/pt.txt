@@ -812,3 +812,4 @@ Carreiras feitas até agora
 {a} carreiras ≈ {b} in
 São estimativas para uma tricoteira média. Faça uma pequena amostra e informe sua própria medida para números exatos.
 Começar este projeto
+Novo vs. semana passada

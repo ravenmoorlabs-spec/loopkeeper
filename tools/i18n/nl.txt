@@ -812,3 +812,4 @@ Toeren tot nu toe
 {a} toeren ≈ {b} inch
 Dit zijn schattingen voor een gemiddelde breister. Brei een kleine stekenproef en vul je eigen maat in voor exacte cijfers.
 Start dit project
+Nieuw t.o.v. vorige week

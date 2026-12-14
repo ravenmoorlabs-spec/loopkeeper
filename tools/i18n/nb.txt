@@ -812,3 +812,4 @@ Omganger strikket så langt
 {a} omganger ≈ {b} tommer
 Dette er anslag for en gjennomsnittlig strikker. Strikk en liten prøvelapp og skriv inn dine egne mål for nøyaktige tall.
 Start dette prosjektet
+Nytt mot forrige uke

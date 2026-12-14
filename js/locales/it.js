@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} ferri ≈ {b} in",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Sono stime per una magliaia media. Fai un piccolo campione e inserisci la tua misura per numeri esatti.",
  "Start this project": "Inizia questo progetto",
+ "New vs last wk": "Nuovo vs sett. scorsa",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

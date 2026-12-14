@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} sıra ≈ {b} inç",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Bunlar ortalama bir örücüye göre tahmindir. Kesin sayılar için küçük bir örnek ör ve kendi ölçünü gir.",
  "Start this project": "Bu projeye başla",
+ "New vs last wk": "Geçen haftaya göre yeni",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -812,3 +812,4 @@ Baris yang sudah dikerjakan
 {a} baris ≈ {b} inci
 Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu sendiri untuk angka yang tepat.
 Mulai proyek ini
+Baru vs minggu lalu

@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} toeren ≈ {b} inch",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Dit zijn schattingen voor een gemiddelde breister. Brei een kleine stekenproef en vul je eigen maat in voor exacte cijfers.",
  "Start this project": "Start dit project",
+ "New vs last wk": "Nieuw t.o.v. vorige week",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} rzędów ≈ {b} cali",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "To szacunki dla przeciętnej dziewiarki. Zrób małą próbkę i wpisz swoje wymiary, by mieć dokładne liczby.",
  "Start this project": "Zacznij ten projekt",
+ "New vs last wk": "Nowe vs zeszły tydzień",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

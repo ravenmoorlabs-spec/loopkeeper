@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} baris ≈ {b} inci",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Ini perkiraan untuk perajut rata-rata. Rajut swatch kecil dan masukkan ukuranmu sendiri untuk angka yang tepat.",
  "Start this project": "Mulai proyek ini",
+ "New vs last wk": "Baru vs minggu lalu",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

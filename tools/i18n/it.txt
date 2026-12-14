@@ -812,3 +812,4 @@ Ferri fatti finora
 {a} ferri ≈ {b} in
 Sono stime per una magliaia media. Fai un piccolo campione e inserisci la tua misura per numeri esatti.
 Inizia questo progetto
+Nuovo vs sett. scorsa

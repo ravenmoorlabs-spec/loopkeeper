@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} carreiras ≈ {b} in",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "São estimativas para uma tricoteira média. Faça uma pequena amostra e informe sua própria medida para números exatos.",
  "Start this project": "Começar este projeto",
+ "New vs last wk": "Novo vs. semana passada",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

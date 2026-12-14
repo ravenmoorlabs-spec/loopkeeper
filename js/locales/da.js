@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} pinde ≈ {b} tommer",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Det er skøn for en gennemsnitlig strikker. Strik en lille prøve og indtast dine egne mål for præcise tal.",
  "Start this project": "Start dette projekt",
+ "New vs last wk": "Nyt ift. sidste uge",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

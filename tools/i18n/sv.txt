@@ -812,3 +812,4 @@ Varv gjorda hittills
 {a} varv ≈ {b} tum
 Det här är uppskattningar för en genomsnittlig stickare. Sticka en liten provlapp och fyll i dina egna mått för exakta siffror.
 Starta det här projektet
+Nytt mot förra veckan

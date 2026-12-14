@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} kerrosta ≈ {b} tuumaa",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Nämä ovat arvioita keskivertoneulojalle. Neulo pieni mallitilkku ja syötä omat mittasi tarkkoja lukuja varten.",
  "Start this project": "Aloita tämä projekti",
+ "New vs last wk": "Uusi vs. viime viikko",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

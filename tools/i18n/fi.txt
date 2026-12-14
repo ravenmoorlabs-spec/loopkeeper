@@ -812,3 +812,4 @@ Tähän mennessä tehdyt kerrokset
 {a} kerrosta ≈ {b} tuumaa
 Nämä ovat arvioita keskivertoneulojalle. Neulo pieni mallitilkku ja syötä omat mittasi tarkkoja lukuja varten.
 Aloita tämä projekti
+Uusi vs. viime viikko

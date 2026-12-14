@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} рядов ≈ {b} дюйм.",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Это оценки для среднего вязания. Свяжите небольшой образец и введите свою плотность для точных чисел.",
  "Start this project": "Начать этот проект",
+ "New vs last wk": "Новое к прошлой неделе",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

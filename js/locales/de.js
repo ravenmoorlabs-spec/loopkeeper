@@ -813,6 +813,7 @@ export default {
  "{a} rows ≈ {b} in": "{a} Reihen ≈ {b} Zoll",
  "These are estimates for an average knitter. Knit a small swatch and enter your own gauge for exact numbers.": "Das sind Schätzwerte für durchschnittliches Stricken. Strick eine kleine Maschenprobe und gib deine Werte ein, um genaue Zahlen zu bekommen.",
  "Start this project": "Dieses Projekt starten",
+ "New vs last wk": "Neu ggü. Vorwoche",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

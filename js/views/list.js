@@ -84,7 +84,7 @@ function gridCard(p) {
     </div>
     <div class="pcard-body">
       <h3>${esc(p.name)}</h3>
-      <p class="tiny">${CRAFT[p.craft]?.label || ''} · ${p.status === 'done' ? 'Finished' : timeAgo(p.lastWorkedAt)}</p>
+      <p class="tiny">${esc(td(CRAFT[p.craft]?.label || ''))} · ${p.status === 'done' ? td('Finished') : timeAgo(p.lastWorkedAt)}</p>
       <div class="pfoot">${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}"><i style="width:${pct}%"></i></div><p class="pmeta"><b>Row ${p.counter.rows}</b><span>${pct}%</span></p>`
         : `<p class="pmeta"><b>Row ${p.counter.rows}</b><span>${fmtDuration(totalTime(p))}</span></p>`}</div>
     </div>

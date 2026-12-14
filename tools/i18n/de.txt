@@ -812,3 +812,4 @@ Bisher gestrickte Reihen
 {a} Reihen ≈ {b} Zoll
 Das sind Schätzwerte für durchschnittliches Stricken. Strick eine kleine Maschenprobe und gib deine Werte ein, um genaue Zahlen zu bekommen.
 Dieses Projekt starten
+Neu ggü. Vorwoche
