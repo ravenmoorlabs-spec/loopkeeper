@@ -819,3 +819,49 @@ Plan anual · activo
 Plan mensual · activo
 Plan de por vida · activo
 Cámbialo o cancélalo en Google Play
+Empieza algo nuevo
+Crea un proyecto para contar vueltas, medir tu tiempo y tener fotos y notas juntas.
+Cuenta una vuelta o inicia el temporizador para llenar este gráfico
+Crea tu alijo de lanas
+Guarda cada ovillo con su color, grosor, lote de tinte y longitud, y mira qué tienes libre para tu próximo proyecto.
+{x} vs. sem. pasada
+{a} vueltas
+{a} días de retraso
+1 día de retraso
+Abrir {x}
+Fecha límite
+Cambiar foto
+No se pudo cargar esta pantalla. Tus proyectos están a salvo.
+Volver al inicio
+Introduce ambos números de puntos.
+Los números son iguales: no hay nada que cambiar.
+Eso es más del doble. Repártelo en dos vueltas.
+En una vuelta puedes disminuir como máximo la mitad de los puntos.
+No es una imagen
+Demasiado grande
+Proyecto sin título
+Confirmar
+Diálogo
+Ajustar «{x}»
+¿Eliminar «{x}»?
+Contador guardado
+Recordatorio añadido
+Recordatorio guardado
+Comprar acceso de por vida
+Pro restaurado
+No se encontró ninguna compra anterior en esta cuenta de Google
+Página del patrón
+Todo en uso
+Reservado: es más de lo que tienes en tu alijo
+Lana guardada
+Aún no hay actividad en este periodo.
+Rellena tu muestra para ver los resultados.
+Rellena los tres números.
+Rellena las tres longitudes.
+Copiado
+p. ej., 2
+{a} que ya están en este teléfono se reemplazarán por la versión de la copia.
+Eliminar nota
+Vueltas {x}
+Prueba gratis de 7 días
+Ayer

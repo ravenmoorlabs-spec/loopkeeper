@@ -19,7 +19,8 @@ document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.vi
 
 MISS = set()
 class Ctx:
-    def __init__(self, browser, onboarded=True, pro=False, size=(390, 844), scheme='light', host=B, offline_ok=False):
+    def __init__(self, browser, onboarded=True, pro=False, size=(390, 844), scheme='light', host=B, offline_ok=False, demo=True):
+        self.demo = demo
         self.browser, self.onboarded, self.pro, self.size, self.scheme, self.host = browser, onboarded, pro, size, scheme, host
         self.errors, self.external = [], []
     async def __aenter__(self):
@@ -28,6 +29,7 @@ class Ctx:
         init = INIT
         if self.onboarded: init += "localStorage.setItem('lks-onboarded','true');"
         if self.pro: init += "localStorage.setItem('lks-proPreview','true');"
+        if self.demo: init += "if(!sessionStorage.getItem('nodemo'))localStorage.setItem('lks-demo','true');"
         if os.environ.get('UILANG'): init += "localStorage.setItem('lks-lang','\"%s\"');" % os.environ['UILANG']
         if os.environ.get('COLLECT'): init += "localStorage.setItem('lks-i18nCollect','1');"
         await self.ctx.add_init_script(init)
@@ -94,6 +96,53 @@ async def home_dashboard(b):
         check(int(await c.text('.cont-num')) == r0 + 1, 'quick +Row on home')
         await c.pg.click('[data-m=m]'); await c.pg.wait_for_timeout(200)
         await c.shot('home')
+        return c.errors
+
+@test
+async def fresh_install_empty(b):
+    """A real first launch has no sample data: no projects, no yarn, every counter at 0."""
+    async with Ctx(b, demo=False) as c:
+        await c.boot(); await c.go('#/home', 1200)
+        check(await c.count('.start-card') == 1, 'empty home shows start card')
+        nums = [ (await c.pg.locator('.kpi b').nth(i).text_content() or '') for i in range(await c.pg.locator('.kpi b').count()) ]
+        check(all(re.match(r'^\s*0', n) for n in nums), 'KPIs not zero: %r' % nums)
+        await c.go('#/projects', 900); check(await c.count('.pcard') == 0, 'projects not empty')
+        await c.go('#/stash', 900); check(await c.count('.ycard') == 0, 'stash not empty')
+        n = await c.pg.evaluate("new Promise(r=>{const q=indexedDB.open('loopkeeper-studio');q.onsuccess=()=>{const db=q.result;const t=db.transaction(['projects','yarns']);let n=0,k=0;for(const st of ['projects','yarns']){const s=t.objectStore(st).count();s.onsuccess=()=>{n+=s.result;if(++k==2)r(n)}}}})")
+        check(n == 0, 'db not empty: %s' % n)
+        return c.errors
+
+@test
+async def legacy_samples_cleared(b):
+    """Testers who installed an older version get the old sample data removed once."""
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/projects', 900)
+        check(await c.count('.pcard') == 4, 'demo samples seeded')
+        await c.pg.evaluate("sessionStorage.setItem('nodemo','1');localStorage.removeItem('lks-demo')")
+        await c.pg.reload(); await c.pg.wait_for_timeout(2500)
+        await c.go('#/projects', 900); check(await c.count('.pcard') == 0, 'old samples not cleared')
+        await c.go('#/stash', 900); check(await c.count('.ycard') == 0, 'old sample yarn not cleared')
+        return c.errors
+
+@test
+async def no_long_press_menu(b):
+    """Long-pressing links/buttons must not open the browser's link menu; text fields still work."""
+    async with Ctx(b) as c:
+        await c.boot(); await c.go('#/home', 1000)
+        r = await c.pg.evaluate("""() => {
+          const out = {};
+          const a = document.querySelector('a[href], button');
+          out.callout = getComputedStyle(a).webkitTouchCallout;
+          const ev = new MouseEvent('contextmenu', {bubbles:true, cancelable:true});
+          a.dispatchEvent(ev); out.blocked = ev.defaultPrevented;
+          const i = document.createElement('textarea'); document.body.appendChild(i);
+          const ev2 = new MouseEvent('contextmenu', {bubbles:true, cancelable:true});
+          i.dispatchEvent(ev2); out.inputBlocked = ev2.defaultPrevented; i.remove();
+          out.imgDrag = [...document.querySelectorAll('img')].every(x => getComputedStyle(x).webkitUserDrag === 'none' || x.draggable === false);
+          return out; }""")
+        check(r['blocked'], 'contextmenu not blocked on links/buttons')
+        check(not r['inputBlocked'], 'contextmenu blocked in text field')
+        check(r['callout'] in ('none', None), 'touch callout not disabled: %r' % r['callout'])
         return c.errors
 
 # ------------------------------------------------------------------ PROJECTS

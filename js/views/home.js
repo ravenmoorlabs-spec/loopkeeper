@@ -3,7 +3,7 @@ import { locale, td } from '../i18n.js';
 // devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
 import { allProjects, putProject, photoUrl } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, coverArt, fmtDuration, fmtDate, timeAgo, toast, buzz } from '../ui.js';
+import { esc, $, $$, coverArt, fmtDuration, fmtHours, fmtDate, timeAgo, toast, buzz } from '../ui.js';
 import { progress, touch } from '../model.js';
 import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
 import { weekSummary, streak, delta, logActivity } from '../stats.js';
@@ -122,12 +122,7 @@ export async function renderHome(root) {
   };
 }
 
-function fmtShort(ms) {
-  const m = Math.round(ms / 60000);
-  if (m < 60) return m + 'm';
-  const h = m / 60;
-  return (h < 10 ? h.toFixed(1).replace('.0', '') : Math.round(h)) + 'h';
-}
+const fmtShort = fmtHours;
 
 function kpi(label, value, sub, flame) {
   const good = sub.startsWith('+') || sub === 'New';

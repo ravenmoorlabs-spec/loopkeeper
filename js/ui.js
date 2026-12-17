@@ -45,12 +45,23 @@ export function timeAgo(t) {
   if (d < 30) return rtf ? cap(rtf.format(-d, 'day')) : (d === 1 ? 'Yesterday' : `${d} days ago`);
   return new Date(t).toLocaleDateString(locale(), { month: 'short', day: 'numeric' });
 }
-// milisaniye → "2 h 15 min"
+// Dile göre birim: tr "2 sa 15 dk", en "2 hr 15 min", de "2 Std. 15 Min."
+function unit(n, u, digits = 0) {
+  try { return new Intl.NumberFormat(locale(), { style: 'unit', unit: u, unitDisplay: 'short', maximumFractionDigits: digits }).format(n); }
+  catch (e) { return n + (u === 'hour' ? ' h' : ' min'); }
+}
+// milisaniye → "2 sa 15 dk"
 export function fmtDuration(ms) {
   const m = Math.floor(ms / 60000);
-  if (m < 1) return '0 min';
+  if (m < 1) return unit(0, 'minute');
   const h = Math.floor(m / 60);
-  return h ? (m % 60 ? `${h} h ${m % 60} min` : `${h} h`) : `${m} min`;
+  return h ? (m % 60 ? `${unit(h, 'hour')} ${unit(m % 60, 'minute')}` : unit(h, 'hour')) : unit(m, 'minute');
+}
+// milisaniye → kısa özet: "45 dk", "3,5 sa", "12 sa"
+export function fmtHours(ms) {
+  const h = ms / 3600000;
+  if (h < 1) return unit(Math.round(ms / 60000), 'minute');
+  return unit(h < 10 ? Math.round(h * 10) / 10 : Math.round(h), 'hour', 1);
 }
 // milisaniye → "1:05:09" (çalışan saat görünümü)
 export function fmtClock(ms) {

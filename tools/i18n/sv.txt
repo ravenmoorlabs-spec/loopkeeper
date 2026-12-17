@@ -819,3 +819,49 @@ Det gick inte att nå Google Play. Stäng Loopkeeper, öppna appen igen och för
 Månadsplan · aktiv
 Livstidsplan · aktiv
 Ändra eller avsluta i Google Play
+Börja på något nytt
+Skapa ett projekt för att räkna varv, ta tid på dina pass och samla foton och anteckningar.
+Räkna ett varv eller starta timern för att fylla diagrammet
+Bygg upp ditt garnlager
+Spara varje nystan med färg, tjocklek, färgparti och längd — och se vad som är ledigt till nästa projekt.
+{x} mot förra veckan
+{a} varv
+{a} dagar försenad
+1 dag försenad
+Öppna {x}
+Deadline
+Byt foto
+Skärmen kunde inte laddas. Dina projekt är säkra.
+Tillbaka till start
+Ange båda maskantalen.
+Antalen är lika — inget att ändra.
+Det är mer än en fördubbling. Fördela det över två varv.
+Du kan minska högst hälften av maskorna på ett varv.
+Inte en bild
+För stor
+Namnlöst projekt
+Bekräfta
+Dialog
+Ange ”{x}”
+Radera ”{x}”?
+Räknare sparad
+Påminnelse tillagd
+Påminnelse sparad
+Köp livstidsåtkomst
+Pro återställt
+Inget tidigare köp hittades på det här Google-kontot
+Mönstersida
+Allt används
+Avsatt — det är mer än du har i lager
+Garn sparat
+Ingen aktivitet under perioden ännu.
+Fyll i din provlapp för att se resultatet.
+Fyll i alla tre talen.
+Fyll i alla tre längderna.
+Kopierat
+t.ex. 2
+{a} som redan finns på telefonen ersätts med versionen från säkerhetskopian.
+Radera anteckning
+Varv {x}
+7 dagars gratis provperiod
+I går

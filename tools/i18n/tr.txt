@@ -819,3 +819,49 @@ Yıllık plan · etkin
 Aylık plan · etkin
 Ömür boyu plan · etkin
 Google Play’den değiştir veya iptal et
+Yeni bir şeye başla
+Sıra saymak, çalışma süreni tutmak ve fotoğraflarla notları bir arada saklamak için bir proje oluştur.
+Bu grafiği doldurmak için bir sıra say ya da zamanlayıcıyı başlat
+İplik stoğunu oluştur
+Her çileyi rengi, kalınlığı, boya partisi ve uzunluğuyla kaydet; sonraki projen için neyin boşta olduğunu gör.
+Geçen haftaya göre {x}
+{a} sıra
+{a} gün gecikti
+1 gün gecikti
+{x} aç
+Bitiş tarihi
+Fotoğrafı değiştir
+Bu ekran yüklenemedi. Projelerin güvende.
+Ana sayfaya dön
+İki ilmek sayısını da gir.
+Sayılar aynı, değiştirecek bir şey yok.
+Bu, iki katından fazla. İki sıraya yay.
+Bir sırada en fazla ilmeklerinin yarısını eksiltebilirsin.
+Bu bir görsel değil
+Çok büyük
+Adsız proje
+Onayla
+Pencere
+“{x}” ayarla
+“{x}” silinsin mi?
+Sayaç kaydedildi
+Hatırlatma eklendi
+Hatırlatma kaydedildi
+Ömür boyu erişim satın al
+Pro geri yüklendi
+Bu Google hesabında önceki bir satın alma bulunamadı
+Kalıp sayfası
+Hepsi kullanımda
+Ayrıldı, ama bu stoğundakinden fazla
+İplik kaydedildi
+Bu dönemde henüz bir etkinlik yok.
+Sonuçları görmek için örnek ölçülerini gir.
+Üç sayıyı da gir.
+Üç uzunluğu da gir.
+Kopyalandı
+örn. 2
+Telefonda zaten olan {a} proje, yedekteki sürümle değiştirilecek.
+Notu sil
+{x}. sıralar
+7 gün ücretsiz deneme
+Dün

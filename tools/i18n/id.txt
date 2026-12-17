@@ -819,3 +819,49 @@ Paket tahunan · aktif
 Paket bulanan · aktif
 Paket seumur hidup · aktif
 Ubah atau batalkan di Google Play
+Mulai sesuatu yang baru
+Buat proyek untuk menghitung baris, mencatat waktu, dan menyimpan foto serta catatan di satu tempat.
+Hitung satu baris atau mulai timer untuk mengisi grafik ini
+Bangun stok benangmu
+Simpan setiap gulungan dengan warna, ketebalan, lot pewarnaan, dan panjangnya — dan lihat yang tersedia untuk proyek berikutnya.
+{x} vs minggu lalu
+{a} baris
+Terlambat {a} hari
+Terlambat 1 hari
+Buka {x}
+Tenggat
+Ganti foto
+Layar ini gagal dimuat. Proyekmu tetap aman.
+Kembali ke beranda
+Masukkan kedua jumlah tusukan.
+Jumlahnya sama — tidak ada yang perlu diubah.
+Itu lebih dari dua kali lipat. Bagi ke dua baris.
+Dalam satu baris kamu bisa mengurangi paling banyak setengah tusukan.
+Bukan gambar
+Terlalu besar
+Proyek tanpa judul
+Konfirmasi
+Dialog
+Atur “{x}”
+Hapus “{x}”?
+Penghitung disimpan
+Pengingat ditambahkan
+Pengingat disimpan
+Beli akses seumur hidup
+Pro dipulihkan
+Tidak ada pembelian sebelumnya di akun Google ini
+Halaman pola
+Semua sedang dipakai
+Disisihkan — itu lebih banyak dari stokmu
+Benang disimpan
+Belum ada aktivitas di periode ini.
+Isi contoh rajutanmu untuk melihat hasilnya.
+Isi ketiga angka.
+Isi ketiga panjang.
+Disalin
+mis. 2
+{a} yang sudah ada di ponsel ini akan diganti dengan versi cadangan.
+Hapus catatan
+Baris {x}
+Uji coba gratis 7 hari
+Kemarin

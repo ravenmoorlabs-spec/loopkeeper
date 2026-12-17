@@ -819,3 +819,49 @@ Forfait annuel · actif
 Forfait mensuel · actif
 Forfait à vie · actif
 Modifiez ou annulez dans Google Play
+Commencez quelque chose de nouveau
+Créez un projet pour compter les rangs, chronométrer vos séances et garder photos et notes ensemble.
+Comptez un rang ou lancez le minuteur pour remplir ce graphique
+Constituez votre stock de laine
+Gardez chaque pelote avec sa couleur, son épaisseur, son bain et sa longueur — et voyez ce qui est libre pour votre prochain projet.
+{x} vs sem. dernière
+{a} rangs
+{a} jours de retard
+1 jour de retard
+Ouvrir {x}
+Échéance
+Changer la photo
+Cet écran n’a pas pu se charger. Vos projets sont en sécurité.
+Retour à l’accueil
+Saisissez les deux nombres de mailles.
+Les nombres sont identiques — rien à changer.
+C’est plus que doubler. Répartissez sur deux rangs.
+Vous pouvez diminuer au plus la moitié de vos mailles sur un rang.
+Ce n’est pas une image
+Trop volumineux
+Projet sans titre
+Confirmer
+Boîte de dialogue
+Définir « {x} »
+Supprimer « {x} » ?
+Compteur enregistré
+Rappel ajouté
+Rappel enregistré
+Acheter l’accès à vie
+Pro restauré
+Aucun achat précédent trouvé sur ce compte Google
+Page du modèle
+Tout est utilisé
+Mis de côté — c’est plus que ce que vous avez en stock
+Laine enregistrée
+Aucune activité sur cette période pour l’instant.
+Renseignez votre échantillon pour voir les résultats.
+Renseignez les trois nombres.
+Renseignez les trois longueurs.
+Copié
+ex. 2
+{a} déjà sur ce téléphone seront remplacés par la version de la sauvegarde.
+Supprimer la note
+Rangs {x}
+Essai gratuit de 7 jours
+Hier

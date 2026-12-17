@@ -33,7 +33,7 @@ export async function renderList(root) {
     </div>
     <div class="cards" id="cards"></div>` : emptyState()}
   </div>
-  <a class="btn btn-primary fab" href="#/new">${icon('plus')}New project</a>`;
+  ${projects.length ? `<a class="btn btn-primary fab" href="#/new">${icon('plus')}New project</a>` : ''}`;
 
   if (!projects.length) return;
 

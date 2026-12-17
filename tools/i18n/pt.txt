@@ -819,3 +819,49 @@ Plano anual · ativo
 Plano mensal · ativo
 Plano vitalício · ativo
 Altere ou cancele no Google Play
+Comece algo novo
+Crie um projeto para contar carreiras, cronometrar suas sessões e manter fotos e notas juntas.
+Conte uma carreira ou inicie o cronômetro para preencher este gráfico
+Monte seu estoque de fios
+Guarde cada novelo com cor, espessura, lote de tingimento e comprimento — e veja o que está livre para o próximo projeto.
+{x} vs semana passada
+{a} carreiras
+{a} dias de atraso
+1 dia de atraso
+Abrir {x}
+Prazo
+Trocar foto
+Não foi possível carregar esta tela. Seus projetos estão seguros.
+Voltar ao início
+Digite os dois números de pontos.
+Os números são iguais — nada a mudar.
+Isso é mais que o dobro. Distribua em duas carreiras.
+Em uma carreira você pode diminuir no máximo metade dos pontos.
+Não é uma imagem
+Grande demais
+Projeto sem título
+Confirmar
+Diálogo
+Definir “{x}”
+Excluir “{x}”?
+Contador salvo
+Lembrete adicionado
+Lembrete salvo
+Comprar acesso vitalício
+Pro restaurado
+Nenhuma compra anterior encontrada nesta conta Google
+Página da receita
+Tudo em uso
+Reservado — é mais do que você tem no estoque
+Fio salvo
+Ainda sem atividade neste período.
+Preencha sua amostra para ver os resultados.
+Preencha os três números.
+Preencha os três comprimentos.
+Copiado
+ex.: 2
+{a} que já estão neste telefone serão substituídos pela versão do backup.
+Excluir nota
+Carreiras {x}
+Teste grátis de 7 dias
+Ontem

@@ -819,3 +819,49 @@ Vuositilaus · voimassa
 Kuukausitilaus · voimassa
 Elinikäinen · voimassa
 Muuta tai peru Google Playssa
+Aloita jotain uutta
+Luo projekti laskeaksesi kerroksia, ajastaaksesi työskentelyä ja pitääksesi kuvat ja muistiinpanot yhdessä.
+Laske kerros tai käynnistä ajastin täyttääksesi kaavion
+Kokoa lankavarastosi
+Tallenna jokainen kerä värin, vahvuuden, värierän ja pituuden kanssa — ja näe, mitä on vapaana seuraavaan projektiin.
+{x} vs. viime vk
+{a} kerrosta
+{a} päivää myöhässä
+1 päivä myöhässä
+Avaa {x}
+Määräaika
+Vaihda kuva
+Näkymää ei voitu ladata. Projektisi ovat tallessa.
+Takaisin etusivulle
+Syötä molemmat silmukkamäärät.
+Määrät ovat samat — ei muutettavaa.
+Se on yli kaksinkertainen. Jaa se kahdelle kerrokselle.
+Yhdessä kerroksessa voit kaventaa enintään puolet silmukoista.
+Ei kuva
+Liian suuri
+Nimetön projekti
+Vahvista
+Valintaikkuna
+Aseta ”{x}”
+Poistetaanko ”{x}”?
+Laskuri tallennettu
+Muistutus lisätty
+Muistutus tallennettu
+Osta elinikäinen käyttö
+Pro palautettu
+Tältä Google-tililtä ei löytynyt aiempaa ostosta
+Ohjeen sivu
+Kaikki käytössä
+Varattu — se on enemmän kuin varastossasi on
+Lanka tallennettu
+Tällä jaksolla ei vielä ole toimintaa.
+Täytä mallitilkkusi tiedot nähdäksesi tulokset.
+Täytä kaikki kolme lukua.
+Täytä kaikki kolme pituutta.
+Kopioitu
+esim. 2
+{a} puhelimessa jo olevaa korvataan varmuuskopion versiolla.
+Poista muistiinpano
+Kerrokset {x}
+7 päivän ilmainen kokeilu
+Eilen

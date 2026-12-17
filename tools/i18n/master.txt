@@ -819,3 +819,49 @@ Yearly plan · active
 Monthly plan · active
 Lifetime plan · active
 Change or cancel in Google Play
+Start something new
+Create a project to count rows, time your sessions and keep photos and notes together.
+Count a row or start the timer to fill this chart
+Build your yarn stash
+Keep every skein with its colour, weight, dye lot and length — and see what’s free for your next project.
+{x} vs last wk
+{a} rows
+{a} days overdue
+1 day overdue
+Open {x}
+Due
+Change photo
+This screen couldn’t load. Your projects are safe.
+Back to home
+Enter both stitch counts.
+The counts are the same — nothing to change.
+That’s more than doubling. Spread it over two rows.
+You can decrease at most half of your stitches in one row.
+Not an image
+Too large
+Untitled project
+Confirm
+Dialog
+Set “{x}”
+Delete “{x}”?
+Counter saved
+Reminder added
+Reminder saved
+Buy lifetime access
+Pro restored
+No previous purchase found on this Google account
+Pattern page
+All in use
+Set aside — that’s more than you have in stash
+Yarn saved
+No activity in this period yet.
+Fill in your swatch to see results.
+Fill in all three numbers.
+Fill in all three lengths.
+Copied
+e.g. 2
+{a} already on this phone will be replaced with the backup version.
+Delete note
+Rows {x}
+7-day free trial
+Yesterday

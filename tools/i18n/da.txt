@@ -819,3 +819,49 @@ Kunne ikke få forbindelse til Google Play. Luk Loopkeeper, åbn den igen, og pr
 Månedsplan · aktiv
 Livstidsplan · aktiv
 Skift eller opsig i Google Play
+Start noget nyt
+Opret et projekt for at tælle pinde, tage tid på dine sessioner og samle billeder og noter.
+Tæl en pind eller start uret for at fylde diagrammet
+Opbyg dit garnlager
+Gem hvert nøgle med farve, tykkelse, indfarvningsnummer og længde — og se, hvad der er ledigt til dit næste projekt.
+{x} ift. sidste uge
+{a} pinde
+{a} dage forsinket
+1 dag forsinket
+Åbn {x}
+Deadline
+Skift billede
+Skærmen kunne ikke indlæses. Dine projekter er i sikkerhed.
+Tilbage til forsiden
+Indtast begge maskeantal.
+Antallene er ens — intet at ændre.
+Det er mere end en fordobling. Fordel det over to pinde.
+Du kan højst tage halvdelen af maskerne ind på én pind.
+Ikke et billede
+For stor
+Unavngivet projekt
+Bekræft
+Dialog
+Angiv “{x}”
+Slet “{x}”?
+Tæller gemt
+Påmindelse tilføjet
+Påmindelse gemt
+Køb livstidsadgang
+Pro gendannet
+Der blev ikke fundet noget tidligere køb på denne Google-konto
+Opskriftsside
+Alt i brug
+Lagt til side — det er mere, end du har på lager
+Garn gemt
+Ingen aktivitet i denne periode endnu.
+Udfyld din strikkeprøve for at se resultatet.
+Udfyld alle tre tal.
+Udfyld alle tre længder.
+Kopieret
+f.eks. 2
+{a} der allerede er på telefonen, erstattes af versionen fra sikkerhedskopien.
+Slet note
+Pinde {x}
+7 dages gratis prøveperiode
+I går

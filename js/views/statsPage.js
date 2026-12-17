@@ -2,16 +2,13 @@
 import { locale } from '../i18n.js';
 import { allProjects, prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, fmtDuration } from '../ui.js';
+import { esc, $, $$, fmtDuration, fmtHours } from '../ui.js';
 import { isPro } from '../pro.js';
 import { lastDays, totalsByDay, lastMonths, totalsByMonth, streak, longestStreak, byProject, heatmap } from '../stats.js';
 
 const PERIODS = [['week', '7 days'], ['month', '30 days'], ['year', '12 months'], ['all', 'All time']];
 
-function hoursText(ms) {
-  const h = ms / 3600000;
-  return h < 1 ? Math.round(ms / 60000) + 'm' : (h < 10 ? h.toFixed(1).replace('.0', '') : Math.round(h)) + 'h';
-}
+const hoursText = fmtHours;
 
 export async function renderStats(root) {
   const projects = await allProjects();
@@ -64,7 +61,7 @@ export async function renderStats(root) {
     const daysActive = new Set(projects.flatMap(p => Object.entries(p.log || {}).filter(([k, e]) => keys.includes(k) && (e.r || e.m)).map(([k]) => k))).size;
     const fromKey = keys[0] || '0000';
     const finished = projects.filter(p => p.status === 'done' && p.finishDate && (period === 'all' || p.finishDate >= (period === 'year' ? series[0].key + '-01' : fromKey))).length;
-    $('#kpis', root).innerHTML = [[rows.toLocaleString('en-US'), 'rows'], [hoursText(ms), 'crafting'], [daysActive, 'active days'], [finished, 'finished']]
+    $('#kpis', root).innerHTML = [[rows.toLocaleString(locale()), 'rows'], [hoursText(ms), 'crafting'], [daysActive, 'active days'], [finished, 'finished']]
       .map(([v, l]) => `<div class="kpi"><b>${v}</b><span class="kpi-l">${l}</span></div>`).join('');
 
     $('#chartTitle', root).textContent = ({ week: 'Last 7 days', month: 'Last 30 days', year: 'Last 12 months', all: 'By month' })[period];

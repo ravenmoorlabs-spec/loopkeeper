@@ -819,3 +819,49 @@ Piano annuale · attivo
 Piano mensile · attivo
 Piano a vita · attivo
 Modifica o annulla su Google Play
+Inizia qualcosa di nuovo
+Crea un progetto per contare i ferri, cronometrare le sessioni e tenere insieme foto e note.
+Conta un ferro o avvia il timer per riempire il grafico
+Crea la tua scorta di filati
+Registra ogni gomitolo con colore, peso, bagno di colore e lunghezza, e vedi cosa è libero per il prossimo progetto.
+{x} vs sett. scorsa
+{a} ferri
+{a} giorni di ritardo
+1 giorno di ritardo
+Apri {x}
+Scadenza
+Cambia foto
+Impossibile caricare questa schermata. I tuoi progetti sono al sicuro.
+Torna alla home
+Inserisci entrambi i numeri di maglie.
+I numeri sono uguali: niente da cambiare.
+È più del doppio. Distribuiscilo su due ferri.
+In un ferro puoi diminuire al massimo metà delle maglie.
+Non è un’immagine
+Troppo grande
+Progetto senza titolo
+Conferma
+Finestra
+Imposta «{x}»
+Eliminare «{x}»?
+Contatore salvato
+Promemoria aggiunto
+Promemoria salvato
+Acquista l’accesso a vita
+Pro ripristinato
+Nessun acquisto precedente trovato su questo account Google
+Pagina dello schema
+Tutto in uso
+Messo da parte: è più di quanto hai in scorta
+Filato salvato
+Ancora nessuna attività in questo periodo.
+Compila il campione per vedere i risultati.
+Compila tutti e tre i numeri.
+Compila tutte e tre le lunghezze.
+Copiato
+es. 2
+{a} già presenti su questo telefono verranno sostituiti con la versione del backup.
+Elimina nota
+Ferri {x}
+Prova gratuita di 7 giorni
+Ieri

@@ -22,7 +22,7 @@ import { seedYarns } from './yarn.js';
 import { renderHome } from './views/home.js';
 import { renderSettings, applyTheme } from './views/settings.js';
 import { renderWelcome } from './views/welcome.js';
-import { prefs } from './db.js';
+import { prefs, allProjects, deleteProject, allYarns, deleteYarnRaw } from './db.js';
 import { initI18n, startTranslator } from './i18n.js';
 import { renderPaywall } from './views/paywall.js';
 import { renderReader } from './views/reader.js';
@@ -107,10 +107,25 @@ let lastPath = '';
 window.addEventListener('hashchange', route);
 // Beklenmeyen hatalar: uygulamayı kilitlemesin
 window.addEventListener('unhandledrejection', e => { console.warn('Unhandled', e.reason); });
+// Uzun basınca çıkan tarayıcı menüsünü (yeni sekmede aç, bağlantıyı kopyala…) kapat; yazı alanlarında açık kalsın
+document.addEventListener('contextmenu', e => {
+  if (!e.target.closest?.('input, textarea, [contenteditable], .selectable, pre')) e.preventDefault();
+});
+
 // Sayfa kaydırılınca üst başlığın altına ince çizgi
 window.addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 6), { passive: true });
 
 applyTheme();
+
+// Önceki sürümlerin eklediği örnek projeleri ve örnek stoğu bir kez temizler
+async function clearSamplesOnce() {
+  if (prefs.get('samples-cleared-v1', false)) return;
+  try {
+    for (const p of await allProjects()) if (p.sample) await deleteProject(p.id);
+    for (const y of await allYarns()) if (y.sample) await deleteYarnRaw(y.id);
+    prefs.set('samples-cleared-v1', true);
+  } catch (e) { /* bir dahaki açılışta tekrar dener */ }
+}
 
 (async () => {
   // Verilerin tarayıcı tarafından silinmemesi için kalıcı depolama iste
@@ -119,16 +134,22 @@ applyTheme();
   startTranslator();
   await migrateV1();
   await migrateSampleFlag();
-  await seedIfEmpty();
-  await addCardiganSample();
-  await addSampleCounters();
-  await addSampleHistory();
-  await seedYarns();
+  // Uygulama boş açılır. Örnek veriler sadece demo modunda (ekran görüntüleri ve testler için) eklenir.
+  const demo = prefs.get('demo', false);
+  if (demo) {
+    await seedIfEmpty();
+    await addCardiganSample();
+    await addSampleCounters();
+    await addSampleHistory();
+    await seedYarns();
+  } else await clearSamplesOnce();
   route();
   hideSplash();
-  // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
-  if (await attachSamplePhotos()) route();
-  addSamplePattern();
+  if (demo) {
+    // Örnek fotoğrafları arka planda ekle, bitince ekranı yenile
+    if (await attachSamplePhotos()) route();
+    addSamplePattern();
+  }
   // Google Play'deki Pro durumunu kontrol et (Play sürümünde)
   refreshEntitlement();
 })();

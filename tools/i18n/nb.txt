@@ -819,3 +819,49 @@ Fikk ikke kontakt med Google Play. Lukk Loopkeeper, åpne appen igjen og prøv e
 Månedsplan · aktiv
 Livstidsplan · aktiv
 Endre eller avslutt i Google Play
+Start noe nytt
+Opprett et prosjekt for å telle omganger, ta tiden og samle bilder og notater.
+Tell en omgang eller start tidtakeren for å fylle diagrammet
+Bygg opp garnlageret ditt
+Ta vare på hvert nøste med farge, tykkelse, innfargingsnummer og lengde — og se hva som er ledig til neste prosjekt.
+{x} mot forrige uke
+{a} omganger
+{a} dager forsinket
+1 dag forsinket
+Åpne {x}
+Frist
+Bytt bilde
+Skjermen kunne ikke lastes. Prosjektene dine er trygge.
+Tilbake til forsiden
+Skriv inn begge maskeantallene.
+Antallene er like — ingenting å endre.
+Det er mer enn en dobling. Fordel det over to omganger.
+Du kan felle av høyst halvparten av maskene på én omgang.
+Ikke et bilde
+For stor
+Prosjekt uten navn
+Bekreft
+Dialog
+Angi «{x}»
+Slette «{x}»?
+Teller lagret
+Påminnelse lagt til
+Påminnelse lagret
+Kjøp livstidstilgang
+Pro gjenopprettet
+Fant ingen tidligere kjøp på denne Google-kontoen
+Oppskriftsside
+Alt i bruk
+Satt av — det er mer enn du har på lager
+Garn lagret
+Ingen aktivitet i denne perioden ennå.
+Fyll inn strikkeprøven for å se resultatet.
+Fyll inn alle tre tallene.
+Fyll inn alle tre lengdene.
+Kopiert
+f.eks. 2
+{a} som allerede er på telefonen, erstattes med versjonen fra sikkerhetskopien.
+Slett notat
+Omganger {x}
+7 dagers gratis prøveperiode
+I går

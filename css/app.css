@@ -190,7 +190,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ---------- 9. Boş durum ---------- */
 .empty { text-align: center; padding: 48px 20px; display: grid; gap: 10px; justify-items: center; }
-.empty svg { width: 120px; height: 120px; }
+.empty > svg { width: 120px; height: 120px; }
+.empty .btn svg { width: 20px; height: 20px; }
 .empty h2 { font-size: 22px; }
 .empty p { color: var(--ink-2); max-width: 32ch; }
 
@@ -230,3 +231,10 @@ html.no-splash #splash { display: none; }
 .sp-strand-r { transform-origin: 128px 84px; animation: sp-sway 1.6s .3s ease-in-out infinite alternate-reverse; }
 @keyframes sp-sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
 @media (prefers-color-scheme: dark) { #splash { background: radial-gradient(circle at 50% 40%, #2a1d1a, #140e0d 70%); } .sp-name { color: #fbe7df; } .sp-tag { color: #d8b9ae; } }
+
+/* Uygulama hissi: bağlantı/düğme/görsellere uzun basınca tarayıcı menüsü çıkmasın, metin seçilmesin.
+   Yazı alanları ve seçilebilir metinler (.selectable, pre) bundan muaf. */
+html { -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+a, button, img, svg, label, [role=button], .card, .kpi, nav, header { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+img { -webkit-user-drag: none; }
+input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: default; -webkit-user-select: text; user-select: text; }
