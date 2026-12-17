@@ -6,7 +6,7 @@ import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.1.2';
+export const VERSION = '1.1.3';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
