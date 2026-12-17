@@ -865,3 +865,4 @@ Loopkeeper Pro
 第 {x} 行
 7 天免费试用
 昨天
+{a}%

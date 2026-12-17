@@ -865,3 +865,4 @@ Radera anteckning
 Varv {x}
 7 dagars gratis provperiod
 I går
+{a} %

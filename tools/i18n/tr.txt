@@ -865,3 +865,4 @@ Notu sil
 {x}. sıralar
 7 gün ücretsiz deneme
 Dün
+%{a}

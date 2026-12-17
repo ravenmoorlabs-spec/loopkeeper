@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "{x}. sıralar",
  "7-day free trial": "7 gün ücretsiz deneme",
  "Yesterday": "Dün",
+ "{a}%": "%{a}",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

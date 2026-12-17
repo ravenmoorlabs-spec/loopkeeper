@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Toeren {x}",
  "7-day free trial": "7 dagen gratis proberen",
  "Yesterday": "Gisteren",
+ "{a}%": "{a}%",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

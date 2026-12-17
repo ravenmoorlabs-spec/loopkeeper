@@ -865,3 +865,4 @@ Excluir nota
 Carreiras {x}
 Teste grátis de 7 dias
 Ontem
+{a}%

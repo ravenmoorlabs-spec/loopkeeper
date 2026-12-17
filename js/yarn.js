@@ -25,8 +25,8 @@ export const YD = 1.09361;
 // metre → "760 m" / "1.2 km" ya da "831 yd"
 export function fmtLen(m, compact = false) {
   if (!m) return units() === 'imperial' ? '0 yd' : '0 m';
-  if (units() === 'imperial') { const yd = m * YD; return compact && yd >= 1000 ? (yd / 1000).toFixed(1).replace('.0', '') + 'k yd' : Math.round(yd).toLocaleString(locale()) + ' yd'; }
-  return m >= (compact ? 1000 : 10000) ? (m / 1000).toFixed(1).replace('.0', '') + ' km' : Math.round(m).toLocaleString(locale()) + ' m';
+  if (units() === 'imperial') { const yd = m * YD; return compact && yd >= 1000 ? (Math.round(yd / 100) / 10).toLocaleString(locale()) + 'k yd' : Math.round(yd).toLocaleString(locale()) + ' yd'; }
+  return m >= (compact ? 1000 : 10000) ? (Math.round(m / 100) / 10).toLocaleString(locale()) + ' km' : Math.round(m).toLocaleString(locale()) + ' m';
 }
 // Formdaki "çile başına uzunluk" alanı kullanıcının birimiyle gösterilir
 export const lenToInput = m => m ? Math.round(units() === 'imperial' ? m * YD : m) : '';

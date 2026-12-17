@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Řady {x}",
  "7-day free trial": "7denní zkušební verze zdarma",
  "Yesterday": "Včera",
+ "{a}%": "{a} %",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

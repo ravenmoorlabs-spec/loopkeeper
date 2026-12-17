@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Kerrokset {x}",
  "7-day free trial": "7 päivän ilmainen kokeilu",
  "Yesterday": "Eilen",
+ "{a}%": "{a} %",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

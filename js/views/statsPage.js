@@ -105,14 +105,14 @@ export async function renderStats(root) {
   const crochet = projects.reduce((s, p) => s + (p.craft === 'crochet' ? p.timeSpent || 0 : 0), 0);
   const share = life.ms ? Math.round(crochet / life.ms * 100) : 0;
   $('#life', root).innerHTML = `
-    <div class="kpi"><b>${life.r.toLocaleString('en-US')}</b><span class="kpi-l">rows counted</span></div>
+    <div class="kpi"><b>${life.r.toLocaleString(locale())}</b><span class="kpi-l">rows counted</span></div>
     <div class="kpi"><b>${hoursText(life.ms)}</b><span class="kpi-l">total time</span></div>
     <div class="kpi"><b>${done.length}</b><span class="kpi-l">projects finished</span></div>
     <div class="kpi"><b>${done.length ? hoursText(done.reduce((s, p) => s + (p.timeSpent || 0), 0) / done.length) : '—'}</b><span class="kpi-l">per finished project</span></div>
-    <div class="card split">
+    ${life.ms ? `<div class="card split">
       <div class="split-bar"><i style="width:${share}%"></i></div>
       <div class="split-leg"><span><i class="lg used"></i>Crochet ${share}%</span><span><i class="lg knit"></i>Knitting ${100 - share}%</span></div>
-    </div>`;
+    </div>` : ''}`;
 
   $('#period', root).onclick = e => {
     const b = e.target.closest('[data-p]'); if (!b) return;

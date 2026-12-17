@@ -4,7 +4,7 @@ import { esc, $, $$, toast } from '../ui.js';
 import { prefs } from '../db.js';
 import { isPro } from '../pro.js';
 import { TERMS as GLOSS, SYMBOLS } from '../glossary.js';
-import { td } from '../i18n.js';
+import { td, fmtNum, fmtPct } from '../i18n.js';
 import { plan, PLAN_ITEMS, STITCHES } from '../calc.js';
 import { WEIGHTS } from '../yarn.js';
 import { newProject } from '../model.js';
@@ -122,14 +122,14 @@ function renderTool(root, t) {
         <div class="grid2">${field('ns', 'Skeins called for', 5)}${field('nl', `Length per skein (${L})`, 200)}</div>
         <p class="tiny">Your yarn:</p>
         ${field('yl', `Length per skein (${L})`, 150)}
-        <label class="field"><span>Safety margin</span><select class="input select" id="mg"><option value="0">None</option><option value="5">5%</option><option value="10" selected>10%</option><option value="15">15%</option></select></label>
+        <label class="field"><span>Safety margin</span><select class="input select" id="mg"><option value="0">None</option><option value="5">${fmtPct(5)}</option><option value="10" selected>${fmtPct(10)}</option><option value="15">${fmtPct(15)}</option></select></label>
         ${result('r')}
         <p class="tiny">Swap yarns of the same weight and check your gauge with a swatch. Buy from one dye lot if you can.</p>
       </div>`);
     const calc = () => {
       const r = substitute(num($('#ns', root)), num($('#nl', root)), num($('#yl', root)), +$('#mg', root).value);
-      $('#r', root).innerHTML = r ? `<div class="big-res"><div><b>${r.buy}</b><span>skeins to buy</span></div><div><b>${Math.round(r.total).toLocaleString('en-US')}</b><span>${L} needed in total</span></div></div>
-        <p class="tiny">${r.exact.toFixed(1)} skeins exactly, rounded up with your margin.</p>` : '<p class="tiny">Fill in all three lengths.</p>';
+      $('#r', root).innerHTML = r ? `<div class="big-res"><div><b>${r.buy}</b><span>skeins to buy</span></div><div><b>${fmtNum(Math.round(r.total))}</b><span>${L} needed in total</span></div></div>
+        <p class="tiny">${fmtNum(Math.round(r.exact * 10) / 10)} skeins exactly, rounded up with your margin.</p>` : '<p class="tiny">Fill in all three lengths.</p>';
     };
     page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
   }
@@ -162,7 +162,7 @@ function renderTool(root, t) {
       const k = card.dataset.k, v = num($('[data-in]', card)), from = $('[data-from]', card).value;
       $('[data-out]', card).innerHTML = CONVERT[k].units.filter(([u]) => u !== from).map(([u]) => {
         const r = convert(k, v, from, u);
-        return `<div><b>${r == null ? '—' : (Math.round(r * 100) / 100).toLocaleString('en-US')}</b><span>${u}</span></div>`;
+        return `<div><b>${r == null ? '—' : fmtNum(Math.round(r * 100) / 100)}</b><span>${u}</span></div>`;
       }).join('');
     });
     page(root).addEventListener('input', calc); page(root).addEventListener('change', calc); calc();
@@ -171,7 +171,7 @@ function renderTool(root, t) {
   if (t.id === 'planner') {
     const m = metric(), U = m ? 'cm' : 'in', toCm = v => m ? v : v * 2.54, fromCm = v => m ? v : v / 2.54;
     const st = { item: 'scrubber', craft: 'knit', stitch: 'garter', weight: 'worsted', own: false };
-    const fmt = v => (Math.round(v * 10) / 10).toLocaleString();
+    const fmt = v => fmtNum(Math.round(v * 10) / 10);
     shell(root, t, `
       <h2 class="set-h">What are you making?</h2>
       <div class="chips pl-items">${PLAN_ITEMS.map(i => `<button class="chip ${i.id === st.item ? 'on' : ''}" data-item="${i.id}">${esc(i.label)}</button>`).join('')}</div>
@@ -276,7 +276,7 @@ function renderTool(root, t) {
         $('#pal', root).innerHTML = `
           <div class="pal-strip">${colors.map(c => `<i style="background:${c.hex};flex:${Math.max(6, c.share)}"></i>`).join('')}</div>
           <div class="pal-list">${colors.map(c => `
-            <div class="pal-row"><span class="pal-sw" style="background:${c.hex}"></span><b>${c.hex.toUpperCase()}</b><span class="tiny">${c.share}%</span>
+            <div class="pal-row"><span class="pal-sw" style="background:${c.hex}"></span><b>${c.hex.toUpperCase()}</b><span class="tiny">${fmtPct(c.share)}</span>
               <button class="btn btn-ghost small" data-copy="${c.hex}">Copy</button>
               <button class="btn btn-soft small" data-yarn="${c.hex}">Add yarn</button></div>`).join('')}</div>`;
         $$('[data-copy]', root).forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copy); toast('Copied ' + b.dataset.copy); } catch (er) { toast(b.dataset.copy); } });

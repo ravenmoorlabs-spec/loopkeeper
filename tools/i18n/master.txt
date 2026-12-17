@@ -865,3 +865,4 @@ Delete note
 Rows {x}
 7-day free trial
 Yesterday
+{a}%

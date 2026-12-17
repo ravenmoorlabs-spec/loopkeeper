@@ -865,3 +865,4 @@ Eliminar nota
 Vueltas {x}
 Prueba gratis de 7 días
 Ayer
+{a} %

@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Rangs {x}",
  "7-day free trial": "Essai gratuit de 7 jours",
  "Yesterday": "Hier",
+ "{a}%": "{a} %",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

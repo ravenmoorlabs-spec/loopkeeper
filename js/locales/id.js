@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Baris {x}",
  "7-day free trial": "Uji coba gratis 7 hari",
  "Yesterday": "Kemarin",
+ "{a}%": "{a}%",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

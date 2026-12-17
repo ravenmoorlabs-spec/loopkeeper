@@ -866,6 +866,7 @@ export default {
  "Rows {x}": "Varv {x}",
  "7-day free trial": "7 dagars gratis provperiod",
  "Yesterday": "I går",
+ "{a}%": "{a} %",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

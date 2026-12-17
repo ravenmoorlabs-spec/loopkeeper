@@ -1,3 +1,4 @@
+import { fmtPct } from './i18n.js';
 // İSTATİSTİK MOTORU: günlük aktivite kaydı, haftalık toplamlar ve seri (streak).
 // Her projede p.log = { 'YYYY-MM-DD': { r: sıra sayısı, m: milisaniye } } tutulur.
 
@@ -59,7 +60,7 @@ export function streak(projects) {
 export function delta(cur, prev) {
   if (!prev) return cur ? 'New' : '';
   const pct = Math.round((cur - prev) / prev * 100);
-  return (pct >= 0 ? '+' : '−') + Math.abs(pct) + '%';
+  return fmtPct(pct, true);
 }
 
 /* ---------- İstatistik sayfası için ek hesaplar ---------- */

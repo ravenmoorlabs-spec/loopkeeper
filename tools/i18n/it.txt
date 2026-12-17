@@ -865,3 +865,4 @@ Elimina nota
 Ferri {x}
 Prova gratuita di 7 giorni
 Ieri
+{a}%

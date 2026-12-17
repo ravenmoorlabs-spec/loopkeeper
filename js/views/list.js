@@ -1,5 +1,5 @@
 // EKRAN: Projeler listesi — arama, durum filtresi, sıralama ve proje kartları.
-import { td } from '../i18n.js';
+import { td, fmtPct } from '../i18n.js';
 import { allProjects, photoUrl, prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, STATUS, CRAFT, pill, timeAgo, fmtDuration, coverArt, actionMenu } from '../ui.js';
@@ -85,7 +85,7 @@ function gridCard(p) {
     <div class="pcard-body">
       <h3>${esc(p.name)}</h3>
       <p class="tiny">${esc(td(CRAFT[p.craft]?.label || ''))} · ${p.status === 'done' ? td('Finished') : timeAgo(p.lastWorkedAt)}</p>
-      <div class="pfoot">${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}"><i style="width:${pct}%"></i></div><p class="pmeta"><b>Row ${p.counter.rows}</b><span>${pct}%</span></p>`
+      <div class="pfoot">${pct !== null ? `<div class="meter ${p.status === 'done' ? 'done' : ''}"><i style="width:${pct}%"></i></div><p class="pmeta"><b>Row ${p.counter.rows}</b><span>${fmtPct(pct)}</span></p>`
         : `<p class="pmeta"><b>Row ${p.counter.rows}</b><span>${fmtDuration(totalTime(p))}</span></p>`}</div>
     </div>
   </a>`;
@@ -101,7 +101,7 @@ function rowCard(p) {
       <h3>${esc(p.name)}</h3>
       <p class="tiny"><span class="sdot ${p.status}"></span>${STATUS[p.status]?.label || ''} · Row ${p.counter.rows}${p.counter.goal ? ` of ${p.counter.goal}` : ''}</p>
     </div>
-    ${pct !== null ? `<span class="ring" style="--p:${pct}"><span>${pct}%</span></span>` : icon('chev', 'class="ic-more"')}
+    ${pct !== null ? `<span class="ring" style="--p:${pct}"><span>${fmtPct(pct)}</span></span>` : icon('chev', 'class="ic-more"')}
   </a>`;
 }
 

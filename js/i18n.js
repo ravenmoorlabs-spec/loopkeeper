@@ -54,6 +54,8 @@ export function tn(key, n, vars = {}) {
 }
 export const lang = (speech = false) => speech ? (LANGS.find(x => x[0] === current)?.[2] || 'en-US') : current;
 export const fmtNum = n => Number(n).toLocaleString(current);
+// 38 → "%38" (tr), "38 %" (de), "38%" (en)
+export const fmtPct = (n, sign = false) => { try { return new Intl.NumberFormat(current, { style: 'percent', maximumFractionDigits: 0, signDisplay: sign ? 'always' : 'auto' }).format(n / 100).replace('-', '−'); } catch (e) { return (sign && n > 0 ? '+' : '') + n + '%'; } };
 export const locale = () => (current === 'zh' ? 'zh-CN' : current === 'nb' ? 'nb-NO' : current);
 // İngilizce metnin seçili dildeki karşılığı (yoksa kendisi) — arama gibi yerlerde kullanılır
 export const td = s => tr(s) ?? s;
