@@ -34,7 +34,7 @@ import { NAV_ICONS } from './navicons.js';
 const SPLASH_AT = performance.now();
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
-  // Yeni sürüm yüzünden sayfa kendini yenilediyse animasyonu ikinci kez gösterme
+  // Uygulama kendini yenilediyse (ör. dil değişimi) animasyonu ikinci kez gösterme
   let skip = false; try { skip = sessionStorage.getItem('lks-skip-splash') === '1'; sessionStorage.removeItem('lks-skip-splash'); } catch (e) {}
   if (navigator.webdriver || skip) { sp.remove(); return; }
   sp.addEventListener('click', () => closeSplash(sp));
@@ -156,14 +156,7 @@ async function clearSamplesOnce() {
 
 // İnternetsiz çalışma (service worker)
 if ('serviceWorker' in navigator) {
-  // Yeni sürüm yüklendiğinde sayfayı bir kez yenile: kullanıcı eski sürümde takılı kalmasın
-  const hadController = !!navigator.serviceWorker.controller;
-  let reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloaded) return;
-    reloaded = true;
-    try { sessionStorage.setItem('lks-skip-splash', '1'); } catch (e) {}
-    location.reload();
-  });
+  // Yenileme gerekmez: service worker dosyaları her açılışta ağdan en güncel haliyle getirir.
+  // (Eskiden yeni sürüm gelince sayfa yenileniyordu; bu, açılış animasyonunun ikinci kez görünmesine yol açıyordu.)
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
 }

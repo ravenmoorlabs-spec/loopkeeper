@@ -188,5 +188,5 @@ function pickLanguage() {
       ${LANGS.map(([c, n]) => `<button class="lang-opt ${cur === c ? 'on' : ''}" data-l="${c}" lang="${c}" translate="no"><span class="grow">${esc(n)}</span>${cur === c ? icon('check') : ''}</button>`).join('')}
     </div>
     <p class="tiny" style="margin-top:12px">Translations are new — tell us if something reads oddly.</p>`, { label: 'Language' });
-  s.el.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; prefs.set('lang', b.dataset.l); location.reload(); };
+  s.el.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; prefs.set('lang', b.dataset.l); try { sessionStorage.setItem('lks-skip-splash', '1'); } catch (x) {} location.reload(); };
 }
