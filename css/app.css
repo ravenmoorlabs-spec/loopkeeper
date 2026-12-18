@@ -14,23 +14,23 @@
 :root {
   color-scheme: light dark;
   /* Marka: tek vurgu rengi (mercan), geri kalan her şey nötr */
-  --coral: light-dark(#ef5a3c, #ff7254);
-  --coral-deep: light-dark(#d4452a, #ff8b71);
-  --coral-soft: light-dark(#fdeee9, #2e1a16);
+  --coral: #ef5a3c;
+  --coral-deep: #d4452a;
+  --coral-soft: #fdeee9;
   --sun: #f5b82e;
-  --sun-soft: light-dark(#fdf5e1, #2b2414);
-  --sage: light-dark(#1f8a5f, #4fcf96);
-  --sage-soft: light-dark(#e7f5ee, #12261d);
-  --sky: light-dark(#2f63d6, #7ea2ff);
-  --sky-soft: light-dark(#ebf0fd, #151d33);
+  --sun-soft: #fdf5e1;
+  --sage: #1f8a5f;
+  --sage-soft: #e7f5ee;
+  --sky: #2f63d6;
+  --sky-soft: #ebf0fd;
   /* Zemin ve yazı: soğuk nötr griler */
-  --bg: light-dark(#f6f6f7, #0b0b0e);
-  --surface: light-dark(#ffffff, #16161b);
-  --surface-2: light-dark(#f0f0f2, #202027);
-  --ink: light-dark(#111114, #f4f4f6);
-  --ink-2: light-dark(#585863, #a5a5b1);
-  --ink-3: light-dark(#8e8e99, #6e6e7a);
-  --line: light-dark(#e6e6ea, #26262e);
+  --bg: #f6f6f7;
+  --surface: #ffffff;
+  --surface-2: #f0f0f2;
+  --ink: #111114;
+  --ink-2: #585863;
+  --ink-3: #8e8e99;
+  --line: #e6e6ea;
   /* Ölçüler */
   --r-sm: 8px; --r: 12px; --r-lg: 18px; --r-xl: 26px;
   --shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(17,17,20,.04);
@@ -39,6 +39,46 @@
   --safe-b: env(safe-area-inset-bottom, 0px);
   --font-display: "Inter", system-ui, -apple-system, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --sun-ink: #8a6500; --sun-ink2: #a66f00; --sun-ink3: #8a5c00;
+}
+/* Koyu tema değerleri. light-dark() yerine klasik yöntem: eski Chrome/WebView sürümlerinde de çalışır. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+  --coral: #ff7254;
+  --coral-deep: #ff8b71;
+  --coral-soft: #2e1a16;
+  --sun-soft: #2b2414;
+  --sage: #4fcf96;
+  --sage-soft: #12261d;
+  --sky: #7ea2ff;
+  --sky-soft: #151d33;
+  --bg: #0b0b0e;
+  --surface: #16161b;
+  --surface-2: #202027;
+  --ink: #f4f4f6;
+  --ink-2: #a5a5b1;
+  --ink-3: #6e6e7a;
+  --line: #26262e;
+  --sun-ink: #ffd66b; --sun-ink2: var(--sun); --sun-ink3: var(--sun);
+  }
+}
+:root[data-theme=dark] {
+  --coral: #ff7254;
+  --coral-deep: #ff8b71;
+  --coral-soft: #2e1a16;
+  --sun-soft: #2b2414;
+  --sage: #4fcf96;
+  --sage-soft: #12261d;
+  --sky: #7ea2ff;
+  --sky-soft: #151d33;
+  --bg: #0b0b0e;
+  --surface: #16161b;
+  --surface-2: #202027;
+  --ink: #f4f4f6;
+  --ink-2: #a5a5b1;
+  --ink-3: #6e6e7a;
+  --line: #26262e;
+  --sun-ink: #ffd66b; --sun-ink2: var(--sun); --sun-ink3: var(--sun);
 }
 :root[data-theme=light] { color-scheme: light; }
 :root[data-theme=dark] { color-scheme: dark; }
@@ -97,7 +137,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   color: var(--ink); flex: none;
 }
 .icon-btn svg { width: 22px; height: 22px; }
-.icon-btn.on-photo { background: color-mix(in srgb, var(--surface) 78%, transparent); color: var(--ink); backdrop-filter: blur(12px); box-shadow: var(--shadow); }
+.icon-btn.on-photo { background: var(--surface); background: color-mix(in srgb, var(--surface) 78%, transparent); color: var(--ink); backdrop-filter: blur(12px); box-shadow: var(--shadow); }
 .icon-btn.on-photo svg { width: 20px; height: 20px; }
 .fab {
   position: fixed; right: max(16px, calc(50% - 344px)); bottom: calc(var(--nav-h) + var(--safe-b) + 16px);
@@ -116,7 +156,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .st-active { background: var(--coral-soft); color: var(--coral-deep); }
 .st-planned { background: var(--sky-soft); color: var(--sky); }
-.st-paused { background: var(--sun-soft); color: light-dark(#8a6500, #ffd66b); }
+.st-paused { background: var(--sun-soft); color: var(--sun-ink); }
 .st-done { background: var(--sage-soft); color: var(--sage); }
 .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 2px 0 4px; margin: 0 -16px; padding-inline: 16px; }
 .chips::-webkit-scrollbar { display: none; }
@@ -137,7 +177,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
   transition: border-color .15s, box-shadow .15s;
 }
-.input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--ink-2); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 8%, transparent); }
+.input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--ink-2); box-shadow: 0 0 0 4px rgba(128,128,128,.18); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 8%, transparent); }
 .textarea { min-height: 140px; resize: vertical; line-height: 1.55; }
 .search { position: relative; }
 .search svg { position: absolute; left: 14px; top: 50%; translate: 0 -50%; width: 20px; color: var(--ink-3); pointer-events: none; }
@@ -153,7 +193,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .nav {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
   height: calc(var(--nav-h) + var(--safe-b)); padding-bottom: var(--safe-b);
-  background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(14px);
+  background: var(--surface); background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(14px);
   border-top: 1px solid var(--line);
   display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
 }
