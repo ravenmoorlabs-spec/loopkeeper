@@ -21,20 +21,20 @@
   --sun-soft: #fdf5e1;
   --sage: #1f8a5f;
   --sage-soft: #e7f5ee;
-  --sky: #2f63d6;
-  --sky-soft: #ebf0fd;
-  /* Zemin ve yazı: soğuk nötr griler */
-  --bg: #f6f6f7;
+  --sky: #7a55c9;
+  --sky-soft: #f2edfb;
+  /* Zemin ve yazı: sıcak krem ve gül kurusu tonları */
+  --bg: #faf6f3;
   --surface: #ffffff;
-  --surface-2: #f0f0f2;
-  --ink: #111114;
-  --ink-2: #585863;
-  --ink-3: #8e8e99;
-  --line: #e6e6ea;
+  --surface-2: #f5eeea;
+  --ink: #1e1614;
+  --ink-2: #6b5b57;
+  --ink-3: #9b8b86;
+  --line: #efe4de;
   /* Ölçüler */
   --r-sm: 8px; --r: 12px; --r-lg: 18px; --r-xl: 26px;
-  --shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(17,17,20,.04);
-  --shadow-lg: 0 24px 48px -16px rgba(17,17,20,.35), 0 0 0 1px rgba(17,17,20,.04);
+  --shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(60,30,25,.05);
+  --shadow-lg: 0 24px 48px -16px rgba(17,17,20,.35), 0 0 0 1px rgba(60,30,25,.05);
   --nav-h: 66px;
   --safe-b: env(safe-area-inset-bottom, 0px);
   --font-display: "Inter", system-ui, -apple-system, sans-serif;
@@ -46,38 +46,38 @@
   :root:not([data-theme=light]) {
   --coral: #ff7254;
   --coral-deep: #ff8b71;
-  --coral-soft: #2e1a16;
-  --sun-soft: #2b2414;
+  --coral-soft: #3a2220;
+  --sun-soft: #2e2418;
   --sage: #4fcf96;
-  --sage-soft: #12261d;
-  --sky: #7ea2ff;
-  --sky-soft: #151d33;
-  --bg: #0b0b0e;
-  --surface: #16161b;
-  --surface-2: #202027;
-  --ink: #f4f4f6;
-  --ink-2: #a5a5b1;
-  --ink-3: #6e6e7a;
-  --line: #26262e;
+  --sage-soft: #1c2620;
+  --sky: #c4a8ff;
+  --sky-soft: #2c2235;
+  --bg: #1a1315;
+  --surface: #281d20;
+  --surface-2: #34262a;
+  --ink: #f8f1ef;
+  --ink-2: #c9b4b8;
+  --ink-3: #927d84;
+  --line: #3e2f34;
   --sun-ink: #ffd66b; --sun-ink2: var(--sun); --sun-ink3: var(--sun);
   }
 }
 :root[data-theme=dark] {
   --coral: #ff7254;
   --coral-deep: #ff8b71;
-  --coral-soft: #2e1a16;
-  --sun-soft: #2b2414;
+  --coral-soft: #3a2220;
+  --sun-soft: #2e2418;
   --sage: #4fcf96;
-  --sage-soft: #12261d;
-  --sky: #7ea2ff;
-  --sky-soft: #151d33;
-  --bg: #0b0b0e;
-  --surface: #16161b;
-  --surface-2: #202027;
-  --ink: #f4f4f6;
-  --ink-2: #a5a5b1;
-  --ink-3: #6e6e7a;
-  --line: #26262e;
+  --sage-soft: #1c2620;
+  --sky: #c4a8ff;
+  --sky-soft: #2c2235;
+  --bg: #1a1315;
+  --surface: #281d20;
+  --surface-2: #34262a;
+  --ink: #f8f1ef;
+  --ink-2: #c9b4b8;
+  --ink-3: #927d84;
+  --line: #3e2f34;
   --sun-ink: #ffd66b; --sun-ink2: var(--sun); --sun-ink3: var(--sun);
 }
 :root[data-theme=light] { color-scheme: light; }
@@ -270,7 +270,7 @@ html.no-splash #splash { display: none; }
 .sp-strand-l { transform-origin: 92px 84px; animation: sp-sway 1.6s ease-in-out infinite alternate; }
 .sp-strand-r { transform-origin: 128px 84px; animation: sp-sway 1.6s .3s ease-in-out infinite alternate-reverse; }
 @keyframes sp-sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
-@media (prefers-color-scheme: dark) { #splash { background: radial-gradient(circle at 50% 40%, #2a1d1a, #140e0d 70%); } .sp-name { color: #fbe7df; } .sp-tag { color: #d8b9ae; } }
+@media (prefers-color-scheme: dark) { #splash { background: radial-gradient(circle at 50% 40%, #33252a, #1a1315 70%); } .sp-name { color: #fbe7df; } .sp-tag { color: #d8b9ae; } }
 
 /* Uygulama hissi: bağlantı/düğme/görsellere uzun basınca tarayıcı menüsü çıkmasın, metin seçilmesin.
    Yazı alanları ve seçilebilir metinler (.selectable, pre) bundan muaf. */
