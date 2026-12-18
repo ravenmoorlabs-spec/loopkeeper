@@ -867,6 +867,7 @@ export default {
  "7-day free trial": "Uji coba gratis 7 hari",
  "Yesterday": "Kemarin",
  "{a}%": "{a}%",
+ "Try a sample project": "Coba proyek contoh",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

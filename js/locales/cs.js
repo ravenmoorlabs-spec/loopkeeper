@@ -867,6 +867,7 @@ export default {
  "7-day free trial": "7denní zkušební verze zdarma",
  "Yesterday": "Včera",
  "{a}%": "{a} %",
+ "Try a sample project": "Vyzkoušet ukázkový projekt",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

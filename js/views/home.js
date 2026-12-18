@@ -43,7 +43,8 @@ export async function renderHome(root) {
 
     ${current ? continueCard(current) : `
       <div class="card start-card"><h2>Start something new</h2><p class="muted">Create a project to count rows, time your sessions and keep photos and notes together.</p>
-      <a class="btn btn-accent" href="#/new">${icon('plus')}New project</a></div>`}
+      <div class="start-actions"><a class="btn btn-accent" href="#/new">${icon('plus')}New project</a>
+      <button class="btn btn-ghost" id="trySample">Try a sample project</button></div></div>`}
 
     <section class="kpis">
       ${kpi('Rows this week', wk.rows.toLocaleString(locale()), delta(wk.rows, wk.prevRows))}
@@ -103,6 +104,12 @@ export async function renderHome(root) {
         <span class="bv">${v ? txt : ''}</span><i style="height:${Math.max(h, v ? 6 : 2)}%"></i><span class="bl">${i === 6 ? 'Today' : label}</span></div>`;
     }).join('');
     $('#chartNote', root).textContent = wk.activeDays ? `Active on ${wk.activeDays} of the last 7 days` : 'Count a row or start the timer to fill this chart';
+  };
+  const tryBtn = $('#trySample', root);
+  if (tryBtn) tryBtn.onclick = async () => {
+    tryBtn.disabled = true;
+    const { addTrySample } = await import('../model.js');
+    location.hash = '#/project/' + await addTrySample();
   };
   $('#metric', root).onclick = e => {
     const b = e.target.closest('[data-m]'); if (!b) return;

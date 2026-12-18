@@ -113,6 +113,24 @@ async def fresh_install_empty(b):
         return c.errors
 
 @test
+async def try_sample_project(b):
+    """Empty home offers an optional sample project; it opens with counters at zero and doesn't use the free slot."""
+    async with Ctx(b, demo=False) as c:
+        await c.boot(); await c.go('#/home', 1200)
+        await c.pg.click('#trySample'); await c.pg.wait_for_selector('#plus', timeout=8000); await c.pg.wait_for_timeout(1500)
+        check('#/project/' in c.pg.url, 'did not open project: ' + c.pg.url)
+        rows = (await c.pg.locator('#rows').first.text_content() or '').strip() if await c.pg.locator('#rows').count() else '0'
+        check(rows.startswith('0'), 'sample rows not zero: %r' % rows)
+        p = await c.pg.evaluate("(async()=>{const m=await import('./js/db.js');const ps=await m.allProjects();return ps.map(p=>({s:p.sample,r:p.counter.rows,ph:p.photoIds.length,pat:(p.patterns||[]).length}))})()")
+        check(len(p) == 1 and p[0]['s'] and p[0]['r'] == 0, 'bad sample: %r' % p)
+        check(p[0]['ph'] >= 1 and p[0]['pat'] == 1, 'sample photos/pattern missing: %r' % p)
+        await c.go('#/home', 1200)
+        nums = [ (await c.pg.locator('.kpi b').nth(i).text_content() or '') for i in range(await c.pg.locator('.kpi b').count()) ]
+        check(all(re.match(r'^\s*0', n) for n in nums), 'KPIs not zero after sample: %r' % nums)
+        check(await c.pg.evaluate("(async()=>{const m=await import('./js/pro.js');return m.canAddProject()})()"), 'sample used the free project slot')
+        return c.errors
+
+@test
 async def legacy_samples_cleared(b):
     """Testers who installed an older version get the old sample data removed once."""
     async with Ctx(b) as c:

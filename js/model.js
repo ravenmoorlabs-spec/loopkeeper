@@ -194,3 +194,27 @@ export async function migrateSampleFlag() {
   }
   prefs.set('sample-flag-v1', true);
 }
+
+// "Örnek projeyle dene": boş başlangıçta kullanıcı isterse tek bir örnek proje ekler.
+// Sayaçlar sıfırdan başlar; fotoğraflar ve kalıp internet varsa eklenir. Kullanıcı istediği zaman silebilir.
+export async function addTrySample() {
+  const existing = (await allProjects()).find(p => p.sample && p.name === 'Granny square blanket');
+  if (existing) return existing.id;
+  const p = newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', tool: '5 mm hook', yarn: 'Chunky acrylic, 6 colours',
+    tags: ['blanket'], sample: true, startDate: today(), notes: 'Sample project. Change colour every 4 rows.\nJoin squares with slip stitch.',
+    counter: { rows: 0, stitches: 0, goal: 48, history: [] } });
+  p.counters = [newCounter({ name: 'Colour stripe', mode: 'repeat', size: 4, value: 0, reps: 0, linked: true }), newCounter({ name: 'Squares joined', goal: 24, value: 0 })];
+  p.reminders = [newReminder({ text: 'Change colour', every: 4, from: 4 })];
+  await putProject(p);
+  try {
+    const { addPhoto } = await import('./db.js');
+    for (const f of SAMPLE_PHOTOS['Granny square blanket'] || []) {
+      const res = await fetch(`samples/${f}.jpg`); if (!res.ok) throw new Error('offline');
+      const ph = await addPhoto(p.id, await res.blob()); p.photoIds.push(ph.id);
+    }
+    p.coverId = p.photoIds[0]; await putProject(p);
+    prefs.set('sample-pattern-v1', false);
+    const { addSamplePattern } = await import('./patterns.js'); await addSamplePattern();
+  } catch (e) { /* internet yoksa örnek fotoğrafsız kalır */ }
+  return p.id;
+}

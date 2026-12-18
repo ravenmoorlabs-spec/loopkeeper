@@ -867,6 +867,7 @@ export default {
  "7-day free trial": "7 dagen gratis proberen",
  "Yesterday": "Gisteren",
  "{a}%": "{a}%",
+ "Try a sample project": "Probeer een voorbeeldproject",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -866,3 +866,4 @@ Rzędy {x}
 7 dni za darmo
 Wczoraj
 {a}%
+Wypróbuj przykładowy projekt

@@ -867,6 +867,7 @@ export default {
  "7-day free trial": "Prueba gratis de 7 días",
  "Yesterday": "Ayer",
  "{a}%": "{a} %",
+ "Try a sample project": "Probar un proyecto de ejemplo",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
