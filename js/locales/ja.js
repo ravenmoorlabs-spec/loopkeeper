@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "鎖編みを{a}目編み、針から3目めに編み入れる。",
  "Single crochet (US) · double crochet (UK)": "細編み",
  "Double crochet (US) · treble (UK)": "長編み",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "新規登録の方は7日間無料、その後は年額{price}。Google Playで解約するまで毎年自動更新されます。無料期間中に解約すれば料金はかかりません。",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Proなしでも、プロジェクト3件・PDF編み図1件・毛糸5件まで、段数カウンター、タイマー、基本ツールを使えます。",
+ "Unlimited PDF patterns": "PDF編み図が無制限",
+ "Add every pattern you own and pin a chart key while you work": "手持ちの編み図をすべて追加し、作業中は記号表を固定表示",
+ "Full stash & all calculators": "毛糸ストック無制限と全計算ツール",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "すべての毛糸を管理し、ゲージ・増減目・代替毛糸・配色ツールも使えます",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

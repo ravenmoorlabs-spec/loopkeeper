@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "钩 {a} 个锁针，从钩针数第 3 个锁针开始钩。",
  "Single crochet (US) · double crochet (UK)": "短针",
  "Double crochet (US) · treble (UK)": "长针",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "新订阅用户可免费试用 7 天，之后每年 {price}。在 Google Play 中取消前每年自动续订。试用结束前取消则不会扣费。",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "不开通 Pro 也可使用最多 3 个项目、1 份 PDF 图解和 5 种毛线，以及行数计数器、计时器和基础工具。",
+ "Unlimited PDF patterns": "无限 PDF 图解",
+ "Add every pattern you own and pin a chart key while you work": "添加所有图解，编织时还能固定符号说明",
+ "Full stash & all calculators": "完整库存与全部计算器",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "管理每团毛线，还能使用密度、加减针、毛线替换和配色工具",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

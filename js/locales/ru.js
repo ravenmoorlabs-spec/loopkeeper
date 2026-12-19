@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Свяжите {a} воздушных петель и начните с 3-й петли от крючка.",
  "Single crochet (US) · double crochet (UK)": "Столбик без накида",
  "Double crochet (US) · treble (UK)": "Столбик с накидом",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Для новых подписчиков 7 дней бесплатно, затем {price} в год. Продлевается автоматически каждый год, пока вы не отмените подписку в Google Play. Отмените до конца пробного периода — и платы не будет.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Без Pro можно пользоваться до 3 проектов, 1 PDF-схемой и 5 мотками пряжи, а также счётчиком рядов, таймером и базовыми инструментами.",
+ "Unlimited PDF patterns": "Неограниченные PDF-схемы",
+ "Add every pattern you own and pin a chart key while you work": "Добавляйте все свои схемы и закрепляйте легенду во время работы",
+ "Full stash & all calculators": "Весь запас пряжи и все калькуляторы",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Учёт каждого мотка, а также плотность вязания, прибавки/убавки, замена пряжи и палитра",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

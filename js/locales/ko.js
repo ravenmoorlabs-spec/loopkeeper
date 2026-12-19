@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "사슬 {a}코를 뜨고 바늘에서 세 번째 사슬부터 뜨세요.",
  "Single crochet (US) · double crochet (UK)": "짧은뜨기",
  "Double crochet (US) · treble (UK)": "한길긴뜨기",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "신규 구독자는 7일 무료, 이후 연 {price}입니다. Google Play에서 취소할 때까지 매년 자동 갱신됩니다. 체험 기간이 끝나기 전에 취소하면 요금이 청구되지 않습니다.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Pro 없이도 프로젝트 3개, PDF 도안 1개, 실 5개까지 단 카운터, 타이머, 기본 도구와 함께 사용할 수 있어요.",
+ "Unlimited PDF patterns": "PDF 도안 무제한",
+ "Add every pattern you own and pin a chart key while you work": "가진 도안을 모두 추가하고 작업 중에 기호표를 고정해 두세요",
+ "Full stash & all calculators": "실 보관함 무제한과 모든 계산기",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "모든 실타래를 관리하고 게이지, 늘림/줄임, 대체 실, 팔레트 도구까지 사용하세요",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

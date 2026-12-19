@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Virkkaa {a} ketjusilmukkaa ja aloita koukusta lukien 3. ketjusilmukkaan.",
  "Single crochet (US) · double crochet (UK)": "Kiinteä silmukka",
  "Double crochet (US) · treble (UK)": "Pylväs",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Uusille tilaajille 7 päivää ilmaiseksi, sen jälkeen {price} vuodessa. Uusiutuu automaattisesti vuosittain, kunnes perut sen Google Playssa. Jos perut ennen kokeilun loppua, sinua ei veloiteta.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Ilman Prota voit silti käyttää enintään 3 projektia, 1 PDF-ohjetta ja 5 lankaa sekä kerroslaskuria, ajastinta ja perustyökaluja.",
+ "Unlimited PDF patterns": "Rajattomasti PDF-ohjeita",
+ "Add every pattern you own and pin a chart key while you work": "Lisää kaikki ohjeesi ja kiinnitä kaavion selite työskennellessä",
+ "Full stash & all calculators": "Koko varasto ja kaikki laskurit",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

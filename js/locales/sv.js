@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Virka {a} luftmaskor och börja i 3:e luftmaskan från nålen.",
  "Single crochet (US) · double crochet (UK)": "Fast maska",
  "Double crochet (US) · treble (UK)": "Stolpe",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Gratis i 7 dagar för nya prenumeranter, sedan {price} per år. Förnyas automatiskt varje år tills du avslutar i Google Play. Avslutar du innan provperioden är slut debiteras du inte.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Utan Pro kan du fortfarande använda upp till 3 projekt, 1 PDF-mönster och 5 garner, med varvräknare, timer och grundläggande verktyg.",
+ "Unlimited PDF patterns": "Obegränsat med PDF-mönster",
+ "Add every pattern you own and pin a chart key while you work": "Lägg till alla dina mönster och fäst en diagramförklaring medan du arbetar",
+ "Full stash & all calculators": "Hela garnlagret och alla räknare",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och färgpalett",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

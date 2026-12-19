@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Uháčkujte {a} řetízkových ok a začněte do 3. oka od háčku.",
  "Single crochet (US) · double crochet (UK)": "Krátký sloupek",
  "Double crochet (US) · treble (UK)": "Dlouhý sloupek",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Pro nové předplatitele 7 dní zdarma, poté {price} ročně. Obnovuje se automaticky každý rok, dokud ho nezrušíte v Google Play. Když zrušíte před koncem zkušební doby, nic nezaplatíte.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "I bez Pro můžete používat až 3 projekty, 1 PDF návod a 5 přízí s počítadlem řad, časovačem a základními nástroji.",
+ "Unlimited PDF patterns": "Neomezené PDF návody",
+ "Add every pattern you own and pin a chart key while you work": "Přidejte všechny své návody a připněte si legendu ke schématu",
+ "Full stash & all calculators": "Celá zásoba a všechny kalkulačky",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubírání, náhradu příze a paletu",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Buat {a} rantai, lalu mulai di rantai ke-3 dari hakpen.",
  "Single crochet (US) · double crochet (UK)": "Tusuk tunggal",
  "Double crochet (US) · treble (UK)": "Tusuk tiang",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Gratis 7 hari untuk pelanggan baru, lalu {price} per tahun. Diperpanjang otomatis setiap tahun sampai kamu membatalkan di Google Play. Batalkan sebelum masa uji coba berakhir agar tidak ditagih.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Tanpa Pro kamu tetap bisa memakai hingga 3 proyek, 1 pola PDF, dan 5 benang, dengan penghitung baris, timer, dan alat dasar.",
+ "Unlimited PDF patterns": "Pola PDF tanpa batas",
+ "Add every pattern you own and pin a chart key while you work": "Tambahkan semua polamu dan sematkan keterangan diagram saat bekerja",
+ "Full stash & all calculators": "Stok lengkap & semua kalkulator",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang, dan palet",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Hekle {a} luftmasker og begynn i 3. luftmaske fra nålen.",
  "Single crochet (US) · double crochet (UK)": "Fastmaske",
  "Double crochet (US) · treble (UK)": "Stav",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Gratis i 7 dager for nye abonnenter, deretter {price} per år. Fornyes automatisk hvert år til du sier opp i Google Play. Sier du opp før prøveperioden er over, blir du ikke belastet.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Uten Pro kan du fortsatt bruke opptil 3 prosjekter, 1 PDF-oppskrift og 5 garn, med omgangsteller, tidtaker og grunnleggende verktøy.",
+ "Unlimited PDF patterns": "Ubegrensede PDF-oppskrifter",
+ "Add every pattern you own and pin a chart key while you work": "Legg til alle oppskriftene dine og fest en diagramforklaring mens du jobber",
+ "Full stash & all calculators": "Hele garnlageret og alle kalkulatorer",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Hold oversikt over hvert nøste, pluss strikkefasthet, økning/felling, garnerstatning og fargepalett",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

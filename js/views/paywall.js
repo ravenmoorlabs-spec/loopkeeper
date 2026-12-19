@@ -14,8 +14,8 @@ const REASONS = {
 const PERKS = [
   ['projects', 'Unlimited projects', 'Keep every work in progress, finished piece and idea'],
   ['sort', 'Unlimited counters & reminders', 'Repeats, linked counters and row alerts for complex patterns'],
-  ['note', 'Pattern reader', 'Open PDF patterns with a row highlighter and notes'],
-  ['stash', 'Yarn stash & tools', 'Track every skein and use the knitting calculators'],
+  ['note', 'Unlimited PDF patterns', 'Add every pattern you own and pin a chart key while you work'],
+  ['stash', 'Full stash & all calculators', 'Track every skein, plus gauge, increase/decrease, substitution and palette tools'],
   ['stats', 'Full stats & backups', 'Your crafting history, streaks and one-tap backups']
 ];
 
@@ -33,7 +33,7 @@ export async function renderPaywall(root, reason) {
   const ctaText = sku => sku === 'pro_yearly' ? 'Start 7-day free trial' : sku === 'pro_monthly' ? 'Subscribe monthly' : 'Buy lifetime access';
   const fine = sku => {
     const p = plans.find(x => x.sku === sku);
-    return sku === 'pro_yearly' ? `Free for 7 days, then ${p.price} per year. Cancel anytime in Google Play before the trial ends and you won’t be charged.`
+    return sku === 'pro_yearly' ? `Free for 7 days for new subscribers, then ${p.price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.`
       : sku === 'pro_monthly' ? `${p.price} per month. Renews automatically until you cancel in Google Play.`
       : `${p.price} once. No subscription — Pro is yours to keep.`;
   };
@@ -61,6 +61,7 @@ export async function renderPaywall(root, reason) {
 
       <button class="btn btn-accent btn-block pw-cta" id="buy">${ctaText(sel)}</button>
       <p class="tiny pw-fine" id="fine">${fine(sel)}</p>
+      <p class="tiny pw-fine pw-free">Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.</p>
       <div class="pw-links">
         <button class="link" id="restore">Restore purchases</button>
         <a class="link" href="terms.html">Terms</a>

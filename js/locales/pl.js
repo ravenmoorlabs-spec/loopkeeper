@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Zrób {a} oczek łańcuszka i zacznij w 3. oczku od szydełka.",
  "Single crochet (US) · double crochet (UK)": "Półsłupek",
  "Double crochet (US) · treble (UK)": "Słupek",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Dla nowych subskrybentów 7 dni za darmo, potem {price} rocznie. Odnawia się automatycznie co roku, dopóki nie anulujesz w Google Play. Jeśli anulujesz przed końcem okresu próbnego, nie zapłacisz.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Bez Pro nadal możesz korzystać z maks. 3 projektów, 1 wzoru PDF i 5 włóczek, z licznikiem rzędów, minutnikiem i podstawowymi narzędziami.",
+ "Unlimited PDF patterns": "Nieograniczone wzory PDF",
+ "Add every pattern you own and pin a chart key while you work": "Dodaj wszystkie swoje wzory i przypnij legendę schematu podczas pracy",
+ "Full stash & all calculators": "Pełny zapas i wszystkie kalkulatory",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Śledź każdy motek i korzystaj z narzędzi próbki, dodawania/gubienia, zamienników i palety",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

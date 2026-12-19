@@ -894,3 +894,9 @@ Turu yeniden göster
 {a} zincir çek, sonra tığdan 3. zincire örmeye başla.
 Sık iğne
 Çubuk
+Yeni abonelere 7 gün ücretsiz, sonra yıllık {price}. Google Play’den iptal edene kadar her yıl otomatik yenilenir. Deneme bitmeden iptal edersen ücret alınmaz.
+Pro olmadan da 3 projeye, 1 PDF kalıba ve 5 ipliğe kadar; sıra sayacı, zamanlayıcı ve temel araçlarla kullanmaya devam edebilirsin.
+Sınırsız PDF kalıp
+Tüm kalıplarını ekle, çalışırken şema açıklamasını sabitle
+Sınırsız stok ve tüm hesaplayıcılar
+Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan

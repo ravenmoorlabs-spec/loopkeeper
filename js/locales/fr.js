@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Faites {a} mailles en l’air, puis piquez dans la 3e maille depuis le crochet.",
  "Single crochet (US) · double crochet (UK)": "Maille serrée",
  "Double crochet (US) · treble (UK)": "Bride",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Gratuit pendant 7 jours pour les nouveaux abonnés, puis {price} par an. Renouvellement automatique chaque année jusqu’à résiliation dans Google Play. Résiliez avant la fin de l’essai et vous ne serez pas débité.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Sans Pro, tu peux utiliser jusqu’à 3 projets, 1 modèle PDF et 5 laines, avec le compteur de rangs, le minuteur et les outils de base.",
+ "Unlimited PDF patterns": "Modèles PDF illimités",
+ "Add every pattern you own and pin a chart key while you work": "Ajoute tous tes modèles et épingle la légende de la grille pendant que tu travailles",
+ "Full stash & all calculators": "Stock complet et toutes les calculatrices",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Suis chaque pelote et utilise les outils d’échantillon, augmentations/diminutions, substitution et palette",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

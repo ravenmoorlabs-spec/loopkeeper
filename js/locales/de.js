@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Häkle {a} Luftmaschen und beginne in der 3. Luftmasche ab der Nadel.",
  "Single crochet (US) · double crochet (UK)": "Feste Masche",
  "Double crochet (US) · treble (UK)": "Stäbchen",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Für neue Abonnenten 7 Tage kostenlos, danach {price} pro Jahr. Verlängert sich jährlich automatisch, bis du in Google Play kündigst. Kündigst du vor Ende des Tests, zahlst du nichts.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Auch ohne Pro kannst du bis zu 3 Projekte, 1 PDF-Anleitung und 5 Garne nutzen, mit Reihenzähler, Timer und Basiswerkzeugen.",
+ "Unlimited PDF patterns": "Unbegrenzt PDF-Anleitungen",
+ "Add every pattern you own and pin a chart key while you work": "Füge alle deine Anleitungen hinzu und hefte beim Arbeiten eine Zeichenerklärung an",
+ "Full stash & all calculators": "Ganzer Vorrat & alle Rechner",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und Farbpalette",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

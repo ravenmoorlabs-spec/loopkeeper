@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "{a} zincir çek, sonra tığdan 3. zincire örmeye başla.",
  "Single crochet (US) · double crochet (UK)": "Sık iğne",
  "Double crochet (US) · treble (UK)": "Çubuk",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Yeni abonelere 7 gün ücretsiz, sonra yıllık {price}. Google Play’den iptal edene kadar her yıl otomatik yenilenir. Deneme bitmeden iptal edersen ücret alınmaz.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Pro olmadan da 3 projeye, 1 PDF kalıba ve 5 ipliğe kadar; sıra sayacı, zamanlayıcı ve temel araçlarla kullanmaya devam edebilirsin.",
+ "Unlimited PDF patterns": "Sınırsız PDF kalıp",
+ "Add every pattern you own and pin a chart key while you work": "Tüm kalıplarını ekle, çalışırken şema açıklamasını sabitle",
+ "Full stash & all calculators": "Sınırsız stok ve tüm hesaplayıcılar",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

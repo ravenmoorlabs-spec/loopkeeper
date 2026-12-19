@@ -894,3 +894,9 @@ Näytä esittely uudelleen
 Virkkaa {a} ketjusilmukkaa ja aloita koukusta lukien 3. ketjusilmukkaan.
 Kiinteä silmukka
 Pylväs
+Uusille tilaajille 7 päivää ilmaiseksi, sen jälkeen {price} vuodessa. Uusiutuu automaattisesti vuosittain, kunnes perut sen Google Playssa. Jos perut ennen kokeilun loppua, sinua ei veloiteta.
+Ilman Prota voit silti käyttää enintään 3 projektia, 1 PDF-ohjetta ja 5 lankaa sekä kerroslaskuria, ajastinta ja perustyökaluja.
+Rajattomasti PDF-ohjeita
+Lisää kaikki ohjeesi ja kiinnitä kaavion selite työskennellessä
+Koko varasto ja kaikki laskurit
+Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja

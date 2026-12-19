@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Haak {a} lossen en begin in de 3e losse vanaf de haaknaald.",
  "Single crochet (US) · double crochet (UK)": "Vaste",
  "Double crochet (US) · treble (UK)": "Stokje",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "7 dagen gratis voor nieuwe abonnees, daarna {price} per jaar. Wordt elk jaar automatisch verlengd tot je opzegt in Google Play. Zeg je op voor het einde van de proefperiode, dan betaal je niets.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Zonder Pro kun je nog steeds tot 3 projecten, 1 pdf-patroon en 5 garens gebruiken, met toerenteller, timer en basishulpmiddelen.",
+ "Unlimited PDF patterns": "Onbeperkt pdf-patronen",
+ "Add every pattern you own and pin a chart key while you work": "Voeg al je patronen toe en zet een legenda vast terwijl je werkt",
+ "Full stash & all calculators": "Volledige voorraad en alle rekenhulpen",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en kleurpalet",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

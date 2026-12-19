@@ -895,6 +895,12 @@ export default {
  "Chain {a}, then work into the 3rd chain from the hook.": "Teje {a} cadenetas y empieza en la 3.ª cadeneta desde el ganchillo.",
  "Single crochet (US) · double crochet (UK)": "Punto bajo",
  "Double crochet (US) · treble (UK)": "Punto alto",
+ "Free for 7 days for new subscribers, then {price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.": "Gratis durante 7 días para nuevos suscriptores; después, {price} al año. Se renueva automáticamente cada año hasta que la canceles en Google Play. Si cancelas antes de que acabe la prueba, no se te cobrará.",
+ "Without Pro you can still use up to 3 projects, 1 PDF pattern and 5 yarns, with the row counter, timer and basic tools.": "Sin Pro puedes usar hasta 3 proyectos, 1 patrón en PDF y 5 lanas, con el contador de vueltas, el temporizador y las herramientas básicas.",
+ "Unlimited PDF patterns": "Patrones PDF ilimitados",
+ "Add every pattern you own and pin a chart key while you work": "Añade todos tus patrones y fija la leyenda del gráfico mientras tejes",
+ "Full stash & all calculators": "Alijo completo y todas las calculadoras",
+ "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Controla cada ovillo y usa las herramientas de muestra, aumentos/disminuciones, sustitución y paleta",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
