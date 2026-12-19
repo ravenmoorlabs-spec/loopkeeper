@@ -417,7 +417,7 @@ yd 필요 (총)
 레이스 (Lace)
 핑거링 (Fingering)
 스포츠 (Sport)
-DK
+중간 (DK)
 워스티드 (Worsted)
 아란 (Aran)
 벌키 (Bulky)

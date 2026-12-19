@@ -419,7 +419,7 @@ export default {
  "Lace": "蕾丝 (Lace)",
  "Fingering": "细 (Fingering)",
  "Sport": "运动 (Sport)",
- "DK": "DK",
+ "DK": "中粗 (DK)",
  "Worsted": "精纺 (Worsted)",
  "Aran": "阿兰 (Aran)",
  "Bulky": "粗 (Bulky)",

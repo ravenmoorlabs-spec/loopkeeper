@@ -414,14 +414,14 @@ nøgler på lager
 m nødvendigt i alt
 yd nødvendigt i alt
 i alt
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Meget tynd (Lace)
+Tynd (Fingering)
+Tynd-mellem (Sport)
+Mellem (DK)
+Mellem-tyk (Worsted)
+Tyk (Aran)
+Meget tyk (Bulky)
+Ekstra tyk (Super bulky)
 Indkøbsliste
 Føj til indkøbslisten
 Føjet til indkøbslisten
@@ -491,7 +491,7 @@ Størrelserne følger Craft Yarn Councils skema. Mærker kan variere lidt; den m
 Længde
 Enheder
 Metrisk
-Imperial
+Imperiale enheder
 Den samme maske kan have forskellige navne. Tjek, hvilke termer opskriften bruger — det står som regel øverst.
 fastmaske
 stangmaske

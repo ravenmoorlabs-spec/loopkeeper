@@ -414,14 +414,14 @@ klubek v zásobách
 m potřeba celkem
 yd potřeba celkem
 celkem
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Velmi tenká (Lace)
+Tenká (Fingering)
+Středně tenká (Sport)
+Střední (DK)
+Středně silná (Worsted)
+Silná (Aran)
+Velmi silná (Bulky)
+Extra silná (Super bulky)
 Nákupní seznam
 Přidat na nákupní seznam
 Přidáno na nákupní seznam

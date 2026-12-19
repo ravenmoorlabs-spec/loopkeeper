@@ -414,14 +414,14 @@ pelotes en stock
 m nécessaires au total
 yd nécessaires au total
 au total
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Très fin (Lace)
+Fin (Fingering)
+Assez fin (Sport)
+Moyen (DK)
+Assez épais (Worsted)
+Épais (Aran)
+Très épais (Bulky)
+Extra épais (Super bulky)
 Liste de courses
 Ajouter à la liste de courses
 Ajouté à la liste de courses
@@ -506,7 +506,7 @@ jeté
 jeté
 sauter
 sauter
-tension
+tension (échantillon)
 échantillon
 rabattre
 rabattre

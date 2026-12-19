@@ -414,14 +414,14 @@ keriä varastossa
 m tarvitaan yhteensä
 yd tarvitaan yhteensä
 yhteensä
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Erittäin ohut (Lace)
+Ohut (Fingering)
+Ohuehko (Sport)
+Keskivahva (DK)
+Vahvahko (Worsted)
+Vahva (Aran)
+Paksu (Bulky)
+Erittäin paksu (Super bulky)
 Ostoslista
 Lisää ostoslistalle
 Lisätty ostoslistalle

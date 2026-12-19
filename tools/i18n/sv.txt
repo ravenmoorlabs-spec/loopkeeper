@@ -414,14 +414,14 @@ nystan i förrådet
 m behövs totalt
 yd behövs totalt
 totalt
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Mycket tunt (Lace)
+Tunt (Fingering)
+Tunt-medel (Sport)
+Medel (DK)
+Medeltjockt (Worsted)
+Tjockt (Aran)
+Mycket tjockt (Bulky)
+Extra tjockt (Super bulky)
 Inköpslista
 Lägg till i inköpslistan
 Tillagt i inköpslistan

@@ -417,7 +417,7 @@ yd 共需
 蕾丝 (Lace)
 细 (Fingering)
 运动 (Sport)
-DK
+中粗 (DK)
 精纺 (Worsted)
 阿兰 (Aran)
 粗 (Bulky)

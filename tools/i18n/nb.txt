@@ -414,14 +414,14 @@ nøster på lager
 m trengs totalt
 yd trengs totalt
 totalt
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Svært tynn (Lace)
+Tynn (Fingering)
+Tynn-middels (Sport)
+Middels (DK)
+Middels tykk (Worsted)
+Tykk (Aran)
+Svært tykk (Bulky)
+Ekstra tykk (Super bulky)
 Handleliste
 Legg til i handlelisten
 Lagt til i handlelisten

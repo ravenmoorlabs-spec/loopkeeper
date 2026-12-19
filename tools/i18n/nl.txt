@@ -414,14 +414,14 @@ bollen in voorraad
 m nodig in totaal
 yd nodig in totaal
 in totaal
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Zeer dun (Lace)
+Dun (Fingering)
+Vrij dun (Sport)
+Middel (DK)
+Vrij dik (Worsted)
+Dik (Aran)
+Zeer dik (Bulky)
+Extra dik (Super bulky)
 Boodschappenlijst
 Op boodschappenlijst zetten
 Op boodschappenlijst gezet

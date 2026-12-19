@@ -414,14 +414,14 @@ motki w zapasach
 m potrzeba łącznie
 yd potrzeba łącznie
 łącznie
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Bardzo cienka (Lace)
+Cienka (Fingering)
+Średnio cienka (Sport)
+Średnia (DK)
+Średnio gruba (Worsted)
+Gruba (Aran)
+Bardzo gruba (Bulky)
+Ekstra gruba (Super bulky)
 Lista zakupów
 Dodaj do listy zakupów
 Dodano do listy zakupów

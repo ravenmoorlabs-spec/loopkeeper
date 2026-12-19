@@ -414,14 +414,14 @@ ovillos en el alijo
 m necesarios en total
 yd necesarias en total
 en total
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Muy fino (Lace)
+Fino (Fingering)
+Semifino (Sport)
+Medio (DK)
+Semigrueso (Worsted)
+Grueso (Aran)
+Muy grueso (Bulky)
+Extra grueso (Super bulky)
 Lista de compra
 Añadir a la lista de compra
 Añadido a la lista de compra
@@ -491,7 +491,7 @@ Las tallas siguen la tabla del Craft Yarn Council. Las marcas pueden variar un p
 Longitud
 Unidades
 Métrico
-Imperial
+Sistema imperial
 El mismo punto puede tener nombres distintos. Mira qué términos usa tu patrón: suele indicarse al principio.
 punto bajo
 punto alto
@@ -628,7 +628,7 @@ Vibración
 Vibra en cada vuelta, más fuerte en los recordatorios
 Mantener la pantalla encendida
 Mientras hay un proyecto abierto
-Imperial (yd, in)
+Sistema imperial (yd, pulg.)
 Métrico (m, cm)
 Para longitudes de lana y herramientas
 Tus datos

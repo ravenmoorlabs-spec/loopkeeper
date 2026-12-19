@@ -419,7 +419,7 @@ export default {
  "Lace": "레이스 (Lace)",
  "Fingering": "핑거링 (Fingering)",
  "Sport": "스포츠 (Sport)",
- "DK": "DK",
+ "DK": "중간 (DK)",
  "Worsted": "워스티드 (Worsted)",
  "Aran": "아란 (Aran)",
  "Bulky": "벌키 (Bulky)",

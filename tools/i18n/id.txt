@@ -32,7 +32,7 @@ Tersimpan otomatis
 Hapus
 Lepas
 Ganti nama
-Edit
+Ubah
 Tambah
 Selesai
 Lanjutkan
@@ -213,7 +213,7 @@ Ikut naik saat kamu menambah baris
 Tertaut
 Beri nama penghitung.
 Atur nilai
-Edit {x}
+Ubah {x}
 Tambah satu
 Kurang satu
 Bagian selesai
@@ -414,14 +414,14 @@ gulungan di stok
 m dibutuhkan total
 yd dibutuhkan total
 total
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Sangat tipis (Lace)
+Tipis (Fingering)
+Agak tipis (Sport)
+Sedang (DK)
+Agak tebal (Worsted)
+Tebal (Aran)
+Sangat tebal (Bulky)
+Ekstra tebal (Super bulky)
 Daftar belanja
 Tambahkan ke daftar belanja
 Ditambahkan ke daftar belanja
@@ -491,7 +491,7 @@ Ukuran mengikuti tabel Craft Yarn Council. Tiap merek bisa sedikit berbeda; ukur
 Panjang
 Satuan
 Metrik
-Imperial
+Satuan imperial
 Tusukan yang sama bisa punya nama berbeda. Cek istilah yang dipakai polamu — biasanya tertulis di bagian atas.
 tusuk tunggal
 tusuk tiang
@@ -507,7 +507,7 @@ lilit benang
 lewati
 lewati
 ketegangan
-gauge
+contoh rajutan (gauge)
 tutup tusukan
 tutup tusukan
 Simbol diagram renda
@@ -545,7 +545,7 @@ Penambahan miring ke kiri
 Penambahan miring ke kanan
 Warna utama
 Lingkaran ajaib — awal yang bisa dikencangkan untuk merenda melingkar
-Purl
+Tusuk balik (purl)
 Purl dua bersama — pengurangan
 Pasang penanda
 Lewatkan tusukan yang diselipkan ke atas

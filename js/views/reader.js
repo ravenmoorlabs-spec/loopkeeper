@@ -40,6 +40,7 @@ export async function renderReader(root, projectId, fileId) {
     ${prefs.get('tip-reader', false) ? '' : `<div class="rd-tip" id="rdTip">${icon('info')}<p>Drag the <b>yellow line</b> to the row you’re on, or tap the pattern to move it. It steps down with every <b>+ Row</b>.</p><button class="icon-btn" data-tip-close="reader" aria-label="Dismiss tip">${icon('close')}</button></div>`}
     <div class="rd-dock">
       <div class="rd-alert" id="alert" aria-live="assertive"></div>
+      <span class="rd-next tiny" id="next"></span>
       <div class="rd-tools">
         <button class="rd-tool" id="lineUp" aria-label="Highlighter up one line">${icon('back', 'style="rotate:90deg"')}<span>Up</span></button>
         <button class="rd-tool" id="lineDown" aria-label="Highlighter down one line">${icon('back', 'style="rotate:-90deg"')}<span>Down</span></button>
@@ -47,8 +48,6 @@ export async function renderReader(root, projectId, fileId) {
         <button class="rd-tool" id="noteBtn" aria-pressed="false">${icon('note')}<span>Note</span></button>
         <button class="rd-tool" id="drawBtn">${icon('pen')}<span>Draw</span></button>
         <button class="rd-tool" id="rdMic" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}<span>Voice</span></button>
-        <span class="grow"></span>
-        <span class="rd-next tiny" id="next"></span>
       </div>
       <div class="rd-count">
         <button class="round sm soft" id="minus" aria-label="Remove one row">${icon('minus')}</button>

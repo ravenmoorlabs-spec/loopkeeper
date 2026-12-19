@@ -414,14 +414,14 @@ Knäuel im Vorrat
 m insgesamt nötig
 yd insgesamt nötig
 insgesamt
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super Bulky
+Sehr fein (Lace)
+Fein (Fingering)
+Mittelfein (Sport)
+Mittel (DK)
+Mittelstark (Worsted)
+Dick (Aran)
+Sehr dick (Bulky)
+Extra dick (Super bulky)
 Einkaufsliste
 Zur Einkaufsliste hinzufügen
 Zur Einkaufsliste hinzugefügt
@@ -491,7 +491,7 @@ Die Größen folgen der Tabelle des Craft Yarn Council. Marken können leicht ab
 Länge
 Einheiten
 Metrisch
-Imperial
+Imperiale Einheiten
 Dieselbe Masche kann verschiedene Namen haben. Prüfe, welche Begriffe deine Anleitung nutzt — meist steht es oben.
 feste Masche
 Stäbchen

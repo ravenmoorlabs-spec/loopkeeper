@@ -16,7 +16,7 @@ Il conteggio vocale richiede Google Chrome su Android
 avanti, più, ferro, aggiungi, su, conta, sì, fatto, uno, prossimo
 indietro, meno, giù, precedente, togli
 annulla, ops, cancella
-Home
+Inizio
 Progetti
 Scorta
 Strumenti
@@ -414,14 +414,14 @@ gomitoli in scorta
 m necessari in totale
 yd necessarie in totale
 in totale
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Finissimo (Lace)
+Fine (Fingering)
+Medio-fine (Sport)
+Medio (DK)
+Medio-grosso (Worsted)
+Grosso (Aran)
+Molto grosso (Bulky)
+Extra grosso (Super bulky)
 Lista della spesa
 Aggiungi alla lista della spesa
 Aggiunto alla lista della spesa
