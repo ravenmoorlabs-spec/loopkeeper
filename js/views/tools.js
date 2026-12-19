@@ -1,3 +1,4 @@
+import { mascot } from '../mascot.js';
 // EKRAN: Araçlar — hesaplayıcılar ve başvuru tabloları.
 import { icon } from '../icons.js';
 import { esc, $, $$, toast } from '../ui.js';
@@ -36,7 +37,7 @@ export function renderTools(root, id) {
   }
   root.innerHTML = `
   <div class="page">
-    <header class="page-head"><div class="grow"><h1>Tools</h1><p class="sub">Calculators and quick references</p></div></header>
+    <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
     <div class="tgrid">${TOOLS.map(t => `
       <a class="tcard t-${t.tone}" href="#/tools/${t.id}">
         <span class="tcard-img"><img src="img/photos/tool-${t.id}.jpg" alt="" loading="lazy" decoding="async"></span>

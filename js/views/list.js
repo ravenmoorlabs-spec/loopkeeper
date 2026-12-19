@@ -1,3 +1,4 @@
+import { mascot } from '../mascot.js';
 // EKRAN: Projeler listesi — arama, durum filtresi, sıralama ve proje kartları.
 import { td, fmtPct } from '../i18n.js';
 import { allProjects, photoUrl, prefs } from '../db.js';
@@ -21,7 +22,7 @@ export async function renderList(root) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head">
-      <div class="grow"><h1>Projects</h1>${projects.length ? `<p class="sub">${projects.length} project${projects.length === 1 ? '' : 's'}${active ? ` · ${active} in progress` : ''}</p>` : ''}</div>
+      <div class="grow"><h1>Projects${mascot()}</h1>${projects.length ? `<p class="sub">${projects.length} project${projects.length === 1 ? '' : 's'}${active ? ` · ${active} in progress` : ''}</p>` : ''}</div>
       ${projects.length ? `<button class="icon-btn" id="viewBtn" aria-label="Switch layout"></button>
       <button class="icon-btn" id="sortBtn" aria-label="Sort projects">${icon('sort')}</button>` : ''}
     </header>

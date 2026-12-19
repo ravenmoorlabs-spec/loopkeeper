@@ -1,3 +1,4 @@
+import { mascot } from '../mascot.js';
 // EKRAN: İstatistikler — dönem seçimi, özet sayılar, grafik, seri, ısı haritası, proje dağılımı.
 import { locale } from '../i18n.js';
 import { allProjects, prefs } from '../db.js';
@@ -18,7 +19,7 @@ export async function renderStats(root) {
 
   root.innerHTML = `
   <div class="page stats">
-    <header class="page-head"><div class="grow"><h1>Stats</h1><p class="sub">Your crafting, in numbers</p></div></header>
+    <header class="page-head"><div class="grow"><h1>Stats${mascot()}</h1><p class="sub">Your crafting, in numbers</p></div></header>
     <div class="seg" id="period">${PERIODS.map(([k, l]) => `<button data-p="${k}" class="${k === period ? 'on' : ''}">${l}${k !== 'week' && !isPro() ? ' ' + icon('star', 'class="seg-lock"') : ''}</button>`).join('')}</div>
     <section class="kpis four" id="kpis"></section>
     <section class="card chart-card">

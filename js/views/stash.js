@@ -1,3 +1,4 @@
+import { mascot } from '../mascot.js';
 // EKRANLAR: İplik stoku — liste, iplik detayı ve ekleme/düzenleme formu.
 import { td } from '../i18n.js';
 import { allYarns, getYarn, putYarn, deleteYarnRaw, allProjects, addPhoto, deletePhoto, photoUrl, prefs } from '../db.js';
@@ -21,7 +22,7 @@ export async function renderStash(root) {
 
   root.innerHTML = `
   <div class="page">
-    <header class="page-head"><h1 class="grow">Stash</h1>
+    <header class="page-head"><h1 class="grow">Stash${mascot('paw')}</h1>
       <a class="icon-btn cart" href="#/stash/shop" aria-label="Shopping list">${icon('cart')}${shopOpen() ? `<span class="badge">${shopOpen()}</span>` : ''}</a>
       <button class="icon-btn" id="sortBtn" aria-label="Sort yarn">${icon('sort')}</button></header>
     ${yarns.length ? `
