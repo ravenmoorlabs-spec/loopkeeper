@@ -867,3 +867,27 @@ Notu sil
 Dün
 %{a}
 Örnek projeyle dene
+Merhaba, ben örgü arkadaşın!
+Sana Loopkeeper’ı tanıtayım. Sadece birkaç saniye sürer.
+Bir projeye başla
+Ördüğün her parça için bir proje oluştur. Sıraların, süren, fotoğrafların ve notların bir arada kalır.
+Sadece bakıyor musun?
+Hazır bir örnek projeyi aç, kendi projene başlamadan her şeyi dene.
+Haftana bir bakış
+Sıraların, el işi süren ve gün serin sen çalıştıkça güncellenir.
+Her şey tek bir yerde
+Projelerin, iplik stoğun, pratik hesaplayıcılar ve istatistiklerin burada, aşağıda.
+Dil, tema, titreşim ve yedekler burada. Bu turu Ayarlar’dan yeniden de izleyebilirsin.
+Bir sıra say
+Her sırayı bitirdiğinde <b>+ Sıra</b>’ya dokun. Hedefine yaklaştıkça halka dolar.
+Hata mı yaptın?
+<b>Geri al</b> her şeyi, sayaçlar ve hatırlatmalar dahil, tam eski haline getirir.
+Süreni tut
+Çalışırken zamanlayıcıyı başlat, her projenin ne kadar sürdüğünü gör.
+Odak modu
+Büyük ve sade bir sayaç. Bütün ekran bir düğmeye dönüşür, elinde iplik varken çok rahat.
+Sesinle say
+Mikrofona dokun, Loopkeeper sıraları sesinle saysın, ellerin ipliğin başında kalsın.
+Kalıp hatırlatmaları
+“Her 6 sırada bir eksilt” gibi hatırlatmalar ve tekrarlar için ek sayaçlar ekle.
+Turu yeniden göster

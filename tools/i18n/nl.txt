@@ -867,3 +867,27 @@ Toeren {x}
 Gisteren
 {a}%
 Probeer een voorbeeldproject
+Hoi, ik ben je breimaatje!
+Ik laat je Loopkeeper even zien. Het duurt maar een paar seconden.
+Begin een project
+Maak een project voor elk werkstuk. Je toeren, tijd, foto’s en notities blijven bij elkaar.
+Even rondkijken?
+Open een kant-en-klaar voorbeeldproject en probeer alles voordat je zelf begint.
+Je week in één oogopslag
+Toeren, handwerktijd en je dagenreeks worden bijgewerkt terwijl je werkt.
+Alles op één plek
+Projecten, je garenvoorraad, handige rekenhulpen en je statistieken staan hier onderaan.
+Taal, thema, trillen en back-ups staan hier. Je kunt deze rondleiding ook opnieuw bekijken via Instellingen.
+Tel een toer
+Tik op <b>+ Toer</b> telkens als je een toer af hebt. De ring vult zich naarmate je je doel nadert.
+Foutje gemaakt?
+<b>Ongedaan maken</b> zet alles terug zoals het was, ook tellers en herinneringen.
+Houd je tijd bij
+Start de timer tijdens het werken en zie hoe lang elk project duurt.
+Focusmodus
+Een grote, eenvoudige teller. Het hele scherm wordt een knop, ideaal met garen in je handen.
+Tel met je stem
+Tik op de microfoon en Loopkeeper telt toeren met je stem, je handen blijven bij het garen.
+Patroonherinneringen
+Voeg herinneringen toe zoals ‘elke 6 toeren minderen’ en extra tellers voor herhalingen.
+Rondleiding opnieuw tonen

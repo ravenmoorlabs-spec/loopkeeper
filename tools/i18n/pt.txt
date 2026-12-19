@@ -867,3 +867,27 @@ Teste grátis de 7 dias
 Ontem
 {a}%
 Experimentar um projeto de exemplo
+Oi, sou seu parceiro de tricô!
+Vou te mostrar o Loopkeeper. Leva só alguns segundos.
+Comece um projeto
+Crie um projeto para cada peça. Suas carreiras, tempo, fotos e notas ficam juntos.
+Só dando uma olhada?
+Abra um projeto de exemplo pronto e experimente tudo antes de começar o seu.
+Sua semana num relance
+Carreiras, tempo de trabalho e sua sequência de dias se atualizam enquanto você trabalha.
+Tudo em um só lugar
+Projetos, seu estoque de fios, calculadoras úteis e suas estatísticas ficam aqui embaixo.
+Idioma, tema, vibração e backups ficam aqui. Você também pode rever este tour nas Configurações.
+Conte uma carreira
+Toque em <b>+ Carreira</b> sempre que terminar uma carreira. O anel enche conforme você se aproxima da meta.
+Errou?
+<b>Desfazer</b> deixa tudo exatamente como estava, contadores e lembretes também.
+Cronometre suas sessões
+Inicie o cronômetro enquanto trabalha para ver quanto tempo cada projeto leva.
+Modo foco
+Um contador grande e simples. A tela inteira vira um botão, perfeito com o fio nas mãos.
+Conte com a voz
+Toque no microfone e o Loopkeeper conta as carreiras pela sua voz, com as mãos no fio.
+Lembretes da receita
+Adicione lembretes como “diminuir a cada 6 carreiras” e contadores extras para repetições.
+Ver o tour de novo

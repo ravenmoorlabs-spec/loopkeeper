@@ -867,3 +867,27 @@ Rzędy {x}
 Wczoraj
 {a}%
 Wypróbuj przykładowy projekt
+Cześć, jestem twoim kumplem od dziergania!
+Pokażę ci Loopkeeper. To zajmie tylko kilka sekund.
+Rozpocznij projekt
+Utwórz projekt dla każdej robótki. Rzędy, czas, zdjęcia i notatki zostaną razem.
+Tylko się rozglądasz?
+Otwórz gotowy przykładowy projekt i wypróbuj wszystko, zanim zaczniesz własny.
+Twój tydzień w skrócie
+Rzędy, czas dziergania i seria dni aktualizują się w trakcie pracy.
+Wszystko w jednym miejscu
+Projekty, zapas włóczek, przydatne kalkulatory i statystyki znajdziesz tutaj na dole.
+Tu znajdziesz język, motyw, wibracje i kopie zapasowe. Ten przewodnik możesz też włączyć ponownie w Ustawieniach.
+Policz rząd
+Stuknij <b>+ Rząd</b> po skończeniu każdego rzędu. Pierścień wypełnia się, gdy zbliżasz się do celu.
+Pomyłka?
+<b>Cofnij</b> przywraca wszystko dokładnie tak, jak było, także liczniki i przypomnienia.
+Mierz czas pracy
+Włącz minutnik podczas pracy, by zobaczyć, ile trwa każdy projekt.
+Tryb skupienia
+Duży, prosty licznik. Cały ekran staje się przyciskiem, idealny z włóczką w dłoniach.
+Licz głosem
+Stuknij mikrofon, a Loopkeeper będzie liczyć rzędy głosem, ręce zostają przy włóczce.
+Przypomnienia ze wzoru
+Dodaj przypomnienia, np. „gub co 6 rzędów”, oraz dodatkowe liczniki powtórzeń.
+Pokaż przewodnik ponownie

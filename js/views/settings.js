@@ -86,6 +86,7 @@ export async function renderSettings(root) {
       <button class="set-row" id="ver">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
     </div>
     <button class="btn btn-ghost btn-block" id="replay" style="margin-top:8px">Show welcome screens again</button>
+    <button class="btn btn-ghost btn-block" id="replayTour">Show the tour again</button>
   </div>`;
 
   $('#theme', root).onclick = e => {
@@ -117,6 +118,7 @@ export async function renderSettings(root) {
     toast(on ? 'Pro preview on' : 'Pro preview off'); renderSettings(root);
   };
   $('#replay', root).onclick = () => { prefs.set('onboarded', false); location.hash = '#/welcome'; };
+  $('#replayTour', root).onclick = async () => { (await import('../tour.js')).resetTours(); location.hash = '#/home'; };
 
   // Yedek al: tüm projeler ve fotoğraflar tek bir JSON dosyasına
   $('#export', root).onclick = async () => {

@@ -867,3 +867,27 @@ Prueba gratis de 7 días
 Ayer
 {a} %
 Probar un proyecto de ejemplo
+¡Hola, soy tu compañero de labores!
+Te enseño Loopkeeper en un momento. Solo son unos segundos.
+Empieza un proyecto
+Crea un proyecto para cada labor. Tus vueltas, tiempo, fotos y notas quedan juntos.
+¿Solo curioseando?
+Abre un proyecto de ejemplo y pruébalo todo antes de empezar el tuyo.
+Tu semana de un vistazo
+Las vueltas, el tiempo de labor y tu racha se actualizan mientras trabajas.
+Todo en un solo lugar
+Aquí abajo tienes tus proyectos, tu alijo de lanas, calculadoras útiles y tus estadísticas.
+Aquí están el idioma, el tema, la vibración y las copias de seguridad. También puedes repetir este recorrido desde Ajustes.
+Cuenta una vuelta
+Toca <b>+ Vuelta</b> cada vez que termines una vuelta. El anillo se llena a medida que te acercas a tu meta.
+¿Te has equivocado?
+<b>Deshacer</b> lo deja todo como estaba, contadores y recordatorios incluidos.
+Mide tus sesiones
+Pon el temporizador mientras trabajas y verás cuánto lleva cada proyecto.
+Modo enfoque
+Un contador grande y sencillo. Toda la pantalla es un botón, ideal con la lana en las manos.
+Cuenta con la voz
+Toca el micrófono y Loopkeeper contará las vueltas con tu voz, sin soltar la lana.
+Recordatorios del patrón
+Añade recordatorios como «disminuir cada 6 vueltas» y contadores extra para las repeticiones.
+Volver a ver el recorrido

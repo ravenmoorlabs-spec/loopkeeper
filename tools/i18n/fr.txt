@@ -867,3 +867,27 @@ Essai gratuit de 7 jours
 Hier
 {a} %
 Essayer un projet exemple
+Coucou, je suis ton compagnon de tricot !
+Je te fais visiter Loopkeeper. Ça ne prend que quelques secondes.
+Commence un projet
+Crée un projet pour chaque ouvrage. Tes rangs, ton temps, tes photos et tes notes restent ensemble.
+Tu veux juste jeter un œil ?
+Ouvre un projet exemple et teste tout avant de commencer le tien.
+Ta semaine en un coup d’œil
+Les rangs, le temps de tricot et ta série de jours se mettent à jour au fil du travail.
+Tout au même endroit
+Tes projets, ton stock de laine, des calculatrices pratiques et tes stats sont ici en bas.
+Langue, thème, vibration et sauvegardes sont ici. Tu peux aussi revoir cette visite depuis les Réglages.
+Compte un rang
+Touche <b>+ Rang</b> chaque fois que tu termines un rang. L’anneau se remplit à mesure que tu approches de ton objectif.
+Une erreur ?
+<b>Annuler</b> remet tout comme avant, compteurs et rappels compris.
+Chronomètre tes séances
+Lance le minuteur pendant que tu travailles pour savoir combien de temps prend chaque projet.
+Mode concentration
+Un grand compteur tout simple. Tout l’écran devient un bouton, parfait avec la laine en main.
+Compte à la voix
+Touche le micro et Loopkeeper compte les rangs à la voix, tes mains restent sur la laine.
+Rappels du modèle
+Ajoute des rappels comme « diminuer tous les 6 rangs » et des compteurs pour les répétitions.
+Revoir la visite guidée

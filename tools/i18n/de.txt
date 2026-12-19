@@ -867,3 +867,27 @@ Reihen {x}
 Gestern
 {a} %
 Beispielprojekt ausprobieren
+Hallo, ich bin dein Strickbuddy!
+Ich zeige dir kurz Loopkeeper. Es dauert nur ein paar Sekunden.
+Projekt starten
+Lege für jedes Werkstück ein Projekt an. Reihen, Zeit, Fotos und Notizen bleiben zusammen.
+Nur mal schauen?
+Öffne ein fertiges Beispielprojekt und probiere alles aus, bevor du dein eigenes startest.
+Deine Woche auf einen Blick
+Reihen, Handarbeitszeit und deine Tagesserie aktualisieren sich beim Arbeiten.
+Alles an einem Ort
+Projekte, dein Garnvorrat, praktische Rechner und deine Statistik findest du hier unten.
+Sprache, Design, Vibration und Sicherungen findest du hier. In den Einstellungen kannst du diese Tour auch erneut starten.
+Eine Reihe zählen
+Tippe nach jeder fertigen Reihe auf <b>+ Reihe</b>. Der Ring füllt sich, je näher du deinem Ziel kommst.
+Vertan?
+<b>Rückgängig</b> stellt alles genau wieder her, auch Zähler und Erinnerungen.
+Miss deine Zeit
+Starte den Timer beim Arbeiten und sieh, wie lange jedes Projekt dauert.
+Fokusmodus
+Ein großer, einfacher Zähler. Der ganze Bildschirm wird zur Taste, perfekt mit Garn in den Händen.
+Mit der Stimme zählen
+Tippe auf das Mikrofon und Loopkeeper zählt Reihen per Stimme, deine Hände bleiben am Garn.
+Anleitungs-Erinnerungen
+Füge Erinnerungen wie „alle 6 Reihen abnehmen“ und weitere Zähler für Wiederholungen hinzu.
+Tour erneut zeigen

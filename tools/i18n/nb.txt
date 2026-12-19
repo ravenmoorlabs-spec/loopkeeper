@@ -867,3 +867,27 @@ Omganger {x}
 I går
 {a} %
 Prøv et eksempelprosjekt
+Hei, jeg er strikkevennen din!
+La meg vise deg rundt i Loopkeeper. Det tar bare noen sekunder.
+Start et prosjekt
+Opprett et prosjekt for hvert arbeid. Omganger, tid, bilder og notater holdes samlet.
+Bare titter?
+Åpne et ferdig eksempelprosjekt og prøv alt før du starter ditt eget.
+Uken din på et blunk
+Omganger, håndarbeidstid og dagsrekken oppdateres mens du jobber.
+Alt på ett sted
+Prosjekter, garnlageret, nyttige kalkulatorer og statistikken din finner du her nede.
+Språk, tema, vibrasjon og sikkerhetskopier finner du her. Du kan også se omvisningen igjen fra Innstillinger.
+Tell en omgang
+Trykk på <b>+ Omgang</b> hver gang du er ferdig med en omgang. Ringen fylles etter hvert som du nærmer deg målet.
+Gjort en feil?
+<b>Angre</b> setter alt tilbake slik det var, også tellere og påminnelser.
+Ta tiden på øktene
+Start tidtakeren mens du jobber, og se hvor lang tid hvert prosjekt tar.
+Fokusmodus
+En stor, enkel teller. Hele skjermen blir en knapp, perfekt med garn i hendene.
+Tell med stemmen
+Trykk på mikrofonen, så teller Loopkeeper omganger med stemmen din, og hendene blir ved garnet.
+Oppskriftspåminnelser
+Legg til påminnelser som «fell hver 6. omgang» og ekstra tellere for gjentakelser.
+Vis omvisningen igjen

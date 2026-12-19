@@ -131,6 +131,29 @@ async def try_sample_project(b):
         return c.errors
 
 @test
+async def guided_tour(b):
+    """First run shows the home tour, it can be stepped through and finishes once; the counter tour runs on the first project."""
+    async with Ctx(b, demo=False) as c:
+        await c.pg.add_init_script("window.__tourTest = true")
+        await c.boot(); await c.go('#/home', 600)
+        await c.pg.wait_for_selector('.tour-card', timeout=6000)
+        dots = await c.pg.locator('.tour-dots i').count()
+        check(dots >= 5, 'home tour steps: %d' % dots)
+        for i in range(dots):
+            await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450)
+        check(await c.count('.tour') == 0, 'tour did not close')
+        check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") == 'true', 'home tour not saved')
+        await c.pg.reload(); await c.pg.wait_for_timeout(2500)
+        check(await c.count('.tour') == 0, 'home tour shown twice')
+        await c.pg.click('#trySample'); await c.pg.wait_for_selector('#plus', timeout=8000)
+        await c.pg.wait_for_selector('.tour-card', timeout=6000)
+        t = (await c.pg.locator('.tour-card b').first.text_content()).strip()
+        check(t == 'Count a row', 'counter tour first step: %r' % t)
+        await c.pg.click('.tour-card [data-t=skip]'); await c.pg.wait_for_timeout(400)
+        check(await c.count('.tour') == 0 and await c.pg.evaluate("localStorage.getItem('lks-tour-counter')") == 'true', 'skip did not end counter tour')
+        return c.errors
+
+@test
 async def legacy_samples_cleared(b):
     """Testers who installed an older version get the old sample data removed once."""
     async with Ctx(b) as c:

@@ -867,3 +867,27 @@ Kerrokset {x}
 Eilen
 {a} %
 Kokeile esimerkkiprojektia
+Hei, olen neulekaverisi!
+Näytän sinulle Loopkeeperin. Se vie vain muutaman sekunnin.
+Aloita projekti
+Luo projekti jokaiselle työllesi. Kerrokset, aika, kuvat ja muistiinpanot pysyvät yhdessä.
+Vain katselemassa?
+Avaa valmis esimerkkiprojekti ja kokeile kaikkea ennen omaa.
+Viikkosi yhdellä silmäyksellä
+Kerrokset, käsityöaika ja päiväputkesi päivittyvät työskennellessä.
+Kaikki yhdessä paikassa
+Projektit, lankavarasto, kätevät laskurit ja tilastot löytyvät täältä alhaalta.
+Kieli, teema, värinä ja varmuuskopiot ovat täällä. Voit katsoa tämän esittelyn uudelleen asetuksista.
+Laske kerros
+Napauta <b>+ Kerros</b> aina kun kerros valmistuu. Rengas täyttyy, kun lähestyt tavoitettasi.
+Tuliko virhe?
+<b>Kumoa</b> palauttaa kaiken ennalleen, myös laskurit ja muistutukset.
+Ajasta työskentelysi
+Käynnistä ajastin työskennellessäsi ja näe, kauanko kukin projekti vie.
+Keskittymistila
+Iso ja selkeä laskuri. Koko näyttö on painike, täydellinen kun kädet ovat langassa.
+Laske äänellä
+Napauta mikrofonia, niin Loopkeeper laskee kerrokset äänelläsi ja kädet pysyvät langassa.
+Ohjeen muistutukset
+Lisää muistutuksia, kuten ”kavenna joka 6. kerros”, ja lisälaskureita toistoille.
+Näytä esittely uudelleen

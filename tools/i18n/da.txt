@@ -867,3 +867,27 @@ Pinde {x}
 I går
 {a} %
 Prøv et eksempelprojekt
+Hej, jeg er din strikkemakker!
+Lad mig vise dig rundt i Loopkeeper. Det tager kun et par sekunder.
+Start et projekt
+Opret et projekt for hvert stykke, du arbejder på. Pinde, tid, billeder og noter holdes samlet.
+Kigger du bare?
+Åbn et færdigt eksempelprojekt og prøv det hele, før du starter dit eget.
+Din uge på et øjeblik
+Pinde, håndarbejdstid og din dagsstime opdateres, mens du arbejder.
+Alt samlet ét sted
+Projekter, dit garnlager, smarte beregnere og din statistik finder du hernede.
+Sprog, tema, vibration og sikkerhedskopier findes her. Du kan også se rundvisningen igen fra Indstillinger.
+Tæl en pind
+Tryk på <b>+ Pind</b>, hver gang du er færdig med en pind. Ringen fyldes, efterhånden som du nærmer dig målet.
+Lavet en fejl?
+<b>Fortryd</b> sætter alt tilbage, som det var, også tællere og påmindelser.
+Tag tid på dine sessioner
+Start uret, mens du arbejder, og se, hvor lang tid hvert projekt tager.
+Fokustilstand
+En stor, enkel tæller. Hele skærmen bliver en knap, perfekt med garn i hænderne.
+Tæl med stemmen
+Tryk på mikrofonen, så tæller Loopkeeper pinde med din stemme, og hænderne bliver ved garnet.
+Opskriftspåmindelser
+Tilføj påmindelser som “tag ind hver 6. pind” og ekstra tællere til gentagelser.
+Vis rundvisningen igen

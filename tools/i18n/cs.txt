@@ -867,3 +867,27 @@ Smazat poznámku
 Včera
 {a} %
 Vyzkoušet ukázkový projekt
+Ahoj, jsem tvůj pletací parťák!
+Ukážu ti, jak Loopkeeper funguje. Zabere to jen pár vteřin.
+Založ projekt
+Pro každý výrobek si založ projekt. Řady, čas, fotky i poznámky zůstanou pohromadě.
+Jen se rozhlížíš?
+Otevři hotový ukázkový projekt a vyzkoušej vše, než začneš vlastní.
+Tvůj týden v kostce
+Řady, čas tvoření a série dnů se aktualizují, jak pracuješ.
+Vše na jednom místě
+Projekty, zásoba přízí, praktické kalkulačky a statistiky najdeš tady dole.
+Tady najdeš jazyk, motiv, vibrace a zálohy. V Nastavení si můžeš tuto prohlídku pustit znovu.
+Započítej řadu
+Po dokončení každé řady klepni na <b>+ Řada</b>. Kruh se plní, jak se blížíš k cíli.
+Spletl(a) ses?
+<b>Zpět</b> vrátí vše přesně tak, jak to bylo, včetně počítadel a připomínek.
+Měř si čas
+Při práci spusť časovač a uvidíš, jak dlouho který projekt trvá.
+Režim soustředění
+Velké, jednoduché počítadlo. Celá obrazovka je tlačítko, ideální s přízí v rukou.
+Počítej hlasem
+Klepni na mikrofon a Loopkeeper bude počítat řady podle tvého hlasu, ruce zůstanou u příze.
+Připomínky ze vzoru
+Přidej připomínky jako „ubírej každou 6. řadu“ a další počítadla pro opakování.
+Znovu zobrazit prohlídku

@@ -867,3 +867,27 @@ Prova gratuita di 7 giorni
 Ieri
 {a}%
 Prova un progetto di esempio
+Ciao, sono il tuo amico di maglia!
+Ti mostro Loopkeeper. Ci vogliono solo pochi secondi.
+Inizia un progetto
+Crea un progetto per ogni lavoro. Ferri, tempo, foto e note restano insieme.
+Vuoi solo dare un’occhiata?
+Apri un progetto di esempio e prova tutto prima di iniziare il tuo.
+La tua settimana a colpo d’occhio
+Ferri, tempo di lavoro e serie di giorni si aggiornano mentre lavori.
+Tutto in un unico posto
+Progetti, scorta di filati, calcolatori utili e statistiche sono qui sotto.
+Qui trovi lingua, tema, vibrazione e backup. Puoi rivedere questo tour anche dalle Impostazioni.
+Conta un ferro
+Tocca <b>+ Ferro</b> ogni volta che finisci un ferro. L’anello si riempie man mano che ti avvicini all’obiettivo.
+Hai sbagliato?
+<b>Annulla</b> riporta tutto com’era, anche contatori e promemoria.
+Cronometra le sessioni
+Avvia il timer mentre lavori per vedere quanto dura ogni progetto.
+Modalità concentrazione
+Un contatore grande e semplice. Tutto lo schermo diventa un pulsante, perfetto con il filo in mano.
+Conta con la voce
+Tocca il microfono e Loopkeeper conta i ferri con la tua voce, le mani restano sul filo.
+Promemoria dello schema
+Aggiungi promemoria come «diminuisci ogni 6 ferri» e contatori extra per le ripetizioni.
+Rivedi il tour

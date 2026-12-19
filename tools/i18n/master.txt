@@ -867,3 +867,27 @@ Rows {x}
 Yesterday
 {a}%
 Try a sample project
+Hi, I’m your knitting buddy!
+Let me show you around Loopkeeper. It only takes a few seconds.
+Start a project
+Create a project for each piece you’re working on. Your rows, time, photos and notes stay together.
+Just looking?
+Open a ready-made sample project and try everything before you start your own.
+Your week at a glance
+Rows, crafting time and your day streak update as you work.
+Everything in one place
+Projects, your yarn stash, handy calculators and your stats are down here.
+Language, theme, vibration and backups live here. You can replay this tour from Settings too.
+Count a row
+Tap <b>+ Row</b> every time you finish a row. The ring fills up as you get closer to your goal.
+Made a mistake?
+<b>Undo</b> puts everything back exactly as it was, counters and reminders too.
+Time your sessions
+Start the timer while you work to see how long each project takes.
+Focus mode
+A big, simple counter. The whole screen becomes a button, perfect with yarn in your hands.
+Count with your voice
+Tap the microphone and Loopkeeper counts rows by your voice, so your hands stay on the yarn.
+Pattern reminders
+Add reminders like “decrease every 6 rows” and extra counters for repeats.
+Show the tour again

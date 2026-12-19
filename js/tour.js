@@ -1,0 +1,121 @@
+// Rehberli tur: ekran kararır, bir düğme parlak çerçeveyle vurgulanır, maskot kedi yanında kısa bir açıklama yapar.
+// Her tur bir kez gösterilir (prefs: tour-<ad>), "Geç" ile atlanabilir, Ayarlar'dan yeniden başlatılabilir.
+import { prefs } from './db.js';
+import { td } from './i18n.js';
+import { mascot } from './mascot.js';
+
+const TOURS = {
+  home: [
+    { title: 'Hi, I’m your knitting buddy!', text: 'Let me show you around Loopkeeper. It only takes a few seconds.' },
+    { sel: ['.start-card .btn-accent', '#quickRow', '.cont'], title: 'Start a project', text: 'Create a project for each piece you’re working on. Your rows, time, photos and notes stay together.' },
+    { sel: '#trySample', title: 'Just looking?', text: 'Open a ready-made sample project and try everything before you start your own.' },
+    { sel: '.kpis', title: 'Your week at a glance', text: 'Rows, crafting time and your day streak update as you work.' },
+    { sel: '#nav', title: 'Everything in one place', text: 'Projects, your yarn stash, handy calculators and your stats are down here.' },
+    { sel: '.home-head .icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
+  ],
+  counter: [
+    { sel: '#plus', title: 'Count a row', text: 'Tap <b>+ Row</b> every time you finish a row. The ring fills up as you get closer to your goal.' },
+    { sel: '#undo', title: 'Made a mistake?', text: '<b>Undo</b> puts everything back exactly as it was, counters and reminders too.' },
+    { sel: '#timerBtn', title: 'Time your sessions', text: 'Start the timer while you work to see how long each project takes.' },
+    { sel: '#focusBtn', title: 'Focus mode', text: 'A big, simple counter. The whole screen becomes a button, perfect with yarn in your hands.' },
+    { sel: '#micBtn', title: 'Count with your voice', text: 'Tap the microphone and Loopkeeper counts rows by your voice, so your hands stay on the yarn.' },
+    { sel: '#addReminder', title: 'Pattern reminders', text: 'Add reminders like “decrease every 6 rows” and extra counters for repeats.' },
+  ],
+};
+
+let active = null;
+
+export function tourDone(name) { return !!prefs.get('tour-' + name, false); }
+export function resetTours() { Object.keys(TOURS).forEach(n => prefs.set('tour-' + n, false)); }
+
+// Turu, istenen sayfa hazır olduktan sonra ve açılış ekranı kapandıktan sonra başlatır
+export function maybeTour(name, root) {
+  if (tourDone(name) || active || !prefs.get('onboarded', false) || navigator.webdriver && !window.__tourTest) return;
+  const start = () => {
+    if (document.getElementById('splash')) return setTimeout(start, 300);
+    if (!root.isConnected || tourDone(name) || active) return;
+    run(name, root);
+  };
+  setTimeout(start, 700);
+}
+
+function find(sel, root) {
+  for (const s of [].concat(sel || [])) {
+    for (const el of document.querySelectorAll(s)) {
+      const r = el.getBoundingClientRect();
+      if (r.width && r.height && (root.contains(el) || el.id === 'nav')) return el;
+    }
+  }
+  return null;
+}
+
+function run(name, root) {
+  const steps = TOURS[name].filter(s => !s.sel || find(s.sel, root));
+  if (!steps.length) return;
+  let i = 0;
+  const ov = document.createElement('div');
+  ov.className = 'tour'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+  ov.innerHTML = `<div class="tour-spot"></div><div class="tour-card"></div>`;
+  document.body.appendChild(ov);
+  const spot = ov.querySelector('.tour-spot'), card = ov.querySelector('.tour-card');
+  active = { ov };
+  const norm = h => (h || '#/home').replace(/^#\/?$/, '#/home');
+  const hashAtStart = norm(location.hash);
+
+  const finish = () => {
+    prefs.set('tour-' + name, true);
+    removeEventListener('resize', place); removeEventListener('hashchange', onHash);
+    ov.classList.add('out'); setTimeout(() => ov.remove(), 250); active = null;
+  };
+  const onHash = () => { if (norm(location.hash) !== hashAtStart) finish(); };
+  addEventListener('hashchange', onHash);
+
+  function place() {
+    const s = steps[i], el = s.sel && find(s.sel, root);
+    const W = innerWidth, H = innerHeight;
+    if (!el) {
+      spot.style.cssText = `left:${W / 2}px;top:${H * .42}px;width:0;height:0;`;
+      ov.classList.add('center');
+      card.style.top = ''; card.style.bottom = '';
+      return;
+    }
+    ov.classList.remove('center');
+    const r = el.getBoundingClientRect(), pad = 8;
+    spot.style.cssText = `left:${r.left - pad}px;top:${r.top - pad}px;width:${r.width + pad * 2}px;height:${r.height + pad * 2}px;border-radius:${Math.min(22, (r.height + pad * 2) / 2)}px;`;
+    const ch = card.offsetHeight || 200;
+    const below = r.bottom + pad + 14, above = r.top - pad - 14 - ch;
+    if (below + ch < H - 12 || above < 12) { card.style.top = Math.min(below, H - ch - 12) + 'px'; card.style.bottom = ''; }
+    else { card.style.top = Math.max(12, above) + 'px'; card.style.bottom = ''; }
+  }
+
+  function show() {
+    const s = steps[i], last = i === steps.length - 1;
+    card.innerHTML = `
+      <div class="tour-head">${mascot()}<b>${td(s.title)}</b></div>
+      <p>${td(s.text)}</p>
+      <div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
+      <div class="tour-btns">
+        ${last ? '<span></span>' : `<button class="link" data-t="skip">${td('Skip')}</button>`}
+        <span class="grow"></span>
+        ${i ? `<button class="btn btn-ghost small" data-t="back">${td('Back')}</button>` : ''}
+        <button class="btn btn-accent small" data-t="next">${td(last ? 'Done' : 'Next')}</button>
+      </div>`;
+    const el = s.sel && find(s.sel, root);
+    if (el) {
+      const r = el.getBoundingClientRect();
+      if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); }
+    }
+    requestAnimationFrame(place);
+  }
+
+  card.addEventListener('click', e => {
+    const b = e.target.closest('[data-t]'); if (!b) return;
+    if (b.dataset.t === 'skip') return finish();
+    if (b.dataset.t === 'back') { i = Math.max(0, i - 1); return show(); }
+    if (i === steps.length - 1) return finish();
+    i++; show();
+  });
+  ov.addEventListener('keydown', e => { if (e.key === 'Escape') finish(); });
+  addEventListener('resize', place);
+  show();
+}

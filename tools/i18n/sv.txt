@@ -867,3 +867,27 @@ Varv {x}
 I går
 {a} %
 Prova ett exempelprojekt
+Hej, jag är din stickkompis!
+Jag visar dig runt i Loopkeeper. Det tar bara några sekunder.
+Starta ett projekt
+Skapa ett projekt för varje arbete. Varv, tid, foton och anteckningar hålls samlade.
+Bara tittar?
+Öppna ett färdigt exempelprojekt och prova allt innan du börjar ditt eget.
+Din vecka i korthet
+Varv, hantverkstid och din dagsvit uppdateras medan du arbetar.
+Allt på ett ställe
+Projekt, ditt garnlager, smidiga räknare och din statistik finns här nere.
+Språk, tema, vibration och säkerhetskopior finns här. Du kan också visa rundturen igen från Inställningar.
+Räkna ett varv
+Tryck på <b>+ Varv</b> varje gång du stickat klart ett varv. Ringen fylls när du närmar dig målet.
+Blev det fel?
+<b>Ångra</b> återställer allt precis som det var, även räknare och påminnelser.
+Ta tid på dina pass
+Starta timern medan du arbetar och se hur lång tid varje projekt tar.
+Fokusläge
+En stor, enkel räknare. Hela skärmen blir en knapp, perfekt med garn i händerna.
+Räkna med rösten
+Tryck på mikrofonen så räknar Loopkeeper varv med din röst och händerna stannar vid garnet.
+Mönsterpåminnelser
+Lägg till påminnelser som ”minska vart 6:e varv” och extra räknare för upprepningar.
+Visa rundturen igen

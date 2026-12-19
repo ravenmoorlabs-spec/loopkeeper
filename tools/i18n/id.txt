@@ -867,3 +867,27 @@ Uji coba gratis 7 hari
 Kemarin
 {a}%
 Coba proyek contoh
+Hai, aku teman merajutmu!
+Aku tunjukkan isi Loopkeeper. Hanya beberapa detik.
+Mulai proyek
+Buat proyek untuk setiap rajutan. Baris, waktu, foto, dan catatanmu tersimpan bersama.
+Cuma lihat-lihat?
+Buka proyek contoh dan coba semuanya sebelum memulai proyekmu sendiri.
+Mingguanmu sekilas
+Baris, waktu merajut, dan rentetan harimu diperbarui saat kamu bekerja.
+Semua di satu tempat
+Proyek, stok benang, kalkulator praktis, dan statistikmu ada di bawah sini.
+Bahasa, tema, getaran, dan cadangan ada di sini. Kamu juga bisa memutar ulang tur ini dari Pengaturan.
+Hitung satu baris
+Ketuk <b>+ Baris</b> setiap kali selesai satu baris. Lingkaran terisi saat kamu makin dekat ke target.
+Salah hitung?
+<b>Urungkan</b> mengembalikan semuanya seperti semula, termasuk penghitung dan pengingat.
+Catat waktu merajut
+Nyalakan timer saat bekerja untuk melihat berapa lama setiap proyek.
+Mode fokus
+Penghitung besar dan sederhana. Seluruh layar jadi tombol, pas saat tangan memegang benang.
+Hitung dengan suara
+Ketuk mikrofon dan Loopkeeper menghitung baris lewat suaramu, tangan tetap memegang benang.
+Pengingat pola
+Tambahkan pengingat seperti “kurangi setiap 6 baris” dan penghitung tambahan untuk pengulangan.
+Tampilkan tur lagi

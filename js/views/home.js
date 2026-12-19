@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
 // EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
 import { locale, td } from '../i18n.js';
@@ -128,6 +129,7 @@ export async function renderHome(root) {
     if (hits.length) toast(`Row ${c.rows}: ${hits[0].r.text}`);
     renderHome(root);
   };
+  maybeTour('home', root);
 }
 
 const fmtShort = fmtHours;

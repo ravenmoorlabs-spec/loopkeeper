@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 // SEKME: SAYAÇ — ana sıra sayacı, hatırlatmalar, ek sayaçlar, ilmek sayacı, çalışma süresi.
 import { prefs } from '../db.js';
 import { icon } from '../icons.js';
@@ -23,7 +24,6 @@ export function paneCounter(pane, p, save) {
 
   pane.innerHTML = `
   <div class="stack">
-    ${tip('counter', 'Tap <b>+ Row</b> each time you finish a row. Made a mistake? <b>Undo</b> puts everything back.')}
     <div class="card counter2">
       <div class="c2-tools">
         <button class="c2-btn" id="micBtn" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
@@ -312,5 +312,6 @@ export function paneCounter(pane, p, save) {
   acquire();
 
   drawAll(); tick();
+  maybeTour('counter', pane);
   return () => { clearInterval(iv); release(); stopMic(); document.removeEventListener('visibilitychange', onVis); };
 }
