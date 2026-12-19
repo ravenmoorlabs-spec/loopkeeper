@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Připomínky ze vzoru",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Přidej připomínky jako „ubírej každou 6. řadu“ a další počítadla pro opakování.",
  "Show the tour again": "Znovu zobrazit prohlídku",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Uháčkujte {a} řetízkových ok a začněte do 3. oka od háčku.",
+ "Single crochet (US) · double crochet (UK)": "Krátký sloupek",
+ "Double crochet (US) · treble (UK)": "Dlouhý sloupek",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

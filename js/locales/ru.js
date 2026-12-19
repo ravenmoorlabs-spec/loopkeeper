@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Напоминания по схеме",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Добавляй напоминания вроде «убавлять каждые 6 рядов» и дополнительные счётчики для повторов.",
  "Show the tour again": "Показать тур снова",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Свяжите {a} воздушных петель и начните с 3-й петли от крючка.",
+ "Single crochet (US) · double crochet (UK)": "Столбик без накида",
+ "Double crochet (US) · treble (UK)": "Столбик с накидом",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

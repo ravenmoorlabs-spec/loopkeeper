@@ -891,3 +891,6 @@ Toca el micrófono y Loopkeeper contará las vueltas con tu voz, sin soltar la l
 Recordatorios del patrón
 Añade recordatorios como «disminuir cada 6 vueltas» y contadores extra para las repeticiones.
 Volver a ver el recorrido
+Teje {a} cadenetas y empieza en la 3.ª cadeneta desde el ganchillo.
+Punto bajo
+Punto alto

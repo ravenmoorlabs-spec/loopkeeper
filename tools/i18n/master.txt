@@ -891,3 +891,6 @@ Tap the microphone and Loopkeeper counts rows by your voice, so your hands stay 
 Pattern reminders
 Add reminders like “decrease every 6 rows” and extra counters for repeats.
 Show the tour again
+Chain {a}, then work into the 3rd chain from the hook.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)

@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Mönsterpåminnelser",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Lägg till påminnelser som ”minska vart 6:e varv” och extra räknare för upprepningar.",
  "Show the tour again": "Visa rundturen igen",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Virka {a} luftmaskor och börja i 3:e luftmaskan från nålen.",
+ "Single crochet (US) · double crochet (UK)": "Fast maska",
+ "Double crochet (US) · treble (UK)": "Stolpe",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

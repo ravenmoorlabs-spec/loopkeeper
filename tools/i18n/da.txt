@@ -891,3 +891,6 @@ Tryk på mikrofonen, så tæller Loopkeeper pinde med din stemme, og hænderne b
 Opskriftspåmindelser
 Tilføj påmindelser som “tag ind hver 6. pind” og ekstra tællere til gentagelser.
 Vis rundvisningen igen
+Hækl {a} luftmasker og begynd i 3. luftmaske fra nålen.
+Fastmaske
+Stangmaske

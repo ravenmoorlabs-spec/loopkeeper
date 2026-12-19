@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Kalıp hatırlatmaları",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "“Her 6 sırada bir eksilt” gibi hatırlatmalar ve tekrarlar için ek sayaçlar ekle.",
  "Show the tour again": "Turu yeniden göster",
+ "Chain {a}, then work into the 3rd chain from the hook.": "{a} zincir çek, sonra tığdan 3. zincire örmeye başla.",
+ "Single crochet (US) · double crochet (UK)": "Sık iğne",
+ "Double crochet (US) · treble (UK)": "Çubuk",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

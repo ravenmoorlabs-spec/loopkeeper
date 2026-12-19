@@ -891,3 +891,6 @@ Touche le micro et Loopkeeper compte les rangs à la voix, tes mains restent sur
 Rappels du modèle
 Ajoute des rappels comme « diminuer tous les 6 rangs » et des compteurs pour les répétitions.
 Revoir la visite guidée
+Faites {a} mailles en l’air, puis piquez dans la 3e maille depuis le crochet.
+Maille serrée
+Bride

@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Lembretes da receita",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Adicione lembretes como “diminuir a cada 6 carreiras” e contadores extras para repetições.",
  "Show the tour again": "Ver o tour de novo",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Faça {a} correntes e comece na 3ª corrente a partir da agulha.",
+ "Single crochet (US) · double crochet (UK)": "Ponto baixo",
+ "Double crochet (US) · treble (UK)": "Ponto alto",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Promemoria dello schema",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Aggiungi promemoria come «diminuisci ogni 6 ferri» e contatori extra per le ripetizioni.",
  "Show the tour again": "Rivedi il tour",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Fai {a} catenelle e inizia nella 3ª catenella dall’uncinetto.",
+ "Single crochet (US) · double crochet (UK)": "Maglia bassa",
+ "Double crochet (US) · treble (UK)": "Maglia alta",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

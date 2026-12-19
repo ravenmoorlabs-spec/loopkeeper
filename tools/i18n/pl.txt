@@ -891,3 +891,6 @@ Stuknij mikrofon, a Loopkeeper będzie liczyć rzędy głosem, ręce zostają pr
 Przypomnienia ze wzoru
 Dodaj przypomnienia, np. „gub co 6 rzędów”, oraz dodatkowe liczniki powtórzeń.
 Pokaż przewodnik ponownie
+Zrób {a} oczek łańcuszka i zacznij w 3. oczku od szydełka.
+Półsłupek
+Słupek

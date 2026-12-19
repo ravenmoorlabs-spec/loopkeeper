@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "パターンのリマインダー",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "「6段ごとに減らす」などのリマインダーや、繰り返し用の追加カウンターを設定できます。",
  "Show the tour again": "ツアーをもう一度見る",
+ "Chain {a}, then work into the 3rd chain from the hook.": "鎖編みを{a}目編み、針から3目めに編み入れる。",
+ "Single crochet (US) · double crochet (UK)": "細編み",
+ "Double crochet (US) · treble (UK)": "長編み",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

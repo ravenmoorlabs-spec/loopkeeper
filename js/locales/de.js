@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Anleitungs-Erinnerungen",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Füge Erinnerungen wie „alle 6 Reihen abnehmen“ und weitere Zähler für Wiederholungen hinzu.",
  "Show the tour again": "Tour erneut zeigen",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Häkle {a} Luftmaschen und beginne in der 3. Luftmasche ab der Nadel.",
+ "Single crochet (US) · double crochet (UK)": "Feste Masche",
+ "Double crochet (US) · treble (UK)": "Stäbchen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

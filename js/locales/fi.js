@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Ohjeen muistutukset",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Lisää muistutuksia, kuten ”kavenna joka 6. kerros”, ja lisälaskureita toistoille.",
  "Show the tour again": "Näytä esittely uudelleen",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Virkkaa {a} ketjusilmukkaa ja aloita koukusta lukien 3. ketjusilmukkaan.",
+ "Single crochet (US) · double crochet (UK)": "Kiinteä silmukka",
+ "Double crochet (US) · treble (UK)": "Pylväs",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

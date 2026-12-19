@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "도안 알림",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "“6단마다 줄이기” 같은 알림과 반복용 카운터를 추가해.",
  "Show the tour again": "투어 다시 보기",
+ "Chain {a}, then work into the 3rd chain from the hook.": "사슬 {a}코를 뜨고 바늘에서 세 번째 사슬부터 뜨세요.",
+ "Single crochet (US) · double crochet (UK)": "짧은뜨기",
+ "Double crochet (US) · treble (UK)": "한길긴뜨기",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

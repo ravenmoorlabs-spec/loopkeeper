@@ -891,3 +891,6 @@ Trykk på mikrofonen, så teller Loopkeeper omganger med stemmen din, og hendene
 Oppskriftspåminnelser
 Legg til påminnelser som «fell hver 6. omgang» og ekstra tellere for gjentakelser.
 Vis omvisningen igjen
+Hekle {a} luftmasker og begynn i 3. luftmaske fra nålen.
+Fastmaske
+Stav

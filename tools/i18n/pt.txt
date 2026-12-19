@@ -891,3 +891,6 @@ Toque no microfone e o Loopkeeper conta as carreiras pela sua voz, com as mãos 
 Lembretes da receita
 Adicione lembretes como “diminuir a cada 6 carreiras” e contadores extras para repetições.
 Ver o tour de novo
+Faça {a} correntes e comece na 3ª corrente a partir da agulha.
+Ponto baixo
+Ponto alto

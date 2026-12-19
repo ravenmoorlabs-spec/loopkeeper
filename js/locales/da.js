@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Opskriftspåmindelser",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Tilføj påmindelser som “tag ind hver 6. pind” og ekstra tællere til gentagelser.",
  "Show the tour again": "Vis rundvisningen igen",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Hækl {a} luftmasker og begynd i 3. luftmaske fra nålen.",
+ "Single crochet (US) · double crochet (UK)": "Fastmaske",
+ "Double crochet (US) · treble (UK)": "Stangmaske",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

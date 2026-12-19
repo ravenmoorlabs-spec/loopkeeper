@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Patroonherinneringen",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Voeg herinneringen toe zoals ‘elke 6 toeren minderen’ en extra tellers voor herhalingen.",
  "Show the tour again": "Rondleiding opnieuw tonen",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Haak {a} lossen en begin in de 3e losse vanaf de haaknaald.",
+ "Single crochet (US) · double crochet (UK)": "Vaste",
+ "Double crochet (US) · treble (UK)": "Stokje",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

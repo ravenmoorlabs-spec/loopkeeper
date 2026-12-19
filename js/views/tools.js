@@ -216,7 +216,7 @@ function renderTool(root, t) {
         <div class="pl-big"><b>≈ ${yarn}</b><span>of yarn</span></div>
         <div class="pl-how">${icon('book')}<p>${st.craft === 'knit'
           ? `<span>Cast on ${last.stitches} stitches.</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`
-          : `<span>Chain ${last.chain}, then work into the 2nd chain from the hook.</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`}</p></div>`;
+          : `<span>${last.into === 3 ? `Chain ${last.chain}, then work into the 3rd chain from the hook.` : `Chain ${last.chain}, then work into the 2nd chain from the hook.`}</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`}</p></div>`;
       showLen();
     };
     const showLen = () => {

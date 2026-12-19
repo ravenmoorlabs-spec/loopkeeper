@@ -891,3 +891,6 @@ Klepni na mikrofon a Loopkeeper bude počítat řady podle tvého hlasu, ruce z�
 Připomínky ze vzoru
 Přidej připomínky jako „ubírej každou 6. řadu“ a další počítadla pro opakování.
 Znovu zobrazit prohlídku
+Uháčkujte {a} řetízkových ok a začněte do 3. oka od háčku.
+Krátký sloupek
+Dlouhý sloupek

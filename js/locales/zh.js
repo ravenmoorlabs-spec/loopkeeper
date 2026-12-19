@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "图解提醒",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "可以添加“每 6 行减针”之类的提醒，以及用于重复的额外计数器。",
  "Show the tour again": "再次查看导览",
+ "Chain {a}, then work into the 3rd chain from the hook.": "钩 {a} 个锁针，从钩针数第 3 个锁针开始钩。",
+ "Single crochet (US) · double crochet (UK)": "短针",
+ "Double crochet (US) · treble (UK)": "长针",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

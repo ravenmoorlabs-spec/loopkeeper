@@ -891,3 +891,6 @@ Tocca il microfono e Loopkeeper conta i ferri con la tua voce, le mani restano s
 Promemoria dello schema
 Aggiungi promemoria come «diminuisci ogni 6 ferri» e contatori extra per le ripetizioni.
 Rivedi il tour
+Fai {a} catenelle e inizia nella 3ª catenella dall’uncinetto.
+Maglia bassa
+Maglia alta

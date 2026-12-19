@@ -97,8 +97,9 @@ export const AVG_GAUGE = {
 export const STITCHES = {
   garter:      { craft: 'knit', label: 'Garter stitch (knit every row)', rows: 1.95, use: 4.2 },
   stockinette: { craft: 'knit', label: 'Stockinette (knit one row, purl one row)', rows: 1.35, use: 4.0 },
-  sc:          { craft: 'crochet', label: 'Single crochet', rows: 1.1, use: 9 },
-  dc:          { craft: 'crochet', label: 'Double crochet', rows: 0.55, use: 12 }
+  // chain: başlangıç zincirine eklenen ilmek; into: tığdan kaçıncı zincire girilir (dönüş zinciri ilmek sayılmaz)
+  sc:          { craft: 'crochet', label: 'Single crochet (US) · double crochet (UK)', rows: 1.1, use: 9, chain: 1, into: 2 },
+  dc:          { craft: 'crochet', label: 'Double crochet (US) · treble (UK)', rows: 0.55, use: 12, chain: 2, into: 3 }
 };
 // Hazır ölçüler (cm). Lif ve bulaşık lifi için sık örülen, dayanıklı ilmekler önerilir.
 export const PLAN_ITEMS = [
@@ -122,6 +123,6 @@ export function plan({ craft = 'knit', stitch, weight = 'worsted', w, h, sts10, 
   const rows = Math.max(1, Math.round(h * r10 / 10));
   const meters = Math.ceil(stitches * rows * (10 / s10) * st.use / 100 * 1.1);   // +%10 pay
   return { stitches, rows, meters, sts10: s10, rows10: Math.round(r10 * 10) / 10,
-    chain: craft === 'crochet' ? stitches + 1 : 0,
+    chain: craft === 'crochet' ? stitches + (st.chain || 1) : 0, into: st.into || 2,
     cmAt: n => Math.round(n / r10 * 10 * 10) / 10 };      // n sıra kaç cm eder
 }

@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Pengingat pola",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Tambahkan pengingat seperti “kurangi setiap 6 baris” dan penghitung tambahan untuk pengulangan.",
  "Show the tour again": "Tampilkan tur lagi",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Buat {a} rantai, lalu mulai di rantai ke-3 dari hakpen.",
+ "Single crochet (US) · double crochet (UK)": "Tusuk tunggal",
+ "Double crochet (US) · treble (UK)": "Tusuk tiang",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

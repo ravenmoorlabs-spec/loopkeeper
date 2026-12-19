@@ -892,6 +892,9 @@ export default {
  "Pattern reminders": "Przypomnienia ze wzoru",
  "Add reminders like “decrease every 6 rows” and extra counters for repeats.": "Dodaj przypomnienia, np. „gub co 6 rzędów”, oraz dodatkowe liczniki powtórzeń.",
  "Show the tour again": "Pokaż przewodnik ponownie",
+ "Chain {a}, then work into the 3rd chain from the hook.": "Zrób {a} oczek łańcuszka i zacznij w 3. oczku od szydełka.",
+ "Single crochet (US) · double crochet (UK)": "Półsłupek",
+ "Double crochet (US) · treble (UK)": "Słupek",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
