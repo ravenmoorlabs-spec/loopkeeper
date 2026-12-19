@@ -280,3 +280,24 @@ img { -webkit-user-drag: none; }
 input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: default; -webkit-user-select: text; user-select: text; }
 
 .start-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Ekranı boydan boya koşan yavru kedi, önünde yuvarlanan yün yumağını kovalar */
+.sp-run { position: absolute; left: 0; right: 0; bottom: calc(15% + env(safe-area-inset-bottom)); height: 92px; overflow: hidden; pointer-events: none; }
+.sp-runner { position: absolute; left: 0; bottom: 4px; display: flex; align-items: flex-end; gap: 18px; animation: sp-dash 2.1s .15s cubic-bezier(.35,.05,.65,.95) both; }
+.sp-kitten { width: 118px; height: auto; overflow: visible; }
+.sp-yarn { width: 66px; height: auto; overflow: visible; margin-bottom: 2px; }
+#splash .sp-run svg * { transform-box: fill-box; }
+.sp-kbody { transform-origin: center; animation: sp-kbob .3s ease-in-out infinite alternate; }
+.sp-kf { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate; }
+.sp-kb { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate-reverse; }
+.sp-ktail { transform-origin: 100% 100%; animation: sp-ktail .3s ease-in-out infinite alternate; }
+.sp-khead { transform-origin: 30% 80%; animation: sp-khead .6s ease-in-out infinite alternate; }
+.sp-yball { transform-origin: center; animation: sp-yspin .5s linear infinite, sp-ybounce .35s ease-in-out infinite alternate; }
+.sp-ythread { animation: sp-wiggle .3s ease-in-out infinite alternate; transform-origin: 100% 50%; }
+@keyframes sp-dash { from { transform: translateX(-210px); } to { transform: translateX(calc(100vw + 40px)); } }
+@keyframes sp-kbob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-4px) rotate(2deg); } }
+@keyframes sp-kleg { from { transform: rotate(32deg); } to { transform: rotate(-32deg); } }
+@keyframes sp-ktail { from { transform: rotate(-14deg); } to { transform: rotate(10deg); } }
+@keyframes sp-khead { from { transform: rotate(-3deg); } to { transform: rotate(4deg); } }
+@keyframes sp-yspin { to { transform: rotate(360deg); } }
+@keyframes sp-ybounce { from { translate: 0 0; } to { translate: 0 -5px; } }
