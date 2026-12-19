@@ -281,20 +281,35 @@ input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: de
 
 .start-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
-/* Ekranı boydan boya koşan yavru kedi, önünde yuvarlanan yün yumağını kovalar */
-.sp-run { position: absolute; left: 0; right: 0; bottom: calc(15% + env(safe-area-inset-bottom)); height: 92px; overflow: hidden; pointer-events: none; }
-.sp-runner { position: absolute; left: 0; bottom: 4px; display: flex; align-items: flex-end; gap: 18px; animation: sp-dash 2.1s .15s cubic-bezier(.35,.05,.65,.95) both; }
-.sp-kitten { width: 118px; height: auto; overflow: visible; }
-.sp-yarn { width: 66px; height: auto; overflow: visible; margin-bottom: 2px; }
+/* Yavru kedi yumağı kovalar, ekranın ortasını geçince üstüne atlayıp yakalar,
+   sonra yumakla birlikte takla atarak sağdan çıkar; o sırada uygulama açılır */
+.sp-run { position: absolute; left: 0; right: 0; bottom: calc(15% + env(safe-area-inset-bottom)); height: 110px; overflow: hidden; pointer-events: none; }
+.sp-kitten, .sp-yarn { position: absolute; left: 0; bottom: 6px; overflow: visible; }
+.sp-kitten { width: 118px; height: auto; transform-origin: 55% 60%; animation: sp-chase 2.25s .1s linear both; }
+.sp-yarn { width: 66px; height: auto; bottom: 8px; animation: sp-flee 2.25s .1s linear both; }
 #splash .sp-run svg * { transform-box: fill-box; }
 .sp-kbody { transform-origin: center; animation: sp-kbob .3s ease-in-out infinite alternate; }
 .sp-kf { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate; }
 .sp-kb { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate-reverse; }
 .sp-ktail { transform-origin: 100% 100%; animation: sp-ktail .3s ease-in-out infinite alternate; }
 .sp-khead { transform-origin: 30% 80%; animation: sp-khead .6s ease-in-out infinite alternate; }
+.sp-caught { opacity: 0; animation: sp-caught 2.25s .1s step-end both; }
 .sp-yball { transform-origin: center; animation: sp-yspin .5s linear infinite, sp-ybounce .35s ease-in-out infinite alternate; }
 .sp-ythread { animation: sp-wiggle .3s ease-in-out infinite alternate; transform-origin: 100% 50%; }
-@keyframes sp-dash { from { transform: translateX(-210px); } to { transform: translateX(calc(100vw + 40px)); } }
+@keyframes sp-chase {
+  0%   { transform: translateX(-150px) translateY(0) rotate(0deg); }
+  52%  { transform: translateX(calc(52vw - 150px)) translateY(0) rotate(0deg); animation-timing-function: ease-out; }
+  62%  { transform: translateX(calc(57vw - 118px)) translateY(-34px) rotate(-12deg); animation-timing-function: ease-in; }
+  70%  { transform: translateX(calc(61vw - 96px)) translateY(0) rotate(4deg); animation-timing-function: linear; }
+  100% { transform: translateX(calc(100vw + 40px)) translateY(-6px) rotate(724deg); }
+}
+@keyframes sp-flee {
+  0%   { transform: translateX(-30px); opacity: 1; }
+  70%  { transform: translateX(calc(61vw - 40px)); opacity: 1; }
+  71%  { opacity: 0; }
+  100% { transform: translateX(calc(61vw - 40px)); opacity: 0; }
+}
+@keyframes sp-caught { 0% { opacity: 0; } 70% { opacity: 1; } }
 @keyframes sp-kbob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-4px) rotate(2deg); } }
 @keyframes sp-kleg { from { transform: rotate(32deg); } to { transform: rotate(-32deg); } }
 @keyframes sp-ktail { from { transform: rotate(-14deg); } to { transform: rotate(10deg); } }
