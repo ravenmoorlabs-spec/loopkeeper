@@ -55,7 +55,7 @@ function run(name, root) {
   let i = 0;
   const ov = document.createElement('div');
   ov.className = 'tour'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
-  ov.innerHTML = `<div class="tour-spot"></div><div class="tour-card"></div>`;
+  ov.innerHTML = `<div class="tour-spot"></div><div class="tour-card" translate="no"></div>`;
   document.body.appendChild(ov);
   const spot = ov.querySelector('.tour-spot'), card = ov.querySelector('.tour-card');
   active = { ov };
@@ -81,7 +81,8 @@ function run(name, root) {
     }
     ov.classList.remove('center');
     const r = el.getBoundingClientRect(), pad = 8;
-    spot.style.cssText = `left:${r.left - pad}px;top:${r.top - pad}px;width:${r.width + pad * 2}px;height:${r.height + pad * 2}px;border-radius:${Math.min(22, (r.height + pad * 2) / 2)}px;`;
+    const L = Math.max(2, r.left - pad), T = Math.max(2, r.top - pad), R = Math.min(W - 2, r.right + pad), Bm = Math.min(H - 2, r.bottom + pad);
+    spot.style.cssText = `left:${L}px;top:${T}px;width:${R - L}px;height:${Bm - T}px;border-radius:${Math.min(22, (Bm - T) / 2)}px;`;
     const ch = card.offsetHeight || 200;
     const below = r.bottom + pad + 14, above = r.top - pad - 14 - ch;
     if (below + ch < H - 12 || above < 12) { card.style.top = Math.min(below, H - ch - 12) + 'px'; card.style.bottom = ''; }
