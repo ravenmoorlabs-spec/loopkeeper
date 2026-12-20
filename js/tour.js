@@ -36,6 +36,10 @@ const TOURS = {
   tools: [
     { sel: 'a.tcard[href="#/tools/stitches"]', title: 'Stitch guide', text: 'Forgot how a stitch goes? Step-by-step help with a video for each one.' },
   ],
+  settings: [
+    { sel: '.set-row:has(#volKeys)', nativeOnly: true, title: 'Count with volume buttons', text: 'Volume up adds a row, volume down undoes it, while counting' },
+    { sel: '.set-row:has(#notifCounter)', nativeOnly: true, title: 'Row counter in notifications', text: 'Add rows from the notification and lock screen' },
+  ],
   list: [
     { sel: '#tagF:not([hidden])', title: 'Filter by tag', text: 'Tap a tag to see only those projects.' },
   ],

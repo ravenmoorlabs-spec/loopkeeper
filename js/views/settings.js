@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 // EKRAN: Ayarlar — görünüm, sayaç tercihleri, yedekleme/geri yükleme, hakkında.
 import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, allYarns, putYarn, deleteYarnRaw, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
@@ -153,6 +154,7 @@ export async function renderSettings(root) {
   };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
+  maybeTour('settings', root);
   if (isNative) {
     $('#volKeys', root).onchange = e => { prefs.set('volumeKeys', e.target.checked); dispatchEvent(new Event('lks-volume-pref')); };
     N.info().then(i => { const el = $('#notifCounter', root); if (el) el.checked = !!i.notifyOn; }).catch(() => {});
