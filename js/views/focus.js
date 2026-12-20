@@ -2,7 +2,7 @@
 // Odak modu: tam ekran, karanlık, dev rakam. Ekranın herhangi bir yerine dokunmak = +1 sıra.
 import { putProject, prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, toast, buzz } from '../ui.js';
+import { esc, $, toast, buzz, backLayer } from '../ui.js';
 import { advanceRows } from '../rows.js';
 import { normalize, hitsAt, nextAfter, restore } from '../counters.js';
 import { logActivity } from '../stats.js';
@@ -85,7 +85,10 @@ export function openFocus(p, onClose) {
   let lock = null;
   (async () => { try { if (prefs.get('keepAwake', true) && 'wakeLock' in navigator) lock = await navigator.wakeLock.request('screen'); } catch (e) {} })();
 
+  let release = () => {};
   const close = async () => {
+    if (!el.isConnected) return;
+    release();
     stopMic(); try { lock?.release(); } catch (e) {}
     document.removeEventListener('keydown', onKey);
     el.remove(); document.body.classList.remove('no-scroll');
@@ -98,6 +101,7 @@ export function openFocus(p, onClose) {
   };
   document.addEventListener('keydown', onKey);
   $('#foClose', el).onclick = close;
+  release = backLayer(close);
   window.addEventListener('hashchange', close, { once: true });
   draw();
   $('#foTap', el).focus();

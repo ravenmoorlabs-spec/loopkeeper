@@ -13,7 +13,7 @@ import { startInk, drawInk } from './ink.js';
 import { isPro } from '../pro.js';
 
 const SIZES = { s: 26, m: 40, l: 60 };       // vurgulayıcı yüksekliği (px, %100 yakınlaştırmada)
-const ZOOMS = [1, 1.4, 2];
+const ZOOMS = [1, 1.4, 2, 3];
 
 export async function renderReader(root, projectId, fileId) {
   const p = await getProject(projectId);
@@ -274,6 +274,17 @@ export async function renderReader(root, projectId, fileId) {
   };
   $('#zoomIn', root).onclick = () => setZoom(ZOOMS[Math.min(ZOOMS.length - 1, ZOOMS.indexOf(zoom) + 1)]);
   $('#zoomOut', root).onclick = () => setZoom(ZOOMS[Math.max(0, ZOOMS.indexOf(zoom) - 1)]);
+  // İki parmakla büyüt/küçült → yakınlaştırma adımları
+  let pinch0 = 0, pinchZ = 0;
+  const dist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  scroll.addEventListener('touchstart', e => { if (e.touches.length === 2) { pinch0 = dist(e.touches); pinchZ = zoom; } }, { passive: true });
+  scroll.addEventListener('touchmove', e => {
+    if (e.touches.length !== 2 || !pinch0) return;
+    const r = dist(e.touches) / pinch0, i = ZOOMS.indexOf(pinchZ);
+    const want = ZOOMS[Math.max(0, Math.min(ZOOMS.length - 1, i + (r > 1.3 ? (r > 2 ? 2 : 1) : r < 0.75 ? (r < 0.5 ? -2 : -1) : 0)))];
+    if (want !== zoom) setZoom(want);
+  }, { passive: true });
+  scroll.addEventListener('touchend', e => { if (e.touches.length < 2) pinch0 = 0; }, { passive: true });
   $('#menu', root).onclick = () => actionMenu('Pattern options', [
     { label: `Highlighter size: ${({ s: 'Small', m: 'Medium', l: 'Large' })[meta.ruler.size || 'm']}`, icon: 'edit', run: () => {
       const order = ['s', 'm', 'l']; meta.ruler.size = order[(order.indexOf(meta.ruler.size || 'm') + 1) % 3]; drawOverlay(); save(); toast('Highlighter size changed');

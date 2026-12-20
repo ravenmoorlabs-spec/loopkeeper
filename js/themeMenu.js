@@ -1,7 +1,7 @@
 // Ana sayfa başlığındaki hızlı tema seçici: Sistem / Açık / Koyu
 import { prefs } from './db.js';
 import { icon } from './icons.js';
-import { esc } from './ui.js';
+import { esc, backLayer } from './ui.js';
 import { td } from './i18n.js';
 import { applyTheme } from './views/settings.js';
 
@@ -15,9 +15,10 @@ export const themeButton = () =>
 export function bindThemeButton(root) {
   const btn = root.querySelector('#themeBtn');
   if (!btn) return;
-  let menu = null;
+  let menu = null, release = () => {};
   const close = () => {
     if (!menu) return;
+    release();
     menu.remove(); menu = null; btn.setAttribute('aria-expanded', 'false');
     document.removeEventListener('pointerdown', outside, true);
     document.removeEventListener('keydown', onKey);
@@ -39,6 +40,7 @@ export function bindThemeButton(root) {
     menu.style.top = `${Math.round(r.bottom + 8)}px`;
     menu.style.right = `${Math.max(8, Math.round(innerWidth - r.right))}px`;
     btn.setAttribute('aria-expanded', 'true');
+    release = backLayer(close);
     menu.onclick = e => {
       const b = e.target.closest('[data-v]'); if (!b) return;
       prefs.set('theme', b.dataset.v); applyTheme(b.dataset.v);

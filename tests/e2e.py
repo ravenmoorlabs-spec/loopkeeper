@@ -253,7 +253,7 @@ async def counter_flows(b):
         for _ in range(4): await c.pg.click('#plus')
         txt = await c.text('#counters')
         check('Rep' in txt and '1 of 3 · 1 repeat done' in txt, 'repeat counter wraps: ' + txt)
-        await c.pg.reload(); await c.pg.wait_for_selector('#plus'); await c.pg.wait_for_timeout(300)
+        await c.pg.wait_for_timeout(400); await c.pg.reload(); await c.pg.wait_for_selector('#plus'); await c.pg.wait_for_timeout(300)
         check(await rows() == '35', 'persisted rows after reload: ' + await rows())
         await c.shot('counter')
         return c.errors

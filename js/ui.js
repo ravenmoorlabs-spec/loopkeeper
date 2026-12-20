@@ -102,13 +102,37 @@ export function toast(msg, action) {
 
 /* ---------- Alttan açılan pencere ---------- */
 // html: pencere içeriği. Döndürdüğü {el, close} ile içerideki butonlara bağlanılır.
+// Android geri tuşu: açık pencere/menü varsa önce onu kapatsın, sayfadan çıkmasın
+const layers = [];
+let curState = history.state, lastUrl = location.href;
+export function backLayer(onBack) {
+  const id = Math.random().toString(36).slice(2);
+  history.pushState({ lksLayer: id }, ''); curState = history.state;
+  const L = { id, onBack }; layers.push(L);
+  // Uygulama içinden kapandığında: bu geçmiş kaydını "boş" işaretle
+  return () => {
+    const i = layers.indexOf(L); if (i < 0) return; layers.splice(i, 1);
+    if (history.state?.lksLayer === id) { history.replaceState({ lksDead: 1 }, ''); curState = history.state; }
+  };
+}
+addEventListener('popstate', () => {
+  const left = curState; curState = history.state;
+  const same = location.href === lastUrl; lastUrl = location.href;
+  const top = layers[layers.length - 1];
+  if (top && history.state?.lksLayer !== top.id) { layers.pop(); top.onBack(); return; }
+  // Boş kalmış bir kayıttan geri gelindiyse kullanıcı fark etmeden bir adım daha geri git
+  if (same && (left?.lksDead || left?.lksLayer) && !history.state?.lksLayer) history.back();
+});
+
 export function sheet(html, { label = 'Dialog' } = {}) {
   const scrim = document.createElement('div');
   scrim.className = 'scrim';
   scrim.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(label)}"><div class="grip"></div>${html}</div>`;
   document.body.append(scrim);
   const prev = document.activeElement;
-  const close = () => { scrim.remove(); document.removeEventListener('keydown', onKey); prev?.focus?.(); };
+  let release = () => {};
+  const close = () => { if (!scrim.isConnected) return; scrim.remove(); document.removeEventListener('keydown', onKey); release(); prev?.focus?.(); };
+  release = backLayer(close);
   const onKey = e => { if (e.key === 'Escape') close(); };
   document.addEventListener('keydown', onKey);
   scrim.addEventListener('click', e => { if (e.target === scrim) close(); });

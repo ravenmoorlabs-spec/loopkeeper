@@ -107,6 +107,10 @@ let lastPath = '';
 window.addEventListener('hashchange', route);
 // Beklenmeyen hatalar: uygulamayı kilitlemesin
 window.addEventListener('unhandledrejection', e => { console.warn('Unhandled', e.reason); });
+// Chrome'un otomatik doldurma önerileri (adres, isim…) uygulamada çıkmasın
+const noAuto = n => n.querySelectorAll?.('input:not([autocomplete]), textarea:not([autocomplete])').forEach(i => i.setAttribute('autocomplete', 'off'));
+noAuto(document);
+new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType === 1) { if (n.matches('input, textarea') && !n.hasAttribute('autocomplete')) n.setAttribute('autocomplete', 'off'); noAuto(n); } }))).observe(document.documentElement, { childList: true, subtree: true });
 // Uzun basınca çıkan tarayıcı menüsünü (yeni sekmede aç, bağlantıyı kopyala…) kapat; yazı alanlarında açık kalsın
 document.addEventListener('contextmenu', e => {
   if (!e.target.closest?.('input, textarea, [contenteditable], .selectable, pre')) e.preventDefault();
