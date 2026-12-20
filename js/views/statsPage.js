@@ -1,3 +1,5 @@
+import { maybeTour } from '../tour.js';
+import { yearStats, wrappedYear } from './wrapped.js';
 import { mascot } from '../mascot.js';
 // EKRAN: İstatistikler — dönem seçimi, özet sayılar, grafik, seri, ısı haritası, proje dağılımı.
 import { locale } from '../i18n.js';
@@ -13,6 +15,7 @@ const hoursText = fmtHours;
 
 export async function renderStats(root) {
   const projects = await allProjects();
+  const wy = yearStats(projects.filter(p => !p.sample), wrappedYear());
   let period = prefs.get('statsPeriod', 'week');
   if (!isPro() && period !== 'week') period = 'week';
   let metric = 'r';
@@ -20,6 +23,7 @@ export async function renderStats(root) {
   root.innerHTML = `
   <div class="page stats">
     <header class="page-head"><div class="grow"><h1>Stats${mascot()}</h1><p class="sub">Your crafting, in numbers</p></div></header>
+    ${wy && !wy.empty ? `<a class="card wr-link" href="#/wrapped/${wy.Y}"><span class="wr-ly">${wy.Y}</span><span class="grow"><b>Your ${wy.Y} in yarn</b><br><span class="tiny">Your year in rows, hours and projects, ready to share</span></span>${icon('chev')}</a>` : ''}
     <div class="seg" id="period">${PERIODS.map(([k, l]) => `<button data-p="${k}" class="${k === period ? 'on' : ''}">${l}${k !== 'week' && !isPro() ? ' ' + icon('star', 'class="seg-lock"') : ''}</button>`).join('')}</div>
     <section class="kpis four" id="kpis"></section>
     <section class="card chart-card">
@@ -126,4 +130,5 @@ export async function renderStats(root) {
     metric = b.dataset.m; $$('#metric button', root).forEach(x => x.classList.toggle('on', x === b)); draw();
   };
   draw();
+  maybeTour('stats', root);
 }

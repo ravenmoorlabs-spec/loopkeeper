@@ -848,3 +848,45 @@ html.sw-nav .page, html.sw-nav .page img { animation: none !important; }
 .sg-steps { margin: 0; padding: 0 16px 4px 40px; display: grid; gap: 8px; line-height: 1.5; }
 .sg-steps li::marker { font-weight: 700; color: var(--coral); }
 .sg-vid { margin: 10px 14px 14px; }
+.st-o { display: block; margin-top: 4px; font-size: 12.5px; font-weight: 400; color: var(--ink-3); font-style: italic; }
+.st-trb.on { color: var(--coral); background: color-mix(in srgb, var(--coral) 12%, transparent); }
+.tr-out { white-space: pre-wrap; line-height: 1.6; font-size: 15.5px; }
+.tr-out .tr-l { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.tr-out .tr-l:last-child { border-bottom: 0; }
+.tr-out small { display: block; color: var(--ink-3); font-style: italic; font-size: 12.5px; }
+.fc { display: flex; gap: 8px; align-items: flex-start; justify-content: center; margin: -4px auto 10px; max-width: 340px; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); text-align: left; }
+.fc svg { width: 17px; height: 17px; flex: none; margin-top: 2px; color: var(--sky); }
+.fc .fc-t > span { display: block; }
+.fc .late { color: var(--coral); font-weight: 600; }
+
+/* ---------- Yıl özeti ---------- */
+.wr-link, .wr-ban { display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: inherit; background: linear-gradient(120deg, #f08a74, #c2563f 60%, #7a3a4a); color: #fff; border: 0; }
+.wr-ban a { display: flex; align-items: center; gap: 14px; color: #fff; text-decoration: none; }
+.wr-ban .icon-btn { color: #fff; }
+.wr-link .tiny, .wr-ban .tiny { color: rgba(255,255,255,.85); }
+.wr-link svg { width: 18px; height: 18px; }
+.wr-ly { font: 800 22px/1 Inter, system-ui, sans-serif; background: rgba(255,255,255,.18); border-radius: 12px; padding: 10px 10px; flex: none; }
+.wr { display: grid; gap: 14px; }
+.wr-card { border-radius: 24px; padding: 26px 22px; color: #fff; display: flex; flex-direction: column; gap: 4px; position: relative; overflow: hidden; }
+.wr-card span { font-weight: 600; opacity: .9; font-size: 16px; }
+.wr-hero { background: linear-gradient(140deg, #f08a74, #c2563f 55%, #5b2a3a); min-height: 220px; justify-content: flex-end; }
+.wr-hero h1 { color: #fff; font-size: 30px; margin: 0; }
+.wr-hero p { margin: 4px 0 0; opacity: .9; }
+.wr-y { position: absolute; top: 10px; right: 18px; font: 800 96px/1 Inter, system-ui, sans-serif; opacity: .2 !important; }
+.wr-a { background: linear-gradient(140deg, #7a55c9, #4a2f8a); }
+.wr-b { background: linear-gradient(140deg, #2e9b78, #1f6b55); }
+.wr-c { background: linear-gradient(140deg, #e0a02a, #b8730f); }
+.wr-d { background: linear-gradient(140deg, #3a6fc2, #233f7a); }
+.wr-e { background: linear-gradient(140deg, #c2457a, #7a2850); }
+.wr-f { background: linear-gradient(140deg, #5b4640, #2e2220); }
+.wr-big { font: 800 64px/1.05 Inter, system-ui, sans-serif; }
+.wr-mid { font: 800 40px/1.1 Inter, system-ui, sans-serif; margin-top: 10px; }
+.wr-name { font: 800 28px/1.2 Inter, system-ui, sans-serif; }
+.wr-cap { text-transform: capitalize; }
+.wr-note { margin: 8px 0 0; opacity: .9; }
+.wr-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.wr-two > div { display: flex; flex-direction: column; }
+.wr-two b { font: 800 30px/1.2 Inter, system-ui, sans-serif; }
+.wr-img { width: 100%; height: 160px; object-fit: cover; border-radius: 16px; margin-bottom: 12px; }
+.wr-bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 10px 0 8px; background: rgba(255,255,255,.2); }
+.wr-bar i:first-child { background: #f5b82e; } .wr-bar i:last-child { background: #f08a74; }

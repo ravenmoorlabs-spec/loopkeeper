@@ -1050,3 +1050,65 @@ Kerroslaskuri
 Widget ja ilmoitukset
 Lisää Loopkeeper-widget aloitusnäytölle tai ota kerroslaskuri ilmoituksissa käyttöön asetuksista.
 Paina äänenvoimakkuutta ylös lisätäksesi kerroksen ja alas kumotaksesi, katsomatta näyttöä.
+päättele langanpäät
+koukusta
+loppuun asti
+oikein
+nurin
+koko kerroksen
+koko kierroksen
+käännä
+kertaa
+jokaiseen
+seuraava
+yhdistä
+joka
+ja
+kaikki
+kierrosta
+silmukka
+työstä
+ensimmäinen
+viimeinen
+sama
+kunnes
+jäljellä olevat
+-iin
+-iin
+alkaen
+kanssa
+lisää
+Päätä työ
+asti
+Ohjekääntäjä
+Lue englanninkielisiä ohjeita omalla kielelläsi
+Liitä englanninkielinen ohje. Lyhenteet kuten k2tog, yo tai sc ja yleiset sanat muutetaan kielellesi rivi riviltä.
+Seuraa vaihe vaiheelta
+Muunkielisiä ohjeita, kaavioita ja kuvia ei voi kääntää. Tarkista silmukkamäärät aina alkuperäisestä.
+Näytä omalla kielelläni
+Ohje näytetään omalla kielelläsi
+Alkuperäinen ohje näytetään
+Tällä tahdilla valmistut noin {x}.
+Valmistuaksesi {x} mennessä: noin {a} kerrosta päivässä.
+Vuotesi {a} langassa
+Vuosi silmukoita, kerroksia ja kotoisia iltoja.
+kerrosta tänä vuonna
+tuntia käsitöitä
+päivää lanka käsissä
+Pisin putki: {a} päivää
+aloitettua projektia
+Suosikkiprojektisi
+{a} kerrosta tänä vuonna
+Kiireisin kuukautesi
+Neulonta vai virkkaus?
+Jaa vuoteni
+Tänä vuonna ei vielä tarpeeksi käsitöitä. Laske muutama kerros ja palaa!
+Vuotesi kerroksina, tunteina ja projekteina, valmiina jaettavaksi
+Katso vuotesi ja jaa se
+Milloin se valmistuu?
+Loopkeeper arvioi tahtisi perusteella valmistumispäivän ja kertoo, montako kerrosta päivässä tarvitset määräpäivään.
+Lue englanninkielisiä ohjeita omalla kielelläsi. Liitä ohje, niin jokainen lyhenne selitetään.
+Vuotesi langassa
+Katso vuotesi kerroksina, tunteina ja projekteina ja jaa se.
+Muuta englanninkieliset lyhenteet omalle kielellesi. Alkuperäinen rivi jää alle.
+Piilota

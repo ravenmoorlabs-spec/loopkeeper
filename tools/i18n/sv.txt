@@ -1050,3 +1050,65 @@ Varvräknare
 Widget och aviseringar
 Lägg till Loopkeeper-widgeten på hemskärmen, eller slå på varvräknaren i aviseringar under Inställningar.
 Tryck volym upp för att lägga till ett varv och volym ned för att ångra, utan att titta på skärmen.
+fäst trådarna
+från nålen
+till slutet
+rätt
+avigt
+hela varvet
+hela varvet runt
+vänd
+gånger
+varje
+nästa
+sammanfoga
+varje
+och
+alla
+varv
+maska
+arbeta
+första
+sista
+samma
+tills
+återstående
+i
+i
+från
+med
+fler
+Klipp och fäst
+till
+Mönsteröversättare
+Läs engelska mönster på ditt eget språk
+Klistra in ett mönster på engelska. Förkortningar som k2tog, yo eller sc och vanliga ord översätts rad för rad till ditt språk.
+Följ det steg för steg
+Mönster på andra språk, diagram och foton kan inte översättas. Kontrollera alltid maskantal mot originalet.
+Visa på mitt språk
+Mönstret visas på ditt språk
+Originalmönstret visas
+I din takt blir du klar runt {x}.
+För att bli klar till {x}: cirka {a} varv om dagen.
+Ditt {a} i garn
+Ett år av maskor, varv och mysiga kvällar.
+varv i år
+timmar handarbete
+dagar med garn i händerna
+Längsta svit: {a} dagar
+påbörjade projekt
+Ditt favoritprojekt
+{a} varv i år
+Din mest aktiva månad
+Stickning eller virkning?
+Dela mitt år
+Inte tillräckligt med handarbete i år än. Räkna några varv och kom tillbaka!
+Ditt år i varv, timmar och projekt, redo att delas
+Se ditt år och dela det
+När blir det klart?
+Loopkeeper uppskattar slutdatum utifrån din takt och visar hur många varv om dagen du behöver för att hinna till ditt datum.
+Läs engelska mönster på ditt eget språk. Klistra in ett mönster så förklaras varje förkortning.
+Ditt år i garn
+Se ditt år i varv, timmar och projekt och dela det.
+Gör om engelska förkortningar till ditt språk. Originalraden står kvar under.
+Dölj

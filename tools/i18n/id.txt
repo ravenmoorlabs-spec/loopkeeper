@@ -1050,3 +1050,65 @@ Penghitung baris
 Widget dan notifikasi
 Tambahkan widget Loopkeeper ke layar utama, atau aktifkan penghitung baris di notifikasi lewat Pengaturan.
 Tekan volume naik untuk menambah baris dan volume turun untuk membatalkan, tanpa melihat layar.
+rapikan ujung benang
+dari hakpen
+sampai akhir
+seperti merajut
+seperti purl
+sepanjang baris
+keliling
+balik
+kali
+setiap
+berikutnya
+sambungkan
+setiap
+dan
+semua
+putaran
+tusukan
+kerjakan
+pertama
+terakhir
+sama
+sampai
+sisa
+ke
+di
+dari
+dengan
+lagi
+Matikan benang
+sampai
+Penerjemah pola
+Baca pola berbahasa Inggris dalam bahasamu
+Tempel pola berbahasa Inggris. Singkatan seperti k2tog, yo, atau sc dan kata umum diubah ke bahasamu, baris demi baris.
+Ikuti langkah demi langkah
+Pola dalam bahasa lain, diagram, dan foto tidak bisa diterjemahkan. Selalu cek jumlah tusukan dengan aslinya.
+Tampilkan dalam bahasaku
+Pola ditampilkan dalam bahasamu
+Pola asli ditampilkan
+Dengan kecepatanmu, selesai sekitar {x}.
+Agar selesai pada {x}: sekitar {a} baris per hari.
+Tahun {a}-mu dalam benang
+Setahun penuh tusukan, baris, dan malam yang hangat.
+baris tahun ini
+jam merajut
+hari dengan benang di tangan
+Rentetan terpanjang: {a} hari
+proyek dimulai
+Proyek favoritmu
+{a} baris tahun ini
+Bulan tersibukmu
+Rajut atau renda?
+Bagikan tahunku
+Belum cukup kegiatan tahun ini. Hitung beberapa baris lalu kembali!
+Tahunmu dalam baris, jam, dan proyek, siap dibagikan
+Lihat tahunmu dan bagikan
+Kapan selesai?
+Loopkeeper memakai kecepatanmu untuk memperkirakan tanggal selesai dan memberi tahu berapa baris per hari agar tepat waktu.
+Baca pola berbahasa Inggris dalam bahasamu. Tempel pola dan setiap singkatan dijelaskan.
+Tahunmu dalam benang
+Lihat tahunmu dalam baris, jam, dan proyek, lalu bagikan.
+Ubah singkatan bahasa Inggris ke bahasamu. Baris asli tetap di bawahnya.
+Sembunyikan

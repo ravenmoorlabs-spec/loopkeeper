@@ -1050,3 +1050,65 @@ Contaferri
 Widget e notifiche
 Aggiungi il widget di Loopkeeper alla schermata Home oppure attiva il contaferri nelle notifiche dalle Impostazioni.
 Premi volume su per aggiungere un ferro e volume giù per annullare, senza guardare lo schermo.
+nascondi le code
+dall’uncinetto
+fino alla fine
+a diritto
+a rovescio
+per tutto il ferro
+tutto intorno
+gira
+volte
+ogni
+successiva
+unisci
+ogni
+e
+tutte le
+giri
+maglia
+lavora
+primo
+ultimo
+stesso
+fino a
+rimanenti
+in
+in
+da
+con
+in più
+Chiudi il lavoro
+fino a
+Traduttore di schemi
+Leggi gli schemi inglesi nella tua lingua
+Incolla uno schema in inglese. Abbreviazioni come k2tog, yo o sc e le parole comuni vengono rese nella tua lingua, riga per riga.
+Seguilo passo dopo passo
+Schemi in altre lingue, grafici e foto non si possono tradurre. Controlla sempre il numero di maglie nell’originale.
+Mostra nella mia lingua
+Lo schema è mostrato nella tua lingua
+Viene mostrato lo schema originale
+Al tuo ritmo finirai verso il {x}.
+Per finire entro il {x}: circa {a} ferri al giorno.
+Il tuo {a} in filato
+Un anno di maglie, ferri e serate accoglienti.
+ferri quest’anno
+ore di lavoro a maglia
+giorni con il filo in mano
+Serie più lunga: {a} giorni
+progetti iniziati
+Il tuo progetto preferito
+{a} ferri quest’anno
+Il tuo mese più attivo
+Maglia o uncinetto?
+Condividi il mio anno
+Non c’è ancora abbastanza quest’anno. Conta qualche ferro e torna!
+Il tuo anno in ferri, ore e progetti, pronto da condividere
+Guarda il tuo anno e condividilo
+Quando sarà finito?
+Loopkeeper usa il tuo ritmo per stimare la fine e ti dice quanti ferri al giorno servono per la scadenza.
+Leggi gli schemi inglesi nella tua lingua. Incolla uno schema e ogni abbreviazione viene spiegata.
+Il tuo anno in filato
+Guarda il tuo anno in ferri, ore e progetti e condividilo.
+Trasforma le abbreviazioni inglesi nella tua lingua. La riga originale resta sotto.
+Nascondi

@@ -1050,3 +1050,65 @@ Pindtæller
 Widget og notifikationer
 Tilføj Loopkeeper-widgetten til startskærmen, eller slå pindtælleren i notifikationer til under Indstillinger.
 Tryk på lyd op for at tilføje en pind og lyd ned for at fortryde, uden at se på skærmen.
+hæft enderne
+fra nålen
+til slut
+som ret
+som vrang
+hele rækken
+hele omgangen
+vend
+gange
+hver
+næste
+saml
+hver
+og
+alle
+omgange
+maske
+arbejd
+første
+sidste
+samme
+indtil
+resterende
+i
+i
+fra
+med
+mere
+Afslut
+til
+Opskriftsoversætter
+Læs engelske opskrifter på dit eget sprog
+Indsæt en opskrift på engelsk. Forkortelser som k2tog, yo eller sc og almindelige ord oversættes linje for linje til dit sprog.
+Følg den trin for trin
+Opskrifter på andre sprog, diagrammer og fotos kan ikke oversættes. Tjek altid maskeantal med originalen.
+Vis på mit sprog
+Opskriften vises på dit sprog
+Den oprindelige opskrift vises
+I dit tempo bliver du færdig omkring {x}.
+For at blive færdig senest {x}: ca. {a} pinde om dagen.
+Dit {a} i garn
+Et år med masker, pinde og hyggelige aftener.
+pinde i år
+timers håndarbejde
+dage med garn i hænderne
+Længste stime: {a} dage
+påbegyndte projekter
+Dit yndlingsprojekt
+{a} pinde i år
+Din travleste måned
+Strik eller hækling?
+Del mit år
+Ikke nok håndarbejde i år endnu. Tæl et par pinde, og kom tilbage!
+Dit år i pinde, timer og projekter, klar til at dele
+Se dit år, og del det
+Hvornår er det færdigt?
+Loopkeeper bruger dit tempo til at anslå færdigdatoen og fortæller, hvor mange pinde om dagen du skal strikke for at nå fristen.
+Læs engelske opskrifter på dit eget sprog. Indsæt en opskrift, så forklares hver forkortelse.
+Dit år i garn
+Se dit år i pinde, timer og projekter, og del det.
+Gør engelske forkortelser til dit sprog. Den oprindelige linje står nedenunder.
+Skjul

@@ -1050,3 +1050,65 @@ Sıra sayacı
 Widget ve bildirimler
 Loopkeeper widget’ını ana ekranına ekle ya da Ayarlar’dan bildirimde sıra sayacını aç.
 Ekrana bakmadan, sıra eklemek için ses açma, geri almak için ses kısma tuşuna bas.
+uçları gizle
+tığdan itibaren
+sona kadar
+düz ilmek gibi
+ters ilmek gibi
+sıra boyunca
+tur boyunca
+çevir
+kez
+her
+sonraki
+birleştir
+her
+ve
+tüm
+tur
+ilmek
+ör
+ilk
+son
+aynı
+kadar
+kalan
+içine
+içine
+başlayarak
+ile
+daha
+İpliği kes ve bitir
+kadar
+Kalıp çevirmeni
+İngilizce kalıpları kendi dilinde oku
+İngilizce yazılmış bir kalıbı yapıştır. k2tog, yo, sc gibi kısaltmalar ve sık geçen kelimeler satır satır senin diline çevrilir.
+Adım adım takip et
+Başka dillerdeki kalıplar, şemalar ve fotoğraflar çevrilemez. İlmek sayılarını her zaman orijinalinden kontrol et.
+Kendi dilimde göster
+Kalıp senin dilinde gösteriliyor
+Orijinal kalıp gösteriliyor
+Bu hızla yaklaşık {x} tarihinde bitirirsin.
+{x} tarihine yetişmesi için: günde yaklaşık {a} sıra.
+İlmek ilmek {a} yılın
+İlmeklerle, sıralarla ve sıcacık akşamlarla dolu bir yıl.
+bu yıl örülen sıra
+saat el işi
+elinde iplikle geçen gün
+En uzun seri: {a} gün
+başlanan proje
+En sevdiğin proje
+bu yıl {a} sıra
+En yoğun ayın
+Şiş mi tığ mı?
+Yılımı paylaş
+Bu yıl henüz yeterince örmedin. Birkaç sıra say ve geri gel!
+Sıralarla, saatlerle ve projelerle yılın, paylaşmaya hazır
+Yılını gör ve paylaş
+Ne zaman biter?
+Loopkeeper hızına göre bitiş tarihini tahmin eder, teslim tarihine yetişmek için günde kaç sıra örmen gerektiğini söyler.
+İngilizce kalıpları kendi dilinde oku. Bir kalıp yapıştır, her kısaltma açıklansın.
+İplikle geçen yılın
+Yılını sıralarla, saatlerle ve projelerle gör, paylaş.
+İngilizce kısaltmaları kendi diline çevir. Orijinal satır altında kalır.
+Gizle

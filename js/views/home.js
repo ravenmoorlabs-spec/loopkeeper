@@ -1,3 +1,4 @@
+import { yearStats, wrappedYear } from './wrapped.js';
 import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
 import { themeButton, bindThemeButton } from '../themeMenu.js';
@@ -51,6 +52,8 @@ export async function renderHome(root) {
 
     ${backupDue(projects) ? `<div class="card bk-card" id="bkCard">${icon('shield')}<div class="grow"><b>Back up your projects</b><p class="tiny">${prefs.get('last-backup', 0) ? 'Your last backup is more than 2 weeks old.' : 'Keep a copy in Google Drive in case you lose or change your phone.'}</p></div>
       <div class="bk-btns"><button class="btn btn-primary small" id="bkNow">Back up</button><button class="icon-btn" id="bkLater" aria-label="Remind me later">${icon('close')}</button></div></div>` : ''}
+
+    ${wrapBanner(projects)}
 
     <section class="kpis">
       ${kpi('Rows this week', wk.rows.toLocaleString(locale()), delta(wk.rows, wk.prevRows))}
@@ -134,6 +137,7 @@ export async function renderHome(root) {
     renderHome(root);
   };
   bindThemeButton(root);
+  $('#wrHide', root)?.addEventListener('click', () => { prefs.set('wrap-hide', wrappedYear()); $('#wrBan', root)?.remove(); });
   $('#bkNow', root)?.addEventListener('click', async () => {
     const { exportBackup } = await import('./settings.js');
     if (await exportBackup('share')) $('#bkCard', root)?.remove();
@@ -205,4 +209,12 @@ function backupDue(projects) {
   const first = prefs.get('first-seen', 0) || (prefs.set('first-seen', now), now);
   if (now - snooze < 7 * 864e5) return false;
   return last ? now - last > 14 * 864e5 : now - first > 7 * 864e5;
+}
+
+// Yıl özeti afişi: aralık ve ocakta, o yıl için veri varsa (kapatılabilir)
+function wrapBanner(projects) {
+  const m = new Date().getMonth(); if (m !== 11 && m !== 0) return '';
+  const Y = wrappedYear(); if (prefs.get('wrap-hide', 0) === Y) return '';
+  if (yearStats(projects.filter(p => !p.sample), Y).empty) return '';
+  return `<div class="card wr-ban" id="wrBan"><a href="#/wrapped/${Y}" class="grow"><span class="wr-ly">${Y}</span><span><b>Your ${Y} in yarn</b><br><span class="tiny">See your year and share it</span></span></a><button class="icon-btn" id="wrHide" aria-label="Hide">${icon('close')}</button></div>`;
 }

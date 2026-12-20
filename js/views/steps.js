@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 // EKRAN: Yazılı kalıp, adım adım. Kalıp metni satırlara bölünür; her satır tik atılarak ilerlenir.
 // İstenirse her adım sıra sayacını da bir artırır. Bluetooth kumanda ve klavyeyle de çalışır.
 import { getProject, putProject } from '../db.js';
@@ -6,6 +7,8 @@ import { esc, $, $$, toast, sheet, actionMenu, confirmSheet, buzz, NEXT_KEYS, BA
 import { advanceRows } from '../rows.js';
 import { td, fmtNum } from '../i18n.js';
 import { openPdf, getFile } from '../patterns.js';
+import { translateLine } from '../patternTr.js';
+import { prefs } from '../db.js';
 
 // Metni adımlara böl: boş satırlar atılır, çok uzun satırlar cümle sonlarından bölünür
 export function splitSteps(text) {
@@ -94,6 +97,7 @@ export async function renderSteps(root, id) {
     <header class="rd-bar">
       <a class="icon-btn" href="#/project/${esc(p.id)}/pattern" aria-label="Close pattern">${icon('back')}</a>
       <div class="grow rd-title"><b translate="no">${esc(w.name)}</b><span class="tiny" id="stInd"></span></div>
+      <button class="icon-btn st-trb" id="stTr" aria-label="Show in my language" aria-pressed="false">${icon('translate')}</button>
       <button class="icon-btn" id="stMenu" aria-label="Pattern options">${icon('more')}</button>
     </header>
     <div class="st-prog"><span id="stBar"></span></div>
@@ -109,10 +113,18 @@ export async function renderSteps(root, id) {
   </div>`;
 
   const list = $('#stList', root), scroll = $('#stScroll', root);
+  // Kalıp çevirmeni: kısaltmaları ve sık kelimeleri uygulamanın diline aç (orijinal satır altta küçük kalır)
+  let trOn = prefs.get('stepsTr', true);
+  const trCache = new Map();
+  const tl = t => { if (!trCache.has(t)) trCache.set(t, translateLine(t)); return trCache.get(t); };
   const draw = (reveal = true) => {
     const n = w.steps.length, at = Math.min(w.at, n);
-    list.innerHTML = w.steps.map((t, i) => `<li class="st ${i < at ? 'done' : i === at ? 'cur' : ''}" data-i="${i}">
-      <span class="st-n">${i < at ? icon('check') : i + 1}</span><span class="st-t">${esc(t)}</span></li>`).join('');
+    $('#stTr', root).classList.toggle('on', trOn); $('#stTr', root).setAttribute('aria-pressed', trOn);
+    list.innerHTML = w.steps.map((t, i) => {
+      const x = trOn ? tl(t) : t, diff = trOn && x !== t;
+      return `<li class="st ${i < at ? 'done' : i === at ? 'cur' : ''}" data-i="${i}">
+      <span class="st-n">${i < at ? icon('check') : i + 1}</span><span class="st-t">${esc(x)}${diff ? `<small class="st-o">${esc(t)}</small>` : ''}</span></li>`;
+    }).join('');
     $('#stInd', root).textContent = at >= n ? td('All steps done!') : td(`Step ${at + 1} of ${n}`);
     $('#stBar', root).style.width = (at / n * 100) + '%';
     $('#stEnd', root).hidden = at < n;
@@ -135,6 +147,7 @@ export async function renderSteps(root, id) {
   };
   $('#stNext', root).onclick = next;
   $('#stBack', root).onclick = back;
+  $('#stTr', root).onclick = () => { trOn = !trOn; prefs.set('stepsTr', trOn); draw(false); toast(td(trOn ? 'Showing the pattern in your language' : 'Showing the original pattern')); };
   $('#stRows', root).onchange = e => { w.rows = e.target.checked; save(); };
   // Bir adıma dokun: oraya git (önceki adımlar bitti sayılır; sıra sayacı değişmez)
   list.onclick = e => {
@@ -161,5 +174,6 @@ export async function renderSteps(root, id) {
   };
   document.addEventListener('keydown', onKey);
   draw();
+  maybeTour('steps', root);
   return () => { document.removeEventListener('keydown', onKey); clearTimeout(saveT); putProject(p).catch(() => {}); };
 }

@@ -1,0 +1,73 @@
+// KALIP ÇEVİRMENİ: İngilizce kalıp satırlarındaki kısaltmaları ve sık geçen kelimeleri uygulamanın diline açar.
+// Örn. "Row 3: k2tog, yo, ssk, k5" → "Sıra 3: iki ilmeği birlikte düz ör, iplik atma, kaydır, kaydır, ör, düz ilmek 5"
+// Tam bir makine çevirisi değildir; sözlükle çalışır, internet gerektirmez ve ücretsizdir.
+import { TERMS } from './glossary.js';
+import { td, lang } from './i18n.js';
+
+// Sözlükte ayrıca bulunan yazım biçimleri
+const ALIASES = { sts: 'sts', st: 'sts', rnds: 'rnd', reps: 'rep', yos: 'yo', chs: 'ch', 'sl sts': 'slst', 'ch sp': 'chsp', sk: 'sk', 'sc dec': 'sc2tog', 'beg ch': 'ch' };
+// Tek harfli/kısa kısaltmalar sadece sayıyla birlikteyse ya da tek başına bir "komut" ise çevrilir
+const SHORT = new Set(['k', 'p', 'm', 'sl', 'sp', 'tr', 'alt', 'm1']);
+
+// Kısaltma dışındaki sık kelimeler (sırası önemli: uzun ifadeler önce)
+export const PHRASES = [
+  ['weave in ends', 'pt:weave in ends'], ['fasten off', 'pt:Fasten off'], ['from hook', 'pt:from hook'], ['to end', 'pt:to end'],
+  ['knitwise', 'pt:knitwise'], ['purlwise', 'pt:purlwise'], ['across', 'pt:across'], ['around', 'pt:around'], ['turn', 'pt:turn'],
+  ['times', 'pt:times'], ['each', 'pt:each'], ['next', 'pt:next'], ['join', 'pt:join'], ['every', 'pt:every'], ['and', 'pt:and'], ['all', 'pt:all'],
+  ['rows', 'rows'], ['row', 'Row'], ['rounds', 'pt:rounds'], ['round', 'Round'], ['stitches', 'stitches'], ['stitch', 'pt:stitch'],
+  ['knit', 'Knit'], ['purl', 'Purl'], ['chain', 'Chain'], ['repeat', 'Repeat'], ['skip', 'Skip'], ['work', 'pt:work'],
+  ['first', 'pt:first'], ['last', 'pt:last'], ['same', 'pt:same'], ['until', 'pt:until'], ['remaining', 'pt:remaining'],
+  ['into', 'pt:into'], ['in', 'pt:in'], ['from', 'pt:from'], ['with', 'pt:with'], ['more', 'pt:more'], ['to', 'pt:to']
+];
+
+let built = null;
+function build() {
+  if (built && built.lang === lang()) return built;
+  const labels = new Map();
+  const clean = s => s.split(/ — | · /)[0].replace(/\s*\([^)]*\)\s*$/, '').trim();
+  for (const [abbr, , key, desc] of TERMS) labels.set(abbr.toLowerCase(), clean(td(desc)));
+  const byKey = Object.fromEntries(TERMS.map(([abbr, , key]) => [key, abbr.toLowerCase()]));
+  for (const [a, key] of Object.entries(ALIASES)) if (byKey[key] && !labels.has(a)) labels.set(a, labels.get(byKey[key]));
+  labels.set('st(s)', labels.get('st(s)') || clean(td('Stitch(es)')));
+  // çoğul kısaltmalar çoğul kelimeyle
+  labels.set('sts', td('stitches')); labels.set('st', td('pt:stitch').replace(/^pt:/, ''));
+  const abbrs = [...labels.keys()].sort((a, b) => b.length - a.length).map(a => a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+'));
+  // kısaltma + isteğe bağlı bitişik sayı (k2, ch3); harf sınırlarıyla
+  const re = new RegExp(`(?<![\\p{L}])(${abbrs.join('|')})(\\d+)?(?![\\p{L}])`, 'giu');
+  const tk = k => { const v = td(k); return k.startsWith('pt:') && v === k ? k.slice(3) : v; };
+  const words = PHRASES.map(([en, key]) => [new RegExp(`(?<![\\p{L}])${en.replace(/ /g, '\\s+')}(?![\\p{L}])`, 'giu'), tk(key)]);
+  built = { lang: lang(), labels, re, words };
+  return built;
+}
+
+const lc = (s, l) => (l === 'de' ? s : s.charAt(0).toLocaleLowerCase(l) + s.slice(1));
+
+// Bir satırı çevirir. Değişiklik yoksa aynı metni döndürür.
+export function translateLine(line) {
+  const { labels, re, words } = build();
+  const l = lang();
+  // Yer tutucular: önce kısaltmalar (kelime listesi bunları bozmasın)
+  const keep = [];
+  let out = String(line).replace(re, (m, abbr, num, off, all) => {
+    const key = abbr.toLowerCase().replace(/\s+/g, ' ');
+    if (SHORT.has(key) && !num) {
+      // "k" tek başına: virgül, noktalı virgül ya da satır başı/sonu ile çevriliyse komuttur
+      const before = all.slice(Math.max(0, off - 2), off), after = all.slice(off + m.length, off + m.length + 2);
+      const cmd = /(^|[\s,;:.(*[])$/.test(before) && /^($|[\s,;:.)*\]]|\s+(to|in|into|across|around|until|each|tbl)\b)/i.test(after);
+      if (!cmd) return m;
+    }
+    const lab = labels.get(key); if (!lab) return m;
+    keep.push(lc(lab, l) + (num ? ' ' + num : ''));
+    return `\u0001${keep.length - 1}\u0002`;
+  });
+  // Sıra sayıları: 2nd → 2. (dile göre)
+  const ORD = { tr: n => n + '.', de: n => n + '.', cs: n => n + '.', da: n => n + '.', fi: n => n + '.', nb: n => n + '.', pl: n => n + '.',
+    fr: n => n + 'e', nl: n => n + 'e', es: n => n + 'º', pt: n => n + 'º', it: n => n + 'º', ru: n => n + '-й', uk: n => n + '-й', id: n => 'ke-' + n, sv: n => n + ':e' };
+  if (ORD[l]) out = out.replace(/\b(\d+)(st|nd|rd|th)\b/gi, (m, n) => ORD[l](n));
+  for (const [r, w] of words) out = out.replace(r, (m, off) => (off === 0 ? w : lc(w, l)));
+  out = out.replace(/\u0001(\d+)\u0002/g, (m, i) => keep[+i]);
+  // satır başını büyük harf yap
+  return out.charAt(0).toLocaleUpperCase(l) + out.slice(1);
+}
+
+export const translateText = text => String(text || '').split('\n').map(s => (s.trim() ? translateLine(s) : s)).join('\n');

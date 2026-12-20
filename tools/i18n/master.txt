@@ -1050,3 +1050,65 @@ Row counter
 Widget and notifications
 Add the Loopkeeper widget to your home screen, or turn on the row counter in notifications in Settings.
 Press volume up to add a row and volume down to undo, without looking at the screen.
+pt:weave in ends
+pt:from hook
+pt:to end
+pt:knitwise
+pt:purlwise
+pt:across
+pt:around
+pt:turn
+pt:times
+pt:each
+pt:next
+pt:join
+pt:every
+pt:and
+pt:all
+pt:rounds
+pt:stitch
+pt:work
+pt:first
+pt:last
+pt:same
+pt:until
+pt:remaining
+pt:into
+pt:in
+pt:from
+pt:with
+pt:more
+pt:Fasten off
+pt:to
+Pattern translator
+Read English patterns in your own language
+Paste a pattern written in English. Abbreviations like k2tog, yo or sc and common words are turned into your language, line by line.
+Follow it step by step
+Patterns from other languages, charts and photos can’t be translated. Always check stitch counts with the original.
+Show in my language
+Showing the pattern in your language
+Showing the original pattern
+At your pace you’ll finish around {x}.
+To finish by {x}: about {a} rows a day.
+Your {a} in yarn
+A year of loops, rows and cosy evenings.
+rows this year
+hours of crafting
+days with yarn in hand
+Longest streak: {a} days
+projects started
+Your favourite project
+{a} rows this year
+Your busiest month
+Knitting or crochet?
+Share my year
+Not enough crafting yet this year. Count a few rows and come back!
+Your year in rows, hours and projects, ready to share
+See your year and share it
+When will it be done?
+Loopkeeper uses your pace to estimate the finish date, and tells you how many rows a day you need to meet your due date.
+Read English patterns in your own language. Paste a pattern and every abbreviation is explained.
+Your year in yarn
+See your year in rows, hours and projects, and share it.
+Turn English abbreviations into your language. The original line stays underneath.
+Hide

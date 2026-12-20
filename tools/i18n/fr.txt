@@ -1050,3 +1050,65 @@ Compteur de rangs
 Widget et notifications
 Ajoute le widget Loopkeeper à ton écran d’accueil, ou active le compteur dans les notifications depuis les Réglages.
 Appuie sur volume + pour ajouter un rang et volume − pour annuler, sans regarder l’écran.
+rentre les fils
+à partir du crochet
+jusqu’à la fin
+à l’endroit
+à l’envers
+sur tout le rang
+tout autour
+tourne
+fois
+chaque
+suivante
+joins
+tous les
+et
+toutes les
+tours
+maille
+travaille
+premier
+dernier
+même
+jusqu’à
+restantes
+dans
+dans
+à partir de
+avec
+de plus
+Arrête le fil
+jusqu’à
+Traducteur de modèles
+Lis les modèles anglais dans ta langue
+Colle un modèle écrit en anglais. Les abréviations comme k2tog, yo ou sc et les mots courants passent dans ta langue, ligne par ligne.
+Le suivre pas à pas
+Les modèles dans d’autres langues, les grilles et les photos ne peuvent pas être traduits. Vérifie toujours le nombre de mailles dans l’original.
+Afficher dans ma langue
+Le modèle s’affiche dans ta langue
+Le modèle original s’affiche
+À ton rythme, tu finiras vers le {x}.
+Pour finir d’ici le {x} : environ {a} rangs par jour.
+Ton année {a} en fil
+Une année de mailles, de rangs et de soirées douillettes.
+rangs cette année
+heures de création
+jours avec du fil en main
+Plus longue série : {a} jours
+projets commencés
+Ton projet préféré
+{a} rangs cette année
+Ton mois le plus actif
+Tricot ou crochet ?
+Partager mon année
+Pas encore assez de tricot cette année. Compte quelques rangs et reviens !
+Ton année en rangs, heures et projets, prête à partager
+Découvre ton année et partage-la
+Quand sera-t-il fini ?
+Loopkeeper estime la date de fin selon ton rythme et te dit combien de rangs par jour il faut pour respecter ton échéance.
+Lis les modèles anglais dans ta langue. Colle un modèle et chaque abréviation est expliquée.
+Ton année en fil
+Découvre ton année en rangs, heures et projets, et partage-la.
+Transforme les abréviations anglaises dans ta langue. La ligne originale reste en dessous.
+Masquer

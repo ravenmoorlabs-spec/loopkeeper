@@ -1050,3 +1050,65 @@ Reihenzähler
 Widget und Benachrichtigungen
 Füge das Loopkeeper-Widget zum Startbildschirm hinzu oder schalte in den Einstellungen den Reihenzähler in Benachrichtigungen ein.
 Drück „lauter“, um eine Reihe zu zählen, und „leiser“ zum Rückgängigmachen, ohne auf den Bildschirm zu sehen.
+Fäden vernähen
+ab Nadel
+bis zum Ende
+wie zum Rechtsstricken
+wie zum Linksstricken
+die ganze Reihe
+die ganze Runde
+wenden
+Mal
+jede
+nächste
+verbinden
+jede
+und
+alle
+Runden
+Masche
+arbeiten
+erste
+letzte
+gleiche
+bis
+restliche
+in
+in
+ab
+mit
+weitere
+Faden abschneiden und durchziehen
+bis
+Anleitungs-Übersetzer
+Englische Anleitungen in deiner Sprache lesen
+Füge eine englische Anleitung ein. Abkürzungen wie k2tog, yo oder sc und häufige Wörter werden Zeile für Zeile in deine Sprache übertragen.
+Schritt für Schritt nacharbeiten
+Anleitungen in anderen Sprachen, Diagramme und Fotos können nicht übersetzt werden. Prüfe Maschenzahlen immer im Original.
+In meiner Sprache anzeigen
+Anleitung wird in deiner Sprache angezeigt
+Originalanleitung wird angezeigt
+In deinem Tempo bist du etwa am {x} fertig.
+Um bis zum {x} fertig zu sein: etwa {a} Reihen pro Tag.
+Dein {a} in Garn
+Ein Jahr voller Maschen, Reihen und gemütlicher Abende.
+Reihen dieses Jahr
+Stunden Handarbeit
+Tage mit Garn in der Hand
+Längste Serie: {a} Tage
+begonnene Projekte
+Dein Lieblingsprojekt
+{a} Reihen dieses Jahr
+Dein fleißigster Monat
+Stricken oder Häkeln?
+Mein Jahr teilen
+Dieses Jahr gibt es noch nicht genug. Zähl ein paar Reihen und komm wieder!
+Dein Jahr in Reihen, Stunden und Projekten, bereit zum Teilen
+Sieh dir dein Jahr an und teile es
+Wann ist es fertig?
+Loopkeeper schätzt anhand deines Tempos das Fertigstellungsdatum und sagt dir, wie viele Reihen pro Tag du für deinen Termin brauchst.
+Lies englische Anleitungen in deiner Sprache. Füge eine Anleitung ein, und jede Abkürzung wird erklärt.
+Dein Jahr in Garn
+Sieh dein Jahr in Reihen, Stunden und Projekten und teile es.
+Wandle englische Abkürzungen in deine Sprache um. Die Originalzeile bleibt darunter.
+Ausblenden

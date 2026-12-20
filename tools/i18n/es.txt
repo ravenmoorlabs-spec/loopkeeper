@@ -1050,3 +1050,65 @@ Contador de vueltas
 Widget y notificaciones
 Añade el widget de Loopkeeper a tu pantalla de inicio o activa el contador en notificaciones en Ajustes.
 Sube el volumen para sumar una vuelta y bájalo para deshacer, sin mirar la pantalla.
+remata las hebras
+desde el ganchillo
+hasta el final
+del derecho
+del revés
+en toda la vuelta
+alrededor
+gira
+veces
+cada
+siguiente
+une
+cada
+y
+todos los
+vueltas
+punto
+teje
+primero
+último
+mismo
+hasta
+restantes
+en
+en
+desde
+con
+más
+Remata
+hasta
+Traductor de patrones
+Lee patrones en inglés en tu idioma
+Pega un patrón escrito en inglés. Las abreviaturas como k2tog, yo o sc y las palabras comunes se pasan a tu idioma, línea por línea.
+Seguirlo paso a paso
+Los patrones en otros idiomas, gráficos y fotos no se pueden traducir. Comprueba siempre los puntos con el original.
+Ver en mi idioma
+Se muestra el patrón en tu idioma
+Se muestra el patrón original
+A tu ritmo terminarás hacia el {x}.
+Para terminar el {x}: unas {a} vueltas al día.
+Tu {a} en lana
+Un año de puntos, vueltas y tardes acogedoras.
+vueltas este año
+horas tejiendo
+días con lana en las manos
+Racha más larga: {a} días
+proyectos empezados
+Tu proyecto favorito
+{a} vueltas este año
+Tu mes más activo
+¿Punto o ganchillo?
+Compartir mi año
+Aún no hay suficiente este año. ¡Cuenta unas vueltas y vuelve!
+Tu año en vueltas, horas y proyectos, listo para compartir
+Mira tu año y compártelo
+¿Cuándo estará terminado?
+Loopkeeper usa tu ritmo para estimar la fecha de fin y te dice cuántas vueltas al día necesitas para llegar a tu fecha límite.
+Lee patrones en inglés en tu idioma. Pega un patrón y se explica cada abreviatura.
+Tu año en lana
+Mira tu año en vueltas, horas y proyectos, y compártelo.
+Convierte las abreviaturas inglesas a tu idioma. La línea original queda debajo.
+Ocultar

@@ -1050,3 +1050,65 @@ Licznik rzędów
 Widżet i powiadomienia
 Dodaj widżet Loopkeeper do ekranu głównego albo włącz licznik rzędów w powiadomieniach w Ustawieniach.
 Naciśnij głośniej, aby dodać rząd, i ciszej, aby cofnąć, bez patrzenia na ekran.
+wszyj końce
+od szydełka
+do końca
+na prawo
+na lewo
+przez cały rząd
+dookoła
+obróć
+razy
+każde
+następne
+połącz
+co
+i
+wszystkie
+okrążenia
+oczko
+przerabiaj
+pierwsze
+ostatnie
+to samo
+aż
+pozostałe
+w
+w
+od
+z
+więcej
+Zakończ i obetnij nitkę
+do
+Tłumacz wzorów
+Czytaj angielskie wzory w swoim języku
+Wklej wzór po angielsku. Skróty takie jak k2tog, yo czy sc i częste słowa zostaną przełożone na twój język, linia po linii.
+Rób krok po kroku
+Wzorów w innych językach, schematów i zdjęć nie da się przetłumaczyć. Zawsze sprawdzaj liczbę oczek w oryginale.
+Pokaż w moim języku
+Wzór wyświetla się w twoim języku
+Wyświetla się oryginalny wzór
+W twoim tempie skończysz około {x}.
+Aby skończyć do {x}: ok. {a} rzędów dziennie.
+Twój rok {a} we włóczce
+Rok oczek, rzędów i przytulnych wieczorów.
+rzędów w tym roku
+godzin robótek
+dni z włóczką w dłoniach
+Najdłuższa seria: {a} dni
+rozpoczęte projekty
+Twój ulubiony projekt
+{a} rzędów w tym roku
+Twój najaktywniejszy miesiąc
+Druty czy szydełko?
+Udostępnij mój rok
+W tym roku jeszcze za mało. Policz kilka rzędów i wróć!
+Twój rok w rzędach, godzinach i projektach, gotowy do udostępnienia
+Zobacz swój rok i udostępnij go
+Kiedy będzie gotowe?
+Loopkeeper na podstawie tempa szacuje datę ukończenia i mówi, ile rzędów dziennie trzeba, by zdążyć na termin.
+Czytaj angielskie wzory w swoim języku. Wklej wzór, a każdy skrót zostanie wyjaśniony.
+Twój rok we włóczce
+Zobacz swój rok w rzędach, godzinach i projektach i udostępnij go.
+Zamień angielskie skróty na swój język. Oryginalna linia zostaje pod spodem.
+Ukryj

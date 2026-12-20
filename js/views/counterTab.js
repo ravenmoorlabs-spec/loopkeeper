@@ -4,10 +4,10 @@ import { prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz, tip, NEXT_KEYS, BACK_KEYS } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
-import { logActivity } from '../stats.js';
+import { logActivity, forecast } from '../stats.js';
 import { advanceRows } from '../rows.js';
 import { openFocus, voiceButton } from './focus.js';
-import { t } from '../i18n.js';
+import { t, locale } from '../i18n.js';
 import { canAddCounter, canAddReminder } from '../pro.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder , finishPart, partsDone } from '../counters.js';
 
@@ -40,6 +40,7 @@ export function paneCounter(pane, p, save) {
           <span class="ring-sub" id="goalLine"></span>
         </div>
       </div>
+      <p class="fc" id="forecast" hidden></p>
       <div id="alert" aria-live="assertive"></div>
       <button class="tap" id="plus" aria-label="Add one row">${icon('plus')}<span>Row</span></button>
       <div class="acts4">
@@ -91,6 +92,16 @@ export function paneCounter(pane, p, save) {
     $('#goalLine', pane).innerHTML = pct === null ? `<button class="link" id="addGoal">Set a goal</button>` :
       c.rows >= c.goal ? '<b>Goal reached</b>' : `of ${c.goal} · ${c.goal - c.rows} to go`;
     const g = $('#addGoal', pane); if (g) g.onclick = askGoal;
+    // Bitiş tahmini: hızına göre ne zaman biter, teslim tarihine yetişmek için günde kaç sıra
+    const fc = forecast(p), fe = $('#forecast', pane);
+    fe.hidden = !fc;
+    if (fc) {
+      const dt = d => d.toLocaleDateString(locale(), { day: 'numeric', month: 'long' });
+      const parts = [];
+      if (fc.finish) parts.push(`<span>At your pace you’ll finish around ${dt(fc.finish)}.</span>`);
+      if (fc.perDay) parts.push(`<span class="${fc.late ? 'late' : ''}">To finish by ${dt(fc.due)}: about ${fc.perDay} rows a day.</span>`);
+      fe.innerHTML = icon('calendar') + '<span class="fc-t">' + parts.join(' ') + '</span>';
+    }
 
     // Bu sıradaki hatırlatmalar (büyük uyarı) ve sıradaki hatırlatma
     const hits = hitsAt(p, c.rows);

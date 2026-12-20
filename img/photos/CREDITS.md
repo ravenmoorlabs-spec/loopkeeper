@@ -18,3 +18,4 @@ All photos are from Unsplash and used under the Unsplash License (free for comme
 | empty-shop.jpg | Karina L | https://unsplash.com/photos/d1yqso_6tns |
 | tool-planner.jpg | Shelter | https://unsplash.com/photos/g3-0bNJzf-M |
 - tool-stitches.jpg — Marina Ermakova on Unsplash (https://unsplash.com/photos/M0-gDti0RYM)
+- tool-translate.jpg — Monia Bachetti on Unsplash (https://unsplash.com/photos/Ii6fRwPV1WM)

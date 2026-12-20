@@ -13,6 +13,7 @@ const TOURS = {
     { sel: '#nav', title: 'Everything in one place', text: ['Projects, your yarn stash, handy calculators and your stats are down here.', 'You can also swipe left or right to switch sections.'] },
     { sel: '#nav', v: 2, onlyNew: true, title: 'Swipe between sections', text: 'You can also swipe left or right to switch sections.' },
     { sel: '#themeBtn', v: 2, title: 'Light or dark', text: 'Choose a light or dark look, or follow your phone’s setting.' },
+    { sel: '#wrBan', v: 4, title: 'Your year in yarn', text: 'See your year in rows, hours and projects, and share it.' },
     { sel: '#bkCard', v: 2, title: 'Keep a backup', text: 'Send a copy of your projects to Google Drive in one tap.' },
     { v: 3, nativeOnly: true, title: 'Widget and notifications', text: 'Add the Loopkeeper widget to your home screen, or turn on the row counter in notifications in Settings.' },
     { sel: '.home-head a.icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
@@ -26,6 +27,7 @@ const TOURS = {
     { sel: '#addReminder', title: 'Pattern reminders', text: 'Add reminders like “decrease every 6 rows” and extra counters for repeats.' },
     { sel: '#plus', v: 2, title: 'Count with a remote', text: 'A Bluetooth page turner or camera remote can count rows too: forward adds a row, back undoes it.' },
     { sel: '#plus', v: 3, nativeOnly: true, title: 'Count with volume buttons', text: 'Press volume up to add a row and volume down to undo, without looking at the screen.' },
+    { sel: '#forecast', v: 4, title: 'When will it be done?', text: 'Loopkeeper uses your pace to estimate the finish date, and tells you how many rows a day you need to meet your due date.' },
     { sel: '#more', v: 2, global: true, title: 'Share and finish', text: 'From this menu, mark the project as finished, update your stash and share a project card.' },
   ],
   pattern: [
@@ -34,11 +36,18 @@ const TOURS = {
     { sel: '.pat-add', title: 'PDF and photo patterns', text: 'In the pattern reader, a highlighter follows your rows. Turn on the column marker in the ⋯ menu for charts.' },
   ],
   tools: [
+    { sel: 'a.tcard[href="#/tools/translate"]', v: 2, title: 'Pattern translator', text: 'Read English patterns in your own language. Paste a pattern and every abbreviation is explained.' },
     { sel: 'a.tcard[href="#/tools/stitches"]', title: 'Stitch guide', text: 'Forgot how a stitch goes? Step-by-step help with a video for each one.' },
   ],
   settings: [
     { sel: '.set-row:has(#volKeys)', nativeOnly: true, title: 'Count with volume buttons', text: 'Volume up adds a row, volume down undoes it, while counting' },
     { sel: '.set-row:has(#notifCounter)', nativeOnly: true, title: 'Row counter in notifications', text: 'Add rows from the notification and lock screen' },
+  ],
+  stats: [
+    { sel: '.wr-link', title: 'Your year in yarn', text: 'See your year in rows, hours and projects, and share it.' },
+  ],
+  steps: [
+    { sel: '#stTr', global: true, title: 'Show in my language', text: 'Turn English abbreviations into your language. The original line stays underneath.' },
   ],
   list: [
     { sel: '#tagF:not([hidden])', title: 'Filter by tag', text: 'Tap a tag to see only those projects.' },

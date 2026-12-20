@@ -29,6 +29,7 @@ import { renderPaywall } from './views/paywall.js';
 import { renderReader } from './views/reader.js';
 import { renderSteps } from './views/steps.js';
 import { renderShare } from './views/share.js';
+import { renderWrapped } from './views/wrapped.js';
 import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
@@ -87,7 +88,7 @@ async function routeInner() {
   cleanup = null;
   if (!prefs.get('onboarded', false) && location.hash !== '#/welcome') { location.replace('#/welcome'); return; }
   const [, a = 'home', b, c, d] = (location.hash || '#/home').split('/');
-  const section = a === 'project' || a === 'new' ? 'projects' : a === 'settings' ? 'home' : a;
+  const section = a === 'project' || a === 'new' ? 'projects' : a === 'settings' ? 'home' : a === 'wrapped' ? 'stats' : a;
   drawNav(section);
   $('#nav').hidden = a === 'new' || c === 'edit' || a === 'welcome' || a === 'pro' || (a === 'stash' && (b === 'new' || c === 'edit')) || (c === 'pattern' && !!d) || c === 'steps' || a === 'share';
   // Ücretsiz planda proje sınırına gelindiyse ödeme sayfasına yönlendir
@@ -99,6 +100,7 @@ async function routeInner() {
   else if (a === 'project' && c === 'pattern' && d) cleanup = await renderReader(root, dec(b), dec(d));
   else if (a === 'project' && c === 'steps') cleanup = await renderSteps(root, dec(b));
   else if (a === 'share') await renderShare(root);
+  else if (a === 'wrapped') await renderWrapped(root, b);
   else if (a === 'project' && b) cleanup = await renderDetail(root, dec(b), c);
   else if (a === 'stash' && b === 'new') await renderYarnForm(root, null);
   else if (a === 'stash' && b === 'shop') renderShop(root);

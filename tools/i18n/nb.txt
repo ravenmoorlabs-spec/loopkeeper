@@ -1050,3 +1050,65 @@ Omgangsteller
 Widget og varsler
 Legg Loopkeeper-widgeten på startskjermen, eller slå på omgangstelleren i varsler under Innstillinger.
 Trykk volum opp for å legge til en omgang og volum ned for å angre, uten å se på skjermen.
+fest trådene
+fra nålen
+til slutten
+rett
+vrang
+hele omgangen
+hele runden
+snu
+ganger
+hver
+neste
+sett sammen
+hver
+og
+alle
+runder
+maske
+arbeid
+første
+siste
+samme
+til
+resterende
+i
+i
+fra
+med
+flere
+Fest av
+til
+Oppskriftsoversetter
+Les engelske oppskrifter på ditt eget språk
+Lim inn en oppskrift på engelsk. Forkortelser som k2tog, yo eller sc og vanlige ord gjøres om til ditt språk, linje for linje.
+Følg den trinn for trinn
+Oppskrifter på andre språk, diagrammer og bilder kan ikke oversettes. Sjekk alltid maskeantall mot originalen.
+Vis på mitt språk
+Oppskriften vises på ditt språk
+Den opprinnelige oppskriften vises
+I ditt tempo blir du ferdig rundt {x}.
+For å bli ferdig innen {x}: ca. {a} omganger om dagen.
+Ditt {a} i garn
+Et år med masker, omganger og koselige kvelder.
+omganger i år
+timer med håndarbeid
+dager med garn i hendene
+Lengste rekke: {a} dager
+påbegynte prosjekter
+Favorittprosjektet ditt
+{a} omganger i år
+Din travleste måned
+Strikking eller hekling?
+Del året mitt
+Ikke nok håndarbeid i år ennå. Tell noen omganger og kom tilbake!
+Året ditt i omganger, timer og prosjekter, klart til å deles
+Se året ditt og del det
+Når blir det ferdig?
+Loopkeeper bruker tempoet ditt til å anslå ferdigdatoen, og forteller hvor mange omganger om dagen du trenger for å nå fristen.
+Les engelske oppskrifter på ditt eget språk. Lim inn en oppskrift, så forklares hver forkortelse.
+Året ditt i garn
+Se året ditt i omganger, timer og prosjekter, og del det.
+Gjør engelske forkortelser om til ditt språk. Den opprinnelige linjen står under.
+Skjul

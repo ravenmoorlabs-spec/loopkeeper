@@ -124,3 +124,28 @@ export function heatmap(projects, weeks = 12) {
   }
   return cols;
 }
+
+// BİTİŞ TAHMİNİ: son 14 günün hızıyla hedefe ne zaman ulaşılır; teslim tarihi varsa günde kaç sıra gerekir.
+// Dönüş: null (hedef yok/bitti) ya da { finish: Date|null, perDay: sayı|null, due: Date|null }
+export function forecast(p, now = new Date()) {
+  const c = p.counter || {}; const goal = c.goal || 0, rows = c.rows || 0;
+  if (!goal || rows >= goal || p.status === 'done') return null;
+  const remaining = goal - rows;
+  const keys = lastDays(14, now);
+  const recent = keys.map(k => p.log?.[k]?.r || 0);
+  const active = recent.filter(r => r > 0).length;
+  const total = recent.reduce((a, b) => a + b, 0);
+  let finish = null;
+  if (active >= 2 && total > 0) {
+    const perCal = total / 14;                       // takvim günü başına (ara verilen günler dahil)
+    const d = new Date(now); d.setDate(d.getDate() + Math.ceil(remaining / perCal)); finish = d;
+  }
+  let perDay = null, due = null;
+  if (p.dueDate) {
+    due = new Date(p.dueDate + 'T23:59:59');
+    const daysLeft = Math.ceil((due - now) / 864e5);
+    if (daysLeft >= 1) perDay = Math.ceil(remaining / daysLeft);
+  }
+  if (!finish && !perDay) return null;
+  return { finish, perDay, due, late: !!(finish && due && finish > due) };
+}

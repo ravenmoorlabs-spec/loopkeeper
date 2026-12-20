@@ -1050,3 +1050,65 @@ Contador de carreiras
 Widget e notificações
 Adicione o widget do Loopkeeper à tela inicial ou ative o contador nas notificações em Configurações.
 Aperte aumentar volume para somar uma carreira e diminuir para desfazer, sem olhar a tela.
+arremate as pontas
+a partir da agulha
+até o fim
+em meia
+em tricô
+em toda a carreira
+em toda a volta
+vire
+vezes
+cada
+próximo
+una
+a cada
+e
+todos os
+voltas
+ponto
+trabalhe
+primeiro
+último
+mesmo
+até
+restantes
+em
+em
+a partir de
+com
+mais
+Arremate
+até
+Tradutor de receitas
+Leia receitas em inglês no seu idioma
+Cole uma receita em inglês. Abreviações como k2tog, yo ou sc e palavras comuns viram seu idioma, linha por linha.
+Seguir passo a passo
+Receitas em outros idiomas, gráficos e fotos não podem ser traduzidos. Confira sempre a contagem de pontos no original.
+Mostrar no meu idioma
+Mostrando a receita no seu idioma
+Mostrando a receita original
+No seu ritmo, você termina por volta de {x}.
+Para terminar até {x}: cerca de {a} carreiras por dia.
+Seu {a} em fios
+Um ano de pontos, carreiras e noites aconchegantes.
+carreiras este ano
+horas de trabalho manual
+dias com fio nas mãos
+Maior sequência: {a} dias
+projetos iniciados
+Seu projeto favorito
+{a} carreiras este ano
+Seu mês mais ativo
+Tricô ou crochê?
+Compartilhar meu ano
+Ainda não há o suficiente este ano. Conte algumas carreiras e volte!
+Seu ano em carreiras, horas e projetos, pronto para compartilhar
+Veja seu ano e compartilhe
+Quando vai ficar pronto?
+O Loopkeeper usa seu ritmo para estimar a data de término e diz quantas carreiras por dia você precisa para cumprir o prazo.
+Leia receitas em inglês no seu idioma. Cole uma receita e cada abreviação é explicada.
+Seu ano em fios
+Veja seu ano em carreiras, horas e projetos e compartilhe.
+Transforme as abreviações em inglês no seu idioma. A linha original fica embaixo.
+Ocultar

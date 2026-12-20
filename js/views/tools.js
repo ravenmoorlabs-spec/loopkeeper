@@ -13,6 +13,7 @@ import { newProject } from '../model.js';
 import { putProject } from '../db.js';
 import { canAddProject } from '../pro.js';
 import { STITCH_GUIDE } from '../stitches.js';
+import { translateLine } from '../patternTr.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
@@ -23,6 +24,7 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'translate', title: 'Pattern translator', text: 'Read English patterns in your own language', ic: 'translate', tone: 'plum' },
   { id: 'stitches', title: 'Stitch guide', text: 'Step-by-step basics for knitting and crochet, with videos', ic: 'list', tone: 'sage' },
   { id: 'glossary', title: 'Abbreviations & symbols', text: 'Look up any pattern abbreviation or chart symbol', ic: 'book', tone: 'sky' },
   { id: 'palette', title: 'Colour palette from photo', text: 'Pull yarn colours out of any picture', ic: 'palette', pro: true, tone: 'coral' }
@@ -272,6 +274,29 @@ function renderTool(root, t) {
     $('#gq', root).oninput = draw;
     $('#gk', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; $$('#gk button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
     draw();
+  }
+
+  if (t.id === 'translate') {
+    shell(root, t, `
+      <p class="tiny">Paste a pattern written in English. Abbreviations like k2tog, yo or sc and common words are turned into your language, line by line.</p>
+      <textarea class="textarea" id="trIn" translate="no" maxlength="200000" placeholder="Row 1: ch 21, sc in 2nd ch from hook, sc across, turn." style="min-height:150px;margin-top:10px"></textarea>
+      <div class="card tr-out" id="trOut" style="margin-top:12px" hidden translate="no"></div>
+      <button class="btn btn-primary btn-block" id="trUse" style="margin-top:12px" hidden>${icon('list')}Follow it step by step</button>
+      <p class="tiny" style="margin-top:10px">Patterns from other languages, charts and photos can’t be translated. Always check stitch counts with the original.</p>`);
+    const draw = () => {
+      const lines = $('#trIn', root).value.split('\n').map(x => x.trim()).filter(Boolean);
+      $('#trOut', root).hidden = !lines.length; $('#trUse', root).hidden = !lines.length;
+      $('#trOut', root).innerHTML = lines.slice(0, 400).map(x => { const y = translateLine(x); return `<span class="tr-l">${esc(y)}${y !== x ? `<small>${esc(x)}</small>` : ''}</span>`; }).join('');
+    };
+    let tt; $('#trIn', root).oninput = () => { clearTimeout(tt); tt = setTimeout(draw, 200); };
+    // Kalıbı bir projeye "yazılı kalıp" olarak ekle (Paylaş ekranındaki proje seçiciyi kullanır)
+    $('#trUse', root).onclick = async () => {
+      const text = $('#trIn', root).value.trim(); if (!text) return;
+      const c = await caches.open('lk-share'); for (const k of await c.keys()) await c.delete(k);
+      const base = new URL('./', location.href).href;
+      await c.put(base + '__share/meta', new Response(JSON.stringify({ title: '', text, url: '', files: [], at: Date.now() }), { headers: { 'content-type': 'application/json' } }));
+      location.hash = '#/share';
+    };
   }
 
   if (t.id === 'stitches') {

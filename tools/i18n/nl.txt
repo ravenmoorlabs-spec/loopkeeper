@@ -1050,3 +1050,65 @@ Toerenteller
 Widget en meldingen
 Zet de Loopkeeper-widget op je startscherm of zet in Instellingen de toerenteller in meldingen aan.
 Druk op volume omhoog om een toer te tellen en omlaag om ongedaan te maken, zonder naar het scherm te kijken.
+hecht de draden af
+vanaf de haak
+tot het einde
+recht
+averecht
+de hele toer
+de hele ronde
+keer
+keer
+elke
+volgende
+sluit
+elke
+en
+alle
+ronden
+steek
+werk
+eerste
+laatste
+dezelfde
+tot
+resterende
+in
+in
+vanaf
+met
+meer
+Hecht af
+tot
+Patroonvertaler
+Lees Engelse patronen in je eigen taal
+Plak een Engels patroon. Afkortingen als k2tog, yo of sc en veelgebruikte woorden worden regel voor regel in jouw taal gezet.
+Stap voor stap volgen
+Patronen in andere talen, telpatronen en foto’s kunnen niet vertaald worden. Controleer steekaantallen altijd in het origineel.
+In mijn taal tonen
+Het patroon wordt in jouw taal getoond
+Het originele patroon wordt getoond
+In jouw tempo ben je rond {x} klaar.
+Om op {x} klaar te zijn: ongeveer {a} toeren per dag.
+Jouw {a} in garen
+Een jaar vol steken, toeren en gezellige avonden.
+toeren dit jaar
+uur handwerk
+dagen met garen in handen
+Langste reeks: {a} dagen
+begonnen projecten
+Je favoriete project
+{a} toeren dit jaar
+Je drukste maand
+Breien of haken?
+Deel mijn jaar
+Nog niet genoeg handwerk dit jaar. Tel een paar toeren en kom terug!
+Jouw jaar in toeren, uren en projecten, klaar om te delen
+Bekijk je jaar en deel het
+Wanneer is het klaar?
+Loopkeeper schat met jouw tempo de einddatum en vertelt hoeveel toeren per dag je nodig hebt voor je deadline.
+Lees Engelse patronen in je eigen taal. Plak een patroon en elke afkorting wordt uitgelegd.
+Jouw jaar in garen
+Bekijk je jaar in toeren, uren en projecten en deel het.
+Zet Engelse afkortingen om in jouw taal. De originele regel blijft eronder staan.
+Verbergen
