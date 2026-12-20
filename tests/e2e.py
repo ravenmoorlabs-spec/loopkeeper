@@ -142,7 +142,7 @@ async def guided_tour(b):
         for i in range(dots):
             await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450)
         check(await c.count('.tour') == 0, 'tour did not close')
-        check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") == 'true', 'home tour not saved')
+        check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") in ('true', '2'), 'home tour not saved')
         await c.pg.reload(); await c.pg.wait_for_timeout(2500)
         check(await c.count('.tour') == 0, 'home tour shown twice')
         await c.pg.click('#trySample'); await c.pg.wait_for_selector('#plus', timeout=8000)
@@ -150,7 +150,7 @@ async def guided_tour(b):
         t = (await c.pg.locator('.tour-card b').first.text_content()).strip()
         check(t == 'Count a row', 'counter tour first step: %r' % t)
         await c.pg.click('.tour-card [data-t=skip]'); await c.pg.wait_for_timeout(400)
-        check(await c.count('.tour') == 0 and await c.pg.evaluate("localStorage.getItem('lks-tour-counter')") == 'true', 'skip did not end counter tour')
+        check(await c.count('.tour') == 0 and await c.pg.evaluate("localStorage.getItem('lks-tour-counter')") in ('true', '2'), 'skip did not end counter tour')
         return c.errors
 
 @test

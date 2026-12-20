@@ -1020,3 +1020,22 @@ Insert the hook under the ring, pull up a loop and chain 1.
 Work your stitches into the ring, then pull the tail to close it.
 Insert the hook into the next stitch and pull up a loop.
 Insert the hook into the following stitch and pull up another loop (3 loops on the hook).
+Swipe between sections
+Light or dark
+Choose a light or dark look, or follow your phone’s setting.
+Keep a backup
+Send a copy of your projects to Google Drive in one tap.
+Count with a remote
+A Bluetooth page turner or camera remote can count rows too: forward adds a row, back undoes it.
+Share and finish
+From this menu, mark the project as finished, update your stash and share a project card.
+Written patterns
+Paste a written pattern and tick off each step. Your row counter can follow along.
+Pattern links
+Save web pages and videos you follow. You can also share a link or PDF to Loopkeeper from any app.
+PDF and photo patterns
+In the pattern reader, a highlighter follows your rows. Turn on the column marker in the ⋯ menu for charts.
+Forgot how a stitch goes? Step-by-step help with a video for each one.
+Tap a tag to see only those projects.
+New in Loopkeeper
+Here’s what’s new since your last visit.

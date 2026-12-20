@@ -1020,3 +1020,22 @@ Wbij szydełko pod kółko, wyciągnij pętlę i zrób 1 oczko łańcuszka.
 Wykonaj oczka w kółku, a potem pociągnij koniec, by je zamknąć.
 Wbij szydełko w kolejne oczko i wyciągnij pętlę.
 Wbij szydełko w następne oczko i wyciągnij kolejną pętlę (3 pętle na szydełku).
+Przesuwaj między sekcjami
+Jasny czy ciemny
+Wybierz jasny lub ciemny wygląd albo ustawienie telefonu.
+Miej kopię zapasową
+Jednym dotknięciem wyślij kopię projektów na Dysk Google.
+Licz pilotem
+Pilot Bluetooth do przewijania stron lub spust aparatu też liczy rzędy: dalej dodaje, wstecz cofa.
+Udostępnij i zakończ
+W tym menu oznaczysz projekt jako ukończony, zaktualizujesz zapas i udostępnisz kartę.
+Wzory tekstowe
+Wklej wzór tekstowy i odhaczaj kroki. Licznik rzędów może liczyć razem z tobą.
+Linki do wzorów
+Zapisuj strony i filmy, z których korzystasz. Link lub PDF możesz też udostępnić do Loopkeeper z dowolnej aplikacji.
+Wzory PDF i ze zdjęć
+W czytniku wzorów zakreślacz podąża za rzędami. Przy schematach włącz znacznik kolumny w menu ⋯.
+Nie pamiętasz, jak zrobić ścieg? Pomoc krok po kroku i film do każdego.
+Dotknij tagu, aby zobaczyć tylko te projekty.
+Nowości w Loopkeeper
+Oto nowości od twojej ostatniej wizyty.

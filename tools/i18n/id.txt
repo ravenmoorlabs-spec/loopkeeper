@@ -1020,3 +1020,22 @@ Tusukkan hakpen ke bawah lingkaran, tarik satu lingkaran lalu buat 1 rantai.
 Kerjakan tusukan ke dalam lingkaran, lalu tarik ekor benang untuk menutupnya.
 Tusukkan hakpen ke tusukan berikutnya dan tarik satu lingkaran.
 Tusukkan ke tusukan berikutnya lagi dan tarik lingkaran lain (3 lingkaran di hakpen).
+Geser antar bagian
+Terang atau gelap
+Pilih tampilan terang atau gelap, atau ikuti pengaturan ponsel.
+Simpan cadangan
+Kirim salinan proyekmu ke Google Drive dengan satu ketukan.
+Hitung dengan remote
+Pembalik halaman atau rana kamera Bluetooth juga bisa menghitung: maju menambah baris, mundur membatalkan.
+Bagikan dan selesaikan
+Dari menu ini, tandai proyek selesai, perbarui stok, dan bagikan kartu proyek.
+Pola tertulis
+Tempel pola tertulis dan centang setiap langkah. Penghitung baris bisa ikut berjalan.
+Tautan pola
+Simpan halaman web dan video yang kamu ikuti. Kamu juga bisa membagikan tautan atau PDF ke Loopkeeper dari aplikasi apa pun.
+Pola PDF dan foto
+Di pembaca pola, penanda mengikuti barismu. Untuk diagram, aktifkan penanda kolom di menu ⋯.
+Lupa cara membuat suatu tusukan? Panduan langkah demi langkah dengan video.
+Ketuk tag untuk melihat proyek dengan tag itu saja.
+Baru di Loopkeeper
+Ini yang baru sejak kunjungan terakhirmu.

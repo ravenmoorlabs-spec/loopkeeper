@@ -1020,3 +1020,22 @@ Vie koukku renkaan alta, nosta lenkki ja tee 1 ketjusilmukka.
 Virkkaa silmukat renkaaseen ja vedä sitten hännästä rengas kiinni.
 Vie koukku seuraavaan silmukkaan ja nosta lenkki.
 Vie koukku sitä seuraavaan silmukkaan ja nosta toinen lenkki (koukulla 3 lenkkiä).
+Pyyhkäise osioiden välillä
+Vaalea vai tumma
+Valitse vaalea tai tumma ulkoasu tai seuraa puhelimen asetusta.
+Pidä varmuuskopio
+Lähetä kopio projekteistasi Google Driveen yhdellä napautuksella.
+Laske kaukosäätimellä
+Bluetooth-sivunkääntäjä tai kameran laukaisin voi myös laskea kerroksia: eteen lisää, taakse kumoaa.
+Jaa ja viimeistele
+Tästä valikosta merkitset projektin valmiiksi, päivität varaston ja jaat projektikortin.
+Kirjoitetut ohjeet
+Liitä kirjoitettu ohje ja rastita jokainen vaihe. Kerroslaskuri voi seurata mukana.
+Ohjelinkit
+Tallenna verkkosivut ja videot, joita seuraat. Voit myös jakaa linkin tai PDF:n Loopkeeperiin mistä tahansa sovelluksesta.
+PDF- ja kuvaohjeet
+Ohjeen lukijassa korostus seuraa kerroksiasi. Kaavioita varten laita sarakemerkki päälle ⋯-valikosta.
+Unohtuiko, miten silmukka tehdään? Vaiheittaiset ohjeet ja video jokaiseen.
+Napauta tunnistetta nähdäksesi vain ne projektit.
+Uutta Loopkeeperissä
+Tässä on uutta viime käyntisi jälkeen.

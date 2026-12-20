@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
 // EKRAN: Araçlar — hesaplayıcılar ve başvuru tabloları.
 import { icon } from '../icons.js';
@@ -49,6 +50,7 @@ export function renderTools(root, id) {
       </a>`).join('')}
     </div>
   </div>`;
+  maybeTour('tools', root);
 }
 
 function shell(root, t, body) {

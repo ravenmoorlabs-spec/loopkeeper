@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 // EKRAN: Proje detayı — sayaç, çalışma süresi, fotoğraflar, notlar ve bilgiler.
 import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, uid } from '../db.js';
 import { icon } from '../icons.js';
@@ -146,6 +147,7 @@ function panePattern(pane, p, save) {
       catch (err) { toast('Could not read that file. Try a PDF or a photo.'); }
     };
     $('#addLink', pane).onclick = () => addLink(p, save, draw);
+    maybeTour('pattern', pane);
     $$('[data-unlink]', pane).forEach(b => b.onclick = async () => {
       p.links = (p.links || []).filter(l => l.id !== b.dataset.unlink); await save(); draw();
     });

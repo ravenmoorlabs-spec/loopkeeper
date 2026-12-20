@@ -1020,3 +1020,22 @@ Vpíchněte háček pod kroužek, vytáhněte smyčku a udělejte 1 řetízkové
 Uháčkujte oka do kroužku a pak kroužek stáhněte zatažením za konec.
 Vpíchněte háček do dalšího oka a vytáhněte smyčku.
 Vpíchněte do následujícího oka a vytáhněte další smyčku (3 smyčky na háčku).
+Přejíždějte mezi sekcemi
+Světlý nebo tmavý
+Vyberte světlý nebo tmavý vzhled, nebo nechte nastavení telefonu.
+Mějte zálohu
+Jedním klepnutím pošlete kopii projektů na Disk Google.
+Počítejte dálkovým ovladačem
+Řady může počítat i Bluetooth otáčeč stránek nebo spoušť fotoaparátu: vpřed přidá řadu, zpět ji vrátí.
+Sdílejte a dokončete
+V této nabídce označíte projekt jako hotový, aktualizujete zásobu a sdílíte kartu projektu.
+Psané návody
+Vložte psaný návod a odškrtávejte kroky. Počítadlo řad může jít s vámi.
+Odkazy na návody
+Ukládejte webové stránky a videa, podle kterých pracujete. Odkaz nebo PDF můžete do Loopkeeper sdílet i z jiné aplikace.
+PDF a fotky návodů
+V prohlížeči návodu se zvýraznění posouvá s řadami. Pro schémata zapněte v nabídce ⋯ sloupcovou značku.
+Zapomněli jste, jak se oko dělá? Návod krok za krokem a video ke každému.
+Klepněte na štítek a uvidíte jen tyto projekty.
+Novinky v Loopkeeper
+Tady je, co je nového od vaší poslední návštěvy.

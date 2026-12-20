@@ -1020,3 +1020,22 @@ Tığı halkanın altına sok, bir halka çek ve 1 zincir ör.
 İlmekleri halkanın içine ör, sonra halkayı kapatmak için ucu çek.
 Tığı sonraki ilmeğe sok ve bir halka çek.
 Tığı bir sonraki ilmeğe de sok ve bir halka daha çek (tığda 3 halka).
+Bölümler arasında kaydır
+Açık mı koyu mu
+Açık ya da koyu görünümü seç veya telefonunun ayarını takip et.
+Yedeğini al
+Projelerinin bir kopyasını tek dokunuşla Google Drive’a gönder.
+Kumandayla say
+Bluetooth sayfa çevirici ya da kamera kumandası da sıra sayabilir: ileri bir sıra ekler, geri geri alır.
+Paylaş ve bitir
+Bu menüden projeyi bitti olarak işaretle, stoku güncelle ve proje kartını paylaş.
+Yazılı kalıplar
+Yazılı bir kalıbı yapıştır, her adımı işaretle. Sıra sayacı da seninle ilerleyebilir.
+Kalıp bağlantıları
+Takip ettiğin web sayfalarını ve videoları kaydet. Herhangi bir uygulamadan Loopkeeper’a bağlantı ya da PDF de paylaşabilirsin.
+PDF ve fotoğraf kalıplar
+Kalıp okuyucuda vurgulayıcı sıralarını takip eder. Şemalar için ⋯ menüsünden sütun işaretçisini aç.
+Bir ilmeğin nasıl yapıldığını mı unuttun? Her biri için adım adım anlatım ve video.
+Yalnızca o projeleri görmek için bir etikete dokun.
+Loopkeeper’da yenilikler
+Son ziyaretinden bu yana yenilikler burada.

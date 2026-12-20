@@ -1020,3 +1020,22 @@ Stick in nålen under ringen, dra upp en ögla och virka 1 luftmaska.
 Virka maskorna i ringen och dra sedan i svansen för att stänga den.
 Stick in nålen i nästa maska och dra upp en ögla.
 Stick in nålen i följande maska och dra upp en ögla till (3 öglor på nålen).
+Svep mellan avsnitt
+Ljust eller mörkt
+Välj ett ljust eller mörkt utseende, eller följ telefonens inställning.
+Ha en säkerhetskopia
+Skicka en kopia av dina projekt till Google Drive med ett tryck.
+Räkna med en fjärrkontroll
+En Bluetooth-sidvändare eller kamerautlösare kan också räkna varv: framåt lägger till, bakåt ångrar.
+Dela och avsluta
+I den här menyn markerar du projektet som klart, uppdaterar garnlagret och delar ett projektkort.
+Skrivna mönster
+Klistra in ett skrivet mönster och bocka av varje steg. Varvräknaren kan följa med.
+Mönsterlänkar
+Spara webbsidor och videor du följer. Du kan också dela en länk eller PDF till Loopkeeper från vilken app som helst.
+PDF- och fotomönster
+I mönsterläsaren följer en överstrykning dina varv. Slå på kolumnmarkören i ⋯-menyn för diagram.
+Glömt hur en maska görs? Steg-för-steg-hjälp med en video till varje.
+Tryck på en tagg för att bara se de projekten.
+Nytt i Loopkeeper
+Här är det som är nytt sedan sist.

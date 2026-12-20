@@ -1,3 +1,4 @@
+import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
 // EKRAN: Projeler listesi — arama, durum filtresi, sıralama ve proje kartları.
 import { td, fmtPct } from '../i18n.js';
@@ -80,6 +81,7 @@ export async function renderList(root) {
     run: () => { state.sort = k; prefs.set('sort', k); draw(); }
   })));
   draw();
+  maybeTour('list', root);
 }
 
 // Büyük görselli kart (ızgara görünümü)

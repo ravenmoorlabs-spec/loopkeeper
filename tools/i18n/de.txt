@@ -1020,3 +1020,22 @@ Stich unter dem Ring ein, hol eine Schlinge und häkle 1 Luftmasche.
 Häkle die Maschen in den Ring und zieh dann am Fadenende, um ihn zu schließen.
 Stich in die nächste Masche und hol eine Schlinge.
 Stich in die folgende Masche und hol noch eine Schlinge (3 Schlingen auf der Nadel).
+Zwischen Bereichen wischen
+Hell oder dunkel
+Wähle ein helles oder dunkles Design oder folge der Einstellung deines Handys.
+Leg eine Sicherung an
+Sende mit einem Tippen eine Kopie deiner Projekte an Google Drive.
+Mit einer Fernbedienung zählen
+Auch ein Bluetooth-Seitenwender oder Kameraauslöser zählt Reihen: vor zählt eine Reihe, zurück macht sie rückgängig.
+Teilen und abschließen
+In diesem Menü markierst du das Projekt als fertig, aktualisierst deinen Vorrat und teilst eine Projektkarte.
+Schriftliche Anleitungen
+Füge eine schriftliche Anleitung ein und hake jeden Schritt ab. Der Reihenzähler zählt mit.
+Anleitungslinks
+Speichere Webseiten und Videos, nach denen du arbeitest. Links und PDFs kannst du auch aus jeder App an Loopkeeper teilen.
+PDF- und Foto-Anleitungen
+Im Anleitungsleser folgt ein Markierstreifen deinen Reihen. Für Diagramme schaltest du im ⋯-Menü die Spaltenmarkierung ein.
+Vergessen, wie eine Masche geht? Schritt-für-Schritt-Hilfe mit Video zu jeder.
+Tippe auf einen Tag, um nur diese Projekte zu sehen.
+Neu in Loopkeeper
+Das ist neu seit deinem letzten Besuch.

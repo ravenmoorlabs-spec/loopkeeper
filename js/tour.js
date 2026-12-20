@@ -11,6 +11,9 @@ const TOURS = {
     { sel: '#trySample', title: 'Just looking?', text: 'Open a ready-made sample project and try everything before you start your own.' },
     { sel: '.kpis', title: 'Your week at a glance', text: 'Rows, crafting time and your day streak update as you work.' },
     { sel: '#nav', title: 'Everything in one place', text: ['Projects, your yarn stash, handy calculators and your stats are down here.', 'You can also swipe left or right to switch sections.'] },
+    { sel: '#nav', v: 2, onlyNew: true, title: 'Swipe between sections', text: 'You can also swipe left or right to switch sections.' },
+    { sel: '#themeBtn', v: 2, title: 'Light or dark', text: 'Choose a light or dark look, or follow your phone’s setting.' },
+    { sel: '#bkCard', v: 2, title: 'Keep a backup', text: 'Send a copy of your projects to Google Drive in one tap.' },
     { sel: '.home-head a.icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
   ],
   counter: [
@@ -20,12 +23,29 @@ const TOURS = {
     { sel: '#focusBtn', title: 'Focus mode', text: 'A big, simple counter. The whole screen becomes a button, perfect with yarn in your hands.' },
     { sel: '#micBtn', title: 'Count with your voice', text: 'Tap the microphone and Loopkeeper counts rows by your voice, so your hands stay on the yarn.' },
     { sel: '#addReminder', title: 'Pattern reminders', text: 'Add reminders like “decrease every 6 rows” and extra counters for repeats.' },
+    { sel: '#plus', v: 2, title: 'Count with a remote', text: 'A Bluetooth page turner or camera remote can count rows too: forward adds a row, back undoes it.' },
+    { sel: '#more', v: 2, global: true, title: 'Share and finish', text: 'From this menu, mark the project as finished, update your stash and share a project card.' },
+  ],
+  pattern: [
+    { sel: ['#addWritten', '.pat-w'], title: 'Written patterns', text: 'Paste a written pattern and tick off each step. Your row counter can follow along.' },
+    { sel: '#addLink', title: 'Pattern links', text: 'Save web pages and videos you follow. You can also share a link or PDF to Loopkeeper from any app.' },
+    { sel: '.pat-add', title: 'PDF and photo patterns', text: 'In the pattern reader, a highlighter follows your rows. Turn on the column marker in the ⋯ menu for charts.' },
+  ],
+  tools: [
+    { sel: 'a.tcard[href="#/tools/stitches"]', title: 'Stitch guide', text: 'Forgot how a stitch goes? Step-by-step help with a video for each one.' },
+  ],
+  list: [
+    { sel: '#tagF:not([hidden])', title: 'Filter by tag', text: 'Tap a tag to see only those projects.' },
   ],
 };
 
 let active = null;
 
-export function tourDone(name) { return !!prefs.get('tour-' + name, false); }
+// Turlar sürümlüdür: yeni özellik adımları v: 2 ile işaretlenir. Eski turu görmüş kullanıcıya
+// sadece yeni adımlar "Yenilikler" olarak bir kez gösterilir.
+const latest = name => Math.max(1, ...TOURS[name].map(s => s.v || 1));
+const seenV = name => { const v = prefs.get('tour-' + name, false); return v === true ? 1 : +v || 0; };
+export function tourDone(name) { return seenV(name) >= latest(name); }
 export function resetTours() { Object.keys(TOURS).forEach(n => prefs.set('tour-' + n, false)); }
 
 // Turu, istenen sayfa hazır olduktan sonra ve açılış ekranı kapandıktan sonra başlatır
@@ -39,18 +59,21 @@ export function maybeTour(name, root) {
   setTimeout(start, 700);
 }
 
-function find(sel, root) {
+function find(sel, root, global = false) {
   for (const s of [].concat(sel || [])) {
     for (const el of document.querySelectorAll(s)) {
       const r = el.getBoundingClientRect();
-      if (r.width && r.height && (root.contains(el) || el.id === 'nav')) return el;
+      if (r.width && r.height && (global || root.contains(el) || el.id === 'nav')) return el;
     }
   }
   return null;
 }
 
 function run(name, root) {
-  const steps = TOURS[name].filter(s => !s.sel || find(s.sel, root));
+  const seen = seenV(name);
+  let steps = TOURS[name].filter(s => (seen ? (s.v || 1) > seen : !s.onlyNew) && (!s.sel || find(s.sel, root, s.global)));
+  if (!steps.length) return;
+  if (seen && name === 'home') steps.unshift({ title: 'New in Loopkeeper', text: 'Here’s what’s new since your last visit.' });
   if (!steps.length) return;
   let i = 0;
   const ov = document.createElement('div');
@@ -63,7 +86,7 @@ function run(name, root) {
   const hashAtStart = norm(location.hash);
 
   const finish = () => {
-    prefs.set('tour-' + name, true);
+    prefs.set('tour-' + name, latest(name));
     removeEventListener('resize', place); removeEventListener('hashchange', onHash);
     ov.classList.add('out'); setTimeout(() => ov.remove(), 250); active = null;
   };
@@ -71,7 +94,7 @@ function run(name, root) {
   addEventListener('hashchange', onHash);
 
   function place() {
-    const s = steps[i], el = s.sel && find(s.sel, root);
+    const s = steps[i], el = s.sel && find(s.sel, root, s.global);
     const W = innerWidth, H = innerHeight;
     if (!el) {
       spot.style.cssText = `left:${W / 2}px;top:${H * .42}px;width:0;height:0;`;
@@ -101,7 +124,7 @@ function run(name, root) {
         ${i ? `<button class="btn btn-ghost small" data-t="back">${td('Back')}</button>` : ''}
         <button class="btn btn-accent small" data-t="next">${td(last ? 'Done' : 'Next')}</button>
       </div>`;
-    const el = s.sel && find(s.sel, root);
+    const el = s.sel && find(s.sel, root, s.global);
     if (el) {
       const r = el.getBoundingClientRect();
       if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); }
