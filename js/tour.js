@@ -73,6 +73,8 @@ export function maybeTour(name, root) {
   const start = () => {
     if (document.getElementById('splash')) return setTimeout(start, 300);
     if (!root.isConnected || tourDone(name) || active) return;
+    // İlk kez: sayfaları tek tek açan büyük tur
+    if (name === 'home' && !seenV('home')) return startGrandTour();
     run(name, root);
   };
   setTimeout(start, 700);
@@ -88,14 +90,67 @@ function find(sel, root, global = false) {
   return null;
 }
 
-function run(name, root) {
+/* ---------- Büyük tur: her özelliği kendi sayfasını açarak gösterir ---------- */
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function waitFor(sel, global, ms = 2500) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < ms) { const el = find(sel, document.body, true); if (el) return el; await sleep(80); }
+  return null;
+}
+const fill = (sel, v) => { const el = document.querySelector(sel); if (!el) return; el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); };
+
+export async function startGrandTour() {
+  if (active) return;
+  const { newProject } = await import('./model.js');
+  const { putProject, deleteProject } = await import('./db.js');
+  const { newReminder } = await import('./counters.js');
+  const { isPro } = await import('./pro.js');
+  const { dayKey } = await import('./stats.js');
+  // Turun gösterebilmesi için geçici bir örnek proje; tur bitince silinir
+  const p = newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', sample: true, startDate: dayKey(new Date()),
+    dueDate: dayKey(new Date(Date.now() + 30 * 864e5)), counter: { rows: 12, stitches: 0, goal: 48, history: [] } });
+  p.reminders = [newReminder({ text: 'Change colour', every: 4, from: 4 })];
+  p.log = {}; for (let d = 1; d <= 6; d++) p.log[dayKey(new Date(Date.now() - d * 864e5))] = { r: 2, m: 20 * 60000 };
+  const old = prefs.get('tour-temp', null); if (old) { try { await deleteProject(old); } catch (e) {} }
+  await putProject(p); prefs.set('tour-temp', p.id);
+  const P = '#/project/' + p.id, pro = isPro();
+  const ch = (name, go, label, extra = {}) => TOURS[name].filter(st => !st.onlyNew).map(st => ({ ...st, go, chapter: label, ...extra }));
+  const steps = [
+    ...ch('home', '#/home', 'Home').filter(st => st.sel !== '#trySample' && st.sel !== '#bkCard'),
+    ...ch('counter', P, 'Counter').map(st => st.sel === '#plus' && !st.v ? { ...st, demo: () => document.querySelector('#plus')?.click() } : st),
+    ...ch('pattern', P, 'Pattern', { act: () => document.querySelector('.tabs [data-t="pattern"]')?.click() }),
+    ...ch('tools', '#/tools', 'Tools'),
+    { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
+      act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); } },
+    ...(pro ? [{ go: '#/tools/resize', chapter: 'Tools', sel: '#rzOut', title: 'Pattern resizer', text: 'Every changed number is marked, with the pattern’s number next to it.',
+      act: () => fill('#rzIn', 'CO 88 (96, 104) sts.\nWork in rib for 20 rows.\nNext row: k10, k2tog, knit to end (87 sts).') }] : []),
+    { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
+      act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.') },
+    { go: '#/stats', chapter: 'Stats', sel: '#period', title: 'Your progress over time', text: 'See your rows and crafting time by week, month or year.' },
+    ...ch('stats', '#/stats', 'Stats'),
+    ...ch('settings', '#/settings', 'Settings'),
+    { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!' },
+  ];
+  run('home', document.body, { steps, done: async () => {
+    Object.keys(TOURS).forEach(n => prefs.set('tour-' + n, latest(n)));
+    try { await deleteProject(p.id); } catch (e) {}
+    prefs.set('tour-temp', null);
+    location.hash = '#/home';
+  } });
+}
+
+function run(name, root, chain = null) {
   const seen = seenV(name);
   const native = document.documentElement.classList.contains('native');
-  let steps = TOURS[name].filter(s => (seen ? (s.v || 1) > seen : !s.onlyNew) && (!s.nativeOnly || native) && (!s.sel || find(s.sel, root, s.global)));
+  let steps;
+  if (chain) steps = chain.steps.filter(s => !s.nativeOnly || native);
+  else {
+    steps = TOURS[name].filter(s => (seen ? (s.v || 1) > seen : !s.onlyNew) && (!s.nativeOnly || native) && (!s.sel || find(s.sel, root, s.global)));
+    if (!steps.length) return;
+    if (seen && name === 'home') steps.unshift({ title: 'New in Loopkeeper', text: 'Here’s what’s new since your last visit.' });
+  }
   if (!steps.length) return;
-  if (seen && name === 'home') steps.unshift({ title: 'New in Loopkeeper', text: 'Here’s what’s new since your last visit.' });
-  if (!steps.length) return;
-  let i = 0;
+  let i = 0, busy = false, token = 0, demoT = 0;
   const ov = document.createElement('div');
   ov.className = 'tour'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
   ov.innerHTML = `<div class="tour-spot"></div><div class="tour-card" translate="no"></div>`;
@@ -106,15 +161,19 @@ function run(name, root) {
   const hashAtStart = norm(location.hash);
 
   const finish = () => {
-    prefs.set('tour-' + name, latest(name));
+    clearTimeout(demoT); token++;
+    if (!chain) prefs.set('tour-' + name, latest(name));
     removeEventListener('resize', place); removeEventListener('hashchange', onHash);
     ov.classList.add('out'); setTimeout(() => ov.remove(), 250); active = null;
+    chain?.done?.();
   };
-  const onHash = () => { if (norm(location.hash) !== hashAtStart) finish(); };
+  // Kullanıcı başka sayfaya geçerse tur kapanır (büyük turda sayfaları tur kendisi açar)
+  const onHash = () => { if (!chain && norm(location.hash) !== hashAtStart) finish(); };
   addEventListener('hashchange', onHash);
 
   function place() {
-    const s = steps[i], el = s.sel && find(s.sel, root, s.global);
+    const s = steps[i]; if (!s) return;
+    const el = s.sel && find(s.sel, root, s.global || !!chain);
     const W = innerWidth, H = innerHeight;
     if (!el) {
       spot.style.cssText = `left:${W / 2}px;top:${H * .42}px;width:0;height:0;`;
@@ -132,24 +191,43 @@ function run(name, root) {
     else { card.style.top = Math.max(12, above) + 'px'; card.style.bottom = ''; }
   }
 
-  function show() {
+  async function show(dir = 1) {
+    const my = ++token; clearTimeout(demoT);
     const s = steps[i], last = i === steps.length - 1;
+    if (chain) {
+      busy = true; ov.classList.add('busy');
+      if (s.go && norm(location.hash) !== norm(s.go)) { location.hash = s.go; await sleep(450); }
+      if (my !== token) return;
+      if (s.act) { await waitFor(s.sel || 'main', true, 1500); s.act(); await sleep(250); }
+      if (s.sel && !(await waitFor(s.sel, true))) {
+        if (my !== token) return;
+        // bu cihazda olmayan bir öğe: atla
+        const n = i + dir; if (n < 0 || n >= steps.length) return finish();
+        i = n; return show(dir);
+      }
+      if (my !== token) return;
+      busy = false; ov.classList.remove('busy');
+    }
+    const prog = chain ? `<div class="tour-ch">${td(s.chapter || '')}<span>${i + 1} / ${steps.length}</span></div><div class="tour-bar"><i style="width:${(i + 1) / steps.length * 100}%"></i></div>` : '';
     card.innerHTML = `
+      ${prog}
       <div class="tour-head">${mascot()}<b>${td(s.title)}</b></div>
       <p>${[].concat(s.text).map(td).join(/^(ja|zh)/.test(locale()) ? '' : ' ')}</p>
-      <div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
+      ${chain ? '' : `<div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>`}
       <div class="tour-btns">
         ${last ? '<span></span>' : `<button class="link" data-t="skip">${td('Skip')}</button>`}
         <span class="grow"></span>
         ${i ? `<button class="btn btn-ghost small" data-t="back">${td('Back')}</button>` : ''}
         <button class="btn btn-accent small" data-t="next">${td(last ? 'Done' : 'Next')}</button>
       </div>`;
-    const el = s.sel && find(s.sel, root, s.global);
+    const el = s.sel && find(s.sel, root, s.global || !!chain);
     if (el) {
       const r = el.getBoundingClientRect();
       if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); }
     }
     requestAnimationFrame(place);
+    // Gösterek anlat: kısa bir bekleyişten sonra düğmeye kendisi basar
+    if (s.demo) demoT = setTimeout(() => { if (my === token) { s.demo(); requestAnimationFrame(place); } }, 900);
   }
 
   // Ekranın herhangi bir yerine dokunmak "İleri" gibi çalışır; düğmeler kendi işini yapar.
@@ -158,9 +236,10 @@ function run(name, root) {
     const now = Date.now(); if (now - lastTap < 280) return; lastTap = now;
     const b = e.target.closest('[data-t]');
     if (b && b.dataset.t === 'skip') return finish();
-    if (b && b.dataset.t === 'back') { i = Math.max(0, i - 1); return show(); }
+    if (busy) return;
+    if (b && b.dataset.t === 'back') { i = Math.max(0, i - 1); return show(-1); }
     if (i === steps.length - 1) return finish();
-    i++; show();
+    i++; show(1);
   });
   ov.addEventListener('keydown', e => { if (e.key === 'Escape') finish(); });
   addEventListener('resize', place);

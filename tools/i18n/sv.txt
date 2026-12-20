@@ -1158,3 +1158,14 @@ Fyll i båda stickfastheterna.
 {a} tal ändrade
 Inga maskantal eller varv hittades att ändra.
 Annan stickfasthet än mönstret? Klistra in det så skrivs alla maskantal och varv om åt dig.
+Räkna utan att röra skärmen
+Knacka två gånger i bordet, säg ”nästa” eller tryck på en volymknapp. Händerna stannar på garnet.
+Vilket mönster som helst, anpassat för dig
+Läs engelska mönster på ditt språk, räkna om dem till din stickfasthet och ta reda på om garnet räcker.
+Ett exempel: vägt vid varv 20 och igen vid varv 60. Loopkeeper räknar ut resten.
+Varje ändrat tal är markerat, med mönstrets tal bredvid.
+Klistra in ett engelskt mönster och läs det rad för rad på ditt språk.
+Allt klart!
+Du kan se rundturen igen när som helst i Inställningar. Trevlig stickning!
+Dina framsteg över tid
+Se dina varv och din handarbetstid per vecka, månad eller år.

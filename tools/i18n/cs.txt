@@ -1158,3 +1158,14 @@ Vyplňte obě hustoty.
 Změněno čísel: {a}
 Nenašly se žádné počty ok ani řad ke změně.
 Jiná hustota než v návodu? Vložte ho a všechny počty ok a řad se přepíší.
+Počítejte bez dotyku displeje
+Dvakrát ťukněte na stůl, řekněte „další“ nebo stiskněte tlačítko hlasitosti. Ruce zůstanou u příze.
+Jakýkoli návod, přímo pro vás
+Čtěte anglické návody ve svém jazyce, přepočítejte je na svou hustotu a zjistěte, jestli vám příze vystačí.
+Příklad: zváženo v 20. řadě a znovu v 60. Loopkeeper spočítá zbytek.
+Každé změněné číslo je zvýrazněné a vedle je číslo z návodu.
+Vložte anglický návod a čtěte ho řádek po řádku ve svém jazyce.
+Hotovo, můžete začít!
+Prohlídku si můžete kdykoli znovu pustit v Nastavení. Příjemné pletení!
+Váš pokrok v čase
+Prohlédněte si řady a čas tvoření po týdnech, měsících nebo letech.

@@ -1158,3 +1158,14 @@ Fyll inn begge strikkefastheter.
 {a} tall endret
 Fant ingen maske- eller omgangstall å endre.
 Annen strikkefasthet enn oppskriften? Lim den inn, så skrives alle maske- og omgangstall om for deg.
+Tell uten å røre skjermen
+Bank to ganger i bordet, si «neste» eller trykk på en volumknapp. Hendene blir på garnet.
+Enhver oppskrift, laget for deg
+Les engelske oppskrifter på ditt språk, skriv dem om til din strikkefasthet og finn ut om garnet holder.
+Et eksempel: veid ved omgang 20 og igjen ved omgang 60. Loopkeeper regner ut resten.
+Hvert endret tall er merket, med oppskriftens tall ved siden av.
+Lim inn en engelsk oppskrift og les den linje for linje på ditt språk.
+Alt er klart!
+Du kan se omvisningen igjen når som helst fra Innstillinger. God strikking!
+Fremgangen din over tid
+Se omgangene og håndarbeidstiden din per uke, måned eller år.

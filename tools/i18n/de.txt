@@ -1158,3 +1158,14 @@ Fülle beide Maschenproben aus.
 {a} Zahlen geändert
 Keine Maschen- oder Reihenzahlen zum Ändern gefunden.
 Andere Maschenprobe als die Anleitung? Füge sie ein, und alle Maschen- und Reihenzahlen werden für dich umgeschrieben.
+Zählen, ohne den Bildschirm zu berühren
+Zweimal auf den Tisch klopfen, „weiter“ sagen oder eine Lautstärketaste drücken. Deine Hände bleiben am Garn.
+Jede Anleitung, passend für dich
+Lies englische Anleitungen in deiner Sprache, rechne sie auf deine Maschenprobe um und finde heraus, ob dein Garn reicht.
+Ein Beispiel: gewogen bei Reihe 20 und wieder bei Reihe 60. Den Rest rechnet Loopkeeper aus.
+Jede geänderte Zahl ist markiert, daneben steht die Zahl aus der Anleitung.
+Füge eine englische Anleitung ein und lies sie Zeile für Zeile in deiner Sprache.
+Alles bereit!
+Du kannst diese Tour jederzeit in den Einstellungen wiederholen. Viel Spaß beim Stricken!
+Dein Fortschritt im Zeitverlauf
+Sieh deine Reihen und Handarbeitszeit nach Woche, Monat oder Jahr.

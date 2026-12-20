@@ -1158,3 +1158,14 @@ Artı ekstra ilmek
 {a} sayı değişti
 Değiştirilecek ilmek ya da sıra sayısı bulunamadı.
 Örgü sıklığın kalıptan farklı mı? Yapıştır, tüm ilmek ve sıra sayıları senin için yeniden yazılsın.
+Ekrana dokunmadan say
+Masaya iki kez vur, “sonraki” de ya da ses tuşuna bas. Ellerin ipten ayrılmasın.
+Her kalıp, sana göre
+İngilizce kalıpları kendi dilinde oku, örgü sıklığına göre uyarla ve ipinin yetip yetmeyeceğini öğren.
+Bir örnek: 20. sırada ve tekrar 60. sırada tartıldı. Gerisini Loopkeeper hesaplar.
+Değişen her sayı işaretlenir, yanında kalıptaki sayı görünür.
+İngilizce bir kalıp yapıştır ve satır satır kendi dilinde oku.
+Her şey hazır!
+Bu turu istediğin zaman Ayarlar’dan tekrar izleyebilirsin. İyi örgüler!
+Zaman içindeki ilerlemen
+Sıralarını ve el işi süreni haftaya, aya ya da yıla göre gör.

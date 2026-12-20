@@ -1158,3 +1158,14 @@ Remplis les deux échantillons.
 {a} nombres modifiés
 Aucun nombre de mailles ou de rangs à modifier.
 Échantillon différent du modèle ? Colle-le et tous les nombres de mailles et de rangs sont réécrits pour toi.
+Compte sans toucher l’écran
+Tapote deux fois sur la table, dis « suivant » ou appuie sur un bouton de volume. Tes mains restent sur le fil.
+N’importe quel modèle, fait pour toi
+Lis les modèles anglais dans ta langue, adapte-les à ton échantillon et vérifie si ton fil suffira.
+Un exemple : pesée au rang 20, puis au rang 60. Loopkeeper calcule le reste.
+Chaque nombre modifié est surligné, avec celui du modèle à côté.
+Colle un modèle anglais et lis-le ligne par ligne dans ta langue.
+Tout est prêt !
+Tu peux revoir cette visite à tout moment dans les Réglages. Bon tricot !
+Tes progrès dans le temps
+Vois tes rangs et ton temps de création par semaine, mois ou année.

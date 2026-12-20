@@ -1158,3 +1158,14 @@ Udfyld begge strikkefastheder.
 {a} tal ændret
 Ingen maske- eller pindeantal at ændre.
 Anden strikkefasthed end opskriften? Indsæt den, så omskrives alle maske- og pindeantal for dig.
+Tæl uden at røre skærmen
+Bank to gange på bordet, sig “næste” eller tryk på en lydstyrkeknap. Hænderne bliver ved garnet.
+Enhver opskrift, lavet til dig
+Læs engelske opskrifter på dit sprog, omskriv dem til din strikkefasthed, og find ud af, om garnet rækker.
+Et eksempel: vejet ved pind 20 og igen ved pind 60. Loopkeeper regner resten ud.
+Hvert ændret tal er markeret med opskriftens tal ved siden af.
+Indsæt en engelsk opskrift, og læs den linje for linje på dit sprog.
+Så er du klar!
+Du kan se rundturen igen når som helst under Indstillinger. God fornøjelse med strikningen!
+Dine fremskridt over tid
+Se dine pinde og din håndarbejdstid pr. uge, måned eller år.

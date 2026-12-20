@@ -1158,3 +1158,14 @@ Uzupełnij obie próbki.
 Zmieniono liczb: {a}
 Nie znaleziono liczby oczek ani rzędów do zmiany.
 Inna próbka niż we wzorze? Wklej go, a wszystkie liczby oczek i rzędów zostaną przeliczone.
+Licz bez dotykania ekranu
+Zapukaj dwa razy w stół, powiedz „dalej” albo naciśnij przycisk głośności. Ręce zostają przy włóczce.
+Każdy wzór, dopasowany do ciebie
+Czytaj angielskie wzory w swoim języku, przeliczaj je na swoją próbkę i sprawdzaj, czy starczy włóczki.
+Przykład: zważone w 20. rzędzie i ponownie w 60. Resztę policzy Loopkeeper.
+Każda zmieniona liczba jest zaznaczona, obok liczba ze wzoru.
+Wklej angielski wzór i czytaj go linia po linii w swoim języku.
+Wszystko gotowe!
+Ten przewodnik możesz obejrzeć ponownie w Ustawieniach. Miłego dziergania!
+Twoje postępy w czasie
+Zobacz rzędy i czas robótek w tygodniach, miesiącach lub latach.

@@ -1158,3 +1158,14 @@ Täytä molemmat neuletiheydet.
 {a} lukua muutettu
 Muutettavia silmukka- tai kerrosmääriä ei löytynyt.
 Eri neuletiheys kuin ohjeessa? Liitä se, niin kaikki silmukka- ja kerrosmäärät kirjoitetaan uudelleen.
+Laske koskematta näyttöä
+Koputa pöytään kahdesti, sano ”seuraava” tai paina äänenvoimakkuuspainiketta. Kädet pysyvät langassa.
+Mikä tahansa ohje, juuri sinulle
+Lue englanninkielisiä ohjeita omalla kielelläsi, muunna ne neuletiheydellesi ja selvitä, riittääkö lankasi.
+Esimerkki: punnittu kerroksessa 20 ja uudelleen kerroksessa 60. Loopkeeper laskee loput.
+Jokainen muutettu luku on merkitty, ja ohjeen luku näkyy vieressä.
+Liitä englanninkielinen ohje ja lue se rivi riviltä omalla kielelläsi.
+Kaikki valmista!
+Voit katsoa tämän esittelyn uudelleen milloin tahansa Asetuksista. Mukavia neulehetkiä!
+Edistymisesi ajan mittaan
+Katso kerroksesi ja käsityöaikasi viikoittain, kuukausittain tai vuosittain.

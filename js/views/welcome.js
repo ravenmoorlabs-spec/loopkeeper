@@ -6,7 +6,9 @@ import { $, $$ } from '../ui.js';
 const SLIDES = [
   { img: 'samples/cardigan-1.jpg', title: 'Every row, accounted for', text: 'One big button counts rows and stitches. Made a mistake? Undo it in a tap.' },
   { img: 'samples/granny-1.jpg', title: 'Patterns that remember for you', text: 'Repeat counters and row reminders tell you exactly when to increase, decrease or change colour.' },
-  { img: 'samples/bunny-1.jpg', title: 'Every project, beautifully kept', text: 'Photos, notes, time and progress for each piece — stored privately on your phone.' }
+  { img: 'samples/bunny-1.jpg', title: 'Every project, beautifully kept', text: 'Photos, notes, time and progress for each piece — stored privately on your phone.' },
+  { img: 'samples/beanie-1.jpg', title: 'Count without touching the screen', text: 'Knock twice on the table, say “next” or press a volume button. Your hands stay on the yarn.' },
+  { img: 'img/photos/tool-translate.jpg', title: 'Any pattern, made for you', text: 'Read English patterns in your language, rewrite them for your gauge and find out if your yarn will last.' }
 ];
 
 export function renderWelcome(root) {

@@ -1158,3 +1158,14 @@ Rellena las dos muestras.
 {a} números cambiados
 No se encontraron puntos ni vueltas que cambiar.
 ¿Muestra distinta a la del patrón? Pégalo y se reescriben todos los puntos y vueltas para ti.
+Cuenta sin tocar la pantalla
+Da dos golpecitos en la mesa, di “siguiente” o pulsa un botón de volumen. Tus manos no sueltan la lana.
+Cualquier patrón, hecho para ti
+Lee patrones en inglés en tu idioma, adáptalos a tu muestra y descubre si te alcanzará la lana.
+Un ejemplo: pesado en la vuelta 20 y otra vez en la 60. Loopkeeper calcula el resto.
+Cada número cambiado está marcado, con el del patrón al lado.
+Pega un patrón en inglés y léelo línea a línea en tu idioma.
+¡Todo listo!
+Puedes volver a ver este recorrido cuando quieras desde Ajustes. ¡Feliz tejido!
+Tu progreso en el tiempo
+Mira tus vueltas y tu tiempo tejiendo por semana, mes o año.

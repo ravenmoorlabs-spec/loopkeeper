@@ -78,7 +78,7 @@ async def onboarding(b):
     async with Ctx(b, onboarded=False) as c:
         await c.go('', 1500)
         check('#/welcome' in await c.hash(), 'welcome not shown on first run')
-        await c.pg.click('#next'); await c.pg.wait_for_timeout(700); await c.pg.click('#next'); await c.pg.wait_for_timeout(700)
+        for _ in range(4): await c.pg.click('#next'); await c.pg.wait_for_timeout(700)
         check('Get started' in await c.text('#next'), 'last slide button')
         await c.pg.click('#next'); await c.pg.wait_for_selector('.home', timeout=5000)
         await c.pg.reload(); await c.pg.wait_for_timeout(1500)
@@ -137,14 +137,22 @@ async def guided_tour(b):
         await c.pg.add_init_script("window.__tourTest = true")
         await c.boot(); await c.go('#/home', 600)
         await c.pg.wait_for_selector('.tour-card', timeout=6000)
-        dots = await c.pg.locator('.tour-dots i').count()
-        check(dots >= 5, 'home tour steps: %d' % dots)
-        for i in range(dots):
-            await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450)
+        pages, n = set(), 0
+        while await c.count('.tour') and n < 60:
+            for _ in range(60):
+                if not await c.pg.evaluate("!!document.querySelector('.tour.busy')"): break
+                await c.pg.wait_for_timeout(100)
+            if not await c.count('.tour'): break
+            pages.add((await c.hash()).split('/')[1] if '/' in await c.hash() else '')
+            await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450); n += 1
+        check(n >= 20, 'grand tour steps: %d' % n)
+        check({'home', 'project', 'tools', 'stats', 'settings'} <= pages, 'tour did not visit pages: %r' % pages)
         check(await c.count('.tour') == 0, 'tour did not close')
         check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") not in (None, 'false', '0'), 'home tour not saved')
+        check(await c.pg.evaluate("(async()=>{const m=await import('./js/db.js');return (await m.allProjects()).length})()") == 0, 'tour sample project left behind')
         await c.pg.reload(); await c.pg.wait_for_timeout(2500)
         check(await c.count('.tour') == 0, 'home tour shown twice')
+        await c.pg.evaluate("localStorage.setItem('lks-tour-counter','false')")
         await c.pg.click('#trySample'); await c.pg.wait_for_selector('#plus', timeout=8000)
         await c.pg.wait_for_selector('.tour-card', timeout=6000)
         t = (await c.pg.locator('.tour-card b').first.text_content()).strip()

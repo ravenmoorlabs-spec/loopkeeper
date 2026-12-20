@@ -1158,3 +1158,14 @@ Compila entrambi i campioni.
 {a} numeri cambiati
 Nessun numero di maglie o ferri da cambiare.
 Campione diverso dallo schema? Incollalo e tutte le maglie e i ferri vengono riscritti per te.
+Conta senza toccare lo schermo
+Bussa due volte sul tavolo, di’ “avanti” o premi un tasto del volume. Le mani restano sul filato.
+Qualsiasi schema, fatto per te
+Leggi gli schemi inglesi nella tua lingua, adattali al tuo campione e scopri se il filato ti basterà.
+Un esempio: pesato al ferro 20 e di nuovo al 60. Al resto pensa Loopkeeper.
+Ogni numero cambiato è evidenziato, con quello dello schema accanto.
+Incolla uno schema in inglese e leggilo riga per riga nella tua lingua.
+Tutto pronto!
+Puoi rivedere questo tour quando vuoi dalle Impostazioni. Buon lavoro a maglia!
+I tuoi progressi nel tempo
+Guarda i tuoi ferri e il tempo di lavoro per settimana, mese o anno.

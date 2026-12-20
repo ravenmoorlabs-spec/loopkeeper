@@ -1158,3 +1158,14 @@ Isi kedua gauge.
 {a} angka diubah
 Tidak ditemukan jumlah tusukan atau baris untuk diubah.
 Gauge berbeda dari pola? Tempel polanya dan semua jumlah tusukan serta baris ditulis ulang untukmu.
+Hitung tanpa menyentuh layar
+Ketuk meja dua kali, ucapkan “lanjut”, atau tekan tombol volume. Tanganmu tetap di benang.
+Pola apa pun, cocok untukmu
+Baca pola berbahasa Inggris dalam bahasamu, sesuaikan dengan gauge-mu, dan cari tahu apakah benangmu cukup.
+Contoh: ditimbang di baris 20 dan lagi di baris 60. Loopkeeper menghitung sisanya.
+Setiap angka yang diubah ditandai, dengan angka dari pola di sebelahnya.
+Tempel pola berbahasa Inggris dan baca baris demi baris dalam bahasamu.
+Semua siap!
+Kamu bisa melihat tur ini lagi kapan saja dari Pengaturan. Selamat merajut!
+Kemajuanmu dari waktu ke waktu
+Lihat baris dan waktu merajutmu per minggu, bulan, atau tahun.

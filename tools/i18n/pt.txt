@@ -1158,3 +1158,14 @@ Preencha as duas amostras.
 {a} números alterados
 Nenhuma contagem de pontos ou carreiras encontrada.
 Amostra diferente da receita? Cole e todas as contagens de pontos e carreiras são reescritas para você.
+Conte sem tocar na tela
+Bata duas vezes na mesa, diga “próximo” ou aperte um botão de volume. Suas mãos ficam no fio.
+Qualquer receita, feita para você
+Leia receitas em inglês no seu idioma, adapte à sua amostra e descubra se o fio vai dar.
+Um exemplo: pesado na carreira 20 e de novo na 60. O Loopkeeper calcula o resto.
+Cada número alterado fica marcado, com o da receita ao lado.
+Cole uma receita em inglês e leia linha por linha no seu idioma.
+Tudo pronto!
+Você pode rever este tour quando quiser em Ajustes. Bom tricô!
+Seu progresso ao longo do tempo
+Veja suas carreiras e seu tempo de trabalho por semana, mês ou ano.
