@@ -12,6 +12,12 @@ export const VERSION = '1.1.4';
 export function applyTheme(t = prefs.get('theme', 'system')) {
   const root = document.documentElement;
   if (t === 'system') delete root.dataset.theme; else root.dataset.theme = t;
+  // Durum çubuğu rengi seçilen temaya uysun
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
+    const own = m.media.includes('dark') ? '#1a1315' : '#faf6f3';
+    m.content = t === 'dark' ? '#1a1315' : t === 'light' ? '#faf6f3' : own;
+  });
+  document.dispatchEvent(new CustomEvent('lks-theme', { detail: t }));
 }
 
 const blobToData = b => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(b); });

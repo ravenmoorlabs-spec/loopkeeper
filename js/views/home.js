@@ -1,5 +1,6 @@
 import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
+import { themeButton, bindThemeButton } from '../themeMenu.js';
 // EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
 import { locale, td } from '../i18n.js';
 // devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
@@ -40,7 +41,7 @@ export async function renderHome(root) {
   <div class="page home">
     <header class="home-head">
       <div class="grow"><p class="eyebrow">${dateLine}</p><h1>${greeting()}${mascot()}</h1></div>
-      <a class="icon-btn framed" href="#/settings" aria-label="Settings">${icon('settings')}</a>
+      <div class="head-btns">${themeButton()}<a class="icon-btn framed" href="#/settings" aria-label="Settings">${icon('settings')}</a></div>
     </header>
 
     ${current ? continueCard(current) : `
@@ -129,6 +130,7 @@ export async function renderHome(root) {
     if (hits.length) toast(`Row ${c.rows}: ${hits[0].r.text}`);
     renderHome(root);
   };
+  bindThemeButton(root);
   maybeTour('home', root);
 }
 

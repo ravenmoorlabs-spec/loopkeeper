@@ -11,7 +11,7 @@ const TOURS = {
     { sel: '#trySample', title: 'Just looking?', text: 'Open a ready-made sample project and try everything before you start your own.' },
     { sel: '.kpis', title: 'Your week at a glance', text: 'Rows, crafting time and your day streak update as you work.' },
     { sel: '#nav', title: 'Everything in one place', text: 'Projects, your yarn stash, handy calculators and your stats are down here.' },
-    { sel: '.home-head .icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
+    { sel: '.home-head a.icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
   ],
   counter: [
     { sel: '#plus', title: 'Count a row', text: 'Tap <b>+ Row</b> every time you finish a row. The ring fills up as you get closer to your goal.' },
