@@ -1039,3 +1039,14 @@ Vergeten hoe een steek gaat? Stap-voor-staphulp met een video bij elke steek.
 Tik op een label om alleen die projecten te zien.
 Nieuw in Loopkeeper
 Dit is er nieuw sinds je laatste bezoek.
+Tellen met de volumeknoppen
+Tijdens het tellen: volume omhoog telt een toer, omlaag maakt ongedaan
+Toerenteller in meldingen
+Tel toeren vanuit de melding en het vergrendelscherm
+Widget: houd je startscherm ingedrukt, kies Widgets en voeg Loopkeeper toe.
+Sta meldingen voor Loopkeeper toe in de instellingen van je telefoon
+Open Loopkeeper om te beginnen met tellen
+Toerenteller
+Widget en meldingen
+Zet de Loopkeeper-widget op je startscherm of zet in Instellingen de toerenteller in meldingen aan.
+Druk op volume omhoog om een toer te tellen en omlaag om ongedaan te maken, zonder naar het scherm te kijken.

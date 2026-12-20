@@ -1039,3 +1039,14 @@ Glömt hur en maska görs? Steg-för-steg-hjälp med en video till varje.
 Tryck på en tagg för att bara se de projekten.
 Nytt i Loopkeeper
 Här är det som är nytt sedan sist.
+Räkna med volymknapparna
+Medan du räknar: volym upp lägger till ett varv, volym ned ångrar
+Varvräknare i aviseringar
+Lägg till varv från aviseringen och låsskärmen
+Widget: håll fingret på hemskärmen, välj Widgetar och lägg till Loopkeeper.
+Tillåt aviseringar för Loopkeeper i telefonens inställningar
+Öppna Loopkeeper för att börja räkna
+Varvräknare
+Widget och aviseringar
+Lägg till Loopkeeper-widgeten på hemskärmen, eller slå på varvräknaren i aviseringar under Inställningar.
+Tryck volym upp för att lägga till ett varv och volym ned för att ångra, utan att titta på skärmen.

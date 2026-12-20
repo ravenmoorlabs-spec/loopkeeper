@@ -58,7 +58,8 @@ export const getProject = async id => { const p = await tx('projects', 'readonly
 export function putProject(p) {
   p.updatedAt = Date.now();
   const clean = cleanProject(p);
-  return tx('projects', 'readwrite', (s, m) => m ? m.set(clean.id, clean) : wait(s.put(clean)));
+  return tx('projects', 'readwrite', (s, m) => m ? m.set(clean.id, clean) : wait(s.put(clean)))
+    .then(r => { try { dispatchEvent(new CustomEvent('lks-project-saved', { detail: clean })); } catch (e) {} return r; });
 }
 export async function deleteProject(id) {
   const photos = await photosFor(id);

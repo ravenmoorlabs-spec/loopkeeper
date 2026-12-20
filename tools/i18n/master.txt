@@ -1039,3 +1039,14 @@ Forgot how a stitch goes? Step-by-step help with a video for each one.
 Tap a tag to see only those projects.
 New in Loopkeeper
 Here’s what’s new since your last visit.
+Count with volume buttons
+Volume up adds a row, volume down undoes it, while counting
+Row counter in notifications
+Add rows from the notification and lock screen
+Home screen widget: touch and hold your home screen, choose Widgets and add Loopkeeper.
+Allow notifications for Loopkeeper in your phone settings
+Open Loopkeeper to start counting
+Row counter
+Widget and notifications
+Add the Loopkeeper widget to your home screen, or turn on the row counter in notifications in Settings.
+Press volume up to add a row and volume down to undo, without looking at the screen.

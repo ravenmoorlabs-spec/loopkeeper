@@ -1039,3 +1039,14 @@ Bir ilmeğin nasıl yapıldığını mı unuttun? Her biri için adım adım anl
 Yalnızca o projeleri görmek için bir etikete dokun.
 Loopkeeper’da yenilikler
 Son ziyaretinden bu yana yenilikler burada.
+Ses tuşlarıyla say
+Sayarken ses açma bir sıra ekler, ses kısma geri alır
+Bildirimde sıra sayacı
+Bildirimden ve kilit ekranından sıra ekle
+Ana ekran widget’ı: ana ekrana basılı tut, Widget’lar’ı seç ve Loopkeeper’ı ekle.
+Telefon ayarlarından Loopkeeper bildirimlerine izin ver
+Saymaya başlamak için Loopkeeper’ı aç
+Sıra sayacı
+Widget ve bildirimler
+Loopkeeper widget’ını ana ekranına ekle ya da Ayarlar’dan bildirimde sıra sayacını aç.
+Ekrana bakmadan, sıra eklemek için ses açma, geri almak için ses kısma tuşuna bas.

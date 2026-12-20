@@ -1039,3 +1039,14 @@ Zapomněli jste, jak se oko dělá? Návod krok za krokem a video ke každému.
 Klepněte na štítek a uvidíte jen tyto projekty.
 Novinky v Loopkeeper
 Tady je, co je nového od vaší poslední návštěvy.
+Počítat tlačítky hlasitosti
+Při počítání přidá zesílení řadu a zeslabení ji vrátí
+Počítadlo řad v oznámeních
+Přidávejte řady z oznámení a zamčené obrazovky
+Widget na ploše: podržte prst na domovské obrazovce, zvolte Widgety a přidejte Loopkeeper.
+Povolte oznámení pro Loopkeeper v nastavení telefonu
+Otevřete Loopkeeper a začněte počítat
+Počítadlo řad
+Widget a oznámení
+Přidejte si widget Loopkeeper na domovskou obrazovku nebo v Nastavení zapněte počítadlo řad v oznámeních.
+Zesílením přidáte řadu a zeslabením ji vrátíte, aniž byste se dívali na obrazovku.

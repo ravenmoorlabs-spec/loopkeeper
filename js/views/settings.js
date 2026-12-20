@@ -4,9 +4,10 @@ import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet, sheet, timeAgo } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
+import { isNative, N } from '../native.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.1.5';
+export const VERSION = '1.2.0';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -113,6 +114,12 @@ export async function renderSettings(root) {
         <input type="checkbox" id="haptics" ${prefs.get('haptics', true) ? 'checked' : ''}><i></i></label>
       <label class="set-row toggle">${icon('screen')}<span class="grow"><b>Keep screen on</b><br><span class="tiny">While a project is open</span></span>
         <input type="checkbox" id="awake" ${prefs.get('keepAwake', true) ? 'checked' : ''}><i></i></label>
+      ${isNative ? `
+      <label class="set-row toggle">${icon('plus')}<span class="grow"><b>Count with volume buttons</b><br><span class="tiny">Volume up adds a row, volume down undoes it, while counting</span></span>
+        <input type="checkbox" id="volKeys" ${prefs.get('volumeKeys', true) ? 'checked' : ''}><i></i></label>
+      <label class="set-row toggle">${icon('bell')}<span class="grow"><b>Row counter in notifications</b><br><span class="tiny">Add rows from the notification and lock screen</span></span>
+        <input type="checkbox" id="notifCounter"><i></i></label>
+      <p class="tiny set-p">Home screen widget: touch and hold your home screen, choose Widgets and add Loopkeeper.</p>` : ''}
     </div>
 
     <h2 class="set-h">Your data</h2>
@@ -146,6 +153,15 @@ export async function renderSettings(root) {
   };
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
+  if (isNative) {
+    $('#volKeys', root).onchange = e => { prefs.set('volumeKeys', e.target.checked); dispatchEvent(new Event('lks-volume-pref')); };
+    N.info().then(i => { const el = $('#notifCounter', root); if (el) el.checked = !!i.notifyOn; }).catch(() => {});
+    $('#notifCounter', root).onchange = async e => {
+      const r = await N.counterNotify({ on: e.target.checked }).catch(() => ({ on: false }));
+      e.target.checked = !!r.on;
+      if (r.denied) toast('Allow notifications for Loopkeeper in your phone settings');
+    };
+  }
   // Geliştirici test anahtarı: SADECE bilgisayardaki test sunucusunda (localhost) çalışır.
   // Yayındaki uygulamada hiçbir şey yapmaz, böylece kimse Pro'yu bedavaya açamaz.
   let taps = 0;

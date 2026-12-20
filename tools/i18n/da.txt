@@ -1039,3 +1039,14 @@ Glemt hvordan en maske laves? Trin-for-trin-hjælp og en video til hver.
 Tryk på et tag for kun at se de projekter.
 Nyt i Loopkeeper
 Her er det nye siden sidst.
+Tæl med lydstyrkeknapperne
+Mens du tæller, tilføjer lyd op en pind, og lyd ned fortryder
+Pindtæller i notifikationer
+Tilføj pinde fra notifikationen og låseskærmen
+Widget på startskærmen: hold fingeren på startskærmen, vælg Widgets, og tilføj Loopkeeper.
+Tillad notifikationer for Loopkeeper i telefonens indstillinger
+Åbn Loopkeeper for at begynde at tælle
+Pindtæller
+Widget og notifikationer
+Tilføj Loopkeeper-widgetten til startskærmen, eller slå pindtælleren i notifikationer til under Indstillinger.
+Tryk på lyd op for at tilføje en pind og lyd ned for at fortryde, uden at se på skærmen.

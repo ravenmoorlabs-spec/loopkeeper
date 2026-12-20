@@ -1039,3 +1039,14 @@ Hai dimenticato come si fa un punto? Aiuto passo passo con un video per ciascuno
 Tocca un tag per vedere solo quei progetti.
 Novità in Loopkeeper
 Ecco le novità dalla tua ultima visita.
+Conta con i tasti del volume
+Durante il conteggio: volume su aggiunge un ferro, volume giù annulla
+Contaferri nelle notifiche
+Aggiungi ferri dalla notifica e dalla schermata di blocco
+Widget: tieni premuto sulla schermata Home, scegli Widget e aggiungi Loopkeeper.
+Consenti le notifiche di Loopkeeper nelle impostazioni del telefono
+Apri Loopkeeper per iniziare a contare
+Contaferri
+Widget e notifiche
+Aggiungi il widget di Loopkeeper alla schermata Home oppure attiva il contaferri nelle notifiche dalle Impostazioni.
+Premi volume su per aggiungere un ferro e volume giù per annullare, senza guardare lo schermo.

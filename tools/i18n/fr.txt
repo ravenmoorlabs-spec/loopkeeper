@@ -1039,3 +1039,14 @@ Tu as oublié une maille ? Aide pas à pas avec une vidéo pour chacune.
 Touche une étiquette pour ne voir que ces projets.
 Nouveautés de Loopkeeper
 Voici les nouveautés depuis ta dernière visite.
+Compter avec les boutons de volume
+Pendant le comptage : volume + ajoute un rang, volume − l’annule
+Compteur de rangs dans les notifications
+Ajoute des rangs depuis la notification et l’écran de verrouillage
+Widget : appuie longuement sur l’écran d’accueil, choisis Widgets et ajoute Loopkeeper.
+Autorise les notifications de Loopkeeper dans les réglages du téléphone
+Ouvre Loopkeeper pour commencer à compter
+Compteur de rangs
+Widget et notifications
+Ajoute le widget Loopkeeper à ton écran d’accueil, ou active le compteur dans les notifications depuis les Réglages.
+Appuie sur volume + pour ajouter un rang et volume − pour annuler, sans regarder l’écran.

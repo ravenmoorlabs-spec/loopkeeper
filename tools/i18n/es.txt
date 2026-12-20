@@ -1039,3 +1039,14 @@ En el lector, un resaltador sigue tus vueltas. Para gráficos, activa el marcado
 Toca una etiqueta para ver solo esos proyectos.
 Novedades en Loopkeeper
 Esto es lo nuevo desde tu última visita.
+Contar con los botones de volumen
+Mientras cuentas: subir volumen suma una vuelta y bajarlo la deshace
+Contador de vueltas en notificaciones
+Suma vueltas desde la notificación y la pantalla de bloqueo
+Widget de inicio: mantén pulsada la pantalla de inicio, elige Widgets y añade Loopkeeper.
+Permite las notificaciones de Loopkeeper en los ajustes del móvil
+Abre Loopkeeper para empezar a contar
+Contador de vueltas
+Widget y notificaciones
+Añade el widget de Loopkeeper a tu pantalla de inicio o activa el contador en notificaciones en Ajustes.
+Sube el volumen para sumar una vuelta y bájalo para deshacer, sin mirar la pantalla.

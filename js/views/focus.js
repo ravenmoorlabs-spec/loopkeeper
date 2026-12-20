@@ -20,7 +20,6 @@ export function voiceButton(btn, { onNext, onBack, onUndo }) {
   };
   btn.onclick = () => {
     if (stopVoice) { stopVoice(); stopVoice = null; set('stopped'); return; }
-    if (!isPro()) { location.hash = '#/pro/feature'; return; }
     if (!voiceSupported()) { toast(t('voice.unsupported')); return; }
     toast(t('voice.started'));
     stopVoice = startVoice({

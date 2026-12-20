@@ -1039,3 +1039,14 @@ Vergessen, wie eine Masche geht? Schritt-für-Schritt-Hilfe mit Video zu jeder.
 Tippe auf einen Tag, um nur diese Projekte zu sehen.
 Neu in Loopkeeper
 Das ist neu seit deinem letzten Besuch.
+Mit den Lautstärketasten zählen
+Beim Zählen: lauter zählt eine Reihe, leiser macht sie rückgängig
+Reihenzähler in Benachrichtigungen
+Reihen über die Benachrichtigung und den Sperrbildschirm hinzufügen
+Widget: Halte den Startbildschirm gedrückt, wähle „Widgets“ und füge Loopkeeper hinzu.
+Erlaube Benachrichtigungen für Loopkeeper in den Handy-Einstellungen
+Öffne Loopkeeper, um mit dem Zählen zu beginnen
+Reihenzähler
+Widget und Benachrichtigungen
+Füge das Loopkeeper-Widget zum Startbildschirm hinzu oder schalte in den Einstellungen den Reihenzähler in Benachrichtigungen ein.
+Drück „lauter“, um eine Reihe zu zählen, und „leiser“ zum Rückgängigmachen, ohne auf den Bildschirm zu sehen.

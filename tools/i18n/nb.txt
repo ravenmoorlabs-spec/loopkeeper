@@ -1039,3 +1039,14 @@ Glemt hvordan en maske lages? Trinnvis hjelp og en video til hver.
 Trykk på en etikett for å se bare de prosjektene.
 Nytt i Loopkeeper
 Her er det som er nytt siden sist.
+Tell med volumknappene
+Mens du teller: volum opp legger til en omgang, volum ned angrer
+Omgangsteller i varsler
+Legg til omganger fra varselet og låseskjermen
+Widget på startskjermen: hold inne på startskjermen, velg Moduler og legg til Loopkeeper.
+Tillat varsler for Loopkeeper i telefoninnstillingene
+Åpne Loopkeeper for å begynne å telle
+Omgangsteller
+Widget og varsler
+Legg Loopkeeper-widgeten på startskjermen, eller slå på omgangstelleren i varsler under Innstillinger.
+Trykk volum opp for å legge til en omgang og volum ned for å angre, uten å se på skjermen.

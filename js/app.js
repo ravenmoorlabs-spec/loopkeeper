@@ -9,6 +9,7 @@
 //   #/project/ID          → proje detayı
 //   #/project/ID/edit     → proje düzenleme
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
+import { startNative } from './native.js';
 import { icon } from './icons.js';
 import { $, $$ } from './ui.js';
 import { migrateV1, migrateSampleFlag, seedIfEmpty, addCardiganSample, addSampleCounters, addSampleHistory, attachSamplePhotos } from './model.js';
@@ -171,6 +172,8 @@ async function clearSamplesOnce() {
   }
   // Google Play'deki Pro durumunu kontrol et (Play sürümünde)
   refreshEntitlement();
+  // Android uygulamasında: widget/bildirim sayacı ve "Paylaş" ile gelenler
+  startNative();
 })();
 
 // İnternetsiz çalışma (service worker)

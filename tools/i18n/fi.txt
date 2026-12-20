@@ -1039,3 +1039,14 @@ Unohtuiko, miten silmukka tehdään? Vaiheittaiset ohjeet ja video jokaiseen.
 Napauta tunnistetta nähdäksesi vain ne projektit.
 Uutta Loopkeeperissä
 Tässä on uutta viime käyntisi jälkeen.
+Laske äänenvoimakkuuspainikkeilla
+Laskiessa: äänenvoimakkuus ylös lisää kerroksen, alas kumoaa
+Kerroslaskuri ilmoituksissa
+Lisää kerroksia ilmoituksesta ja lukitusnäytöltä
+Aloitusnäytön widget: paina aloitusnäyttöä pitkään, valitse Widgetit ja lisää Loopkeeper.
+Salli Loopkeeperin ilmoitukset puhelimen asetuksista
+Avaa Loopkeeper aloittaaksesi laskemisen
+Kerroslaskuri
+Widget ja ilmoitukset
+Lisää Loopkeeper-widget aloitusnäytölle tai ota kerroslaskuri ilmoituksissa käyttöön asetuksista.
+Paina äänenvoimakkuutta ylös lisätäksesi kerroksen ja alas kumotaksesi, katsomatta näyttöä.

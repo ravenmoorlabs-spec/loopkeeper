@@ -1039,3 +1039,14 @@ Esqueceu como se faz um ponto? Ajuda passo a passo com vídeo para cada um.
 Toque em uma etiqueta para ver só esses projetos.
 Novidades no Loopkeeper
 Veja o que há de novo desde sua última visita.
+Contar com os botões de volume
+Enquanto conta: aumentar volume soma uma carreira, diminuir desfaz
+Contador de carreiras nas notificações
+Some carreiras pela notificação e tela de bloqueio
+Widget: toque e segure a tela inicial, escolha Widgets e adicione o Loopkeeper.
+Permita notificações do Loopkeeper nas configurações do celular
+Abra o Loopkeeper para começar a contar
+Contador de carreiras
+Widget e notificações
+Adicione o widget do Loopkeeper à tela inicial ou ative o contador nas notificações em Configurações.
+Aperte aumentar volume para somar uma carreira e diminuir para desfazer, sem olhar a tela.

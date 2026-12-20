@@ -1039,3 +1039,14 @@ Lupa cara membuat suatu tusukan? Panduan langkah demi langkah dengan video.
 Ketuk tag untuk melihat proyek dengan tag itu saja.
 Baru di Loopkeeper
 Ini yang baru sejak kunjungan terakhirmu.
+Hitung dengan tombol volume
+Saat menghitung: volume naik menambah baris, volume turun membatalkan
+Penghitung baris di notifikasi
+Tambah baris dari notifikasi dan layar kunci
+Widget layar utama: tekan lama layar utama, pilih Widget, lalu tambahkan Loopkeeper.
+Izinkan notifikasi Loopkeeper di pengaturan ponsel
+Buka Loopkeeper untuk mulai menghitung
+Penghitung baris
+Widget dan notifikasi
+Tambahkan widget Loopkeeper ke layar utama, atau aktifkan penghitung baris di notifikasi lewat Pengaturan.
+Tekan volume naik untuk menambah baris dan volume turun untuk membatalkan, tanpa melihat layar.

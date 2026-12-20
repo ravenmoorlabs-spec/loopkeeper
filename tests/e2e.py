@@ -142,7 +142,7 @@ async def guided_tour(b):
         for i in range(dots):
             await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450)
         check(await c.count('.tour') == 0, 'tour did not close')
-        check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") in ('true', '2'), 'home tour not saved')
+        check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") not in (None, 'false', '0'), 'home tour not saved')
         await c.pg.reload(); await c.pg.wait_for_timeout(2500)
         check(await c.count('.tour') == 0, 'home tour shown twice')
         await c.pg.click('#trySample'); await c.pg.wait_for_selector('#plus', timeout=8000)
@@ -150,7 +150,7 @@ async def guided_tour(b):
         t = (await c.pg.locator('.tour-card b').first.text_content()).strip()
         check(t == 'Count a row', 'counter tour first step: %r' % t)
         await c.pg.click('.tour-card [data-t=skip]'); await c.pg.wait_for_timeout(400)
-        check(await c.count('.tour') == 0 and await c.pg.evaluate("localStorage.getItem('lks-tour-counter')") in ('true', '2'), 'skip did not end counter tour')
+        check(await c.count('.tour') == 0 and await c.pg.evaluate("localStorage.getItem('lks-tour-counter')") not in (None, 'false', '0'), 'skip did not end counter tour')
         return c.errors
 
 @test
@@ -280,9 +280,9 @@ async def focus_and_voice(b):
         check(await c.text('#foNum') == '21', 'voice next/next/undo: ' + await c.text('#foNum'))
         await c.pg.click('#foMic'); await c.pg.click('#foClose'); await c.pg.wait_for_timeout(300)
         check(await c.text('#rows') == '21', 'counter tab updated after focus')
-    async with Ctx(b) as c:      # free user -> voice needs Pro
+    async with Ctx(b) as c:      # free user -> voice counting is free (no paywall)
         await c.boot(); await c.open_project('Granny'); await c.pg.click('#micBtn'); await c.pg.wait_for_timeout(400)
-        check('#/pro' in await c.hash(), 'voice is Pro')
+        check(not (await c.hash()).startswith('#/pro/') and await c.hash() != '#/pro', 'voice should be free: ' + await c.hash())
         return c.errors
 
 # ------------------------------------------------------------------ PHOTOS & NOTES

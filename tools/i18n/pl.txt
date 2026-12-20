@@ -1039,3 +1039,14 @@ Nie pamiętasz, jak zrobić ścieg? Pomoc krok po kroku i film do każdego.
 Dotknij tagu, aby zobaczyć tylko te projekty.
 Nowości w Loopkeeper
 Oto nowości od twojej ostatniej wizyty.
+Licz przyciskami głośności
+Podczas liczenia: głośniej dodaje rząd, ciszej cofa
+Licznik rzędów w powiadomieniach
+Dodawaj rzędy z powiadomienia i ekranu blokady
+Widżet: przytrzymaj ekran główny, wybierz Widżety i dodaj Loopkeeper.
+Zezwól na powiadomienia Loopkeeper w ustawieniach telefonu
+Otwórz Loopkeeper, aby zacząć liczyć
+Licznik rzędów
+Widżet i powiadomienia
+Dodaj widżet Loopkeeper do ekranu głównego albo włącz licznik rzędów w powiadomieniach w Ustawieniach.
+Naciśnij głośniej, aby dodać rząd, i ciszej, aby cofnąć, bez patrzenia na ekran.

@@ -14,6 +14,7 @@ const TOURS = {
     { sel: '#nav', v: 2, onlyNew: true, title: 'Swipe between sections', text: 'You can also swipe left or right to switch sections.' },
     { sel: '#themeBtn', v: 2, title: 'Light or dark', text: 'Choose a light or dark look, or follow your phone’s setting.' },
     { sel: '#bkCard', v: 2, title: 'Keep a backup', text: 'Send a copy of your projects to Google Drive in one tap.' },
+    { v: 3, nativeOnly: true, title: 'Widget and notifications', text: 'Add the Loopkeeper widget to your home screen, or turn on the row counter in notifications in Settings.' },
     { sel: '.home-head a.icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
   ],
   counter: [
@@ -24,6 +25,7 @@ const TOURS = {
     { sel: '#micBtn', title: 'Count with your voice', text: 'Tap the microphone and Loopkeeper counts rows by your voice, so your hands stay on the yarn.' },
     { sel: '#addReminder', title: 'Pattern reminders', text: 'Add reminders like “decrease every 6 rows” and extra counters for repeats.' },
     { sel: '#plus', v: 2, title: 'Count with a remote', text: 'A Bluetooth page turner or camera remote can count rows too: forward adds a row, back undoes it.' },
+    { sel: '#plus', v: 3, nativeOnly: true, title: 'Count with volume buttons', text: 'Press volume up to add a row and volume down to undo, without looking at the screen.' },
     { sel: '#more', v: 2, global: true, title: 'Share and finish', text: 'From this menu, mark the project as finished, update your stash and share a project card.' },
   ],
   pattern: [
@@ -71,7 +73,8 @@ function find(sel, root, global = false) {
 
 function run(name, root) {
   const seen = seenV(name);
-  let steps = TOURS[name].filter(s => (seen ? (s.v || 1) > seen : !s.onlyNew) && (!s.sel || find(s.sel, root, s.global)));
+  const native = document.documentElement.classList.contains('native');
+  let steps = TOURS[name].filter(s => (seen ? (s.v || 1) > seen : !s.onlyNew) && (!s.nativeOnly || native) && (!s.sel || find(s.sel, root, s.global)));
   if (!steps.length) return;
   if (seen && name === 'home') steps.unshift({ title: 'New in Loopkeeper', text: 'Here’s what’s new since your last visit.' });
   if (!steps.length) return;
