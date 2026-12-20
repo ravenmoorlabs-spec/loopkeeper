@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Añade todos tus patrones y fija la leyenda del gráfico mientras tejes",
  "Full stash & all calculators": "Alijo completo y todas las calculadoras",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Controla cada ovillo y usa las herramientas de muestra, aumentos/disminuciones, sustitución y paleta",
+ "You can also swipe left or right to switch sections.": "También puedes deslizar a la izquierda o a la derecha para cambiar de sección.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

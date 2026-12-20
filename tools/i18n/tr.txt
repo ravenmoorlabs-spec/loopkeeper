@@ -900,3 +900,4 @@ Sınırsız PDF kalıp
 Tüm kalıplarını ekle, çalışırken şema açıklamasını sabitle
 Sınırsız stok ve tüm hesaplayıcılar
 Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan
+Bölümler arasında geçmek için ekranı sağa ya da sola da kaydırabilirsin.

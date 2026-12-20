@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Добавляйте все свои схемы и закрепляйте легенду во время работы",
  "Full stash & all calculators": "Весь запас пряжи и все калькуляторы",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Учёт каждого мотка, а также плотность вязания, прибавки/убавки, замена пряжи и палитра",
+ "You can also swipe left or right to switch sections.": "Можно также провести пальцем влево или вправо, чтобы переключать разделы.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

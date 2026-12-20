@@ -900,3 +900,4 @@ Ubegrensede PDF-oppskrifter
 Legg til alle oppskriftene dine og fest en diagramforklaring mens du jobber
 Hele garnlageret og alle kalkulatorer
 Hold oversikt over hvert nøste, pluss strikkefasthet, økning/felling, garnerstatning og fargepalett
+Du kan også sveipe til venstre eller høyre for å bytte del.

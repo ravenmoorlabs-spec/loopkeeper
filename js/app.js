@@ -30,6 +30,7 @@ import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
 import { NAV_ICONS } from './navicons.js';
+import './swipe.js';
 // Açılış animasyonu: en az ~2 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
 const SPLASH_AT = performance.now();
 (() => {
@@ -66,6 +67,7 @@ function showError() {
 
 async function route() {
   try { await routeInner(); } catch (err) { console.warn('Route failed', err); showError(); }
+  document.dispatchEvent(new Event('lks-routed'));
 }
 
 async function routeInner() {

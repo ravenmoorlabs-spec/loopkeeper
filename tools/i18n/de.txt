@@ -900,3 +900,4 @@ Unbegrenzt PDF-Anleitungen
 Füge alle deine Anleitungen hinzu und hefte beim Arbeiten eine Zeichenerklärung an
 Ganzer Vorrat & alle Rechner
 Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und Farbpalette
+Du kannst auch nach links oder rechts wischen, um den Bereich zu wechseln.

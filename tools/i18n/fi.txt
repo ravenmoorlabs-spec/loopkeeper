@@ -900,3 +900,4 @@ Rajattomasti PDF-ohjeita
 Lisää kaikki ohjeesi ja kiinnitä kaavion selite työskennellessä
 Koko varasto ja kaikki laskurit
 Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja
+Voit myös pyyhkäistä vasemmalle tai oikealle vaihtaaksesi osiota.

@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Lisää kaikki ohjeesi ja kiinnitä kaavion selite työskennellessä",
  "Full stash & all calculators": "Koko varasto ja kaikki laskurit",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja",
+ "You can also swipe left or right to switch sections.": "Voit myös pyyhkäistä vasemmalle tai oikealle vaihtaaksesi osiota.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Tüm kalıplarını ekle, çalışırken şema açıklamasını sabitle",
  "Full stash & all calculators": "Sınırsız stok ve tüm hesaplayıcılar",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan",
+ "You can also swipe left or right to switch sections.": "Bölümler arasında geçmek için ekranı sağa ya da sola da kaydırabilirsin.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

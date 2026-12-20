@@ -900,3 +900,4 @@ Schemi PDF illimitati
 Aggiungi tutti i tuoi schemi e fissa la legenda mentre lavori
 Scorta completa e tutti i calcolatori
 Tieni traccia di ogni gomitolo e usa campione, aumenti/diminuzioni, sostituzione e palette
+Puoi anche scorrere a sinistra o a destra per cambiare sezione.

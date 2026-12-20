@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "添加所有图解，编织时还能固定符号说明",
  "Full stash & all calculators": "完整库存与全部计算器",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "管理每团毛线，还能使用密度、加减针、毛线替换和配色工具",
+ "You can also swipe left or right to switch sections.": "也可以左右滑动来切换板块。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

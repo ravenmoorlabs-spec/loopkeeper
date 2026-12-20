@@ -900,3 +900,4 @@ Ubegrænsede PDF-opskrifter
 Tilføj alle dine opskrifter og fastgør en diagramnøgle, mens du arbejder
 Hele garnlageret og alle beregnere
 Hold styr på hvert nøgle og brug strikkefasthed, ud-/indtagning, garnerstatning og farvepalet
+Du kan også stryge til venstre eller højre for at skifte sektion.

@@ -900,3 +900,4 @@ Onbeperkt pdf-patronen
 Voeg al je patronen toe en zet een legenda vast terwijl je werkt
 Volledige voorraad en alle rekenhulpen
 Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en kleurpalet
+Je kunt ook naar links of rechts vegen om van onderdeel te wisselen.

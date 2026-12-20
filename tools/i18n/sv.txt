@@ -900,3 +900,4 @@ Obegränsat med PDF-mönster
 Lägg till alla dina mönster och fäst en diagramförklaring medan du arbetar
 Hela garnlagret och alla räknare
 Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och färgpalett
+Du kan också svepa åt vänster eller höger för att byta avsnitt.

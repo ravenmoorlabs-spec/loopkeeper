@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Lägg till alla dina mönster och fäst en diagramförklaring medan du arbetar",
  "Full stash & all calculators": "Hela garnlagret och alla räknare",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och färgpalett",
+ "You can also swipe left or right to switch sections.": "Du kan också svepa åt vänster eller höger för att byta avsnitt.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

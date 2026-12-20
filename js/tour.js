@@ -1,7 +1,7 @@
 // Rehberli tur: ekran kararır, bir düğme parlak çerçeveyle vurgulanır, maskot kedi yanında kısa bir açıklama yapar.
 // Her tur bir kez gösterilir (prefs: tour-<ad>), "Geç" ile atlanabilir, Ayarlar'dan yeniden başlatılabilir.
 import { prefs } from './db.js';
-import { td } from './i18n.js';
+import { td, locale } from './i18n.js';
 import { mascot } from './mascot.js';
 
 const TOURS = {
@@ -10,7 +10,7 @@ const TOURS = {
     { sel: ['.start-card .btn-accent', '#quickRow', '.cont'], title: 'Start a project', text: 'Create a project for each piece you’re working on. Your rows, time, photos and notes stay together.' },
     { sel: '#trySample', title: 'Just looking?', text: 'Open a ready-made sample project and try everything before you start your own.' },
     { sel: '.kpis', title: 'Your week at a glance', text: 'Rows, crafting time and your day streak update as you work.' },
-    { sel: '#nav', title: 'Everything in one place', text: 'Projects, your yarn stash, handy calculators and your stats are down here.' },
+    { sel: '#nav', title: 'Everything in one place', text: ['Projects, your yarn stash, handy calculators and your stats are down here.', 'You can also swipe left or right to switch sections.'] },
     { sel: '.home-head a.icon-btn', title: 'Settings', text: 'Language, theme, vibration and backups live here. You can replay this tour from Settings too.' },
   ],
   counter: [
@@ -93,7 +93,7 @@ function run(name, root) {
     const s = steps[i], last = i === steps.length - 1;
     card.innerHTML = `
       <div class="tour-head">${mascot()}<b>${td(s.title)}</b></div>
-      <p>${td(s.text)}</p>
+      <p>${[].concat(s.text).map(td).join(/^(ja|zh)/.test(locale()) ? '' : ' ')}</p>
       <div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
       <div class="tour-btns">
         ${last ? '<span></span>' : `<button class="link" data-t="skip">${td('Skip')}</button>`}

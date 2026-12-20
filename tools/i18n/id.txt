@@ -900,3 +900,4 @@ Pola PDF tanpa batas
 Tambahkan semua polamu dan sematkan keterangan diagram saat bekerja
 Stok lengkap & semua kalkulator
 Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang, dan palet
+Kamu juga bisa menggeser ke kiri atau kanan untuk berpindah bagian.

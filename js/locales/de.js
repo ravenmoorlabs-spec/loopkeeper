@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Füge alle deine Anleitungen hinzu und hefte beim Arbeiten eine Zeichenerklärung an",
  "Full stash & all calculators": "Ganzer Vorrat & alle Rechner",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und Farbpalette",
+ "You can also swipe left or right to switch sections.": "Du kannst auch nach links oder rechts wischen, um den Bereich zu wechseln.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

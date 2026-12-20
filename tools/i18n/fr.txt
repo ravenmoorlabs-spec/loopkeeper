@@ -900,3 +900,4 @@ Modèles PDF illimités
 Ajoute tous tes modèles et épingle la légende de la grille pendant que tu travailles
 Stock complet et toutes les calculatrices
 Suis chaque pelote et utilise les outils d’échantillon, augmentations/diminutions, substitution et palette
+Tu peux aussi balayer vers la gauche ou la droite pour changer de section.

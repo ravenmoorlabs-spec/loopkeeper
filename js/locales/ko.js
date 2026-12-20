@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "가진 도안을 모두 추가하고 작업 중에 기호표를 고정해 두세요",
  "Full stash & all calculators": "실 보관함 무제한과 모든 계산기",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "모든 실타래를 관리하고 게이지, 늘림/줄임, 대체 실, 팔레트 도구까지 사용하세요",
+ "You can also swipe left or right to switch sections.": "왼쪽이나 오른쪽으로 밀어서 섹션을 바꿀 수도 있어요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

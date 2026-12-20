@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Tambahkan semua polamu dan sematkan keterangan diagram saat bekerja",
  "Full stash & all calculators": "Stok lengkap & semua kalkulator",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang, dan palet",
+ "You can also swipe left or right to switch sections.": "Kamu juga bisa menggeser ke kiri atau kanan untuk berpindah bagian.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

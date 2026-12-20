@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Přidejte všechny své návody a připněte si legendu ke schématu",
  "Full stash & all calculators": "Celá zásoba a všechny kalkulačky",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubírání, náhradu příze a paletu",
+ "You can also swipe left or right to switch sections.": "Mezi sekcemi můžete přepínat také přejetím prstem doleva nebo doprava.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

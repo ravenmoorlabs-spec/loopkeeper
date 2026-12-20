@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "Voeg al je patronen toe en zet een legenda vast terwijl je werkt",
  "Full stash & all calculators": "Volledige voorraad en alle rekenhulpen",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en kleurpalet",
+ "You can also swipe left or right to switch sections.": "Je kunt ook naar links of rechts vegen om van onderdeel te wisselen.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

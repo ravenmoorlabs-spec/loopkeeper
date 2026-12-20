@@ -900,3 +900,4 @@ Nieograniczone wzory PDF
 Dodaj wszystkie swoje wzory i przypnij legendę schematu podczas pracy
 Pełny zapas i wszystkie kalkulatory
 Śledź każdy motek i korzystaj z narzędzi próbki, dodawania/gubienia, zamienników i palety
+Możesz też przesunąć palcem w lewo lub w prawo, aby przełączać sekcje.

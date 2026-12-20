@@ -901,6 +901,7 @@ export default {
  "Add every pattern you own and pin a chart key while you work": "手持ちの編み図をすべて追加し、作業中は記号表を固定表示",
  "Full stash & all calculators": "毛糸ストック無制限と全計算ツール",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "すべての毛糸を管理し、ゲージ・増減目・代替毛糸・配色ツールも使えます",
+ "You can also swipe left or right to switch sections.": "左右にスワイプしてもセクションを切り替えられます。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

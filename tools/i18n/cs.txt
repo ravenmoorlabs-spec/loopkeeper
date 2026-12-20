@@ -900,3 +900,4 @@ Neomezené PDF návody
 Přidejte všechny své návody a připněte si legendu ke schématu
 Celá zásoba a všechny kalkulačky
 Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubírání, náhradu příze a paletu
+Mezi sekcemi můžete přepínat také přejetím prstem doleva nebo doprava.

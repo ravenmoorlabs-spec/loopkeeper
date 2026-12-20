@@ -6,13 +6,15 @@ ROOT = '/home/claude/lk-repo/tools/i18n/'
 LANGS = sys.argv[1:] or ['cs','da','de','es','fi','fr','id','it','ja','ko','nb','nl','pl','pt','ru','sv','tr','uk','zh']
 master = open(ROOT + 'master.txt', encoding='utf8').read().split('\n')
 src = open('/home/claude/lk-repo/js/tour.js', encoding='utf8').read()
+JOIN = []
 KEYS = re.findall(r"title: '([^']*)', text: '([^']*)'", src)
+for t, a, b2 in re.findall(r"title: '([^']*)', text: \['([^']*)', '([^']*)'\]", src): KEYS.append((t, a)); KEYS.append((b2, b2)); JOIN.append((a, b2))
 UI = ['Skip', 'Back', 'Next', 'Done']
 def strip(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
 
 async def run(b, lg):
     tr = dict(zip(master, open(ROOT + lg + '.txt', encoding='utf8').read().split('\n')))
-    want = {strip(tr[k]) for pair in KEYS for k in pair} | {tr[k] for k in UI}
+    want = {strip(tr[k]) for pair in KEYS for k in pair} | {tr[k] for k in UI} | {strip(tr[a]) + ('' if lg in ('ja','zh') else ' ') + strip(tr[b2]) for a, b2 in JOIN}
     english = {strip(k) for pair in KEYS for k in pair} | set(UI)
     english -= want   # words identical in this language are fine
     probs, seen = [], 0
