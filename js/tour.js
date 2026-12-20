@@ -118,13 +118,13 @@ export async function startGrandTour() {
   const steps = [
     ...ch('home', '#/home', 'Home').filter(st => st.sel !== '#trySample' && st.sel !== '#bkCard'),
     ...ch('counter', P, 'Counter').map(st => st.sel === '#plus' && !st.v ? { ...st, demo: () => document.querySelector('#plus')?.click() } : st),
-    ...ch('pattern', P, 'Pattern', { act: () => document.querySelector('.tabs [data-t="pattern"]')?.click() }),
+    ...ch('pattern', P, 'Pattern').map((st, k) => k ? st : { ...st, ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); } }),
     ...ch('tools', '#/tools', 'Tools'),
-    { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
+    { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', ready: '#w1', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
       act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); } },
-    ...(pro ? [{ go: '#/tools/resize', chapter: 'Tools', sel: '#rzOut', title: 'Pattern resizer', text: 'Every changed number is marked, with the pattern’s number next to it.',
+    ...(pro ? [{ go: '#/tools/resize', chapter: 'Tools', sel: '#rzOut', ready: '#rzIn', title: 'Pattern resizer', text: 'Every changed number is marked, with the pattern’s number next to it.',
       act: () => fill('#rzIn', 'CO 88 (96, 104) sts.\nWork in rib for 20 rows.\nNext row: k10, k2tog, knit to end (87 sts).') }] : []),
-    { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
+    { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', ready: '#trIn', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
       act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.') },
     { go: '#/stats', chapter: 'Stats', sel: '#period', title: 'Your progress over time', text: 'See your rows and crafting time by week, month or year.' },
     ...ch('stats', '#/stats', 'Stats'),
@@ -191,21 +191,36 @@ function run(name, root, chain = null) {
     else { card.style.top = Math.max(12, above) + 'px'; card.style.bottom = ''; }
   }
 
+  // Spot'u bulunduğu yerde küçültür (karartma kalır, parlama kaybolur) — sayfa değişirken sıçramasın
+  const collapse = () => {
+    const r = spot.getBoundingClientRect();
+    spot.style.transition = 'none';
+    spot.style.cssText += `;left:${r.left + r.width / 2}px;top:${r.top + r.height / 2}px;width:0;height:0;`;
+    void spot.offsetWidth; spot.style.transition = '';
+  };
+  // Kaydırma sırasında spot ve kart öğeyi kare kare izler
+  const follow = ms => { const t0 = performance.now(); const f = () => { place(); if (performance.now() - t0 < ms) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+
   async function show(dir = 1) {
     const my = ++token; clearTimeout(demoT);
     const s = steps[i], last = i === steps.length - 1;
     if (chain) {
-      busy = true; ov.classList.add('busy');
-      if (s.go && norm(location.hash) !== norm(s.go)) { location.hash = s.go; await sleep(450); }
-      if (my !== token) return;
-      if (s.act) { await waitFor(s.sel || 'main', true, 1500); s.act(); await sleep(250); }
-      if (s.sel && !(await waitFor(s.sel, true))) {
+      const nav = s.go && norm(location.hash) !== norm(s.go);
+      const present = !nav && (!s.sel || find(s.sel, root, true)) && !s.act;
+      if (!present) {
+        busy = true; ov.classList.add('busy'); collapse();
+        if (nav) location.hash = s.go;
+        if (s.act) { await waitFor(s.ready || 'main', true, 3000); if (my !== token) return; s.act(); }
+        const el = s.sel ? await waitFor(s.sel, true, nav || s.act ? 3000 : 300) : true;
         if (my !== token) return;
-        // bu cihazda olmayan bir öğe: atla
-        const n = i + dir; if (n < 0 || n >= steps.length) return finish();
-        i = n; return show(dir);
+        if (!el) {
+          // bu cihazda olmayan bir öğe: atla
+          const n = i + dir; if (n < 0 || n >= steps.length) return finish();
+          i = n; return show(dir);
+        }
+        await sleep(120);   // sayfanın açılış animasyonu otursun
+        if (my !== token) return;
       }
-      if (my !== token) return;
       busy = false; ov.classList.remove('busy');
     }
     const prog = chain ? `<div class="tour-ch">${td(s.chapter || '')}<span>${i + 1} / ${steps.length}</span></div><div class="tour-bar"><i style="width:${(i + 1) / steps.length * 100}%"></i></div>` : '';
@@ -223,11 +238,11 @@ function run(name, root, chain = null) {
     const el = s.sel && find(s.sel, root, s.global || !!chain);
     if (el) {
       const r = el.getBoundingClientRect();
-      if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); }
+      if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); follow(600); }
     }
     requestAnimationFrame(place);
     // Gösterek anlat: kısa bir bekleyişten sonra düğmeye kendisi basar
-    if (s.demo) demoT = setTimeout(() => { if (my === token) { s.demo(); requestAnimationFrame(place); } }, 900);
+    if (s.demo) demoT = setTimeout(() => { if (my === token) { s.demo(); follow(400); } }, 900);
   }
 
   // Ekranın herhangi bir yerine dokunmak "İleri" gibi çalışır; düğmeler kendi işini yapar.
