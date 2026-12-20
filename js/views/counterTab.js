@@ -8,7 +8,8 @@ import { logActivity, forecast } from '../stats.js';
 import { advanceRows } from '../rows.js';
 import { openFocus, voiceButton } from './focus.js';
 import { t, locale } from '../i18n.js';
-import { canAddCounter, canAddReminder } from '../pro.js';
+import { canAddCounter, canAddReminder, isPro } from '../pro.js';
+import { knockSupported, knockOn } from '../knock.js';
 import { normalize, step, counterLabel, snapshot, restore, hitsAt, nextAfter, reminderRule, newCounter, newReminder , finishPart, partsDone } from '../counters.js';
 
 // 1 → 1st, 2 → 2nd, 3 → 3rd, 4 → 4th …
@@ -26,6 +27,7 @@ export function paneCounter(pane, p, save) {
   <div class="stack">
     <div class="card counter2">
       <div class="c2-tools">
+        ${knockSupported() ? `<button class="c2-btn${knockOn() ? ' on' : ''}" id="knockBtn" aria-label="Knock to count" aria-pressed="${knockOn()}">${icon('knock')}</button>` : ''}
         <button class="c2-btn" id="micBtn" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
         <button class="c2-btn" id="focusBtn" aria-label="${t('focus.title')}">${icon('expand')}<span>${t('focus.open')}</span></button>
       </div>
@@ -159,6 +161,12 @@ export function paneCounter(pane, p, save) {
     save(); drawMain();
   };
   $('#plus', pane).onclick = () => moveRows(1);
+  $('#knockBtn', pane)?.addEventListener('click', e => {
+    if (!isPro()) { location.hash = '#/pro/feature'; return; }
+    const on = !knockOn(); prefs.set('knock', on); dispatchEvent(new Event('lks-knock-pref'));
+    e.currentTarget.classList.toggle('on', on); e.currentTarget.setAttribute('aria-pressed', on);
+    toast(on ? 'Knock twice on the table or on the phone to add a row' : 'Knock to count is off');
+  });
   $('#focusBtn', pane).onclick = () => openFocus(p, () => drawAll());
   const undoRow = () => { const h = c.history.pop(); if (!h) return; const before = c.rows; restore(p, h); if (c.rows < before) logActivity(p, { rows: c.rows - before }); save(); drawAll(); };
   const stopMic = voiceButton($('#micBtn', pane), { onNext: () => moveRows(1), onBack: () => moveRows(-1), onUndo: undoRow });

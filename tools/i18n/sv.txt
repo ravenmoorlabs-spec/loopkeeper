@@ -1112,3 +1112,49 @@ Ditt år i garn
 Se ditt år i varv, timmar och projekt och dela det.
 Gör om engelska förkortningar till ditt språk. Originalraden står kvar under.
 Dölj
+Knacka för att räkna
+Knacka två gånger på bordet eller telefonen för att lägga till ett varv
+Lätta knackningar
+Normal
+Fasta knackningar
+Testa: lägg ner telefonen och knacka två gånger bredvid
+Uppfångade knackningar: {a}
+Telefonens rörelsesensor skickar ingen data, så knackning fungerar inte här.
+Knacka för att räkna är av
+Slå på, lägg ner telefonen och knacka två gånger i bordet för att lägga till ett varv. Inga händer på skärmen, inget prat.
+Räcker mitt garn?
+Väg nystanet och se vid vilket varv det tar slut
+Väg nystanet
+Nystanets vikt ({x})
+Vid varv
+Väg det igen några varv senare
+Ditt projekt
+Varv i hela projektet
+Extra nystan
+Vikt för ett nystan ({x})
+Väg bara nystanet, inte stickningen. Lägg arbetet bredvid vågen så att det inte drar. Ju fler varv mellan vägningarna, desto exaktare.
+Väg nystanet två gånger, några varv isär, för att se resultatet.
+Den andra vägningen måste vara lättare och vid ett senare varv.
+Cirka {a} {x} garn per varv
+Du har tillräckligt med garn
+Det blir cirka {a} {x} över.
+varv där garnet tar slut
+nystan till att köpa
+Du behöver cirka {a} {x} mer garn.
+Väg nystanet två gånger några varv isär. Loopkeeper berättar vid vilket varv det tar slut och hur många nystan du behöver köpa.
+Mönsteromräknare
+Skriv om ett helt mönster för din stickfasthet
+Skiljer sig din stickfasthet från mönstrets? Klistra in mönstret så skrivs alla maskantal och varv om.
+Mönster: varv på {a} cm
+Mönster: varv på {a} in
+Du: varv på {a} cm
+Du: varv på {a} in
+Jämnt/udda som mönstret
+Multipel av rapporten
+Maskrapport
+Plus extra maskor
+Antal som ”88 sts”, ”CO 88” och ”20 rows” ändras. Mått, varvnummer, små tal och tal inuti instruktioner (som k20) förblir desamma, så kontrollera minskningar, ökningar och rapporter själv.
+Fyll i båda stickfastheterna.
+{a} tal ändrade
+Inga maskantal eller varv hittades att ändra.
+Annan stickfasthet än mönstret? Klistra in det så skrivs alla maskantal och varv om åt dig.

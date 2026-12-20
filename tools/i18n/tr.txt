@@ -1112,3 +1112,49 @@ Loopkeeper hızına göre bitiş tarihini tahmin eder, teslim tarihine yetişmek
 Yılını sıralarla, saatlerle ve projelerle gör, paylaş.
 İngilizce kısaltmaları kendi diline çevir. Orijinal satır altında kalır.
 Gizle
+Vurarak say
+Bir sıra eklemek için masaya ya da telefona iki kez vur
+Hafif vuruş
+Normal
+Güçlü vuruş
+Dene: telefonu bırak ve yanına iki kez vur
+Algılanan vuruş: {a}
+Bu telefonun hareket sensörü veri göndermiyor, bu yüzden vurarak sayma burada çalışamaz.
+Vurarak sayma kapalı
+Bunu aç, telefonu bırak ve bir sıra eklemek için masaya iki kez vur. Ekrana dokunmak ya da konuşmak gerekmez.
+İpim yetecek mi?
+Yumağını tart, hangi sırada biteceğini gör
+Yumağı tart
+Yumak ağırlığı ({x})
+Kaçıncı sırada
+Birkaç sıra sonra tekrar tart
+Projen
+Projedeki toplam sıra
+Yedek yumak
+Bir yumağın ağırlığı ({x})
+Sadece yumağı tart, örgüyü değil. Örgüyü çekmesin diye terazinin yanına koy. İki tartım arasında ne kadar çok sıra olursa sonuç o kadar kesin olur.
+Sonucu görmek için yumağı birkaç sıra arayla iki kez tart.
+İkinci tartım daha hafif ve daha sonraki bir sırada olmalı.
+Sıra başına yaklaşık {a} {x} ip
+İpin yetiyor
+Yaklaşık {a} {x} artar.
+ipinin bittiği sıra
+alınacak yumak
+Yaklaşık {a} {x} daha ipe ihtiyacın var.
+Yumağını birkaç sıra arayla iki kez tart. Loopkeeper ipin hangi sırada biteceğini ve kaç yumak alman gerektiğini söyler.
+Kalıp uyarlayıcı
+Kalıbın tamamını kendi örgü sıklığına göre yeniden yaz
+Örgü sıklığın kalıptakinden farklı mı? Kalıbı yapıştır, tüm ilmek ve sıra sayıları senin sıklığına göre yeniden yazılsın.
+Kalıp: {a} cm’de sıra
+Kalıp: {a} inç’te sıra
+Sen: {a} cm’de sıra
+Sen: {a} inç’te sıra
+Tek/çift kalıptaki gibi
+Tekrarın katı
+İlmek tekrarı
+Artı ekstra ilmek
+“88 sts”, “CO 88” ve “20 rows” gibi sayılar değiştirilir. Ölçüler, sıra numaraları, küçük sayılar ve talimatların içindeki sayılar (k20 gibi) aynı kalır; artırma, eksiltme ve tekrarları kendin kontrol et.
+İki sıklığı da doldur.
+{a} sayı değişti
+Değiştirilecek ilmek ya da sıra sayısı bulunamadı.
+Örgü sıklığın kalıptan farklı mı? Yapıştır, tüm ilmek ve sıra sayıları senin için yeniden yazılsın.

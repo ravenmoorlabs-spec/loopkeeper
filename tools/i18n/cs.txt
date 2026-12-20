@@ -1112,3 +1112,49 @@ Váš rok v přízi
 Podívejte se na svůj rok v řadách, hodinách a projektech a sdílejte ho.
 Převeďte anglické zkratky do svého jazyka. Původní řádek zůstane pod ním.
 Skrýt
+Počítání ťuknutím
+Dvakrát ťukněte na stůl nebo na telefon a přidá se řada
+Lehké ťuknutí
+Normální
+Silné ťuknutí
+Vyzkoušejte: položte telefon a dvakrát vedle něj ťukněte
+Zaznamenaná ťuknutí: {a}
+Pohybový senzor tohoto telefonu neposílá data, takže ťukání tu fungovat nemůže.
+Počítání ťuknutím je vypnuté
+Zapněte to, položte telefon a dvojím ťuknutím na stůl přidáte řadu. Bez dotyku displeje a bez mluvení.
+Vystačí mi příze?
+Zvažte klubko a zjistěte, ve které řadě dojde
+Zvažte klubko
+Hmotnost klubka ({x})
+V řadě
+Zvažte ho znovu o pár řad později
+Váš projekt
+Řad v celém projektu
+Náhradní klubka
+Hmotnost jednoho klubka ({x})
+Važte jen klubko, ne pleteninu. Práci položte vedle váhy, aby netahala. Čím víc řad mezi vážením, tím přesnější výsledek.
+Pro výsledek zvažte klubko dvakrát, s odstupem pár řad.
+Druhé vážení musí být lehčí a v pozdější řadě.
+Asi {a} {x} příze na řadu
+Příze vám vystačí
+Zbude asi {a} {x}.
+řada, kde příze dojde
+klubek navíc ke koupi
+Potřebujete asi o {a} {x} příze víc.
+Zvažte klubko dvakrát s odstupem pár řad. Loopkeeper řekne, ve které řadě dojde a kolik klubek dokoupit.
+Přepočet návodu
+Přepište celý návod na svou hustotu
+Máte jinou hustotu než návod? Vložte návod a všechny počty ok a řad se přepíší na vaši hustotu.
+Návod: řady na {a} cm
+Návod: řady na {a} in
+Vy: řady na {a} cm
+Vy: řady na {a} in
+Lichá/sudá jako v návodu
+Násobek opakování
+Opakování ok
+Plus ok navíc
+Mění se počty jako „88 sts“, „CO 88“ a „20 rows“. Rozměry, čísla řad, malá čísla a počty uvnitř instrukcí (např. k20) zůstávají, proto si ujímání a opakování zkontrolujte sami.
+Vyplňte obě hustoty.
+Změněno čísel: {a}
+Nenašly se žádné počty ok ani řad ke změně.
+Jiná hustota než v návodu? Vložte ho a všechny počty ok a řad se přepíší.

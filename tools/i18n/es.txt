@@ -1112,3 +1112,49 @@ Tu año en lana
 Mira tu año en vueltas, horas y proyectos, y compártelo.
 Convierte las abreviaturas inglesas a tu idioma. La línea original queda debajo.
 Ocultar
+Contar con golpecitos
+Da dos golpecitos en la mesa o en el móvil para sumar una vuelta
+Golpes suaves
+Normal
+Golpes firmes
+Pruébalo: deja el móvil y da dos golpecitos a su lado
+Golpes detectados: {a}
+El sensor de movimiento de este móvil no envía datos, así que los golpecitos no funcionan aquí.
+Contar con golpecitos desactivado
+Actívalo, deja el móvil y da dos golpecitos en la mesa para sumar una vuelta. Sin tocar la pantalla y sin hablar.
+¿Me alcanzará la lana?
+Pesa tu ovillo y descubre en qué vuelta se acaba
+Pesa el ovillo
+Peso del ovillo ({x})
+En la vuelta
+Vuelve a pesarlo unas vueltas después
+Tu proyecto
+Vueltas en todo el proyecto
+Ovillos de reserva
+Peso de un ovillo ({x})
+Pesa solo el ovillo, no la labor. Deja la labor junto a la báscula para que no tire. Cuantas más vueltas entre las dos pesadas, más exacto el resultado.
+Pesa el ovillo dos veces, con unas vueltas de diferencia, para ver el resultado.
+La segunda pesada debe ser menor y en una vuelta posterior.
+Unos {a} {x} de lana por vuelta
+Te alcanza la lana
+Sobrarán unos {a} {x}.
+vuelta en la que se acaba la lana
+ovillos más que comprar
+Necesitas unos {a} {x} más de lana.
+Pesa tu ovillo dos veces con unas vueltas de diferencia. Loopkeeper te dice en qué vuelta se acaba y cuántos ovillos comprar.
+Adaptador de patrones
+Reescribe un patrón entero para tu muestra
+¿Tu muestra es distinta a la del patrón? Pega el patrón y se reescriben todos los puntos y vueltas para tu muestra.
+Patrón: vueltas en {a} cm
+Patrón: vueltas en {a} in
+Tú: vueltas en {a} cm
+Tú: vueltas en {a} in
+Par o impar, como el patrón
+Múltiplo de la repetición
+Repetición de puntos
+Más puntos extra
+Se cambian cifras como “88 sts”, “CO 88” y “20 rows”. Las medidas, los números de vuelta, los números pequeños y los de dentro de las instrucciones (como k20) no cambian, así que revisa tú los aumentos, menguados y repeticiones.
+Rellena las dos muestras.
+{a} números cambiados
+No se encontraron puntos ni vueltas que cambiar.
+¿Muestra distinta a la del patrón? Pégalo y se reescriben todos los puntos y vueltas para ti.

@@ -1112,3 +1112,49 @@ Tahunmu dalam benang
 Lihat tahunmu dalam baris, jam, dan proyek, lalu bagikan.
 Ubah singkatan bahasa Inggris ke bahasamu. Baris asli tetap di bawahnya.
 Sembunyikan
+Ketuk untuk menghitung
+Ketuk dua kali di meja atau ponsel untuk menambah satu baris
+Ketukan ringan
+Normal
+Ketukan kuat
+Coba: letakkan ponsel lalu ketuk dua kali di sebelahnya
+Ketukan terdeteksi: {a}
+Sensor gerak ponsel ini tidak mengirim data, jadi ketukan tidak bisa berfungsi di sini.
+Ketuk untuk menghitung dimatikan
+Nyalakan, letakkan ponsel, lalu ketuk meja dua kali untuk menambah baris. Tanpa menyentuh layar, tanpa bicara.
+Cukupkah benangku?
+Timbang gulunganmu dan lihat di baris mana habisnya
+Timbang gulungan
+Berat gulungan ({x})
+Di baris
+Timbang lagi beberapa baris kemudian
+Proyekmu
+Baris di seluruh proyek
+Gulungan cadangan
+Berat satu gulungan ({x})
+Timbang gulungannya saja, bukan rajutan. Letakkan rajutan di samping timbangan agar tidak menarik. Makin banyak baris di antara dua penimbangan, makin akurat hasilnya.
+Timbang gulungan dua kali, berjarak beberapa baris, untuk melihat hasilnya.
+Penimbangan kedua harus lebih ringan dan di baris yang lebih akhir.
+Sekitar {a} {x} benang per baris
+Benangmu cukup
+Akan tersisa sekitar {a} {x}.
+baris saat benang habis
+gulungan lagi yang perlu dibeli
+Kamu butuh sekitar {a} {x} benang lagi.
+Timbang gulunganmu dua kali berjarak beberapa baris. Loopkeeper memberi tahu di baris mana habis dan berapa gulungan yang perlu dibeli.
+Penyesuai pola
+Tulis ulang seluruh pola sesuai gauge-mu
+Gauge-mu berbeda dari pola? Tempel polanya dan semua jumlah tusukan serta baris ditulis ulang untukmu.
+Pola: baris per {a} cm
+Pola: baris per {a} in
+Kamu: baris per {a} cm
+Kamu: baris per {a} in
+Ganjil/genap seperti pola
+Kelipatan pengulangan
+Pengulangan tusukan
+Ditambah tusukan ekstra
+Jumlah seperti “88 sts”, “CO 88”, dan “20 rows” diubah. Ukuran, nomor baris, angka kecil, dan angka di dalam instruksi (seperti k20) tetap sama, jadi periksa sendiri pembentukan dan pengulangan.
+Isi kedua gauge.
+{a} angka diubah
+Tidak ditemukan jumlah tusukan atau baris untuk diubah.
+Gauge berbeda dari pola? Tempel polanya dan semua jumlah tusukan serta baris ditulis ulang untukmu.

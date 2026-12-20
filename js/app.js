@@ -10,6 +10,7 @@
 //   #/project/ID/edit     → proje düzenleme
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
 import { startNative } from './native.js';
+import { startKnock } from './knock.js';
 import { icon } from './icons.js';
 import { $, $$ } from './ui.js';
 import { migrateV1, migrateSampleFlag, seedIfEmpty, addCardiganSample, addSampleCounters, addSampleHistory, attachSamplePhotos } from './model.js';
@@ -176,6 +177,7 @@ async function clearSamplesOnce() {
   refreshEntitlement();
   // Android uygulamasında: widget/bildirim sayacı ve "Paylaş" ile gelenler
   startNative();
+  startKnock();
 })();
 
 // İnternetsiz çalışma (service worker)

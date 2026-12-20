@@ -27,6 +27,7 @@ const TOURS = {
     { sel: '#addReminder', title: 'Pattern reminders', text: 'Add reminders like “decrease every 6 rows” and extra counters for repeats.' },
     { sel: '#plus', v: 2, title: 'Count with a remote', text: 'A Bluetooth page turner or camera remote can count rows too: forward adds a row, back undoes it.' },
     { sel: '#plus', v: 3, nativeOnly: true, title: 'Count with volume buttons', text: 'Press volume up to add a row and volume down to undo, without looking at the screen.' },
+    { sel: '#knockBtn', v: 5, title: 'Knock to count', text: 'Turn this on, put the phone down and knock twice on the table to add a row. No hands on the screen, no talking.' },
     { sel: '#forecast', v: 4, title: 'When will it be done?', text: 'Loopkeeper uses your pace to estimate the finish date, and tells you how many rows a day you need to meet your due date.' },
     { sel: '#more', v: 2, global: true, title: 'Share and finish', text: 'From this menu, mark the project as finished, update your stash and share a project card.' },
   ],
@@ -36,10 +37,13 @@ const TOURS = {
     { sel: '.pat-add', title: 'PDF and photo patterns', text: 'In the pattern reader, a highlighter follows your rows. Turn on the column marker in the ⋯ menu for charts.' },
   ],
   tools: [
+    { sel: 'a.tcard[href="#/tools/yarnleft"]', v: 3, title: 'Will my yarn last?', text: 'Weigh your ball twice, a few rows apart. Loopkeeper tells you the row where it runs out and how many balls to buy.' },
+    { sel: 'a.tcard[href="#/tools/resize"]', v: 3, title: 'Pattern resizer', text: 'Different gauge than the pattern? Paste it and every stitch and row count is rewritten for you.' },
     { sel: 'a.tcard[href="#/tools/translate"]', v: 2, title: 'Pattern translator', text: 'Read English patterns in your own language. Paste a pattern and every abbreviation is explained.' },
     { sel: 'a.tcard[href="#/tools/stitches"]', title: 'Stitch guide', text: 'Forgot how a stitch goes? Step-by-step help with a video for each one.' },
   ],
   settings: [
+    { sel: '.set-row:has(#knock)', v: 2, title: 'Knock to count', text: 'Knock twice on the table or on the phone to add a row' },
     { sel: '.set-row:has(#volKeys)', nativeOnly: true, title: 'Count with volume buttons', text: 'Volume up adds a row, volume down undoes it, while counting' },
     { sel: '.set-row:has(#notifCounter)', nativeOnly: true, title: 'Row counter in notifications', text: 'Add rows from the notification and lock screen' },
   ],

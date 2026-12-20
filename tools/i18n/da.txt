@@ -1112,3 +1112,49 @@ Dit år i garn
 Se dit år i pinde, timer og projekter, og del det.
 Gør engelske forkortelser til dit sprog. Den oprindelige linje står nedenunder.
 Skjul
+Bank for at tælle
+Bank to gange på bordet eller telefonen for at tilføje en pind
+Lette bank
+Normal
+Faste bank
+Prøv: læg telefonen ned, og bank to gange ved siden af den
+Bank registreret: {a}
+Telefonens bevægelsessensor sender ingen data, så banke-funktionen virker ikke her.
+Bank for at tælle er slået fra
+Slå det til, læg telefonen ned, og bank to gange på bordet for at tilføje en pind. Ingen hænder på skærmen, ingen tale.
+Rækker mit garn?
+Vej dit nøgle og se, i hvilken pind det slipper op
+Vej nøglet
+Nøglets vægt ({x})
+Ved pind
+Vej det igen et par pinde senere
+Dit projekt
+Pinde i hele projektet
+Ekstra nøgler
+Vægt af ét nøgle ({x})
+Vej kun nøglet, ikke strikketøjet. Læg arbejdet ved siden af vægten, så det ikke trækker. Jo flere pinde mellem de to vejninger, jo mere præcist.
+Vej nøglet to gange med et par pindes mellemrum for at se resultatet.
+Anden vejning skal være lettere og ved en senere pind.
+Ca. {a} {x} garn pr. pind
+Du har garn nok
+Der bliver ca. {a} {x} tilovers.
+pind hvor garnet slipper op
+nøgler mere at købe
+Du skal bruge ca. {a} {x} garn mere.
+Vej dit nøgle to gange med et par pindes mellemrum. Loopkeeper fortæller, i hvilken pind det slipper op, og hvor mange nøgler du skal købe.
+Opskriftsomregner
+Skriv en hel opskrift om til din egen strikkefasthed
+Er din strikkefasthed anderledes end opskriftens? Indsæt opskriften, så omskrives alle maske- og pindeantal til din.
+Opskrift: pinde på {a} cm
+Opskrift: pinde på {a} in
+Dig: pinde på {a} cm
+Dig: pinde på {a} in
+Lige/ulige som i opskriften
+Multiplum af rapport
+Maskerapport
+Plus ekstra masker
+Antal som “88 sts”, “CO 88” og “20 rows” ændres. Mål, pindenumre, små tal og tal inde i instruktioner (som k20) forbliver de samme, så tjek selv tag- og udtagninger og rapporter.
+Udfyld begge strikkefastheder.
+{a} tal ændret
+Ingen maske- eller pindeantal at ændre.
+Anden strikkefasthed end opskriften? Indsæt den, så omskrives alle maske- og pindeantal for dig.

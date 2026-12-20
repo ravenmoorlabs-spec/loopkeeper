@@ -1112,3 +1112,49 @@ Dein Jahr in Garn
 Sieh dein Jahr in Reihen, Stunden und Projekten und teile es.
 Wandle englische Abkürzungen in deine Sprache um. Die Originalzeile bleibt darunter.
 Ausblenden
+Klopfen zum Zählen
+Zweimal auf den Tisch oder das Handy klopfen, um eine Reihe hinzuzufügen
+Leichtes Klopfen
+Normal
+Kräftiges Klopfen
+Probier’s aus: Handy ablegen und zweimal daneben klopfen
+Erkanntes Klopfen: {a}
+Der Bewegungssensor dieses Handys liefert keine Daten, daher funktioniert Klopfen hier nicht.
+Klopfen zum Zählen ist aus
+Einschalten, Handy ablegen und zweimal auf den Tisch klopfen – schon ist eine Reihe gezählt. Ohne Bildschirm, ohne Sprechen.
+Reicht mein Garn?
+Knäuel wiegen und sehen, in welcher Reihe es ausgeht
+Knäuel wiegen
+Knäuelgewicht ({x})
+Bei Reihe
+Ein paar Reihen später erneut wiegen
+Dein Projekt
+Reihen im ganzen Projekt
+Weitere Knäuel
+Gewicht eines Knäuels ({x})
+Nur das Knäuel wiegen, nicht das Gestrick. Das Strickstück neben die Waage legen, damit es nicht zieht. Je mehr Reihen zwischen den Messungen, desto genauer.
+Wiege das Knäuel zweimal im Abstand einiger Reihen, um das Ergebnis zu sehen.
+Die zweite Messung muss leichter sein und bei einer späteren Reihe liegen.
+Etwa {a} {x} Garn pro Reihe
+Dein Garn reicht
+Es bleiben etwa {a} {x} übrig.
+Reihe, in der das Garn ausgeht
+weitere Knäuel kaufen
+Du brauchst etwa {a} {x} mehr Garn.
+Wiege dein Knäuel zweimal im Abstand einiger Reihen. Loopkeeper sagt dir, in welcher Reihe es ausgeht und wie viele Knäuel du kaufen musst.
+Anleitungs-Umrechner
+Ganze Anleitung auf deine Maschenprobe umschreiben
+Weicht deine Maschenprobe von der Anleitung ab? Füge die Anleitung ein, und alle Maschen- und Reihenzahlen werden umgerechnet.
+Anleitung: Reihen auf {a} cm
+Anleitung: Reihen auf {a} in
+Du: Reihen auf {a} cm
+Du: Reihen auf {a} in
+Gerade/ungerade wie in der Anleitung
+Vielfaches des Rapports
+Maschenrapport
+Plus Extramaschen
+Angaben wie „88 sts“, „CO 88“ und „20 rows“ werden geändert. Maße, Reihennummern, kleine Zahlen und Zahlen in Anweisungen (wie k20) bleiben gleich – prüfe Formgebung und Rapporte selbst.
+Fülle beide Maschenproben aus.
+{a} Zahlen geändert
+Keine Maschen- oder Reihenzahlen zum Ändern gefunden.
+Andere Maschenprobe als die Anleitung? Füge sie ein, und alle Maschen- und Reihenzahlen werden für dich umgeschrieben.

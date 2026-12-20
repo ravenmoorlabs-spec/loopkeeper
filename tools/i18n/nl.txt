@@ -1112,3 +1112,49 @@ Jouw jaar in garen
 Bekijk je jaar in toeren, uren en projecten en deel het.
 Zet Engelse afkortingen om in jouw taal. De originele regel blijft eronder staan.
 Verbergen
+Kloppen om te tellen
+Klop twee keer op de tafel of de telefoon om een toer toe te voegen
+Zacht kloppen
+Normaal
+Stevig kloppen
+Probeer het: leg de telefoon neer en klop er twee keer naast
+Herkend kloppen: {a}
+De bewegingssensor van deze telefoon stuurt geen gegevens, dus kloppen werkt hier niet.
+Kloppen om te tellen staat uit
+Zet dit aan, leg de telefoon neer en klop twee keer op tafel om een toer toe te voegen. Zonder scherm, zonder praten.
+Heb ik genoeg garen?
+Weeg je bol en zie bij welke toer hij op is
+Weeg de bol
+Gewicht van de bol ({x})
+Bij toer
+Weeg hem een paar toeren later opnieuw
+Je project
+Toeren in het hele project
+Extra bollen
+Gewicht van één bol ({x})
+Weeg alleen de bol, niet het breiwerk. Leg het werk naast de weegschaal zodat het niet trekt. Hoe meer toeren tussen de twee wegingen, hoe nauwkeuriger.
+Weeg de bol twee keer, een paar toeren uit elkaar, om het resultaat te zien.
+De tweede weging moet lichter zijn en bij een latere toer.
+Ongeveer {a} {x} garen per toer
+Je hebt genoeg garen
+Er blijft ongeveer {a} {x} over.
+toer waarop je garen op is
+bollen extra te kopen
+Je hebt ongeveer {a} {x} meer garen nodig.
+Weeg je bol twee keer, een paar toeren uit elkaar. Loopkeeper vertelt bij welke toer hij op is en hoeveel bollen je moet kopen.
+Patroonomrekenaar
+Herschrijf een heel patroon voor jouw stekenverhouding
+Wijkt jouw stekenverhouding af van het patroon? Plak het patroon en alle steek- en toeraantallen worden herschreven.
+Patroon: toeren op {a} cm
+Patroon: toeren op {a} in
+Jij: toeren op {a} cm
+Jij: toeren op {a} in
+Even/oneven zoals het patroon
+Veelvoud van de herhaling
+Steekherhaling
+Plus extra steken
+Aantallen zoals “88 sts”, “CO 88” en “20 rows” worden aangepast. Maten, toernummers, kleine getallen en getallen in instructies (zoals k20) blijven gelijk, dus controleer minderingen, meerderingen en herhalingen zelf.
+Vul beide stekenverhoudingen in.
+{a} getallen aangepast
+Geen steek- of toeraantallen gevonden om aan te passen.
+Andere stekenverhouding dan het patroon? Plak het en alle steek- en toeraantallen worden voor je herschreven.

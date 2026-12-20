@@ -6,6 +6,7 @@ import { esc, $, $$, toast, confirmSheet, sheet, timeAgo } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
 import { isNative, N } from '../native.js';
+import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.0';
@@ -115,6 +116,13 @@ export async function renderSettings(root) {
         <input type="checkbox" id="haptics" ${prefs.get('haptics', true) ? 'checked' : ''}><i></i></label>
       <label class="set-row toggle">${icon('screen')}<span class="grow"><b>Keep screen on</b><br><span class="tiny">While a project is open</span></span>
         <input type="checkbox" id="awake" ${prefs.get('keepAwake', true) ? 'checked' : ''}><i></i></label>
+      ${knockSupported() ? `
+      <label class="set-row toggle">${icon('knock')}<span class="grow"><b>Knock to count</b><br><span class="tiny">Knock twice on the table or on the phone to add a row${isPro() ? '' : '<i> · Pro</i>'}</span></span>
+        <input type="checkbox" id="knock" ${prefs.get('knock', false) && isPro() ? 'checked' : ''}><i></i></label>
+      <div class="knock-box" id="knockBox" ${prefs.get('knock', false) && isPro() ? '' : 'hidden'}>
+        <div class="seg" id="knockSens">${[['high', 'Light knocks'], ['mid', 'Normal'], ['low', 'Firm knocks']].map(([v, l]) => `<button data-v="${v}" class="${prefs.get('knockSens', 'mid') === v ? 'on' : ''}">${l}</button>`).join('')}</div>
+        <div class="knock-pad" id="knockPad">${icon('knock')}<b>Try it: put the phone down and knock twice next to it</b><span class="tiny" id="knockN"></span></div>
+      </div>` : ''}
       ${isNative ? `
       <label class="set-row toggle">${icon('plus')}<span class="grow"><b>Count with volume buttons</b><br><span class="tiny">Volume up adds a row, volume down undoes it, while counting</span></span>
         <input type="checkbox" id="volKeys" ${prefs.get('volumeKeys', true) ? 'checked' : ''}><i></i></label>
@@ -155,6 +163,30 @@ export async function renderSettings(root) {
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
   maybeTour('settings', root);
+  if (knockSupported()) {
+    let stopTest = null, heard = 0;
+    const startTest = () => {
+      stopTest?.(); heard = 0; $('#knockN', root).textContent = '';
+      stopTest = knockTest(() => {
+        heard++; const pad = $('#knockPad', root); if (!pad) return;
+        pad.classList.remove('hit'); void pad.offsetWidth; pad.classList.add('hit');
+        $('#knockN', root).textContent = `Knocks heard: ${heard}`;
+        if (prefs.get('haptics', true)) try { navigator.vibrate?.(30); } catch (e) {}
+      });
+      setTimeout(() => { if (root.isConnected && !$('#knockBox', root).hidden && !knockAlive()) $('#knockN', root).textContent = 'This phone’s motion sensor isn’t sending data, so knocking can’t work here.'; }, 1800);
+    };
+    const showBox = on => { $('#knockBox', root).hidden = !on; if (on) startTest(); else { stopTest?.(); stopTest = null; } };
+    $('#knock', root).onchange = e => {
+      if (e.target.checked && !isPro()) { e.target.checked = false; location.hash = '#/pro/feature'; return; }
+      prefs.set('knock', e.target.checked); dispatchEvent(new Event('lks-knock-pref')); showBox(e.target.checked);
+    };
+    $('#knockSens', root).onclick = e => {
+      const b = e.target.closest('[data-v]'); if (!b) return;
+      prefs.set('knockSens', b.dataset.v); $$('#knockSens button', root).forEach(x => x.classList.toggle('on', x === b));
+    };
+    if (!$('#knockBox', root).hidden) startTest();
+    addEventListener('hashchange', () => { stopTest?.(); stopTest = null; }, { once: true });
+  }
   if (isNative) {
     $('#volKeys', root).onchange = e => { prefs.set('volumeKeys', e.target.checked); dispatchEvent(new Event('lks-volume-pref')); };
     N.info().then(i => { const el = $('#notifCounter', root); if (el) el.checked = !!i.notifyOn; }).catch(() => {});

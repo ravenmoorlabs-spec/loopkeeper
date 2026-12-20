@@ -890,3 +890,25 @@ html.sw-nav .page, html.sw-nav .page img { animation: none !important; }
 .wr-img { width: 100%; height: 160px; object-fit: cover; border-radius: 16px; margin-bottom: 12px; }
 .wr-bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 10px 0 8px; background: rgba(255,255,255,.2); }
 .wr-bar i:first-child { background: #f5b82e; } .wr-bar i:last-child { background: #f08a74; }
+
+/* Vurarak sayma */
+.c2-btn.on { background: var(--coral); color: #fff; }
+.knock-box { padding: 4px 14px 14px; display: grid; gap: 10px; }
+.knock-pad { display: grid; justify-items: center; gap: 6px; text-align: center; padding: 18px 14px; border-radius: 16px; border: 2px dashed var(--line, rgba(0,0,0,.15)); color: var(--ink-2, inherit); }
+.knock-pad svg { width: 34px; height: 34px; color: var(--coral); }
+.knock-pad b { font-size: 14px; }
+.knock-pad.hit { animation: knockHit .5s ease; border-color: var(--coral); }
+@keyframes knockHit { 0% { transform: scale(1); background: rgba(255,122,89,.25); } 40% { transform: scale(1.04); } 100% { transform: scale(1); background: transparent; } }
+
+/* İpim yetecek mi? */
+.yl-h { display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 16px 0 6px; }
+.yl-h span { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--coral); color: #fff; font-size: 13px; }
+.yl-ok { display: flex; gap: 12px; align-items: center; padding: 6px 0; }
+.yl-ok svg { width: 34px; height: 34px; padding: 6px; border-radius: 50%; background: #3f9b6a; color: #fff; flex: none; }
+.yl-ok b { display: block; font-size: 17px; }
+.yl-ok span { font-size: 13.5px; color: var(--ink-2); }
+/* Kalıp yeniden boyutlandırma */
+.rz-sum { font-weight: 700; margin: 0 0 8px; }
+.rz-text { white-space: pre-wrap; font-size: 14.5px; line-height: 1.6; max-height: 60vh; overflow: auto; }
+.rz-new { color: var(--coral); background: rgba(255,122,89,.12); border-radius: 4px; padding: 0 3px; }
+.rz-old { opacity: .45; font-size: .8em; margin-left: 2px; }

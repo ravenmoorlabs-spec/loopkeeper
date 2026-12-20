@@ -19,3 +19,5 @@ All photos are from Unsplash and used under the Unsplash License (free for comme
 | tool-planner.jpg | Shelter | https://unsplash.com/photos/g3-0bNJzf-M |
 - tool-stitches.jpg — Marina Ermakova on Unsplash (https://unsplash.com/photos/M0-gDti0RYM)
 - tool-translate.jpg — Monia Bachetti on Unsplash (https://unsplash.com/photos/Ii6fRwPV1WM)
+- tool-yarnleft.jpg — Alexandr Popadin, https://unsplash.com/photos/Y4S57gk4g0s (Unsplash License)
+- tool-resize.jpg — Patricia Serna, https://unsplash.com/photos/zPZ9vqqDNBA (Unsplash License)

@@ -1112,3 +1112,49 @@ Les engelske oppskrifter på ditt eget språk. Lim inn en oppskrift, så forklar
 Se året ditt i omganger, timer og prosjekter, og del det.
 Gjør engelske forkortelser om til ditt språk. Den opprinnelige linjen står under.
 Skjul
+Bank for å telle
+Bank to ganger på bordet eller telefonen for å legge til en omgang
+Lette bank
+Normal
+Faste bank
+Prøv: legg fra deg telefonen og bank to ganger ved siden av
+Bank registrert: {a}
+Telefonens bevegelsessensor sender ingen data, så banking fungerer ikke her.
+Bank for å telle er av
+Slå det på, legg fra deg telefonen og bank to ganger i bordet for å legge til en omgang. Ingen hender på skjermen, ingen prat.
+Holder garnet mitt?
+Vei nøstet og se hvilken omgang det tar slutt
+Vei nøstet
+Nøstets vekt ({x})
+Ved omgang
+Vei det igjen noen omganger senere
+Prosjektet ditt
+Omganger i hele prosjektet
+Ekstra nøster
+Vekt av ett nøste ({x})
+Vei bare nøstet, ikke strikketøyet. Legg arbeidet ved siden av vekten så det ikke drar. Jo flere omganger mellom veiingene, desto mer nøyaktig.
+Vei nøstet to ganger med noen omgangers mellomrom for å se resultatet.
+Den andre veiingen må være lettere og ved en senere omgang.
+Ca. {a} {x} garn per omgang
+Du har nok garn
+Det blir ca. {a} {x} til overs.
+omgangen der garnet tar slutt
+nøster til å kjøpe
+Du trenger ca. {a} {x} mer garn.
+Vei nøstet to ganger med noen omgangers mellomrom. Loopkeeper forteller hvilken omgang det tar slutt og hvor mange nøster du må kjøpe.
+Oppskriftsomregner
+Skriv om en hel oppskrift til din strikkefasthet
+Er strikkefastheten din annerledes enn oppskriftens? Lim inn oppskriften, så skrives alle maske- og omgangstall om.
+Oppskrift: omganger på {a} cm
+Oppskrift: omganger på {a} in
+Du: omganger på {a} cm
+Du: omganger på {a} in
+Partall/oddetall som oppskriften
+Multiplum av rapport
+Maskerapport
+Pluss ekstra masker
+Tall som “88 sts”, “CO 88” og “20 rows” endres. Mål, omgangsnummer, små tall og tall inne i instruksjoner (som k20) forblir like, så sjekk fellinger, økninger og rapporter selv.
+Fyll inn begge strikkefastheter.
+{a} tall endret
+Fant ingen maske- eller omgangstall å endre.
+Annen strikkefasthet enn oppskriften? Lim den inn, så skrives alle maske- og omgangstall om for deg.

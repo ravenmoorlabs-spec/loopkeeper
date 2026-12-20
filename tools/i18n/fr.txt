@@ -1112,3 +1112,49 @@ Ton année en fil
 Découvre ton année en rangs, heures et projets, et partage-la.
 Transforme les abréviations anglaises dans ta langue. La ligne originale reste en dessous.
 Masquer
+Compter en tapotant
+Tapote deux fois sur la table ou le téléphone pour ajouter un rang
+Tapes légères
+Normal
+Tapes fortes
+Essaie : pose le téléphone et tapote deux fois à côté
+Tapes détectées : {a}
+Le capteur de mouvement de ce téléphone n’envoie pas de données : le tapotement ne peut pas marcher ici.
+Compter en tapotant est désactivé
+Active-le, pose le téléphone et tapote deux fois sur la table pour ajouter un rang. Sans toucher l’écran, sans parler.
+Aurai-je assez de fil ?
+Pèse ta pelote et vois à quel rang elle s’épuise
+Pèse la pelote
+Poids de la pelote ({x})
+Au rang
+Repèse-la quelques rangs plus tard
+Ton projet
+Rangs dans tout le projet
+Pelotes en réserve
+Poids d’une pelote ({x})
+Pèse seulement la pelote, pas le tricot. Pose l’ouvrage à côté de la balance pour qu’il ne tire pas. Plus il y a de rangs entre les deux pesées, plus le résultat est précis.
+Pèse la pelote deux fois, à quelques rangs d’écart, pour voir le résultat.
+La deuxième pesée doit être plus légère et à un rang plus loin.
+Environ {a} {x} de fil par rang
+Tu as assez de fil
+Il restera environ {a} {x}.
+rang où le fil s’épuise
+pelotes à acheter en plus
+Il te faut environ {a} {x} de fil en plus.
+Pèse ta pelote deux fois, à quelques rangs d’écart. Loopkeeper te dit à quel rang elle s’épuise et combien de pelotes acheter.
+Adaptateur de modèle
+Réécris tout un modèle pour ton échantillon
+Ton échantillon diffère du modèle ? Colle le modèle et tous les nombres de mailles et de rangs sont réécrits pour toi.
+Modèle : rangs sur {a} cm
+Modèle : rangs sur {a} in
+Toi : rangs sur {a} cm
+Toi : rangs sur {a} in
+Pair ou impair, comme le modèle
+Multiple du motif
+Motif en mailles
+Plus mailles en plus
+Les nombres comme « 88 sts », « CO 88 » et « 20 rows » sont modifiés. Les mesures, numéros de rang, petits nombres et nombres dans les instructions (comme k20) restent identiques : vérifie toi-même les diminutions, augmentations et motifs.
+Remplis les deux échantillons.
+{a} nombres modifiés
+Aucun nombre de mailles ou de rangs à modifier.
+Échantillon différent du modèle ? Colle-le et tous les nombres de mailles et de rangs sont réécrits pour toi.

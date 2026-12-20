@@ -14,6 +14,8 @@ import { putProject } from '../db.js';
 import { canAddProject } from '../pro.js';
 import { STITCH_GUIDE } from '../stitches.js';
 import { translateLine } from '../patternTr.js';
+import { resizePattern } from '../resize.js';
+import { allProjects, getProject } from '../db.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
@@ -24,6 +26,8 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'yarnleft', title: 'Will my yarn last?', text: 'Weigh your ball and see the row where it runs out', ic: 'yarn', tone: 'sun' },
+  { id: 'resize', title: 'Pattern resizer', text: 'Rewrite a whole pattern for your own gauge', ic: 'grid', pro: true, tone: 'coral' },
   { id: 'translate', title: 'Pattern translator', text: 'Read English patterns in your own language', ic: 'translate', tone: 'plum' },
   { id: 'stitches', title: 'Stitch guide', text: 'Step-by-step basics for knitting and crochet, with videos', ic: 'list', tone: 'sage' },
   { id: 'glossary', title: 'Abbreviations & symbols', text: 'Look up any pattern abbreviation or chart symbol', ic: 'book', tone: 'sky' },
@@ -297,6 +301,116 @@ function renderTool(root, t) {
       await c.put(base + '__share/meta', new Response(JSON.stringify({ title: '', text, url: '', files: [], at: Date.now() }), { headers: { 'content-type': 'application/json' } }));
       location.hash = '#/share';
     };
+  }
+
+  if (t.id === 'yarnleft') {
+    const W = metric() ? 'g' : 'oz', saved = prefs.get('yl', {});
+    const wf = (id, label, v, step = 'any') => `<label class="field"><span>${label}</span><input class="input" id="${id}" type="number" inputmode="decimal" min="0" step="${step}" value="${v ?? ''}"></label>`;
+    shell(root, t, `
+      <label class="field"><span>Project</span><select class="input" id="ylP" translate="no"><option value="">—</option></select></label>
+      <h3 class="yl-h"><span>1</span>Weigh the ball</h3>
+      <div class="grid2">${wf('w1', `Ball weight (${W})`, saved.w1)}${wf('r1', 'At row', saved.r1, 1)}</div>
+      <h3 class="yl-h"><span>2</span>Weigh it again a few rows later</h3>
+      <div class="grid2">${wf('w2', `Ball weight (${W})`, saved.w2)}${wf('r2', 'At row', saved.r2, 1)}</div>
+      <h3 class="yl-h"><span>3</span>Your project</h3>
+      ${wf('tot', 'Rows in the whole project', saved.tot, 1)}
+      <div class="grid2">${wf('spare', 'Spare balls', saved.spare ?? 0, 1)}${wf('ball', `Weight of one ball (${W})`, saved.ball ?? (metric() ? 50 : 1.75))}</div>
+      ${result('ylR')}
+      <p class="tiny" style="margin-top:10px">Weigh only the ball, not the knitting. Let the work rest next to the scale so it doesn’t pull. The more rows between the two weighings, the more exact the result.</p>`);
+    const ids = ['w1', 'r1', 'w2', 'r2', 'tot', 'spare', 'ball'];
+    const val = () => Object.fromEntries(ids.map(k => [k, num($('#' + k, root))]));
+    let proj = null, saveT;
+    const f1 = v => fmtNum(Math.round(v * 10) / 10);
+    const calc = () => {
+      const v = val(), out = $('#ylR', root);
+      if (![v.w1, v.r1, v.w2, v.r2].every(Number.isFinite)) { out.innerHTML = '<p class="tiny">Weigh the ball twice, a few rows apart, to see the result.</p>'; return; }
+      if (!(v.w2 < v.w1) || !(v.r2 > v.r1)) { out.innerHTML = '<p class="err">The second weighing must be lighter and at a later row.</p>'; return; }
+      const per = (v.w1 - v.w2) / (v.r2 - v.r1);
+      const have = v.w2 + (v.spare > 0 ? v.spare : 0) * (v.ball > 0 ? v.ball : 0);
+      const endRow = Math.floor(v.r2 + have / per);
+      let html = `<p class="tiny">About ${f1(per)} ${W} of yarn per row</p>`;
+      if (Number.isFinite(v.tot) && v.tot > v.r2) {
+        const need = (v.tot - v.r2) * per, left = have - need;
+        if (left >= 0) html += `<div class="yl-ok">${icon('check')}<div><b>You have enough yarn</b><span>About ${f1(left)} ${W} will be left over.</span></div></div>`;
+        else {
+          const balls = v.ball > 0 ? Math.ceil(-left / v.ball) : null;
+          html += `<div class="big-res"><div><b>${fmtNum(endRow)}</b><span>row where your yarn runs out</span></div>${balls ? `<div><b>${fmtNum(balls)}</b><span>more balls to buy</span></div>` : ''}</div>
+            <p class="tiny">You need about ${f1(-left)} ${W} more yarn.</p>`;
+        }
+      } else html += `<div class="big-res"><div><b>${fmtNum(endRow)}</b><span>row where your yarn runs out</span></div></div>`;
+      out.innerHTML = html;
+    };
+    const persist = () => {
+      const v = val(); prefs.set('yl', v);
+      if (!proj) return;
+      clearTimeout(saveT); saveT = setTimeout(async () => {
+        const p = await getProject(proj); if (!p) return;
+        p.yarnCheck = v; putProject(p).catch(() => {});
+      }, 600);
+    };
+    page(root).addEventListener('input', () => { calc(); persist(); });
+    allProjects().then(ps => {
+      const sel = $('#ylP', root); if (!sel) return;
+      ps.filter(p => p.status !== 'done').sort((a, b) => (b.lastWorkedAt || 0) - (a.lastWorkedAt || 0))
+        .forEach(p => sel.insertAdjacentHTML('beforeend', `<option value="${esc(p.id)}">${esc(p.name || '')}</option>`));
+      sel.onchange = async () => {
+        proj = sel.value || null; if (!proj) return;
+        const p = await getProject(proj); if (!p) return;
+        const yc = p.yarnCheck || {};
+        for (const k of ids) if (yc[k] != null) $('#' + k, root).value = yc[k];
+        if (p.counter?.rows != null && yc.r2 == null) $('#r2', root).value = p.counter.rows;
+        if (p.counter?.goal && yc.tot == null) $('#tot', root).value = p.counter.goal;
+        calc();
+      };
+    });
+    calc();
+  }
+
+  if (t.id === 'resize') {
+    const s0 = prefs.get('rz', {});
+    shell(root, t, `
+      <p class="tiny">Your gauge is different from the pattern’s? Paste the pattern and every stitch and row count is rewritten for your gauge.</p>
+      <div class="grid2" style="margin-top:10px">${field('ps', `Pattern: stitches in ${base} ${U}`, s0.ps ?? 20)}${field('pr', `Pattern: rows in ${base} ${U}`, s0.pr ?? 28)}</div>
+      <div class="grid2">${field('ys', `You: stitches in ${base} ${U}`, s0.ys ?? 22)}${field('yr', `You: rows in ${base} ${U}`, s0.yr ?? 30)}</div>
+      <div class="seg" id="rzMode" style="margin-top:6px"><button data-m="parity" class="${s0.mode !== 'mult' ? 'on' : ''}">Odd or even, like the pattern</button><button data-m="mult" class="${s0.mode === 'mult' ? 'on' : ''}">Multiple of a repeat</button></div>
+      <div class="grid2" id="rzMult" style="margin-top:10px" ${s0.mode === 'mult' ? '' : 'hidden'}>${field('rm', 'Stitch repeat', s0.rm ?? 4)}${field('rp', 'Plus extra stitches', s0.rp ?? 2)}</div>
+      <textarea class="textarea" id="rzIn" translate="no" maxlength="200000" placeholder="CO 88 (96, 104) sts. Work in rib for 20 rows…" style="min-height:150px;margin-top:12px"></textarea>
+      <div class="card rz-out" id="rzOut" style="margin-top:12px" hidden></div>
+      <div class="grid2" id="rzBtns" style="margin-top:12px" hidden>
+        <button class="btn btn-soft" id="rzCopy">${icon('copy')}Copy</button>
+        <button class="btn btn-primary" id="rzUse">${icon('list')}Follow it step by step</button>
+      </div>
+      <p class="tiny" style="margin-top:10px">Counts like “88 sts”, “CO 88” and “20 rows” are changed. Measurements, row numbers, small numbers and counts inside instructions (like k20) stay the same, so check shaping and stitch repeats yourself.</p>`);
+    let mode = s0.mode === 'mult' ? 'mult' : 'parity', last = '';
+    const draw = () => {
+      const v = { ps: num($('#ps', root)), pr: num($('#pr', root)), ys: num($('#ys', root)), yr: num($('#yr', root)), rm: num($('#rm', root)), rp: num($('#rp', root)) };
+      prefs.set('rz', { ...v, mode });
+      const text = $('#rzIn', root).value, out = $('#rzOut', root);
+      const ok = text.trim() && v.ps > 0 && v.pr > 0 && v.ys > 0 && v.yr > 0;
+      out.hidden = !text.trim(); $('#rzBtns', root).hidden = !ok;
+      if (!text.trim()) return;
+      if (!ok) { out.innerHTML = '<p class="err">Fill in both gauges.</p>'; return; }
+      const r = resizePattern(text.slice(0, 200000), v.ys / v.ps, v.yr / v.pr, { mode, mult: v.rm, plus: v.rp });
+      last = r.text;
+      out.innerHTML = `<p class="rz-sum">${r.changes ? `${fmtNum(r.changes)} numbers changed` : 'No stitch or row counts found to change.'}</p>
+        <div class="rz-text" translate="no">${r.parts.map(x => x.old != null ? `<b class="rz-new">${esc(x.t)}</b><s class="rz-old">${esc(x.old)}</s>` : esc(x.t)).join('')}</div>`;
+    };
+    let tt; page(root).addEventListener('input', () => { clearTimeout(tt); tt = setTimeout(draw, 200); });
+    $('#rzMode', root).onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return; mode = b.dataset.m;
+      $$('#rzMode button', root).forEach(x => x.classList.toggle('on', x === b)); $('#rzMult', root).hidden = mode !== 'mult'; draw(); };
+    $('#rzCopy', root).onclick = async () => {
+      try { await navigator.clipboard.writeText(last); }
+      catch (e) { const ta = document.createElement('textarea'); ta.value = last; ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove(); }
+      toast('Copied');
+    };
+    $('#rzUse', root).onclick = async () => {
+      if (!last.trim()) return;
+      const c = await caches.open('lk-share'); for (const k of await c.keys()) await c.delete(k);
+      const baseUrl = new URL('./', location.href).href;
+      await c.put(baseUrl + '__share/meta', new Response(JSON.stringify({ title: '', text: last, url: '', files: [], at: Date.now() }), { headers: { 'content-type': 'application/json' } }));
+      location.hash = '#/share';
+    };
+    draw();
   }
 
   if (t.id === 'stitches') {

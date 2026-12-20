@@ -1112,3 +1112,49 @@ Seu ano em fios
 Veja seu ano em carreiras, horas e projetos e compartilhe.
 Transforme as abreviações em inglês no seu idioma. A linha original fica embaixo.
 Ocultar
+Contar batendo
+Bata duas vezes na mesa ou no celular para somar uma carreira
+Batidas leves
+Normal
+Batidas firmes
+Experimente: deixe o celular na mesa e bata duas vezes ao lado
+Batidas detectadas: {a}
+O sensor de movimento deste celular não envia dados, então bater não funciona aqui.
+Contar batendo está desligado
+Ative, deixe o celular na mesa e bata duas vezes para somar uma carreira. Sem tocar na tela e sem falar.
+Meu fio vai dar?
+Pese o novelo e veja em que carreira ele acaba
+Pese o novelo
+Peso do novelo ({x})
+Na carreira
+Pese de novo algumas carreiras depois
+Seu projeto
+Carreiras no projeto todo
+Novelos extras
+Peso de um novelo ({x})
+Pese só o novelo, não o trabalho. Deixe a peça ao lado da balança para não puxar. Quanto mais carreiras entre as pesagens, mais exato o resultado.
+Pese o novelo duas vezes, com algumas carreiras de intervalo, para ver o resultado.
+A segunda pesagem deve ser menor e em uma carreira posterior.
+Cerca de {a} {x} de fio por carreira
+Seu fio é suficiente
+Vão sobrar cerca de {a} {x}.
+carreira em que o fio acaba
+novelos a mais para comprar
+Você precisa de cerca de {a} {x} a mais de fio.
+Pese o novelo duas vezes com algumas carreiras de intervalo. O Loopkeeper diz em que carreira ele acaba e quantos novelos comprar.
+Adaptador de receitas
+Reescreva a receita inteira para a sua amostra
+Sua amostra é diferente da receita? Cole a receita e todas as contagens de pontos e carreiras são reescritas.
+Receita: carreiras em {a} cm
+Receita: carreiras em {a} in
+Você: carreiras em {a} cm
+Você: carreiras em {a} in
+Par ou ímpar, como a receita
+Múltiplo da repetição
+Repetição de pontos
+Mais pontos extras
+Contagens como “88 sts”, “CO 88” e “20 rows” são alteradas. Medidas, números de carreira, números pequenos e números dentro das instruções (como k20) continuam iguais, então confira você mesma aumentos, diminuições e repetições.
+Preencha as duas amostras.
+{a} números alterados
+Nenhuma contagem de pontos ou carreiras encontrada.
+Amostra diferente da receita? Cole e todas as contagens de pontos e carreiras são reescritas para você.

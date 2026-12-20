@@ -1112,3 +1112,49 @@ Twój rok we włóczce
 Zobacz swój rok w rzędach, godzinach i projektach i udostępnij go.
 Zamień angielskie skróty na swój język. Oryginalna linia zostaje pod spodem.
 Ukryj
+Licz pukaniem
+Zapukaj dwa razy w stół lub telefon, aby dodać rząd
+Lekkie pukanie
+Normalne
+Mocne pukanie
+Wypróbuj: odłóż telefon i zapukaj dwa razy obok
+Wykryte pukania: {a}
+Czujnik ruchu tego telefonu nie przesyła danych, więc pukanie tu nie zadziała.
+Liczenie pukaniem wyłączone
+Włącz, odłóż telefon i zapukaj dwa razy w stół, aby dodać rząd. Bez dotykania ekranu i bez mówienia.
+Czy starczy mi włóczki?
+Zważ motek i sprawdź, w którym rzędzie się skończy
+Zważ motek
+Waga motka ({x})
+W rzędzie
+Zważ ponownie kilka rzędów później
+Twój projekt
+Rzędów w całym projekcie
+Zapasowe motki
+Waga jednego motka ({x})
+Waż tylko motek, nie robótkę. Połóż robótkę obok wagi, żeby nie ciągnęła. Im więcej rzędów między ważeniami, tym dokładniejszy wynik.
+Zważ motek dwa razy, w odstępie kilku rzędów, aby zobaczyć wynik.
+Drugie ważenie musi być lżejsze i w późniejszym rzędzie.
+Ok. {a} {x} włóczki na rząd
+Włóczki wystarczy
+Zostanie ok. {a} {x}.
+rząd, w którym skończy się włóczka
+motków do dokupienia
+Potrzebujesz ok. {a} {x} włóczki więcej.
+Zważ motek dwa razy w odstępie kilku rzędów. Loopkeeper powie, w którym rzędzie się skończy i ile motków dokupić.
+Przeliczanie wzoru
+Przepisz cały wzór na swoją próbkę
+Twoja próbka różni się od wzoru? Wklej wzór, a wszystkie liczby oczek i rzędów zostaną przeliczone.
+Wzór: rzędy na {a} cm
+Wzór: rzędy na {a} in
+Ty: rzędy na {a} cm
+Ty: rzędy na {a} in
+Parzyste/nieparzyste jak we wzorze
+Wielokrotność powtórzenia
+Powtórzenie oczek
+Plus dodatkowe oczka
+Zmieniane są liczby takie jak „88 sts”, „CO 88” i „20 rows”. Wymiary, numery rzędów, małe liczby i liczby w instrukcjach (np. k20) zostają, więc sprawdź sama dodawania, ujmowania i powtórzenia.
+Uzupełnij obie próbki.
+Zmieniono liczb: {a}
+Nie znaleziono liczby oczek ani rzędów do zmiany.
+Inna próbka niż we wzorze? Wklej go, a wszystkie liczby oczek i rzędów zostaną przeliczone.

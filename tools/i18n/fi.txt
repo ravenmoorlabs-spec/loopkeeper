@@ -1112,3 +1112,49 @@ Vuotesi langassa
 Katso vuotesi kerroksina, tunteina ja projekteina ja jaa se.
 Muuta englanninkieliset lyhenteet omalle kielellesi. Alkuperäinen rivi jää alle.
 Piilota
+Laske koputtamalla
+Koputa kahdesti pöytään tai puhelimeen lisätäksesi kerroksen
+Kevyet koputukset
+Normaali
+Lujat koputukset
+Kokeile: laske puhelin alas ja koputa kahdesti sen viereen
+Havaitut koputukset: {a}
+Tämän puhelimen liikeanturi ei lähetä tietoja, joten koputus ei toimi tässä.
+Koputuslaskenta on pois
+Kytke päälle, laske puhelin alas ja koputa pöytään kahdesti lisätäksesi kerroksen. Ei kosketusta, ei puhetta.
+Riittääkö lankani?
+Punnitse kerä ja näe, missä kerroksessa se loppuu
+Punnitse kerä
+Kerän paino ({x})
+Kerroksessa
+Punnitse uudelleen muutaman kerroksen päästä
+Projektisi
+Kerroksia koko projektissa
+Varakerät
+Yhden kerän paino ({x})
+Punnitse vain kerä, ei neuletta. Laske työ vaa’an viereen, ettei se vedä. Mitä enemmän kerroksia punnitusten välissä, sitä tarkempi tulos.
+Punnitse kerä kahdesti muutaman kerroksen välein nähdäksesi tuloksen.
+Toisen punnituksen on oltava kevyempi ja myöhemmässä kerroksessa.
+Noin {a} {x} lankaa kerrosta kohden
+Lankasi riittää
+Yli jää noin {a} {x}.
+kerros, jossa lanka loppuu
+kerää lisää ostettavaksi
+Tarvitset noin {a} {x} lankaa lisää.
+Punnitse kerä kahdesti muutaman kerroksen välein. Loopkeeper kertoo, missä kerroksessa se loppuu ja montako kerää ostaa.
+Ohjeen muuntaja
+Kirjoita koko ohje omalle neuletiheydellesi
+Eroaako neuletiheytesi ohjeesta? Liitä ohje, niin kaikki silmukka- ja kerrosmäärät kirjoitetaan uudelleen.
+Ohje: kerroksia {a} cm:llä
+Ohje: kerroksia {a} in
+Sinä: kerroksia {a} cm:llä
+Sinä: kerroksia {a} in
+Pariton/parillinen kuten ohjeessa
+Mallikerran kerrannainen
+Silmukkamallikerta
+Plus lisäsilmukat
+Määrät kuten ”88 sts”, ”CO 88” ja ”20 rows” muutetaan. Mitat, kerrosnumerot, pienet luvut ja ohjeiden sisäiset luvut (kuten k20) pysyvät, joten tarkista muotoilut ja mallikerrat itse.
+Täytä molemmat neuletiheydet.
+{a} lukua muutettu
+Muutettavia silmukka- tai kerrosmääriä ei löytynyt.
+Eri neuletiheys kuin ohjeessa? Liitä se, niin kaikki silmukka- ja kerrosmäärät kirjoitetaan uudelleen.

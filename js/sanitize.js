@@ -86,7 +86,10 @@ export function cleanProject(p) {
     } : undefined,
     links: list(p.links, 30, l => l && typeof l === 'object' && /^https?:\/\//i.test(String(l.url || '')) && {
       id: idOr(l.id, newId), url: str(l.url, 2000), name: str(l.name, 80), addedAt: time(l.addedAt) ?? Date.now()
-    })
+    }),
+    yarnCheck: p.yarnCheck && typeof p.yarnCheck === 'object'
+      ? Object.fromEntries(['w1', 'r1', 'w2', 'r2', 'tot', 'spare', 'ball'].map(k => [k, Number.isFinite(Number(p.yarnCheck[k])) && p.yarnCheck[k] !== null && p.yarnCheck[k] !== '' ? num(p.yarnCheck[k], 0, 1e6) : null]))
+      : undefined
   };
 }
 
