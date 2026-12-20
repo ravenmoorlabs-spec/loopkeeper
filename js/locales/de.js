@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Ganzer Vorrat & alle Rechner",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und Farbpalette",
  "You can also swipe left or right to switch sections.": "Du kannst auch nach links oder rechts wischen, um den Bereich zu wechseln.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Geschätzt mit {a} Maschen und {b} Reihen pro 10 cm, etwa {c} cm Garn pro Masche, plus 10 % Reserve.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Geschätzt mit {a} Maschen und {b} Reihen pro 4 Zoll, etwa {c} Zoll Garn pro Masche, plus 10 % Reserve.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

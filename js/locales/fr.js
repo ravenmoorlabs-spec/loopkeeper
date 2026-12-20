@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Stock complet et toutes les calculatrices",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Suis chaque pelote et utilise les outils d’échantillon, augmentations/diminutions, substitution et palette",
  "You can also swipe left or right to switch sections.": "Tu peux aussi balayer vers la gauche ou la droite pour changer de section.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Estimation basée sur {a} mailles et {b} rangs pour 10 cm, environ {c} cm de fil par maille, plus 10 % de marge.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Estimation basée sur {a} mailles et {b} rangs pour 4 pouces, environ {c} pouces de fil par maille, plus 10 % de marge.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

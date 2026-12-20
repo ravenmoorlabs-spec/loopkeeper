@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Volledige voorraad en alle rekenhulpen",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en kleurpalet",
  "You can also swipe left or right to switch sections.": "Je kunt ook naar links of rechts vegen om van onderdeel te wisselen.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Geschat op {a} steken en {b} toeren per 10 cm, ongeveer {c} cm garen per steek, plus 10% extra.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Geschat op {a} steken en {b} toeren per 4 inch, ongeveer {c} inch garen per steek, plus 10% extra.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Увесь запас пряжі та всі калькулятори",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Облік кожного мотка, а також щільність, прибавки/убавки, заміна пряжі й палітра",
  "You can also swipe left or right to switch sections.": "Також можна провести пальцем ліворуч або праворуч, щоб перемикати розділи.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Розрахунок: {a} петель і {b} рядів на 10 см, близько {c} см пряжі на петлю, плюс 10 % запасу.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Розрахунок: {a} петель і {b} рядів на 4 дюйми, близько {c} дюйма пряжі на петлю, плюс 10 % запасу.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -216,8 +216,17 @@ function renderTool(root, t) {
         <div class="pl-big"><b>≈ ${yarn}</b><span>of yarn</span></div>
         <div class="pl-how">${icon('book')}<p>${st.craft === 'knit'
           ? `<span>Cast on ${last.stitches} stitches.</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`
-          : `<span>${last.into === 3 ? `Chain ${last.chain}, then work into the 3rd chain from the hook.` : `Chain ${last.chain}, then work into the 2nd chain from the hook.`}</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`}</p></div>`;
+          : `<span>${last.into === 3 ? `Chain ${last.chain}, then work into the 3rd chain from the hook.` : `Chain ${last.chain}, then work into the 2nd chain from the hook.`}</span> <span>Stitch</span>: <span>${esc(STITCHES[st.stitch].label)}</span>. <span>Keep going for about ${last.rows} rows.</span>`}</p></div>
+        <p class="tiny pl-basis">${basis()}</p>`;
       showLen();
+    };
+    // İplik tahmininin nasıl hesaplandığı: kullanıcı kendi örneğiyle karşılaştırabilsin
+    const basis = () => {
+      const perCm = 10 / last.sts10 * STITCHES[st.stitch].use;
+      const r1 = x => fmtNum(Math.round(x * 10) / 10);
+      return m
+        ? `Estimated from ${r1(last.sts10)} stitches and ${r1(last.rows10)} rows per 10 cm, about ${r1(perCm)} cm of yarn per stitch, plus 10% extra.`
+        : `Estimated from ${r1(last.sts10 * 1.016)} stitches and ${r1(last.rows10 * 1.016)} rows per 4 in, about ${r1(perCm / 2.54)} in of yarn per stitch, plus 10% extra.`;
     };
     const showLen = () => {
       const n = parseInt($('#plDone', P).value, 10);

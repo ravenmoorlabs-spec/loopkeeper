@@ -901,3 +901,5 @@ Tüm kalıplarını ekle, çalışırken şema açıklamasını sabitle
 Sınırsız stok ve tüm hesaplayıcılar
 Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan
 Bölümler arasında geçmek için ekranı sağa ya da sola da kaydırabilirsin.
+10 cm'de {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} cm iplik üzerinden hesaplandı, %10 pay eklendi.
+4 inçte {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} inç iplik üzerinden hesaplandı, %10 pay eklendi.

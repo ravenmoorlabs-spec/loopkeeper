@@ -901,3 +901,5 @@ Ajoute tous tes modèles et épingle la légende de la grille pendant que tu tra
 Stock complet et toutes les calculatrices
 Suis chaque pelote et utilise les outils d’échantillon, augmentations/diminutions, substitution et palette
 Tu peux aussi balayer vers la gauche ou la droite pour changer de section.
+Estimation basée sur {a} mailles et {b} rangs pour 10 cm, environ {c} cm de fil par maille, plus 10 % de marge.
+Estimation basée sur {a} mailles et {b} rangs pour 4 pouces, environ {c} pouces de fil par maille, plus 10 % de marge.

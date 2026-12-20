@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "실 보관함 무제한과 모든 계산기",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "모든 실타래를 관리하고 게이지, 늘림/줄임, 대체 실, 팔레트 도구까지 사용하세요",
  "You can also swipe left or right to switch sections.": "왼쪽이나 오른쪽으로 밀어서 섹션을 바꿀 수도 있어요.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "10cm당 {a}코, {b}단, 코당 실 약 {c}cm를 기준으로 계산하고 10% 여유분을 더했어요.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "4인치당 {a}코, {b}단, 코당 실 약 {c}인치를 기준으로 계산하고 10% 여유분을 더했어요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

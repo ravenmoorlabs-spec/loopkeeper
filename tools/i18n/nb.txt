@@ -901,3 +901,5 @@ Legg til alle oppskriftene dine og fest en diagramforklaring mens du jobber
 Hele garnlageret og alle kalkulatorer
 Hold oversikt over hvert nøste, pluss strikkefasthet, økning/felling, garnerstatning og fargepalett
 Du kan også sveipe til venstre eller høyre for å bytte del.
+Beregnet ut fra {a} masker og {b} omganger per 10 cm, ca. {c} cm garn per maske, pluss 10 % ekstra.
+Beregnet ut fra {a} masker og {b} omganger per 4 tommer, ca. {c} tommer garn per maske, pluss 10 % ekstra.

@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "完整库存与全部计算器",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "管理每团毛线，还能使用密度、加减针、毛线替换和配色工具",
  "You can also swipe left or right to switch sections.": "也可以左右滑动来切换板块。",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "按每 10 厘米 {a} 针、{b} 行，每针约用线 {c} 厘米估算，并额外加 10%。",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "按每 4 英寸 {a} 针、{b} 行，每针约用线 {c} 英寸估算，并额外加 10%。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

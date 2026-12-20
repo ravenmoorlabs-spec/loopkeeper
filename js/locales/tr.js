@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Sınırsız stok ve tüm hesaplayıcılar",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk paleti araçlarını kullan",
  "You can also swipe left or right to switch sections.": "Bölümler arasında geçmek için ekranı sağa ya da sola da kaydırabilirsin.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "10 cm'de {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} cm iplik üzerinden hesaplandı, %10 pay eklendi.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "4 inçte {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} inç iplik üzerinden hesaplandı, %10 pay eklendi.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

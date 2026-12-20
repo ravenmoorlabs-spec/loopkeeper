@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Stok lengkap & semua kalkulator",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang, dan palet",
  "You can also swipe left or right to switch sections.": "Kamu juga bisa menggeser ke kiri atau kanan untuk berpindah bagian.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Diperkirakan dari {a} tusuk dan {b} baris per 10 cm, sekitar {c} cm benang per tusuk, ditambah 10% cadangan.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Diperkirakan dari {a} tusuk dan {b} baris per 4 inci, sekitar {c} inci benang per tusuk, ditambah 10% cadangan.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

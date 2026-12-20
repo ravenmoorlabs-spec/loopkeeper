@@ -901,3 +901,5 @@ Tambahkan semua polamu dan sematkan keterangan diagram saat bekerja
 Stok lengkap & semua kalkulator
 Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang, dan palet
 Kamu juga bisa menggeser ke kiri atau kanan untuk berpindah bagian.
+Diperkirakan dari {a} tusuk dan {b} baris per 10 cm, sekitar {c} cm benang per tusuk, ditambah 10% cadangan.
+Diperkirakan dari {a} tusuk dan {b} baris per 4 inci, sekitar {c} inci benang per tusuk, ditambah 10% cadangan.

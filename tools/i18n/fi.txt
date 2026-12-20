@@ -901,3 +901,5 @@ Lisää kaikki ohjeesi ja kiinnitä kaavion selite työskennellessä
 Koko varasto ja kaikki laskurit
 Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja
 Voit myös pyyhkäistä vasemmalle tai oikealle vaihtaaksesi osiota.
+Arvio perustuu {a} silmukkaan ja {b} kerrokseen 10 cm:llä, noin {c} cm lankaa silmukkaa kohden, plus 10 % lisää.
+Arvio perustuu {a} silmukkaan ja {b} kerrokseen 4 tuumalla, noin {c} tuumaa lankaa silmukkaa kohden, plus 10 % lisää.

@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Alijo completo y todas las calculadoras",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Controla cada ovillo y usa las herramientas de muestra, aumentos/disminuciones, sustitución y paleta",
  "You can also swipe left or right to switch sections.": "También puedes deslizar a la izquierda o a la derecha para cambiar de sección.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Calculado con {a} puntos y {b} vueltas por 10 cm, unos {c} cm de lana por punto, más un 10 % extra.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Calculado con {a} puntos y {b} vueltas por 4 pulgadas, unas {c} pulgadas de lana por punto, más un 10 % extra.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

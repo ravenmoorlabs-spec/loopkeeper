@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Celá zásoba a všechny kalkulačky",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubírání, náhradu příze a paletu",
  "You can also swipe left or right to switch sections.": "Mezi sekcemi můžete přepínat také přejetím prstem doleva nebo doprava.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Odhad vychází z {a} ok a {b} řad na 10 cm, asi {c} cm příze na oko, plus 10 % navíc.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Odhad vychází z {a} ok a {b} řad na 4 palce, asi {c} palce příze na oko, plus 10 % navíc.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

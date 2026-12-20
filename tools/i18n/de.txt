@@ -901,3 +901,5 @@ Füge alle deine Anleitungen hinzu und hefte beim Arbeiten eine Zeichenerklärun
 Ganzer Vorrat & alle Rechner
 Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und Farbpalette
 Du kannst auch nach links oder rechts wischen, um den Bereich zu wechseln.
+Geschätzt mit {a} Maschen und {b} Reihen pro 10 cm, etwa {c} cm Garn pro Masche, plus 10 % Reserve.
+Geschätzt mit {a} Maschen und {b} Reihen pro 4 Zoll, etwa {c} Zoll Garn pro Masche, plus 10 % Reserve.

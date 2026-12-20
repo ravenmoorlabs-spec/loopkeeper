@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Hela garnlagret och alla räknare",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och färgpalett",
  "You can also swipe left or right to switch sections.": "Du kan också svepa åt vänster eller höger för att byta avsnitt.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Beräknat på {a} maskor och {b} varv per 10 cm, cirka {c} cm garn per maska, plus 10 % extra.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Beräknat på {a} maskor och {b} varv per 4 tum, cirka {c} tum garn per maska, plus 10 % extra.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

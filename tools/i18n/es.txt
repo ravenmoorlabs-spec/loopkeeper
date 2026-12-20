@@ -901,3 +901,5 @@ Añade todos tus patrones y fija la leyenda del gráfico mientras tejes
 Alijo completo y todas las calculadoras
 Controla cada ovillo y usa las herramientas de muestra, aumentos/disminuciones, sustitución y paleta
 También puedes deslizar a la izquierda o a la derecha para cambiar de sección.
+Calculado con {a} puntos y {b} vueltas por 10 cm, unos {c} cm de lana por punto, más un 10 % extra.
+Calculado con {a} puntos y {b} vueltas por 4 pulgadas, unas {c} pulgadas de lana por punto, más un 10 % extra.

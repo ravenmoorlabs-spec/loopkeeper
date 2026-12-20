@@ -901,3 +901,5 @@ Voeg al je patronen toe en zet een legenda vast terwijl je werkt
 Volledige voorraad en alle rekenhulpen
 Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en kleurpalet
 Je kunt ook naar links of rechts vegen om van onderdeel te wisselen.
+Geschat op {a} steken en {b} toeren per 10 cm, ongeveer {c} cm garen per steek, plus 10% extra.
+Geschat op {a} steken en {b} toeren per 4 inch, ongeveer {c} inch garen per steek, plus 10% extra.

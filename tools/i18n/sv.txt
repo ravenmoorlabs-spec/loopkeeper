@@ -901,3 +901,5 @@ Lägg till alla dina mönster och fäst en diagramförklaring medan du arbetar
 Hela garnlagret och alla räknare
 Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och färgpalett
 Du kan också svepa åt vänster eller höger för att byta avsnitt.
+Beräknat på {a} maskor och {b} varv per 10 cm, cirka {c} cm garn per maska, plus 10 % extra.
+Beräknat på {a} maskor och {b} varv per 4 tum, cirka {c} tum garn per maska, plus 10 % extra.

@@ -901,3 +901,5 @@ Adicione todas as suas receitas e fixe a legenda do gráfico enquanto trabalha
 Estoque completo e todas as calculadoras
 Acompanhe cada novelo e use as ferramentas de amostra, aumentos/diminuições, substituição e paleta
 Você também pode deslizar para a esquerda ou para a direita para trocar de seção.
+Estimativa com {a} pontos e {b} carreiras por 10 cm, cerca de {c} cm de fio por ponto, mais 10% de folga.
+Estimativa com {a} pontos e {b} carreiras por 4 polegadas, cerca de {c} polegadas de fio por ponto, mais 10% de folga.

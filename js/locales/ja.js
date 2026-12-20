@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "毛糸ストック無制限と全計算ツール",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "すべての毛糸を管理し、ゲージ・増減目・代替毛糸・配色ツールも使えます",
  "You can also swipe left or right to switch sections.": "左右にスワイプしてもセクションを切り替えられます。",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "10 cmあたり{a}目・{b}段、1目あたり約{c} cmの糸で計算し、10%の余裕を加えています。",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "4インチあたり{a}目・{b}段、1目あたり約{c}インチの糸で計算し、10%の余裕を加えています。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

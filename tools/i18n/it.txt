@@ -901,3 +901,5 @@ Aggiungi tutti i tuoi schemi e fissa la legenda mentre lavori
 Scorta completa e tutti i calcolatori
 Tieni traccia di ogni gomitolo e usa campione, aumenti/diminuzioni, sostituzione e palette
 Puoi anche scorrere a sinistra o a destra per cambiare sezione.
+Stima basata su {a} maglie e {b} ferri ogni 10 cm, circa {c} cm di filato per maglia, più un 10% in più.
+Stima basata su {a} maglie e {b} ferri ogni 4 pollici, circa {c} pollici di filato per maglia, più un 10% in più.

@@ -901,3 +901,5 @@ Tilføj alle dine opskrifter og fastgør en diagramnøgle, mens du arbejder
 Hele garnlageret og alle beregnere
 Hold styr på hvert nøgle og brug strikkefasthed, ud-/indtagning, garnerstatning og farvepalet
 Du kan også stryge til venstre eller højre for at skifte sektion.
+Beregnet ud fra {a} masker og {b} pinde pr. 10 cm, ca. {c} cm garn pr. maske, plus 10 % ekstra.
+Beregnet ud fra {a} masker og {b} pinde pr. 4 tommer, ca. {c} tommer garn pr. maske, plus 10 % ekstra.

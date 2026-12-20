@@ -901,3 +901,5 @@ Přidejte všechny své návody a připněte si legendu ke schématu
 Celá zásoba a všechny kalkulačky
 Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubírání, náhradu příze a paletu
 Mezi sekcemi můžete přepínat také přejetím prstem doleva nebo doprava.
+Odhad vychází z {a} ok a {b} řad na 10 cm, asi {c} cm příze na oko, plus 10 % navíc.
+Odhad vychází z {a} ok a {b} řad na 4 palce, asi {c} palce příze na oko, plus 10 % navíc.

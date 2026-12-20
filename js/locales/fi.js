@@ -902,6 +902,8 @@ export default {
  "Full stash & all calculators": "Koko varasto ja kaikki laskurit",
  "Track every skein, plus gauge, increase/decrease, substitution and palette tools": "Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja palettityökaluja",
  "You can also swipe left or right to switch sections.": "Voit myös pyyhkäistä vasemmalle tai oikealle vaihtaaksesi osiota.",
+ "Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.": "Arvio perustuu {a} silmukkaan ja {b} kerrokseen 10 cm:llä, noin {c} cm lankaa silmukkaa kohden, plus 10 % lisää.",
+ "Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.": "Arvio perustuu {a} silmukkaan ja {b} kerrokseen 4 tuumalla, noin {c} tuumaa lankaa silmukkaa kohden, plus 10 % lisää.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
