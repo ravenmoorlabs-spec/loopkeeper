@@ -148,10 +148,13 @@ function run(name, root) {
     requestAnimationFrame(place);
   }
 
-  card.addEventListener('click', e => {
-    const b = e.target.closest('[data-t]'); if (!b) return;
-    if (b.dataset.t === 'skip') return finish();
-    if (b.dataset.t === 'back') { i = Math.max(0, i - 1); return show(); }
+  // Ekranın herhangi bir yerine dokunmak "İleri" gibi çalışır; düğmeler kendi işini yapar.
+  let lastTap = 0;
+  ov.addEventListener('click', e => {
+    const now = Date.now(); if (now - lastTap < 280) return; lastTap = now;
+    const b = e.target.closest('[data-t]');
+    if (b && b.dataset.t === 'skip') return finish();
+    if (b && b.dataset.t === 'back') { i = Math.max(0, i - 1); return show(); }
     if (i === steps.length - 1) return finish();
     i++; show();
   });

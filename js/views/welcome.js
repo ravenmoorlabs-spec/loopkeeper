@@ -39,6 +39,14 @@ export function renderWelcome(root) {
     track.scrollTo({ left: (idx + 1) * track.clientWidth, behavior: 'smooth' });
   };
   $('#skip', root).onclick = done;
+  // Resme ya da yazıya dokunmak sayfayı değiştirir: sol kenar geri, geri kalanı ileri.
+  let lastTap = 0;
+  track.addEventListener('click', e => {
+    const now = Date.now(); if (now - lastTap < 350) return; lastTap = now;
+    const r = track.getBoundingClientRect();
+    if (e.clientX - r.left < r.width * 0.25 && idx > 0) return track.scrollTo({ left: (idx - 1) * track.clientWidth, behavior: 'smooth' });
+    $('#next', root).click();
+  });
   root.firstElementChild.onkeydown = e => {
     if (e.key === 'ArrowRight') track.scrollBy({ left: track.clientWidth, behavior: 'smooth' });
     if (e.key === 'ArrowLeft') track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' });
