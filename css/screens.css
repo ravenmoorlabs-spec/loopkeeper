@@ -771,7 +771,4 @@ body.no-scroll { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .theme-menu { animation: none; } }
 
 /* ---------- Kaydırarak bölüm geçişi ---------- */
-.sw-from-right { animation: sw-r .24s cubic-bezier(.2,.8,.2,1); }
-.sw-from-left { animation: sw-l .24s cubic-bezier(.2,.8,.2,1); }
-@keyframes sw-r { from { transform: translateX(28px); opacity: .4; } to { transform: none; opacity: 1; } }
-@keyframes sw-l { from { transform: translateX(-28px); opacity: .4; } to { transform: none; opacity: 1; } }
+html.sw-nav .page, html.sw-nav .page img { animation: none !important; }
