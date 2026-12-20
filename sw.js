@@ -4,12 +4,12 @@
 //     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v64';
+const CACHE = 'loopkeeper-v66';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
   './fonts/inter-Regular.woff', './fonts/inter-Medium.woff', './fonts/inter-SemiBold.woff', './fonts/inter-Bold.woff',
-  './js/app.js', './js/mascot.js', './js/themeMenu.js', './js/swipe.js', './js/tour.js', './js/boot.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
+  './js/app.js', './js/mascot.js', './js/themeMenu.js', './js/swipe.js', './js/shareCard.js', './js/views/steps.js', './js/views/share.js', './js/stitches.js', './js/tour.js', './js/boot.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
   './js/counters.js', './js/views/list.js', './js/views/form.js', './js/views/detail.js', './js/views/counterTab.js', './js/views/home.js', './js/views/settings.js', './js/views/welcome.js', './js/stats.js', './js/pro.js', './js/voice.js', './js/i18n.js', './js/locales/en.js', './js/views/focus.js', './js/glossary.js', './js/navicons.js', './img/yarn-shade.png', './img/yarn-hl.png', './img/yarn-mask.png', './js/views/ink.js', './js/sanitize.js', './js/rows.js', './js/patterns.js', './js/views/reader.js', './js/yarn.js', './js/views/stash.js', './js/calc.js', './js/views/tools.js', './js/views/statsPage.js',
   './vendor/pdfjs/pdf.min.mjs', './vendor/pdfjs/pdf.worker.min.mjs', './samples/granny-square-pattern.pdf', './js/views/paywall.js', './samples/granny-2.jpg',
   './samples/cardigan-1.jpg', './samples/granny-1.jpg', './samples/bunny-1.jpg',
@@ -22,14 +22,35 @@ self.addEventListener('install', e => {
 });
 
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== 'lk-share').map(k => caches.delete(k)))));
   self.clients.claim();
 });
 
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Android "Paylaş" menüsünden gelen kalıp (PDF/fotoğraf) veya bağlantı: geçici olarak sakla, uygulamada aç
+  if (req.method === 'POST' && url.origin === location.origin && url.pathname.endsWith('/share-target')) {
+    e.respondWith((async () => {
+      try {
+        const fd = await req.formData();
+        const c = await caches.open('lk-share');
+        for (const k of await c.keys()) await c.delete(k);
+        const meta = { title: String(fd.get('title') || ''), text: String(fd.get('text') || ''), url: String(fd.get('url') || ''), files: [], at: Date.now() };
+        let i = 0;
+        for (const f of fd.getAll('file')) {
+          if (!f || !f.size || i >= 5) continue;
+          const key = new URL(`./__share/${i++}`, self.location).href;
+          await c.put(key, new Response(f, { headers: { 'content-type': f.type || 'application/octet-stream', 'x-name': encodeURIComponent(f.name || 'Pattern') } }));
+          meta.files.push(key);
+        }
+        await c.put(new URL('./__share/meta', self.location).href, new Response(JSON.stringify(meta), { headers: { 'content-type': 'application/json' } }));
+      } catch (err) {}
+      return Response.redirect(new URL('./index.html#/share', self.location).href, 303);
+    })());
+    return;
+  }
+  if (req.method !== 'GET') return;
 
   // Google yazı tipleri: önbellek öncelikli
   if (url.host.includes('fonts.googleapis.com') || url.host.includes('fonts.gstatic.com')) {

@@ -903,3 +903,120 @@ Behalte jedes Knäuel im Blick, dazu Maschenprobe, Zu-/Abnahmen, Garnersatz und 
 Du kannst auch nach links oder rechts wischen, um den Bereich zu wechseln.
 Geschätzt mit {a} Maschen und {b} Reihen pro 10 cm, etwa {c} cm Garn pro Masche, plus 10 % Reserve.
 Geschätzt mit {a} Maschen und {b} Reihen pro 4 Zoll, etwa {c} Zoll Garn pro Masche, plus 10 % Reserve.
+Projektkarte teilen
+Fertig! Gut gemacht
+Aktualisiere deinen Vorrat mit dem Garn, das dieses Projekt verbraucht hat:
+Vorrat aktualisieren
+Vorrat aktualisiert: 1 Garn
+Vorrat aktualisiert: {a} Garne
+Karte wird erstellt…
+Karte in deinen Downloads gespeichert
+Gemacht mit Loopkeeper
+Handarbeitszeit
+Schriftliche Anleitung hinzufügen
+Füge den Text ein und hake jeden Schritt ab.
+Alle Schritte erledigt!
+Schritt {a} von {b}
+Schriftliche Anleitung bearbeiten
+Schriftliche Anleitung
+Füge den Anleitungstext ein. Jede Zeile wird ein Schritt zum Abhaken.
+Name der Anleitung
+Reihe 1: 21 Lm, fM in die 2. Lm ab Nadel…
+Text aus meiner PDF übernehmen
+PDF wird gelesen…
+In dieser PDF wurde kein Text gefunden. Vielleicht ist sie gescannt; tippe oder füge den Text ein.
+PDF auswählen
+Füge die Anleitung zuerst ein oder tippe sie
+Jeder Schritt zählt auch eine Reihe weiter
+Vorheriger Schritt
+Schritt erledigt
+Text bearbeiten
+Von Schritt 1 neu beginnen
+Neu beginnen?
+Alle Häkchen werden entfernt. Dein Reihenzähler bleibt gleich.
+Neu beginnen
+Schriftliche Anleitung entfernen
+Text und Fortschritt werden entfernt.
+Link zu einer Anleitung hinzufügen
+Speichere eine Anleitungsseite oder ein Video, um es von hier zu öffnen.
+Name (optional)
+Link speichern
+Gib eine Webadresse ein, z. B. ravelry.com/patterns/…
+Link gespeichert
+Anleitungslink
+Zu Loopkeeper hinzufügen
+Zu welchem Projekt hinzufügen?
+PDF-Anleitung
+Foto-Anleitung
+{a} Dateien
+Bewahre eine Kopie sicher auf, z. B. in Google Drive, um sie auf einem neuen Handy wiederherzustellen.
+An Google Drive oder eine andere App senden
+Wähle im Teilen-Menü Drive, E-Mail oder einen Chat
+Auf diesem Handy speichern
+Landet im Ordner „Downloads“
+Letzte Sicherung: {x}
+Sichere deine Projekte
+Deine letzte Sicherung ist älter als 2 Wochen.
+Lege eine Kopie in Google Drive ab, falls du dein Handy verlierst oder wechselst.
+Sichern
+Später erinnern
+Spaltenmarkierung: an
+Spaltenmarkierung: aus
+Zieh die Spaltenmarkierung auf die Masche, an der du gerade arbeitest
+Spaltenmarkierung ausgeblendet
+Nach Tag filtern
+Maschen-Guide
+Strick- und Häkel-Grundlagen Schritt für Schritt, mit Videos
+Video ansehen
+stricken Anleitung
+häkeln Anleitung
+Kreuzanschlag
+Rechte Masche (k)
+Linke Masche (p)
+Zwei Maschen rechts zusammenstricken (k2tog)
+Abheben, abheben, stricken (ssk)
+Umschlag (yo)
+Abketten
+Anfangsschlinge
+Luftmasche (ch)
+Kettmasche (sl st)
+Feste Masche (sc)
+Halbes Stäbchen (hdc)
+Stäbchen (dc)
+Magischer Ring
+Feste Maschen zusammen abmaschen (sc2tog)
+Lege eine Anfangsschlinge auf die Nadel; lass ein Ende von etwa der dreifachen Strickbreite.
+Leg das Fadenende über den Daumen und den Arbeitsfaden über den Zeigefinger.
+Stich von unten in die Daumenschlinge, hol den Faden vom Zeigefinger und zieh ihn durch.
+Lass die Daumenschlinge los und zieh leicht an. Für jede Masche wiederholen.
+Mit dem Faden hinter der Arbeit stichst du die rechte Nadel von vorn nach hinten in die erste Masche.
+Leg den Faden gegen den Uhrzeigersinn um die rechte Nadel.
+Zieh die neue Schlinge durch und lass die alte Masche von der linken Nadel gleiten.
+Mit dem Faden vor der Arbeit stichst du die rechte Nadel von hinten nach vorn in die erste Masche.
+Schieb die neue Schlinge nach hinten durch und lass die alte Masche von der linken Nadel gleiten.
+Stich die rechte Nadel wie zum Rechtsstricken gleichzeitig in die nächsten zwei Maschen.
+Strick sie zusammen wie eine Masche. Diese Abnahme neigt sich nach rechts.
+Heb zwei Maschen einzeln wie zum Rechtsstricken auf die rechte Nadel ab.
+Stich die linke Nadel vorn in beide Maschen und strick sie zusammen. Diese Abnahme neigt sich nach links.
+Leg den Faden zwischen den Nadeln nach vorn.
+Strick die nächste Masche. Der Faden liegt über der Nadel und bildet eine neue Masche mit kleinem Loch.
+Strick zwei Maschen.
+Heb die erste Masche über die zweite und von der Nadel.
+Strick eine weitere Masche und wiederhole. Zum Schluss den Faden abschneiden und durch die letzte Masche ziehen.
+Leg eine Schlinge, sodass das Fadenende über dem Arbeitsfaden liegt.
+Zieh den Arbeitsfaden mit der Nadel durch die Schlinge und zieh an.
+Mit einer Schlinge auf der Nadel legst du einen Umschlag.
+Zieh ihn durch die Schlinge auf der Nadel. Das ist eine Luftmasche.
+Stich mit der Nadel in die Masche.
+Umschlag und in einem Zug durch die Masche und die Schlinge auf der Nadel ziehen.
+In die Masche stechen, Umschlag, Schlinge holen (2 Schlingen auf der Nadel).
+Umschlag und durch beide Schlingen ziehen.
+Umschlag, in die Masche stechen, Umschlag, Schlinge holen (3 Schlingen auf der Nadel).
+Umschlag und durch alle 3 Schlingen ziehen.
+Umschlag und durch 2 Schlingen ziehen.
+Umschlag und durch die letzten 2 Schlingen ziehen.
+Wickle den Faden zweimal um zwei Finger, sodass ein Ring entsteht.
+Stich unter dem Ring ein, hol eine Schlinge und häkle 1 Luftmasche.
+Häkle die Maschen in den Ring und zieh dann am Fadenende, um ihn zu schließen.
+Stich in die nächste Masche und hol eine Schlinge.
+Stich in die folgende Masche und hol noch eine Schlinge (3 Schlingen auf der Nadel).

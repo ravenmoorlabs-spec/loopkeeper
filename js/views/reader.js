@@ -3,12 +3,12 @@
 // sayfa üstüne notlar, alttaki sıra sayacı (hatırlatmalar ve bağlı sayaçlarla senkron).
 import { getProject, putProject, prefs, uid } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, toast, sheet, confirmSheet, actionMenu, buzz } from '../ui.js';
+import { esc, $, $$, toast, sheet, confirmSheet, actionMenu, buzz, NEXT_KEYS, BACK_KEYS } from '../ui.js';
 import { normalize, nextAfter, hitsAt, restore } from '../counters.js';
 import { advanceRows } from '../rows.js';
 import { openPdf, renderPage, getFile, removePattern } from '../patterns.js';
 import { voiceButton } from './focus.js';
-import { t } from '../i18n.js';
+import { t, td } from '../i18n.js';
 import { startInk, drawInk } from './ink.js';
 import { isPro } from '../pro.js';
 
@@ -20,7 +20,7 @@ export async function renderReader(root, projectId, fileId) {
   const meta = p && normalize(p).patterns?.find(x => x.id === fileId);
   const file = meta && await getFile(fileId);
   if (!p || !meta || !file) { location.hash = `#/project/${projectId || ''}`; return; }
-  meta.markers ||= []; meta.ruler ||= { page: 1, y: .1, size: 'm', on: true };
+  meta.markers ||= []; meta.ruler ||= { page: 1, y: .1, size: 'm', on: true }; meta.col ||= { x: .5, on: false };
 
   let saveT;
   const save = (now) => { clearTimeout(saveT); saveT = setTimeout(() => putProject(p).catch(() => toast('Could not save')), now ? 0 : 400); };
@@ -101,7 +101,20 @@ export async function renderReader(root, projectId, fileId) {
   const pageEl = n => pagesEl.querySelector(`.rd-page[data-n="${n}"]`);
   const bandH = () => Math.round(SIZES[meta.ruler.size || 'm'] * zoom);
   function drawOverlay() {
-    $$('.rd-band, .rd-pin', pagesEl).forEach(x => x.remove());
+    $$('.rd-band, .rd-pin, .rd-col', pagesEl).forEach(x => x.remove());
+    // Dikey sütun işaretçisi (şemada hangi ilmekte olduğunu göstermek için), vurgulayıcıyla aynı sayfada
+    if (meta.col.on) {
+      const el = pageEl(meta.ruler.page) || pageEl(1);
+      if (el) {
+        const col = document.createElement('div');
+        col.className = 'rd-col';
+        col.style.width = Math.round(bandH() * .8) + 'px';
+        col.style.left = Math.round(meta.col.x * el.clientWidth - bandH() * .4) + 'px';
+        col.innerHTML = `<span class="rd-cgrip" aria-hidden="true" style="top:${Math.round(meta.ruler.y * el.clientHeight + bandH() / 2 - 14)}px"></span>`;
+        el.append(col);
+        bindColDrag(col, el);
+      }
+    }
     if (meta.ruler.on) {
       const el = pageEl(meta.ruler.page) || pageEl(1);
       if (el) {
@@ -118,7 +131,7 @@ export async function renderReader(root, projectId, fileId) {
       const el = pageEl(m.page); if (!el) return;
       const pin = document.createElement('button');
       pin.className = 'rd-pin'; pin.dataset.id = m.id; pin.textContent = i + 1;
-      pin.setAttribute('aria-label', 'Note: ' + m.text);
+      pin.setAttribute('aria-label', td('Note') + ': ' + td(m.text)); pin.setAttribute('translate', 'no');
       pin.style.left = (m.x * 100) + '%'; pin.style.top = (m.y * 100) + '%';
       el.append(pin);
     });
@@ -152,6 +165,23 @@ export async function renderReader(root, projectId, fileId) {
     const end = () => { if (!dragging) return; dragging = false; band.classList.remove('drag'); meta.ruler.y = band.offsetTop / el.clientHeight; save(); };
     band.addEventListener('pointerup', end); band.addEventListener('pointercancel', end);
   }
+
+  function bindColDrag(col, el) {
+    let sx = 0, sl = 0, dragging = false;
+    col.addEventListener('pointerdown', e => { dragging = true; sx = e.clientX; sl = col.offsetLeft; col.setPointerCapture(e.pointerId); col.classList.add('drag'); e.preventDefault(); e.stopPropagation(); });
+    col.addEventListener('pointermove', e => {
+      if (!dragging) return;
+      col.style.left = Math.max(-col.offsetWidth / 2, Math.min(el.clientWidth - col.offsetWidth / 2, sl + e.clientX - sx)) + 'px';
+    });
+    const end = () => { if (!dragging) return; dragging = false; col.classList.remove('drag'); meta.col.x = (col.offsetLeft + col.offsetWidth / 2) / el.clientWidth; save(); };
+    col.addEventListener('pointerup', end); col.addEventListener('pointercancel', end);
+    col.addEventListener('click', e => e.stopPropagation());
+  }
+  // Sütunu bir ilmek sağa/sola kaydır
+  const stepCol = dir => {
+    const el = pageEl(meta.ruler.page) || pageEl(1); if (!el || !meta.col.on) return;
+    meta.col.x = Math.max(0, Math.min(1, meta.col.x + dir * (bandH() * .8) / el.clientWidth)); drawOverlay(); save();
+  };
 
   // Sayfaya dokunma: not modundaysa not ekle, değilse vurgulayıcıyı oraya taşı
   let noteMode = false;
@@ -289,6 +319,10 @@ export async function renderReader(root, projectId, fileId) {
     { label: `Highlighter size: ${({ s: 'Small', m: 'Medium', l: 'Large' })[meta.ruler.size || 'm']}`, icon: 'edit', run: () => {
       const order = ['s', 'm', 'l']; meta.ruler.size = order[(order.indexOf(meta.ruler.size || 'm') + 1) % 3]; drawOverlay(); save(); toast('Highlighter size changed');
     } },
+    { label: meta.col.on ? 'Column marker: on' : 'Column marker: off', icon: 'columns', run: () => {
+      meta.col.on = !meta.col.on; drawOverlay(); save();
+      toast(meta.col.on ? 'Drag the column marker to the stitch you are working' : 'Column marker hidden');
+    } },
     { label: meta.follow ? 'Highlighter follows rows: on' : 'Highlighter follows rows: off', icon: 'link', run: () => {
       meta.follow = !meta.follow; save(); toast(meta.follow ? 'Highlighter moves with each row' : 'Highlighter stays put');
     } },
@@ -337,7 +371,18 @@ export async function renderReader(root, projectId, fileId) {
   // Kaldığın satıra git
   requestAnimationFrame(() => { const b = $('.rd-band', pagesEl); if (b) scroll.scrollTop = b.offsetTop + b.parentElement.offsetTop - scroll.clientHeight / 3; });
 
+  // Bluetooth kumanda / klavye: ileri-geri = sıra, sağ-sol oklar = sütun işaretçisi açıksa bir ilmek kaydır
+  const onKey = e => {
+    if (document.querySelector('.scrim, .ink-bar') || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    if (e.repeat || ((e.key === ' ' || e.key === 'Enter') && e.target.closest?.('button, a'))) return;
+    if (meta.col.on && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); stepCol(e.key === 'ArrowRight' ? 1 : -1); return; }
+    if (NEXT_KEYS.has(e.key)) { e.preventDefault(); $('#plus', root)?.click(); }
+    else if (BACK_KEYS.has(e.key)) { e.preventDefault(); $('#minus', root)?.click(); }
+  };
+  document.addEventListener('keydown', onKey);
+
   return () => {
+    document.removeEventListener('keydown', onKey);
     clearTimeout(saveT); putProject(p).catch(() => {}); stopMic();
     io?.disconnect(); ro.disconnect(); scroll.removeEventListener('scroll', onScroll);
     document.removeEventListener('visibilitychange', onVis); try { lock?.release(); } catch (e) {}

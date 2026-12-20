@@ -903,3 +903,120 @@ Tieni traccia di ogni gomitolo e usa campione, aumenti/diminuzioni, sostituzione
 Puoi anche scorrere a sinistra o a destra per cambiare sezione.
 Stima basata su {a} maglie e {b} ferri ogni 10 cm, circa {c} cm di filato per maglia, più un 10% in più.
 Stima basata su {a} maglie e {b} ferri ogni 4 pollici, circa {c} pollici di filato per maglia, più un 10% in più.
+Condividi la scheda del progetto
+Finito! Ottimo lavoro
+Aggiorna la tua scorta con il filato usato in questo progetto:
+Aggiorna scorta
+Scorta aggiornata: 1 filato
+Scorta aggiornata: {a} filati
+Preparo la scheda…
+Scheda salvata nei download
+Creato con Loopkeeper
+tempo di lavoro
+Aggiungi uno schema scritto
+Incolla il testo e spunta ogni passaggio man mano.
+Tutti i passaggi completati!
+Passaggio {a} di {b}
+Modifica schema scritto
+Schema scritto
+Incolla il testo dello schema. Ogni riga diventa un passaggio da spuntare.
+Nome dello schema
+Giro 1: 21 cat, mb nella 2ª cat dall’uncinetto…
+Prendi il testo dal mio PDF
+Lettura del PDF…
+Nessun testo trovato in questo PDF. Potrebbe essere una scansione; prova a scrivere o incollare il testo.
+Scegli un PDF
+Prima incolla o scrivi lo schema
+Ogni passaggio aggiunge anche un ferro al contatore
+Passaggio precedente
+Passaggio fatto
+Modifica testo
+Ricomincia dal passaggio 1
+Ricominciare?
+Tutti i passaggi verranno deselezionati. Il contatore resta invariato.
+Ricomincia
+Rimuovi schema scritto
+Il testo e i tuoi progressi verranno rimossi.
+Aggiungi un link allo schema
+Salva la pagina web o il video dello schema per aprirlo da qui.
+Nome (facoltativo)
+Salva link
+Inserisci un indirizzo web, ad es. ravelry.com/patterns/…
+Link salvato
+Link dello schema
+Aggiungi a Loopkeeper
+A quale progetto aggiungerlo?
+Schema PDF
+Schema in foto
+{a} file
+Tieni una copia al sicuro, ad esempio su Google Drive, per ripristinarla su un nuovo telefono.
+Invia a Google Drive o a un’altra app
+Scegli Drive, email o una chat nel menu di condivisione
+Salva su questo telefono
+Va nella cartella Download
+Ultimo backup: {x}
+Fai il backup dei tuoi progetti
+Il tuo ultimo backup ha più di 2 settimane.
+Tieni una copia su Google Drive nel caso perdessi o cambiassi telefono.
+Backup
+Ricordamelo più tardi
+Segnacolonna: attivo
+Segnacolonna: disattivo
+Trascina il segnacolonna sulla maglia che stai lavorando
+Segnacolonna nascosto
+Filtra per tag
+Guida ai punti
+Le basi di maglia e uncinetto passo dopo passo, con video
+Guarda un video
+tutorial maglia
+tutorial uncinetto
+Avvio a coda lunga
+Maglia diritta (k)
+Maglia rovescia (p)
+Due maglie insieme a diritto (k2tog)
+Passa, passa, lavora (ssk)
+Gettato (yo)
+Chiusura delle maglie
+Nodo scorsoio
+Catenella (ch)
+Maglia bassissima (sl st)
+Maglia bassa (sc)
+Mezza maglia alta (hdc)
+Maglia alta (dc)
+Anello magico
+Diminuzione a maglia bassa (sc2tog)
+Fai un nodo scorsoio sul ferro lasciando una coda di circa 3 volte la larghezza del lavoro.
+Tieni la coda sul pollice e il filo di lavoro sull’indice.
+Passa nell’asola del pollice, prendi il filo dall’indice e tiralo attraverso.
+Lascia l’asola del pollice e stringi leggermente. Ripeti per ogni maglia.
+Con il filo dietro, inserisci il ferro destro da davanti a dietro nella prima maglia.
+Avvolgi il filo intorno al ferro destro in senso antiorario.
+Tira la nuova asola e fai scivolare la vecchia maglia dal ferro sinistro.
+Con il filo davanti, inserisci il ferro destro da dietro a davanti nella prima maglia.
+Spingi la nuova asola indietro e fai scivolare la vecchia maglia dal ferro sinistro.
+Inserisci il ferro destro a diritto nelle due maglie successive insieme.
+Lavorale insieme come una maglia. Questa diminuzione pende a destra.
+Passa due maglie a diritto, una alla volta, sul ferro destro.
+Inserisci il ferro sinistro davanti a entrambe e lavorale insieme. Questa diminuzione pende a sinistra.
+Porta il filo davanti tra i ferri.
+Lavora la maglia successiva. Il filo passa sopra il ferro e crea una nuova maglia con un piccolo foro.
+Lavora due maglie.
+Solleva la prima maglia sopra la seconda e falla uscire dal ferro.
+Lavora un’altra maglia e ripeti. Alla fine taglia il filo e fallo passare nell’ultima maglia.
+Fai un’asola in modo che la coda passi sopra il filo di lavoro.
+Tira il filo di lavoro attraverso l’asola con l’uncinetto e stringi.
+Con un’asola sull’uncinetto, fai un gettato.
+Tiralo attraverso l’asola sull’uncinetto. Ecco una catenella.
+Inserisci l’uncinetto nella maglia.
+Fai un gettato e tiralo in un colpo solo attraverso la maglia e l’asola sull’uncinetto.
+Inserisci l’uncinetto nella maglia, gettato ed estrai un’asola (2 asole sull’uncinetto).
+Gettato e tira attraverso entrambe le asole.
+Gettato, inserisci l’uncinetto nella maglia, gettato ed estrai un’asola (3 asole).
+Gettato e tira attraverso tutte e 3 le asole.
+Gettato e tira attraverso 2 asole.
+Gettato e tira attraverso le ultime 2 asole.
+Avvolgi il filo due volte intorno a due dita per formare un anello.
+Inserisci l’uncinetto sotto l’anello, estrai un’asola e fai 1 catenella.
+Lavora le maglie nell’anello, poi tira la coda per chiuderlo.
+Inserisci l’uncinetto nella maglia successiva ed estrai un’asola.
+Inserisci l’uncinetto nella maglia dopo ed estrai un’altra asola (3 asole sull’uncinetto).

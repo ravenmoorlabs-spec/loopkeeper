@@ -903,3 +903,120 @@ Håll koll på varje nystan, plus stickfasthet, ökning/minskning, garnbyte och 
 Du kan också svepa åt vänster eller höger för att byta avsnitt.
 Beräknat på {a} maskor och {b} varv per 10 cm, cirka {c} cm garn per maska, plus 10 % extra.
 Beräknat på {a} maskor och {b} varv per 4 tum, cirka {c} tum garn per maska, plus 10 % extra.
+Dela projektkort
+Klart! Bra jobbat
+Uppdatera ditt garnlager med garnet som projektet använde:
+Uppdatera garnlager
+Garnlager uppdaterat: 1 garn
+Garnlager uppdaterat: {a} garner
+Förbereder ditt kort…
+Kortet har sparats i dina hämtade filer
+Gjord med Loopkeeper
+tid
+Lägg till ett skrivet mönster
+Klistra in texten och bocka av varje steg medan du arbetar.
+Alla steg klara!
+Steg {a} av {b}
+Redigera skrivet mönster
+Skrivet mönster
+Klistra in mönstertexten. Varje rad blir ett steg du kan bocka av.
+Mönstrets namn
+Varv 1: 21 lm, fm i 2:a lm från nålen…
+Hämta texten från min PDF
+Läser PDF:en…
+Ingen text hittades i PDF:en. Den kan vara skannad; skriv eller klistra in texten.
+Välj en PDF
+Klistra in eller skriv mönstret först
+Varje steg lägger även till ett varv i räknaren
+Föregående steg
+Steg klart
+Redigera text
+Börja om från steg 1
+Börja om?
+Alla steg avbockas. Varvräknaren förblir densamma.
+Börja om
+Ta bort skrivet mönster
+Texten och dina framsteg tas bort.
+Lägg till en mönsterlänk
+Spara en mönstersida eller video och öppna den härifrån.
+Namn (valfritt)
+Spara länk
+Ange en webbadress, t.ex. ravelry.com/patterns/…
+Länk sparad
+Mönsterlänk
+Lägg till i Loopkeeper
+Vilket projekt ska det läggas till i?
+PDF-mönster
+Fotomönster
+{a} filer
+Spara en kopia på ett säkert ställe, som Google Drive, så att du kan återställa den på en ny telefon.
+Skicka till Google Drive eller en annan app
+Välj Drive, e-post eller en chatt i delningsmenyn
+Spara på den här telefonen
+Hamnar i mappen Hämtade filer
+Senaste säkerhetskopia: {x}
+Säkerhetskopiera dina projekt
+Din senaste säkerhetskopia är över 2 veckor gammal.
+Ha en kopia i Google Drive ifall du tappar bort eller byter telefon.
+Säkerhetskopiera
+Påminn mig senare
+Kolumnmarkör: på
+Kolumnmarkör: av
+Dra kolumnmarkören till maskan du arbetar med
+Kolumnmarkör dold
+Filtrera efter tagg
+Maskguide
+Grunderna i stickning och virkning steg för steg, med videor
+Titta på en video
+stickning instruktion
+virkning instruktion
+Långsvansuppläggning
+Rät maska (k)
+Avig maska (p)
+Två räta tillsammans (k2tog)
+Lyft, lyft, sticka (ssk)
+Omslag (yo)
+Avmaskning
+Löpknut
+Luftmaska (ch)
+Smygmaska (sl st)
+Fast maska (sc)
+Halvstolpe (hdc)
+Stolpe (dc)
+Magisk ring
+Fastmaskeminskning (sc2tog)
+Gör en löpknut på stickan och lämna en svans på ungefär 3 gånger arbetets bredd.
+Håll svansen över tummen och arbetsgarnet över pekfingret.
+Gå upp genom tumöglan, hämta garnet från pekfingret och dra igenom.
+Släpp tumöglan och dra åt försiktigt. Upprepa för varje maska.
+Med garnet bakom sticker du in högra stickan framifrån och bakåt i första maskan.
+Linda garnet runt högra stickan moturs.
+Dra igenom den nya öglan och låt den gamla maskan glida av vänstra stickan.
+Med garnet framför sticker du in högra stickan bakifrån och framåt i första maskan.
+Skjut tillbaka den nya öglan och låt den gamla maskan glida av vänstra stickan.
+Stick in högra stickan som för rät maska i de två nästa maskorna samtidigt.
+Sticka ihop dem som en maska. Minskningen lutar åt höger.
+Lyft två maskor som för rät, en i taget, till högra stickan.
+Stick in vänstra stickan framifrån i båda och sticka ihop dem. Minskningen lutar åt vänster.
+För garnet framåt mellan stickorna.
+Sticka nästa maska. Garnet går över stickan och bildar en ny maska med ett litet hål.
+Sticka två maskor.
+Lyft första maskan över den andra och av stickan.
+Sticka en maska till och upprepa. Klipp till sist garnet och dra det genom sista maskan.
+Gör en ögla så att svansen korsar över arbetsgarnet.
+Dra arbetsgarnet genom öglan med virknålen och dra åt.
+Med en ögla på nålen gör du ett omslag.
+Dra det genom öglan på nålen. Det är en luftmaska.
+Stick in nålen i maskan.
+Gör ett omslag och dra igenom både maskan och öglan på nålen i ett drag.
+Stick in nålen i maskan, gör ett omslag och dra upp en ögla (2 öglor på nålen).
+Gör ett omslag och dra igenom båda öglorna.
+Omslag, stick in nålen i maskan, omslag och dra upp en ögla (3 öglor).
+Gör ett omslag och dra igenom alla 3 öglorna.
+Gör ett omslag och dra igenom 2 öglor.
+Gör ett omslag och dra igenom de sista 2 öglorna.
+Linda garnet två gånger runt två fingrar så att det bildas en ring.
+Stick in nålen under ringen, dra upp en ögla och virka 1 luftmaska.
+Virka maskorna i ringen och dra sedan i svansen för att stänga den.
+Stick in nålen i nästa maska och dra upp en ögla.
+Stick in nålen i följande maska och dra upp en ögla till (3 öglor på nålen).

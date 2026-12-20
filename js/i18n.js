@@ -105,6 +105,8 @@ export function tr(s) {
 // Ekrandaki metin zaten seçili dildeyse (td() ile çevrilmiş ya da daha önce çevrilmiş) dokunma.
 // Örn. Hollandaca "Open een garen…" İngilizce "Open {x}" kalıbına benzediği için bozuluyordu.
 const trDom = s => already.has(norm(s)) ? null : tr(s);
+// Metin düğümünü çevir; baştaki/sondaki boşluklar korunur (ortadaki bölünmez boşluk vb. değiştirmeyi bozmasın)
+const setText = (n, v) => { const m = n.nodeValue.match(/^(\s*)[\s\S]*?(\s*)$/); n.nodeValue = m[1] + v + m[2]; };
 const skip = el => !el || el.closest?.('[translate="no"], script, style, .rd-pages');
 const skipText = el => !el || el.closest?.('[translate="no"], script, style, textarea, svg, .rd-pages');
 function richKey(el) {
@@ -114,7 +116,7 @@ function richKey(el) {
 }
 function translateTree(root) {
   if (!root || skip(root.nodeType === 1 ? root : root.parentElement)) return;
-  if (root.nodeType === 3) { if (skipText(root.parentElement)) return; const v = trDom(root.nodeValue); if (v != null) root.nodeValue = root.nodeValue.replace(norm(root.nodeValue), v); return; }
+  if (root.nodeType === 3) { if (skipText(root.parentElement)) return; const v = trDom(root.nodeValue); if (v != null) setText(root, v); return; }
   if (root.nodeType !== 1) return;
   const els = [root, ...root.querySelectorAll('*')];
   const done = new Set();
@@ -134,7 +136,7 @@ function translateTree(root) {
   const texts = []; while (w.nextNode()) texts.push(w.currentNode);
   for (const n of texts) {
     if ([...done].some(d => d.contains(n)) || skipText(n.parentElement)) continue;
-    const v = trDom(n.nodeValue); if (v != null) n.nodeValue = n.nodeValue.replace(norm(n.nodeValue), v);
+    const v = trDom(n.nodeValue); if (v != null) setText(n, v);
   }
 }
 

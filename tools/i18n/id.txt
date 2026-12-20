@@ -903,3 +903,120 @@ Lacak setiap gulungan, plus alat ukuran rajutan, tambah/kurang, pengganti benang
 Kamu juga bisa menggeser ke kiri atau kanan untuk berpindah bagian.
 Diperkirakan dari {a} tusuk dan {b} baris per 10 cm, sekitar {c} cm benang per tusuk, ditambah 10% cadangan.
 Diperkirakan dari {a} tusuk dan {b} baris per 4 inci, sekitar {c} inci benang per tusuk, ditambah 10% cadangan.
+Bagikan kartu proyek
+Selesai! Kerja bagus
+Perbarui stokmu dengan benang yang dipakai proyek ini:
+Perbarui stok
+Stok diperbarui: 1 benang
+Stok diperbarui: {a} benang
+Menyiapkan kartumu…
+Kartu disimpan ke unduhan
+Dibuat dengan Loopkeeper
+waktu merajut
+Tambahkan pola tertulis
+Tempel teksnya dan centang setiap langkah sambil jalan.
+Semua langkah selesai!
+Langkah {a} dari {b}
+Edit pola tertulis
+Pola tertulis
+Tempel teks pola. Setiap baris menjadi langkah yang bisa dicentang.
+Nama pola
+Baris 1: 21 rantai, sc di rantai ke-2 dari hakpen…
+Ambil teks dari PDF-ku
+Membaca PDF…
+Tidak ada teks di PDF ini. Mungkin hasil pindaian; coba ketik atau tempel teksnya.
+Pilih PDF
+Tempel atau ketik polanya dulu
+Setiap langkah juga menambah satu baris di penghitung
+Langkah sebelumnya
+Langkah selesai
+Edit teks
+Mulai lagi dari langkah 1
+Mulai lagi?
+Semua centang akan dihapus. Penghitung baris tetap sama.
+Mulai lagi
+Hapus pola tertulis
+Teks dan progresmu akan dihapus.
+Tambahkan tautan pola
+Simpan halaman web atau video pola untuk dibuka dari sini.
+Nama (opsional)
+Simpan tautan
+Masukkan alamat web, misalnya ravelry.com/patterns/…
+Tautan disimpan
+Tautan pola
+Tambahkan ke Loopkeeper
+Tambahkan ke proyek mana?
+Pola PDF
+Pola foto
+{a} file
+Simpan salinan di tempat aman, seperti Google Drive, agar bisa dipulihkan di ponsel baru.
+Kirim ke Google Drive atau aplikasi lain
+Pilih Drive, email, atau chat di menu bagikan
+Simpan ke ponsel ini
+Masuk ke folder Unduhan
+Cadangan terakhir: {x}
+Cadangkan proyekmu
+Cadangan terakhirmu sudah lebih dari 2 minggu.
+Simpan salinan di Google Drive kalau ponselmu hilang atau ganti.
+Cadangkan
+Ingatkan nanti
+Penanda kolom: aktif
+Penanda kolom: nonaktif
+Geser penanda kolom ke tusukan yang sedang kamu kerjakan
+Penanda kolom disembunyikan
+Saring menurut tag
+Panduan tusukan
+Dasar merajut dan merenda langkah demi langkah, dengan video
+Tonton video
+tutorial merajut
+tutorial merenda
+Cast on ekor panjang
+Tusuk rajut (k)
+Tusuk purl (p)
+Rajut dua bersama (k2tog)
+Selip, selip, rajut (ssk)
+Lilitkan benang (yo)
+Mematikan jahitan
+Simpul hidup
+Rantai (ch)
+Tusuk selip (sl st)
+Tusuk tunggal (sc)
+Tusuk setengah ganda (hdc)
+Tusuk ganda (dc)
+Lingkaran ajaib
+Pengurangan tusuk tunggal (sc2tog)
+Buat simpul hidup di jarum, sisakan ekor sekitar 3 kali lebar rajutan.
+Pegang ekor benang di ibu jari dan benang kerja di jari telunjuk.
+Masukkan jarum ke lingkaran ibu jari, ambil benang dari telunjuk, lalu tarik.
+Lepaskan lingkaran ibu jari lalu kencangkan perlahan. Ulangi untuk setiap tusukan.
+Dengan benang di belakang, tusukkan jarum kanan dari depan ke belakang ke tusukan pertama.
+Lilitkan benang ke jarum kanan berlawanan arah jarum jam.
+Tarik lingkaran baru dan lepaskan tusukan lama dari jarum kiri.
+Dengan benang di depan, tusukkan jarum kanan dari belakang ke depan ke tusukan pertama.
+Dorong lingkaran baru ke belakang dan lepaskan tusukan lama dari jarum kiri.
+Tusukkan jarum kanan seperti merajut ke dua tusukan berikutnya sekaligus.
+Rajut keduanya bersama sebagai satu tusukan. Pengurangan ini miring ke kanan.
+Selipkan dua tusukan seperti merajut, satu per satu, ke jarum kanan.
+Masukkan jarum kiri ke bagian depan keduanya lalu rajut bersama. Pengurangan ini miring ke kiri.
+Bawa benang ke depan di antara kedua jarum.
+Rajut tusukan berikutnya. Benang melewati jarum dan membuat tusukan baru dengan lubang kecil.
+Rajut dua tusukan.
+Angkat tusukan pertama melewati tusukan kedua dan lepaskan dari jarum.
+Rajut satu tusukan lagi dan ulangi. Di akhir, potong benang dan tarik lewat tusukan terakhir.
+Buat lingkaran sehingga ekor benang menyilang di atas benang kerja.
+Tarik benang kerja melalui lingkaran dengan hakpen, lalu kencangkan.
+Dengan satu lingkaran di hakpen, lilitkan benang ke hakpen.
+Tarik melalui lingkaran di hakpen. Itu satu rantai.
+Tusukkan hakpen ke tusukan.
+Lilitkan benang lalu tarik sekaligus melalui tusukan dan lingkaran di hakpen.
+Tusukkan hakpen ke tusukan, lilitkan benang, tarik satu lingkaran (2 lingkaran di hakpen).
+Lilitkan benang dan tarik melalui kedua lingkaran.
+Lilitkan benang, tusukkan ke tusukan, lilit lagi dan tarik satu lingkaran (3 lingkaran).
+Lilitkan benang dan tarik melalui ketiga lingkaran.
+Lilitkan benang dan tarik melalui 2 lingkaran.
+Lilitkan benang dan tarik melalui 2 lingkaran terakhir.
+Lilitkan benang dua kali di dua jari untuk membuat lingkaran.
+Tusukkan hakpen ke bawah lingkaran, tarik satu lingkaran lalu buat 1 rantai.
+Kerjakan tusukan ke dalam lingkaran, lalu tarik ekor benang untuk menutupnya.
+Tusukkan hakpen ke tusukan berikutnya dan tarik satu lingkaran.
+Tusukkan ke tusukan berikutnya lagi dan tarik lingkaran lain (3 lingkaran di hakpen).

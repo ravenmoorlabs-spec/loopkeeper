@@ -903,3 +903,120 @@ Suis chaque pelote et utilise les outils d’échantillon, augmentations/diminut
 Tu peux aussi balayer vers la gauche ou la droite pour changer de section.
 Estimation basée sur {a} mailles et {b} rangs pour 10 cm, environ {c} cm de fil par maille, plus 10 % de marge.
 Estimation basée sur {a} mailles et {b} rangs pour 4 pouces, environ {c} pouces de fil par maille, plus 10 % de marge.
+Partager la carte du projet
+Terminé ! Bravo
+Mets à jour ton stock avec le fil utilisé pour ce projet :
+Mettre à jour le stock
+Stock mis à jour : 1 fil
+Stock mis à jour : {a} fils
+Préparation de ta carte…
+Carte enregistrée dans tes téléchargements
+Fait avec Loopkeeper
+temps de création
+Ajouter un modèle écrit
+Colle le texte et coche chaque étape au fur et à mesure.
+Toutes les étapes sont faites !
+Étape {a} sur {b}
+Modifier le modèle écrit
+Modèle écrit
+Colle le texte du modèle. Chaque ligne devient une étape à cocher.
+Nom du modèle
+Rang 1 : 21 ml, ms dans la 2e ml à partir du crochet…
+Récupérer le texte de mon PDF
+Lecture du PDF…
+Aucun texte trouvé dans ce PDF. C’est peut-être un scan ; essaie de taper ou coller le texte.
+Choisis un PDF
+Colle ou tape d’abord le modèle
+Chaque étape ajoute aussi un rang au compteur
+Étape précédente
+Étape faite
+Modifier le texte
+Recommencer à l’étape 1
+Recommencer ?
+Toutes les étapes seront décochées. Ton compteur de rangs ne change pas.
+Recommencer
+Supprimer le modèle écrit
+Le texte et ta progression seront supprimés.
+Ajouter un lien vers un modèle
+Enregistre la page web ou la vidéo d’un modèle pour l’ouvrir d’ici.
+Nom (facultatif)
+Enregistrer le lien
+Saisis une adresse web, comme ravelry.com/patterns/…
+Lien enregistré
+Lien du modèle
+Ajouter à Loopkeeper
+À quel projet l’ajouter ?
+Modèle PDF
+Modèle en photo
+{a} fichiers
+Garde une copie en lieu sûr, comme Google Drive, pour la restaurer sur un nouveau téléphone.
+Envoyer vers Google Drive ou une autre app
+Choisis Drive, e-mail ou une discussion dans le menu de partage
+Enregistrer sur ce téléphone
+Va dans le dossier Téléchargements
+Dernière sauvegarde : {x}
+Sauvegarde tes projets
+Ta dernière sauvegarde date de plus de 2 semaines.
+Garde une copie sur Google Drive au cas où tu perdrais ou changerais de téléphone.
+Sauvegarder
+Me le rappeler plus tard
+Repère de colonne : activé
+Repère de colonne : désactivé
+Fais glisser le repère de colonne sur la maille en cours
+Repère de colonne masqué
+Filtrer par étiquette
+Guide des points
+Les bases du tricot et du crochet pas à pas, avec vidéos
+Voir une vidéo
+tuto tricot
+tuto crochet
+Montage à l’italienne (long-tail)
+Maille endroit (k)
+Maille envers (p)
+Deux mailles ensemble à l’endroit (k2tog)
+Glisser, glisser, tricoter (ssk)
+Jeté (yo)
+Rabattre les mailles
+Nœud coulant
+Maille en l’air (ch)
+Maille coulée (sl st)
+Maille serrée (sc)
+Demi-bride (hdc)
+Bride (dc)
+Cercle magique
+Diminution en maille serrée (sc2tog)
+Fais un nœud coulant sur l’aiguille en laissant une queue d’environ 3 fois la largeur de l’ouvrage.
+Tiens la queue sur le pouce et le fil de travail sur l’index.
+Passe par la boucle du pouce, attrape le fil de l’index et ramène-le.
+Lâche la boucle du pouce et resserre doucement. Répète pour chaque maille.
+Fil derrière, pique l’aiguille droite d’avant en arrière dans la première maille.
+Enroule le fil autour de l’aiguille droite dans le sens inverse des aiguilles d’une montre.
+Ramène la nouvelle boucle et fais glisser l’ancienne maille hors de l’aiguille gauche.
+Fil devant, pique l’aiguille droite d’arrière en avant dans la première maille.
+Repousse la nouvelle boucle vers l’arrière et fais glisser l’ancienne maille hors de l’aiguille gauche.
+Pique l’aiguille droite à l’endroit dans les deux mailles suivantes à la fois.
+Tricote-les ensemble comme une seule maille. Cette diminution penche à droite.
+Glisse deux mailles à l’endroit, une à une, sur l’aiguille droite.
+Pique l’aiguille gauche dans le brin avant des deux et tricote-les ensemble. Cette diminution penche à gauche.
+Passe le fil devant entre les aiguilles.
+Tricote la maille suivante. Le fil passe sur l’aiguille et crée une nouvelle maille avec un petit trou.
+Tricote deux mailles.
+Passe la première maille par-dessus la seconde et hors de l’aiguille.
+Tricote une maille de plus et répète. À la fin, coupe le fil et passe-le dans la dernière maille.
+Forme une boucle en faisant passer la queue par-dessus le fil de travail.
+Tire le fil de travail dans la boucle avec le crochet et serre.
+Avec une boucle sur le crochet, fais un jeté.
+Tire-le à travers la boucle du crochet. Voilà une maille en l’air.
+Pique le crochet dans la maille.
+Fais un jeté et tire-le d’un coup à travers la maille et la boucle du crochet.
+Pique dans la maille, fais un jeté et ramène une boucle (2 boucles sur le crochet).
+Fais un jeté et tire à travers les deux boucles.
+Fais un jeté, pique dans la maille, fais un jeté et ramène une boucle (3 boucles).
+Fais un jeté et tire à travers les 3 boucles.
+Fais un jeté et tire à travers 2 boucles.
+Fais un jeté et tire à travers les 2 dernières boucles.
+Enroule le fil deux fois autour de deux doigts pour former un anneau.
+Pique sous l’anneau, ramène une boucle et fais 1 maille en l’air.
+Crochète les mailles dans l’anneau, puis tire sur la queue pour le fermer.
+Pique dans la maille suivante et ramène une boucle.
+Pique dans la maille d’après et ramène une autre boucle (3 boucles sur le crochet).

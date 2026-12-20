@@ -2,7 +2,7 @@ import { maybeTour } from '../tour.js';
 // SEKME: SAYAÇ — ana sıra sayacı, hatırlatmalar, ek sayaçlar, ilmek sayacı, çalışma süresi.
 import { prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz, tip } from '../ui.js';
+import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz, tip, NEXT_KEYS, BACK_KEYS } from '../ui.js';
 import { totalTime, progress, touch } from '../model.js';
 import { logActivity } from '../stats.js';
 import { advanceRows } from '../rows.js';
@@ -313,5 +313,13 @@ export function paneCounter(pane, p, save) {
 
   drawAll(); tick();
   maybeTour('counter', pane);
-  return () => { clearInterval(iv); release(); stopMic(); document.removeEventListener('visibilitychange', onVis); };
+  // Bluetooth kumanda / klavye ile sayma: ileri = +1 sıra, geri = geri al
+  const onKey = e => {
+    if (document.querySelector('.scrim, .focus, .tour') || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    if (e.repeat || ((e.key === ' ' || e.key === 'Enter') && e.target.closest?.('button, a'))) return;
+    if (NEXT_KEYS.has(e.key)) { e.preventDefault(); moveRows(1); }
+    else if (BACK_KEYS.has(e.key)) { e.preventDefault(); if (!$('#undo', pane).disabled) $('#undo', pane).click(); }
+  };
+  document.addEventListener('keydown', onKey);
+  return () => { clearInterval(iv); release(); stopMic(); document.removeEventListener('visibilitychange', onVis); document.removeEventListener('keydown', onKey); };
 }

@@ -903,3 +903,120 @@ Controla cada ovillo y usa las herramientas de muestra, aumentos/disminuciones, 
 También puedes deslizar a la izquierda o a la derecha para cambiar de sección.
 Calculado con {a} puntos y {b} vueltas por 10 cm, unos {c} cm de lana por punto, más un 10 % extra.
 Calculado con {a} puntos y {b} vueltas por 4 pulgadas, unas {c} pulgadas de lana por punto, más un 10 % extra.
+Compartir tarjeta del proyecto
+¡Terminado! Buen trabajo
+Actualiza tu alijo con la lana que usó este proyecto:
+Actualizar alijo
+Alijo actualizado: 1 lana
+Alijo actualizado: {a} lanas
+Preparando tu tarjeta…
+Tarjeta guardada en tus descargas
+Hecho con Loopkeeper
+tiempo tejiendo
+Añadir un patrón escrito
+Pega el texto y marca cada paso a medida que avanzas.
+¡Todos los pasos hechos!
+Paso {a} de {b}
+Editar patrón escrito
+Patrón escrito
+Pega el texto del patrón. Cada línea será un paso que puedes marcar.
+Nombre del patrón
+Vuelta 1: 21 cad, pb en la 2.ª cad desde el ganchillo…
+Obtener el texto de mi PDF
+Leyendo el PDF…
+No se encontró texto en este PDF. Puede ser un escaneo; prueba a escribir o pegar el texto.
+Elige un PDF
+Primero pega o escribe el patrón
+Cada paso también suma una vuelta al contador
+Paso anterior
+Paso hecho
+Editar texto
+Empezar de nuevo desde el paso 1
+¿Empezar de nuevo?
+Se desmarcarán todos los pasos. Tu contador de vueltas no cambia.
+Empezar de nuevo
+Quitar patrón escrito
+Se quitarán el texto y tu progreso.
+Añadir un enlace al patrón
+Guarda la página o el vídeo del patrón para abrirlo desde aquí.
+Nombre (opcional)
+Guardar enlace
+Escribe una dirección web, como ravelry.com/patterns/…
+Enlace guardado
+Enlace del patrón
+Añadir a Loopkeeper
+¿A qué proyecto lo añades?
+Patrón en PDF
+Patrón en foto
+{a} archivos
+Guarda una copia en un lugar seguro, como Google Drive, para restaurarla en un móvil nuevo.
+Enviar a Google Drive u otra app
+Elige Drive, correo o un chat en el menú de compartir
+Guardar en este móvil
+Se guarda en la carpeta Descargas
+Última copia: {x}
+Haz una copia de tus proyectos
+Tu última copia tiene más de 2 semanas.
+Guarda una copia en Google Drive por si pierdes o cambias de móvil.
+Hacer copia
+Recordármelo más tarde
+Marcador de columna: activado
+Marcador de columna: desactivado
+Arrastra el marcador de columna al punto que estás tejiendo
+Marcador de columna oculto
+Filtrar por etiqueta
+Guía de puntos
+Lo básico de punto y ganchillo paso a paso, con vídeos
+Ver un vídeo
+tutorial punto dos agujas
+tutorial ganchillo
+Montaje de cola larga
+Punto del derecho (k)
+Punto del revés (p)
+Dos puntos juntos del derecho (k2tog)
+Deslizar, deslizar, tejer (ssk)
+Lazada (yo)
+Cerrar puntos
+Nudo corredizo
+Cadeneta (ch)
+Punto enano (sl st)
+Punto bajo (sc)
+Media vareta (hdc)
+Vareta (dc)
+Anillo mágico
+Disminución de punto bajo (sc2tog)
+Haz un nudo corredizo en la aguja y deja una cola de unas 3 veces el ancho de la pieza.
+Pasa la cola por el pulgar y la hebra de trabajo por el índice.
+Sube por el lazo del pulgar, toma la hebra del índice y pásala.
+Suelta el lazo del pulgar y ajusta suavemente. Repite para cada punto.
+Con la hebra detrás, introduce la aguja derecha de delante hacia atrás en el primer punto.
+Enrolla la hebra en la aguja derecha en sentido antihorario.
+Saca el nuevo lazo y deja caer el punto viejo de la aguja izquierda.
+Con la hebra delante, introduce la aguja derecha de atrás hacia delante en el primer punto.
+Empuja el nuevo lazo hacia atrás y deja caer el punto viejo de la aguja izquierda.
+Introduce la aguja derecha como para tejer del derecho en los dos puntos siguientes a la vez.
+Tejelos juntos como un solo punto. Esta disminución se inclina a la derecha.
+Desliza dos puntos como para tejer del derecho, uno a uno, a la aguja derecha.
+Introduce la aguja izquierda por delante de ambos y téjelos juntos. Esta disminución se inclina a la izquierda.
+Pasa la hebra hacia delante entre las agujas.
+Teje el siguiente punto. La hebra pasa sobre la aguja y forma un punto nuevo con un pequeño agujero.
+Teje dos puntos.
+Pasa el primer punto por encima del segundo y sácalo de la aguja.
+Teje un punto más y repite. Al final, corta la hebra y pásala por el último punto.
+Haz un lazo de forma que la cola cruce sobre la hebra de trabajo.
+Saca la hebra de trabajo por el lazo con el ganchillo y ajusta.
+Con un lazo en el ganchillo, echa hebra sobre el ganchillo.
+Pásala por el lazo del ganchillo. Eso es una cadeneta.
+Introduce el ganchillo en el punto.
+Echa hebra y pásala a la vez por el punto y por el lazo del ganchillo.
+Introduce el ganchillo en el punto, echa hebra y saca un lazo (2 lazos en el ganchillo).
+Echa hebra y pásala por los dos lazos.
+Echa hebra, introduce el ganchillo en el punto, echa hebra y saca un lazo (3 lazos).
+Echa hebra y pásala por los 3 lazos.
+Echa hebra y pásala por 2 lazos.
+Echa hebra y pásala por los 2 últimos lazos.
+Enrolla la hebra dos veces alrededor de dos dedos para formar un anillo.
+Mete el ganchillo bajo el anillo, saca un lazo y haz 1 cadeneta.
+Teje los puntos dentro del anillo y luego tira de la cola para cerrarlo.
+Introduce el ganchillo en el punto siguiente y saca un lazo.
+Introduce el ganchillo en el punto siguiente y saca otro lazo (3 lazos en el ganchillo).

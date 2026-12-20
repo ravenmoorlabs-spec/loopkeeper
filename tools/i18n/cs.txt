@@ -903,3 +903,120 @@ Evidujte každé klubko a používejte nástroje na vzorek, přidávání/ubír�
 Mezi sekcemi můžete přepínat také přejetím prstem doleva nebo doprava.
 Odhad vychází z {a} ok a {b} řad na 10 cm, asi {c} cm příze na oko, plus 10 % navíc.
 Odhad vychází z {a} ok a {b} řad na 4 palce, asi {c} palce příze na oko, plus 10 % navíc.
+Sdílet kartu projektu
+Hotovo! Skvělá práce
+Odečtěte ze zásoby přízi, kterou projekt spotřeboval:
+Aktualizovat zásobu
+Zásoba aktualizována: 1 příze
+Zásoba aktualizována: příze: {a}
+Připravuji kartu…
+Karta uložena do stažených souborů
+Vytvořeno s Loopkeeper
+čas tvoření
+Přidat psaný návod
+Vložte text a odškrtávejte jednotlivé kroky.
+Všechny kroky hotové!
+Krok {a} z {b}
+Upravit psaný návod
+Psaný návod
+Vložte text návodu. Každý řádek bude krok, který můžete odškrtnout.
+Název návodu
+1. řada: 21 řetízkových ok, krátký sloupek do 2. oka od háčku…
+Načíst text z mého PDF
+Čtu PDF…
+V tomto PDF není žádný text. Může jít o sken; zkuste text napsat nebo vložit.
+Vyberte PDF
+Nejdřív vložte nebo napište návod
+Každý krok přidá i řadu do počítadla
+Předchozí krok
+Krok hotový
+Upravit text
+Začít znovu od 1. kroku
+Začít znovu?
+Všechny kroky se odškrtnou. Počítadlo řad zůstane stejné.
+Začít znovu
+Odstranit psaný návod
+Text i váš postup budou odstraněny.
+Přidat odkaz na návod
+Uložte webovou stránku nebo video s návodem a otevírejte je odsud.
+Název (nepovinné)
+Uložit odkaz
+Zadejte webovou adresu, např. ravelry.com/patterns/…
+Odkaz uložen
+Odkaz na návod
+Přidat do Loopkeeper
+Do kterého projektu to přidat?
+PDF návod
+Návod z fotky
+Soubory: {a}
+Uložte si kopii na bezpečné místo, třeba na Disk Google, abyste ji mohli obnovit v novém telefonu.
+Odeslat na Disk Google nebo do jiné aplikace
+V nabídce sdílení vyberte Disk, e-mail nebo chat
+Uložit do tohoto telefonu
+Uloží se do složky Stažené soubory
+Poslední záloha: {x}
+Zálohujte své projekty
+Poslední záloha je starší než 2 týdny.
+Mějte kopii na Disku Google pro případ ztráty nebo výměny telefonu.
+Zálohovat
+Připomenout později
+Sloupcová značka: zapnuto
+Sloupcová značka: vypnuto
+Přetáhněte sloupcovou značku na oko, které právě pletete
+Sloupcová značka skryta
+Filtrovat podle štítku
+Průvodce oky
+Základy pletení a háčkování krok za krokem, s videi
+Přehrát video
+pletení návod
+háčkování návod
+Nahazování s dlouhým koncem
+Hladké oko (k)
+Obrácené oko (p)
+Dvě oka spletená hladce (k2tog)
+Sejmout, sejmout, uplést (ssk)
+Nahození (yo)
+Uzavírání ok
+Smyčka na začátek
+Řetízkové oko (ch)
+Pevné oko (sl st)
+Krátký sloupek (sc)
+Polodlouhý sloupek (hdc)
+Dlouhý sloupek (dc)
+Magický kroužek
+Ubírání krátkých sloupků (sc2tog)
+Udělejte na jehlici smyčku a nechte konec asi 3× delší než šířka pleteniny.
+Konec veďte přes palec a pracovní přízi přes ukazováček.
+Projděte nahoru smyčkou na palci, naberte přízi z ukazováčku a protáhněte ji.
+Pusťte smyčku z palce a jemně utáhněte. Opakujte pro každé oko.
+S přízí vzadu vpíchněte pravou jehlici zepředu dozadu do prvního oka.
+Obtočte přízi kolem pravé jehlice proti směru hodinových ručiček.
+Protáhněte novou smyčku a staré oko shoďte z levé jehlice.
+S přízí vpředu vpíchněte pravou jehlici zezadu dopředu do prvního oka.
+Protlačte novou smyčku zpět a staré oko shoďte z levé jehlice.
+Vpíchněte pravou jehlici hladce do dalších dvou ok najednou.
+Upleťte je spolu jako jedno oko. Toto ubírání se sklání doprava.
+Sejměte dvě oka hladce, jedno po druhém, na pravou jehlici.
+Vpíchněte levou jehlici do předních stěn obou ok a upleťte je spolu. Toto ubírání se sklání doleva.
+Přeneste přízi mezi jehlicemi dopředu.
+Upleťte další oko. Příze přejde přes jehlici a vytvoří nové oko s malou dírkou.
+Upleťte dvě oka.
+Přetáhněte první oko přes druhé a z jehlice.
+Upleťte další oko a opakujte. Nakonec přízi ustřihněte a protáhněte posledním okem.
+Udělejte smyčku tak, aby konec přešel přes pracovní přízi.
+Háčkem protáhněte pracovní přízi smyčkou a utáhněte.
+Se smyčkou na háčku obtočte přízi přes háček.
+Protáhněte ji smyčkou na háčku. To je jedno řetízkové oko.
+Vpíchněte háček do oka.
+Nahoďte a protáhněte okem i smyčkou na háčku najednou.
+Vpíchněte háček do oka, nahoďte a vytáhněte smyčku (2 smyčky na háčku).
+Nahoďte a protáhněte oběma smyčkami.
+Nahoďte, vpíchněte do oka, nahoďte a vytáhněte smyčku (3 smyčky na háčku).
+Nahoďte a protáhněte všemi 3 smyčkami.
+Nahoďte a protáhněte 2 smyčkami.
+Nahoďte a protáhněte posledními 2 smyčkami.
+Obtočte přízi dvakrát kolem dvou prstů a vytvořte kroužek.
+Vpíchněte háček pod kroužek, vytáhněte smyčku a udělejte 1 řetízkové oko.
+Uháčkujte oka do kroužku a pak kroužek stáhněte zatažením za konec.
+Vpíchněte háček do dalšího oka a vytáhněte smyčku.
+Vpíchněte do následujícího oka a vytáhněte další smyčku (3 smyčky na háčku).

@@ -903,3 +903,120 @@ Seuraa jokaista kerää ja käytä tiheys-, lisäys/kavennus-, korvaavuus- ja pa
 Voit myös pyyhkäistä vasemmalle tai oikealle vaihtaaksesi osiota.
 Arvio perustuu {a} silmukkaan ja {b} kerrokseen 10 cm:llä, noin {c} cm lankaa silmukkaa kohden, plus 10 % lisää.
 Arvio perustuu {a} silmukkaan ja {b} kerrokseen 4 tuumalla, noin {c} tuumaa lankaa silmukkaa kohden, plus 10 % lisää.
+Jaa projektikortti
+Valmis! Hienoa työtä
+Päivitä varastosi tähän projektiin käytetyllä langalla:
+Päivitä varasto
+Varasto päivitetty: 1 lanka
+Varasto päivitetty: {a} lankaa
+Valmistellaan korttia…
+Kortti tallennettu latauksiin
+Tehty Loopkeeperillä
+käsityöaika
+Lisää kirjoitettu ohje
+Liitä teksti ja rastita jokainen vaihe edetessäsi.
+Kaikki vaiheet tehty!
+Vaihe {a}/{b}
+Muokkaa kirjoitettua ohjetta
+Kirjoitettu ohje
+Liitä ohjeen teksti. Jokaisesta rivistä tulee rastitettava vaihe.
+Ohjeen nimi
+Kerros 1: 21 kjs, ks 2. kjs:aan koukusta…
+Hae teksti PDF:stäni
+Luetaan PDF:ää…
+Tästä PDF:stä ei löytynyt tekstiä. Se voi olla skannattu; kirjoita tai liitä teksti.
+Valitse PDF
+Liitä tai kirjoita ohje ensin
+Jokainen vaihe lisää myös kerroksen laskuriin
+Edellinen vaihe
+Vaihe tehty
+Muokkaa tekstiä
+Aloita alusta vaiheesta 1
+Aloitetaanko alusta?
+Kaikki rastit poistetaan. Kerroslaskuri pysyy ennallaan.
+Aloita alusta
+Poista kirjoitettu ohje
+Teksti ja edistymisesi poistetaan.
+Lisää ohjeen linkki
+Tallenna ohjeen verkkosivu tai video ja avaa se täältä.
+Nimi (valinnainen)
+Tallenna linkki
+Kirjoita verkko-osoite, esim. ravelry.com/patterns/…
+Linkki tallennettu
+Ohjeen linkki
+Lisää Loopkeeperiin
+Mihin projektiin lisätään?
+PDF-ohje
+Kuvaohje
+{a} tiedostoa
+Säilytä kopio turvallisessa paikassa, kuten Google Drivessa, jotta voit palauttaa sen uuteen puhelimeen.
+Lähetä Google Driveen tai muuhun sovellukseen
+Valitse jakovalikosta Drive, sähköposti tai keskustelu
+Tallenna tähän puhelimeen
+Tallentuu Lataukset-kansioon
+Viimeisin varmuuskopio: {x}
+Varmuuskopioi projektisi
+Viimeisin varmuuskopiosi on yli 2 viikkoa vanha.
+Pidä kopio Google Drivessa siltä varalta, että puhelin katoaa tai vaihtuu.
+Varmuuskopioi
+Muistuta myöhemmin
+Sarakemerkki: päällä
+Sarakemerkki: pois
+Vedä sarakemerkki silmukkaan, jota työstät
+Sarakemerkki piilotettu
+Suodata tunnisteen mukaan
+Silmukkaopas
+Neulonnan ja virkkauksen perusteet vaihe vaiheelta, videoiden kera
+Katso video
+neulonta ohje
+virkkaus ohje
+Pitkähäntäinen luominen
+Oikea silmukka (k)
+Nurja silmukka (p)
+Kaksi oikein yhteen (k2tog)
+Nosta, nosta, neulo (ssk)
+Langankierto (yo)
+Päättely
+Liukusolmu
+Ketjusilmukka (ch)
+Piilosilmukka (sl st)
+Kiinteä silmukka (sc)
+Puolipylväs (hdc)
+Pylväs (dc)
+Taikarengas
+Kiinteän silmukan kavennus (sc2tog)
+Tee puikolle liukusolmu ja jätä häntä, joka on noin 3 kertaa työn levyinen.
+Pidä häntä peukalon ja työlanka etusormen yli.
+Vie puikko peukalon lenkin läpi, poimi lanka etusormelta ja vedä se läpi.
+Pudota peukalon lenkki ja kiristä kevyesti. Toista jokaiselle silmukalle.
+Lanka takana, vie oikea puikko ensimmäiseen silmukkaan edestä taakse.
+Kierrä lanka oikean puikon ympäri vastapäivään.
+Vedä uusi lenkki läpi ja pudota vanha silmukka vasemmalta puikolta.
+Lanka edessä, vie oikea puikko ensimmäiseen silmukkaan takaa eteen.
+Työnnä uusi lenkki takaisin läpi ja pudota vanha silmukka vasemmalta puikolta.
+Vie oikea puikko oikein neulottavasti kahteen seuraavaan silmukkaan yhtä aikaa.
+Neulo ne yhteen yhtenä silmukkana. Tämä kavennus kallistuu oikealle.
+Nosta kaksi silmukkaa oikein, yksi kerrallaan, oikealle puikolle.
+Vie vasen puikko molempien etureunan läpi ja neulo ne yhteen. Tämä kavennus kallistuu vasemmalle.
+Tuo lanka puikkojen välistä eteen.
+Neulo seuraava silmukka. Lanka kulkee puikon yli ja muodostaa uuden silmukan pienen reiän kera.
+Neulo kaksi silmukkaa.
+Nosta ensimmäinen silmukka toisen yli ja pois puikolta.
+Neulo vielä yksi silmukka ja toista. Lopuksi katkaise lanka ja vedä se viimeisen silmukan läpi.
+Tee lenkki niin, että häntä menee työlangan yli.
+Vedä työlanka koukulla lenkin läpi ja kiristä.
+Kun koukulla on lenkki, kierrä lanka koukun ympäri.
+Vedä se koukulla olevan lenkin läpi. Siinä on yksi ketjusilmukka.
+Vie koukku silmukkaan.
+Tee langankierto ja vedä se kerralla silmukan ja koukun lenkin läpi.
+Vie koukku silmukkaan, tee langankierto ja nosta lenkki (koukulla 2 lenkkiä).
+Tee langankierto ja vedä molempien lenkkien läpi.
+Tee langankierto, vie koukku silmukkaan, tee kierto ja nosta lenkki (3 lenkkiä).
+Tee langankierto ja vedä kaikkien 3 lenkin läpi.
+Tee langankierto ja vedä 2 lenkin läpi.
+Tee langankierto ja vedä viimeisten 2 lenkin läpi.
+Kierrä lanka kahdesti kahden sormen ympäri renkaaksi.
+Vie koukku renkaan alta, nosta lenkki ja tee 1 ketjusilmukka.
+Virkkaa silmukat renkaaseen ja vedä sitten hännästä rengas kiinni.
+Vie koukku seuraavaan silmukkaan ja nosta lenkki.
+Vie koukku sitä seuraavaan silmukkaan ja nosta toinen lenkki (koukulla 3 lenkkiä).

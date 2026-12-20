@@ -11,6 +11,7 @@ import { WEIGHTS } from '../yarn.js';
 import { newProject } from '../model.js';
 import { putProject } from '../db.js';
 import { canAddProject } from '../pro.js';
+import { STITCH_GUIDE } from '../stitches.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
@@ -21,6 +22,7 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'stitches', title: 'Stitch guide', text: 'Step-by-step basics for knitting and crochet, with videos', ic: 'list', tone: 'sage' },
   { id: 'glossary', title: 'Abbreviations & symbols', text: 'Look up any pattern abbreviation or chart symbol', ic: 'book', tone: 'sky' },
   { id: 'palette', title: 'Colour palette from photo', text: 'Pull yarn colours out of any picture', ic: 'palette', pro: true, tone: 'coral' }
 ];
@@ -267,6 +269,29 @@ function renderTool(root, t) {
     };
     $('#gq', root).oninput = draw;
     $('#gk', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; $$('#gk button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
+    draw();
+  }
+
+  if (t.id === 'stitches') {
+    let kind = prefs.get('craft-guide', 'k');
+    shell(root, t, `
+      <div class="seg" id="sgk"><button data-k="k">Knitting</button><button data-k="c">Crochet</button></div>
+      <div class="sg-list" id="sg"></div>`);
+    const draw = () => {
+      $$('#sgk button', root).forEach(x => x.classList.toggle('on', x.dataset.k === kind));
+      $('#sg', root).innerHTML = STITCH_GUIDE.filter(x => x.craft === kind).map(x => `
+        <details class="card sg">
+          <summary><span class="sg-n">${icon(kind === 'k' ? 'needles' : 'hook')}</span><b class="grow">${esc(x.name)}</b>${icon('chev', 'class="sg-chev"')}</summary>
+          <ol class="sg-steps">${x.steps.map(st => `<li>${esc(st)}</li>`).join('')}</ol>
+          <a class="btn btn-soft small sg-vid" data-v="${esc(x.id)}" target="_blank" rel="noopener noreferrer" href="#">${icon('play')}Watch a video</a>
+        </details>`).join('');
+      // Video araması uygulamanın dilinde: ilmeğin adı + "örgü/tığ anlatımı"
+      $$('[data-v]', root).forEach(a => {
+        const x = STITCH_GUIDE.find(z => z.id === a.dataset.v);
+        a.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(td(x.name) + ' ' + td(x.craft === 'k' ? 'knitting tutorial' : 'crochet tutorial'));
+      });
+    };
+    $('#sgk', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; prefs.set('craft-guide', kind); draw(); };
     draw();
   }
 

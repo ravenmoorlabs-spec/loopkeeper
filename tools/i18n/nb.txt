@@ -903,3 +903,120 @@ Hold oversikt over hvert nøste, pluss strikkefasthet, økning/felling, garnerst
 Du kan også sveipe til venstre eller høyre for å bytte del.
 Beregnet ut fra {a} masker og {b} omganger per 10 cm, ca. {c} cm garn per maske, pluss 10 % ekstra.
 Beregnet ut fra {a} masker og {b} omganger per 4 tommer, ca. {c} tommer garn per maske, pluss 10 % ekstra.
+Del prosjektkort
+Ferdig! Godt jobbet
+Oppdater garnlageret med garnet dette prosjektet brukte:
+Oppdater garnlager
+Garnlager oppdatert: 1 garn
+Garnlager oppdatert: {a} garn
+Lager kortet ditt…
+Kortet er lagret i nedlastinger
+Laget med Loopkeeper
+tid brukt
+Legg til en skrevet oppskrift
+Lim inn teksten og kryss av hvert trinn underveis.
+Alle trinn er ferdige!
+Trinn {a} av {b}
+Rediger skrevet oppskrift
+Skrevet oppskrift
+Lim inn oppskriftsteksten. Hver linje blir et trinn du kan krysse av.
+Oppskriftens navn
+Omgang 1: 21 lm, fm i 2. lm fra nålen…
+Hent teksten fra PDF-en min
+Leser PDF-en…
+Fant ingen tekst i denne PDF-en. Den kan være skannet; prøv å skrive eller lime inn teksten.
+Velg en PDF
+Lim inn eller skriv oppskriften først
+Hvert trinn legger også til en omgang i telleren
+Forrige trinn
+Trinn ferdig
+Rediger tekst
+Start på nytt fra trinn 1
+Starte på nytt?
+Alle avkrysninger fjernes. Omgangstelleren forblir den samme.
+Start på nytt
+Fjern skrevet oppskrift
+Teksten og fremdriften din fjernes.
+Legg til en lenke til oppskrift
+Lagre en oppskriftsside eller video for å åpne den herfra.
+Navn (valgfritt)
+Lagre lenke
+Skriv inn en nettadresse, f.eks. ravelry.com/patterns/…
+Lenke lagret
+Oppskriftslenke
+Legg til i Loopkeeper
+Hvilket prosjekt skal det legges til i?
+PDF-oppskrift
+Fotooppskrift
+{a} filer
+Ta vare på en kopi et trygt sted, som Google Disk, så du kan gjenopprette den på en ny telefon.
+Send til Google Disk eller en annen app
+Velg Disk, e-post eller en chat i delingsmenyen
+Lagre på denne telefonen
+Lagres i mappen Nedlastinger
+Siste sikkerhetskopi: {x}
+Ta sikkerhetskopi av prosjektene
+Siste sikkerhetskopi er over 2 uker gammel.
+Ha en kopi i Google Disk i tilfelle du mister eller bytter telefon.
+Sikkerhetskopier
+Minn meg på det senere
+Kolonnemarkør: på
+Kolonnemarkør: av
+Dra kolonnemarkøren til masken du jobber med
+Kolonnemarkør skjult
+Filtrer etter etikett
+Maskeguide
+Grunnteknikker i strikking og hekling trinn for trinn, med videoer
+Se en video
+strikking veiledning
+hekling veiledning
+Langhalet opplegg
+Rett maske (k)
+Vrang maske (p)
+Strikk to sammen (k2tog)
+Løft, løft, strikk (ssk)
+Kast (yo)
+Felling
+Løkke (glideknute)
+Luftmaske (ch)
+Kjedemaske (sl st)
+Fastmaske (sc)
+Halvstav (hdc)
+Stav (dc)
+Magisk ring
+Fastmaskefelling (sc2tog)
+Lag en løkke på pinnen og la en tråd på ca. 3 ganger arbeidets bredde henge igjen.
+Hold tråden over tommelen og arbeidsgarnet over pekefingeren.
+Gå opp gjennom løkken på tommelen, hent garnet fra pekefingeren og trekk det gjennom.
+Slipp løkken på tommelen og stram forsiktig. Gjenta for hver maske.
+Med garnet bak stikker du høyre pinne forfra og bakover i første maske.
+Legg garnet rundt høyre pinne mot klokken.
+Trekk den nye løkken gjennom og la den gamle masken gli av venstre pinne.
+Med garnet foran stikker du høyre pinne bakfra og fremover i første maske.
+Skyv den nye løkken tilbake gjennom og la den gamle masken gli av venstre pinne.
+Stikk høyre pinne rett inn i de neste to maskene samtidig.
+Strikk dem sammen som én maske. Fellingen heller mot høyre.
+Løft to masker rett, én om gangen, over på høyre pinne.
+Stikk venstre pinne inn foran i begge og strikk dem sammen. Fellingen heller mot venstre.
+Før garnet frem mellom pinnene.
+Strikk neste maske. Garnet går over pinnen og lager en ny maske med et lite hull.
+Strikk to masker.
+Løft den første masken over den andre og av pinnen.
+Strikk én maske til og gjenta. Til slutt klipper du garnet og trekker det gjennom siste maske.
+Lag en løkke så tråden krysser over arbeidsgarnet.
+Trekk arbeidsgarnet gjennom løkken med nålen og stram.
+Med en løkke på nålen legger du et kast.
+Trekk det gjennom løkken på nålen. Det er én luftmaske.
+Stikk nålen inn i masken.
+Legg et kast og trekk gjennom både masken og løkken på nålen i én bevegelse.
+Stikk nålen i masken, legg et kast og trekk opp en løkke (2 løkker på nålen).
+Legg et kast og trekk gjennom begge løkkene.
+Legg et kast, stikk i masken, legg et kast og trekk opp en løkke (3 løkker).
+Legg et kast og trekk gjennom alle 3 løkkene.
+Legg et kast og trekk gjennom 2 løkker.
+Legg et kast og trekk gjennom de siste 2 løkkene.
+Vikle garnet to ganger rundt to fingre så det blir en ring.
+Stikk nålen under ringen, trekk opp en løkke og hekle 1 luftmaske.
+Hekle maskene inn i ringen, og trekk så i tråden for å lukke den.
+Stikk nålen i neste maske og trekk opp en løkke.
+Stikk nålen i den påfølgende masken og trekk opp enda en løkke (3 løkker på nålen).

@@ -496,7 +496,8 @@ async def settings_backup(b):
         await c.pg.click('#export'); await c.pg.wait_for_timeout(400); check('#/pro' in await c.hash(), 'export locked when free')
     async with Ctx(b, pro=True) as c:
         await c.boot(); await c.go('#/settings')
-        async with c.pg.expect_download() as dl: await c.pg.click('#export')
+        await c.pg.click('#export'); await c.pg.wait_for_timeout(300)
+        async with c.pg.expect_download() as dl: await c.pg.click('[data-to=save]')
         d = await dl.value; await d.save_as('/tmp/e2e/backup.json')
         data = json.load(open('/tmp/e2e/backup.json'))
         check(len(data['projects']) == 4 and len(data['photos']) >= 9 and len(data['yarns']) == 6 and len(data['files']) == 1, 'backup contents')

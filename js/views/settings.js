@@ -1,12 +1,12 @@
 // EKRAN: Ayarlar — görünüm, sayaç tercihleri, yedekleme/geri yükleme, hakkında.
 import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFiles, putFile, allYarns, putYarn, deleteYarnRaw, prefs, persistent } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, $$, toast, confirmSheet, sheet } from '../ui.js';
+import { esc, $, $$, toast, confirmSheet, sheet, timeAgo } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.1.4';
+export const VERSION = '1.1.5';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -31,6 +31,45 @@ function dataToBlob(d) {
   return new Blob([bytes], { type });
 }
 const MAX_BACKUP = 400 * 1024 * 1024;
+
+// Yedek dosyasını oluştur: tüm projeler, fotoğraflar, kalıplar ve iplikler tek dosyada
+async function backupBlob() {
+  const photos = await allPhotos();
+  const data = {
+    app: 'loopkeeper', version: 1, exportedAt: new Date().toISOString(),
+    projects: await allProjects(),
+    photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
+    yarns: await allYarns(),
+    shop: prefs.get('shop', []),
+    files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
+  };
+  return JSON.stringify(data);
+}
+// to: 'share' → paylaşım menüsü (Drive vb.), 'save' → indirilenler
+export async function exportBackup(to = 'save') {
+  toast('Preparing backup…');
+  try {
+    const json = await backupBlob();
+    const d = new Date();
+    const base = `loopkeeper-backup-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if (to === 'share') {
+      // Android paylaşım menüsü .json kabul etmiyor; içerik aynı, uzantı .txt (geri yüklemede sorun olmaz)
+      const file = new File([json], base + '.txt', { type: 'text/plain' });
+      if (navigator.canShare?.({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: 'Loopkeeper backup' }); prefs.set('last-backup', Date.now()); return true; }
+        catch (e) { if (e.name === 'AbortError') return false; }
+      }
+    }
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+    a.download = base + '.json';
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    prefs.set('last-backup', Date.now());
+    toast('Backup saved to your downloads');
+    return true;
+  } catch (e) { toast('Could not create the backup'); return false; }
+}
 
 export async function renderSettings(root) {
   const theme = prefs.get('theme', 'system');
@@ -79,9 +118,9 @@ export async function renderSettings(root) {
     <h2 class="set-h">Your data</h2>
     <div class="card set-card">
       <p class="tiny set-p">${persistent ? 'Everything is stored privately on this device. Make a backup before changing phones.' : 'Storage is not available in this browser, so changes will not be kept.'}</p>
-      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos and patterns, as one file${isPro() ? '' : ' · Pro'}</span></span>${icon('chev', 'class="ic-more"')}</button>
+      <button class="set-row link-row" id="export">${icon('download')}<span class="grow"><b>Export backup</b><br><span class="tiny">${projects.length} project${projects.length === 1 ? '' : 's'}, with photos and patterns, as one file${isPro() ? '' : ' · Pro'}${isPro() && prefs.get('last-backup', 0) ? `<br>Last backup: ${timeAgo(prefs.get('last-backup', 0))}` : ''}</span></span>${icon('chev', 'class="ic-more"')}</button>
       <label class="set-row link-row">${icon('upload')}<span class="grow"><b>Restore from backup</b><br><span class="tiny">Adds projects from a Loopkeeper backup file</span></span>${icon('chev', 'class="ic-more"')}
-        <input type="file" accept=".json,application/json" id="import" class="sr"></label>
+        <input type="file" accept=".json,.txt,application/json,text/plain" id="import" class="sr"></label>
       ${samples.length ? `<button class="set-row link-row" id="rmSamples">${icon('trash')}<span class="grow"><b>Remove sample projects</b><br><span class="tiny">${samples.length} sample${samples.length === 1 ? '' : 's'} to clear away</span></span>${icon('chev', 'class="ic-more"')}</button>` : ''}
     </div>
 
@@ -129,26 +168,11 @@ export async function renderSettings(root) {
   // Yedek al: tüm projeler ve fotoğraflar tek bir JSON dosyasına
   $('#export', root).onclick = async () => {
     if (!isPro()) { location.hash = '#/pro/backup'; return; }
-    toast('Preparing backup…');
-    try {
-      const photos = await allPhotos();
-      const data = {
-        app: 'loopkeeper', version: 1, exportedAt: new Date().toISOString(),
-        projects: await allProjects(),
-        photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
-        yarns: await allYarns(),
-        shop: prefs.get('shop', []),
-        files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
-      };
-      const file = new Blob([JSON.stringify(data)], { type: 'application/json' });
-      const a = document.createElement('a');
-      const d = new Date();
-      a.href = URL.createObjectURL(file);
-      a.download = `loopkeeper-backup-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}.json`;
-      document.body.append(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-      toast('Backup saved to your downloads');
-    } catch (e) { toast('Could not create the backup'); }
+    const s = sheet(`<h2>Export backup</h2>
+      <p class="muted">Keep a copy somewhere safe, like Google Drive, so you can restore it on a new phone.</p>
+      <button class="menu-item" data-to="share">${icon('share')}<span><b>Send to Google Drive or another app</b><br><span class="tiny">Choose Drive, email or a chat in the share menu</span></span></button>
+      <button class="menu-item" data-to="save">${icon('download')}<span><b>Save to this phone</b><br><span class="tiny">Goes to your Downloads folder</span></span></button>`, { label: 'Export backup' });
+    s.el.querySelectorAll('[data-to]').forEach(b => b.onclick = async () => { s.close(); await exportBackup(b.dataset.to); renderSettings(root); });
   };
 
   // Yedekten geri yükle

@@ -15,7 +15,7 @@ const SORTS = {
 };
 
 export async function renderList(root) {
-  const state = { q: '', filter: prefs.get('filter', 'all'), sort: prefs.get('sort', 'recent'), view: prefs.get('view', 'grid') };
+  const state = { q: '', tag: '', filter: prefs.get('filter', 'all'), sort: prefs.get('sort', 'recent'), view: prefs.get('view', 'grid') };
   const projects = await allProjects();
   const active = projects.filter(p => p.status === 'active').length;
 
@@ -31,6 +31,7 @@ export async function renderList(root) {
       <label class="search"><span class="sr">Search projects</span>${icon('search')}
         <input class="input" id="q" type="search" placeholder="Search name, yarn, tag…" autocomplete="off"></label>
       <div class="chips" id="filters" role="tablist" aria-label="Filter by status"></div>
+      <div class="chips tag-chips" id="tagF" aria-label="Filter by tag" hidden></div>
     </div>
     <div class="cards" id="cards"></div>` : emptyState()}
   </div>
@@ -43,10 +44,16 @@ export async function renderList(root) {
     const counts = Object.fromEntries(FILTERS.map(([k]) => [k, k === 'all' ? projects.length : projects.filter(p => p.status === k).length]));
     $('#filters', root).innerHTML = FILTERS.filter(([k]) => k === 'all' || counts[k]).map(([k, l]) =>
       `<button class="chip ${state.filter === k ? 'on' : ''}" role="tab" aria-selected="${state.filter === k}" data-f="${k}">${l} <b>${counts[k]}</b></button>`).join('');
+    // Etiket filtresi: projelerde etiket varsa görünür
+    const tags = [...new Set(projects.flatMap(p => (p.tags || []).map(t => String(t).trim()).filter(Boolean)))].sort((a, b) => a.localeCompare(b));
+    if (state.tag && !tags.includes(state.tag)) state.tag = '';
+    const tf = $('#tagF', root); tf.hidden = !tags.length;
+    tf.innerHTML = tags.map(t => `<button class="chip tag ${state.tag === t ? 'on' : ''}" data-tag="${esc(t)}" aria-pressed="${state.tag === t}">${icon('tag')}<span translate="no">${esc(t)}</span></button>`).join('');
     $('#viewBtn', root).innerHTML = icon(state.view === 'grid' ? 'list' : 'grid');
 
     const list = projects
       .filter(p => state.filter === 'all' || p.status === state.filter)
+      .filter(p => !state.tag || (p.tags || []).some(t => String(t).trim() === state.tag))
       .filter(p => !q || [p.name, p.yarn, p.tool, p.pattern, ...(p.tags || [])].map(s => s ? s + ' ' + td(String(s)) : '').join(' ').toLowerCase().includes(q))
       .sort(SORTS[state.sort].fn);
 
@@ -66,6 +73,7 @@ export async function renderList(root) {
     const b = e.target.closest('[data-f]'); if (!b) return;
     state.filter = b.dataset.f; prefs.set('filter', state.filter); draw();
   };
+  $('#tagF', root).onclick = e => { const b = e.target.closest('[data-tag]'); if (!b) return; state.tag = state.tag === b.dataset.tag ? '' : b.dataset.tag; draw(); };
   $('#viewBtn', root).onclick = () => { state.view = state.view === 'grid' ? 'list' : 'grid'; prefs.set('view', state.view); draw(); };
   $('#sortBtn', root).onclick = () => actionMenu('Sort by', Object.entries(SORTS).map(([k, s]) => ({
     label: s.label + (state.sort === k ? '  ✓' : ''), icon: k === 'recent' ? 'clock' : k === 'name' ? 'sort' : k === 'due' ? 'calendar' : 'star',

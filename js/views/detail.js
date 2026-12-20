@@ -6,7 +6,9 @@ import { totalTime, newProject } from '../model.js';
 import { paneCounter, stopTimer } from './counterTab.js';
 import { canAddProject } from '../pro.js';
 import { importPattern, removePattern, getFile, canAddPattern } from '../patterns.js';
-import { allYarns } from '../db.js';
+import { allYarns, putYarn } from '../db.js';
+import { shareCard } from '../shareCard.js';
+import { editWritten } from './steps.js';
 import { yarnArt, displayName, fmtSkeins, fmtLen, weightLabel } from '../yarn.js';
 
 const TABS = [['counter', 'Counter'], ['pattern', 'Pattern'], ['photos', 'Photos'], ['notes', 'Notes'], ['details', 'Details']];
@@ -59,10 +61,13 @@ export async function renderDetail(root, id, tab) {
   $('#more', root).onclick = () => actionMenu('Project actions', [
     { label: 'Edit project', icon: 'edit', run: () => location.hash = `#/project/${p.id}/edit` },
     ...(p.status !== 'done' ? [{ label: 'Mark as finished', icon: 'check', run: async () => {
-      p.status = 'done'; p.finishDate = today(); stopTimer(p); await save(); toast('Finished! Well done 🎉'); window.dispatchEvent(new Event('hashchange'));
+      p.status = 'done'; p.finishDate = today(); stopTimer(p); await save();
+      window.dispatchEvent(new Event('hashchange'));
+      setTimeout(() => finishedSheet(p, save), 350);
     } }] : [{ label: 'Mark as in progress', icon: 'play', run: async () => {
       p.status = 'active'; p.finishDate = ''; await save(); window.dispatchEvent(new Event('hashchange'));
     } }]),
+    { label: 'Share project card', icon: 'share', run: () => shareCard(p) },
     { label: 'Duplicate', icon: 'copy', run: async () => {
       if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
       const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
@@ -103,6 +108,25 @@ function panePattern(pane, p, save) {
             </div>
           </div>
         </div>`).join('')}
+      ${p.written?.steps?.length ? `
+        <a class="pat pat-w" href="#/project/${esc(p.id)}/steps">
+          <span class="pat-thumb pat-wic">${icon('list')}</span>
+          <span class="pat-body"><b translate="no">${esc(p.written.name)}</b>
+            <span class="tiny">${Math.min(p.written.at || 0, p.written.steps.length) >= p.written.steps.length ? 'All steps done!' : `Step ${Math.min(p.written.at || 0, p.written.steps.length) + 1} of ${p.written.steps.length}`}</span>
+            <span class="st-mini"><span style="width:${Math.round(Math.min(p.written.at || 0, p.written.steps.length) / p.written.steps.length * 100)}%"></span></span>
+          </span>${icon('chev', 'class="ic-more"')}</a>` : `
+        <button class="empty-row pat-add-w" id="addWritten">${icon('list')}<span><b>Add a written pattern</b><br>
+          <span class="tiny">Paste the text and tick off each step as you go.</span></span></button>`}
+      ${(p.links || []).map(l => `
+        <div class="pat pat-l">
+          <span class="pat-thumb pat-wic">${icon('link')}</span>
+          <div class="pat-body"><b translate="no">${esc(l.name || hostOf(l.url))}</b><span class="tiny" translate="no">${esc(hostOf(l.url))}</span>
+            <div class="row" style="margin-top:8px">
+              <a class="btn btn-primary" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" style="min-height:42px">Open</a>
+              <button class="btn btn-ghost" data-unlink="${esc(l.id)}" style="min-height:42px">Remove</button></div></div>
+        </div>`).join('')}
+      <button class="empty-row pat-add-w" id="addLink">${icon('link')}<span><b>Add a pattern link</b><br>
+        <span class="tiny">Save a pattern web page or video to open it from here.</span></span></button>
       <label class="empty-row pat-add">${icon('upload')}<span><b>${list.length ? 'Add another pattern' : 'Add your pattern'}</b><br>
         <span class="tiny">PDF or a photo of a paper pattern. Then follow along with a line highlighter, notes and the row counter.</span></span>
         <input type="file" accept="application/pdf,image/*" class="sr" id="patIn"></label>
@@ -121,6 +145,11 @@ function panePattern(pane, p, save) {
       try { const m = await importPattern(p, f); await save(); location.hash = `#/project/${p.id}/pattern/${m.id}`; }
       catch (err) { toast('Could not read that file. Try a PDF or a photo.'); }
     };
+    $('#addLink', pane).onclick = () => addLink(p, save, draw);
+    $$('[data-unlink]', pane).forEach(b => b.onclick = async () => {
+      p.links = (p.links || []).filter(l => l.id !== b.dataset.unlink); await save(); draw();
+    });
+    $('#addWritten', pane)?.addEventListener('click', () => editWritten(p, save, { onDone: () => { location.hash = `#/project/${p.id}/steps`; } }));
     $$('[data-del]', pane).forEach(b => b.onclick = async () => {
       if (!(await confirmSheet({ title: 'Remove this pattern?', text: 'The file, highlighter position and notes will be removed.', ok: 'Remove', danger: true }))) return;
       await removePattern(p, b.dataset.del); await save(); toast('Pattern removed'); draw();
@@ -232,4 +261,55 @@ function paneDetails(pane, p) {
         ${icon('chev', 'class="ic-more"')}</a>`).join('')}</div>`
       : `<a class="empty-row" href="#/stash">${icon('yarn')}<span><b>No yarn linked yet</b><br><span class="tiny">Open a yarn in your stash and tap “Use in project”</span></span></a>`;
   });
+}
+
+
+/* ============ PROJE BİTİNCE: kullanılan ipliği stoktan düş + kartı paylaş ============ */
+async function finishedSheet(p, save) {
+  const ys = await allYarns();
+  const mine = ys.map(y => ({ y, a: (y.allocations || []).find(a => a.projectId === p.id) })).filter(x => x.a && x.a.skeins > 0);
+  return new Promise(resolve => {
+    const s = sheet(`
+      <div class="fin-head"><span class="fin-ic">🎉</span><h2>Finished! Well done</h2></div>
+      ${mine.length ? `
+        <p class="muted">Update your stash with the yarn this project used:</p>
+        <div class="fin-yarns">${mine.map(({ y, a }, i) => `
+          <label class="fin-y"><input type="checkbox" data-i="${i}" checked>
+            <span class="ysw">${yarnArt(y.color)}</span>
+            <span class="grow"><b translate="no">${esc(displayName(y))}</b><br><span class="tiny">${fmtSkeins(a.skeins)}</span></span>
+          </label>`).join('')}</div>` : ''}
+      <div class="acts">
+        <button class="btn btn-primary" data-share>${icon('share')}Share project card</button>
+        <button class="btn btn-soft" data-done>${mine.length ? 'Update stash' : 'Done'}</button>
+      </div>`, { label: 'Finished' });
+    const apply = async () => {
+      let n = 0;
+      for (const el of $$('.fin-y input:checked', s.el)) {
+        const { y, a } = mine[+el.dataset.i];
+        y.skeins = Math.max(0, Math.round((y.skeins - a.skeins) * 100) / 100);
+        y.allocations = (y.allocations || []).filter(x => x !== a);
+        await putYarn(y); n++;
+      }
+      if (n) toast(n === 1 ? 'Stash updated: 1 yarn' : `Stash updated: ${n} yarns`);
+    };
+    $('[data-done]', s.el).onclick = async () => { await apply(); s.close(); resolve(); };
+    $('[data-share]', s.el).onclick = async () => { await apply(); s.close(); resolve(); shareCard(p); };
+  });
+}
+
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
+// Kalıp bağlantısı ekle (web sayfası, video, Ravelry…). Uygulama içinde değil, tarayıcıda açılır.
+export function addLink(p, save, done, preset = {}) {
+  const s = sheet(`<h2>Add a pattern link</h2>
+    <input class="input" id="lUrl" type="url" inputmode="url" placeholder="https://…" value="${esc(preset.url || '')}" style="margin-bottom:8px">
+    <input class="input" id="lName" maxlength="80" placeholder="Name (optional)" value="${esc(preset.name || '')}">
+    <div class="acts"><button class="btn btn-primary" data-ok>Save link</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: 'Pattern link' });
+  $('[data-no]', s.el).onclick = s.close;
+  $('[data-ok]', s.el).onclick = async () => {
+    let url = $('#lUrl', s.el).value.trim();
+    if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+    try { const u = new URL(url); if (!/^https?:$/.test(u.protocol) || !u.hostname.includes('.')) throw 0; } catch (e) { toast('Enter a web address, like ravelry.com/patterns/…'); return; }
+    (p.links ||= []).push({ id: uid(), url, name: $('#lName', s.el).value.trim(), addedAt: Date.now() });
+    await save(); s.close(); toast('Link saved'); done?.();
+  };
 }

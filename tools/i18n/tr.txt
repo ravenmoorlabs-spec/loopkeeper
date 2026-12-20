@@ -903,3 +903,120 @@ Her çileyi takip et; örnek, artırma/eksiltme, iplik değiştirme ve renk pale
 Bölümler arasında geçmek için ekranı sağa ya da sola da kaydırabilirsin.
 10 cm'de {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} cm iplik üzerinden hesaplandı, %10 pay eklendi.
 4 inçte {a} ilmek ve {b} sıra, ilmek başına yaklaşık {c} inç iplik üzerinden hesaplandı, %10 pay eklendi.
+Proje kartını paylaş
+Bitti! Eline sağlık
+Bu projede kullanılan ipliği stoktan düş:
+Stoku güncelle
+Stok güncellendi: 1 iplik
+Stok güncellendi: {a} iplik
+Kartın hazırlanıyor…
+Kart indirilenlere kaydedildi
+Loopkeeper ile yapıldı
+örgü süresi
+Yazılı kalıp ekle
+Metni yapıştır, ilerledikçe her adımı işaretle.
+Tüm adımlar tamam!
+Adım {a} / {b}
+Yazılı kalıbı düzenle
+Yazılı kalıp
+Kalıp metnini yapıştır. Her satır işaretleyebileceğin bir adım olur.
+Kalıp adı
+1. sıra: 21 zincir, tığdan 2. zincire sık iğne…
+Metni PDF’imden al
+PDF okunuyor…
+Bu PDF’te yazı bulunamadı. Taranmış olabilir; metni yazmayı ya da yapıştırmayı dene.
+Bir PDF seç
+Önce kalıbı yapıştır ya da yaz
+Her adım sayaca bir sıra da ekler
+Önceki adım
+Adım tamam
+Metni düzenle
+1. adımdan yeniden başla
+Baştan başlansın mı?
+Tüm işaretler kaldırılır. Sıra sayacın değişmez.
+Baştan başla
+Yazılı kalıbı kaldır
+Metin ve ilerlemen silinecek.
+Kalıp bağlantısı ekle
+Bir kalıp sayfasını ya da videoyu kaydet, buradan aç.
+Ad (isteğe bağlı)
+Bağlantıyı kaydet
+Bir web adresi gir, örneğin ravelry.com/patterns/…
+Bağlantı kaydedildi
+Kalıp bağlantısı
+Loopkeeper’a ekle
+Hangi projeye eklensin?
+PDF kalıp
+Fotoğraf kalıp
+{a} dosya
+Bir kopyayı Google Drive gibi güvenli bir yerde sakla; yeni telefonda geri yükleyebilirsin.
+Google Drive’a ya da başka bir uygulamaya gönder
+Paylaş menüsünden Drive’ı, e-postayı ya da bir sohbeti seç
+Bu telefona kaydet
+İndirilenler klasörüne kaydedilir
+Son yedek: {x}
+Projelerini yedekle
+Son yedeğin 2 haftadan eski.
+Telefonunu kaybetme ya da değiştirme ihtimaline karşı Google Drive’da bir kopya tut.
+Yedekle
+Sonra hatırlat
+Sütun işaretçisi: açık
+Sütun işaretçisi: kapalı
+Sütun işaretçisini ördüğün ilmeğe sürükle
+Sütun işaretçisi gizlendi
+Etikete göre filtrele
+İlmek rehberi
+Şiş ve tığ işinin temelleri adım adım, videolarla
+Video izle
+şiş örgü nasıl yapılır
+tığ işi nasıl yapılır
+Uzun kuyruklu ilmek başlangıcı (şişe ilmek atma)
+Düz ilmek (k)
+Ters ilmek (p)
+İki ilmeği birlikte ör (k2tog)
+Kaydır, kaydır, ör (ssk)
+İplik atma (yo)
+İlmek kapatma
+Kaydırmalı düğüm (başlangıç ilmeği)
+Zincir (ch)
+Kaydırma ilmeği (sl st)
+Sık iğne (sc)
+Yarım çubuk (hdc)
+Çubuk (dc)
+Sihirli halka
+Sık iğne eksiltme (sc2tog)
+Şişe bir düğüm at; örgü genişliğinin yaklaşık 3 katı kadar uç bırak.
+Ucu baş parmağına, örgü ipliğini işaret parmağına sar.
+Baş parmaktaki halkadan aşağıdan gir, işaret parmağındaki ipliği yakala ve çek.
+Baş parmaktaki halkayı bırak ve hafifçe sıkılaştır. Her ilmek için tekrarla.
+İplik arkadayken sağ şişi ilk ilmeğe önden arkaya doğru sok.
+İpliği sağ şişin etrafına saat yönünün tersine sar.
+Yeni halkayı çek, eski ilmeği sol şişten kaydırıp düşür.
+İplik öndeyken sağ şişi ilk ilmeğe arkadan öne doğru sok.
+Yeni halkayı geri it, eski ilmeği sol şişten kaydırıp düşür.
+Sağ şişi düz ilmek gibi sonraki iki ilmeğe birden sok.
+Onları tek ilmek gibi birlikte ör. Bu eksiltme sağa yatar.
+İki ilmeği düz ilmek gibi tek tek sağ şişe kaydır.
+Sol şişi iki ilmeğin önünden sok ve birlikte ör. Bu eksiltme sola yatar.
+İpliği şişlerin arasından öne getir.
+Sonraki ilmeği ör. İplik şişin üzerinden geçer ve küçük delikli yeni bir ilmek oluşur.
+İki ilmek ör.
+İlk ilmeği ikincinin üzerinden geçirip şişten çıkar.
+Bir ilmek daha ör ve tekrarla. Sonunda ipliği kes ve son ilmekten geçir.
+Ucun çalışma ipliğinin üzerinden geçeceği şekilde bir halka yap.
+Tığla çalışma ipliğini halkadan çek ve sıkılaştır.
+Tığda bir halka varken ipliği tığa sar.
+Onu tığdaki halkadan çek. Bu bir zincir.
+Tığı ilmeğe sok.
+İpliği sar ve tek hamlede hem ilmekten hem tığdaki halkadan geçir.
+Tığı ilmeğe sok, iplik sar ve bir halka çek (tığda 2 halka).
+İplik sar ve iki halkadan birden geçir.
+İplik sar, tığı ilmeğe sok, tekrar sar ve halka çek (tığda 3 halka).
+İplik sar ve 3 halkadan birden geçir.
+İplik sar ve 2 halkadan geçir.
+İplik sar ve son 2 halkadan geçir.
+İpliği iki parmağına iki kez sararak bir halka yap.
+Tığı halkanın altına sok, bir halka çek ve 1 zincir ör.
+İlmekleri halkanın içine ör, sonra halkayı kapatmak için ucu çek.
+Tığı sonraki ilmeğe sok ve bir halka çek.
+Tığı bir sonraki ilmeğe de sok ve bir halka daha çek (tığda 3 halka).

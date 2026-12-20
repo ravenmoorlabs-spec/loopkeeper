@@ -903,3 +903,120 @@ Pełny zapas i wszystkie kalkulatory
 Możesz też przesunąć palcem w lewo lub w prawo, aby przełączać sekcje.
 Szacunek na podstawie {a} oczek i {b} rzędów na 10 cm, ok. {c} cm włóczki na oczko, plus 10% zapasu.
 Szacunek na podstawie {a} oczek i {b} rzędów na 4 cale, ok. {c} cala włóczki na oczko, plus 10% zapasu.
+Udostępnij kartę projektu
+Ukończone! Świetna robota
+Zaktualizuj zapas o włóczkę zużytą w tym projekcie:
+Zaktualizuj zapas
+Zapas zaktualizowany: 1 włóczka
+Zapas zaktualizowany: włóczki: {a}
+Przygotowuję kartę…
+Karta zapisana w pobranych
+Zrobione z Loopkeeper
+czas pracy
+Dodaj wzór tekstowy
+Wklej tekst i odhaczaj kolejne kroki.
+Wszystkie kroki gotowe!
+Krok {a} z {b}
+Edytuj wzór tekstowy
+Wzór tekstowy
+Wklej tekst wzoru. Każda linia stanie się krokiem do odhaczenia.
+Nazwa wzoru
+Rząd 1: 21 oł, ścisłe w 2. oczko od szydełka…
+Pobierz tekst z mojego PDF
+Czytam PDF…
+Nie znaleziono tekstu w tym PDF. To może być skan; wpisz lub wklej tekst.
+Wybierz PDF
+Najpierw wklej lub wpisz wzór
+Każdy krok dodaje też rząd w liczniku
+Poprzedni krok
+Krok gotowy
+Edytuj tekst
+Zacznij od kroku 1
+Zacząć od nowa?
+Wszystkie kroki zostaną odznaczone. Licznik rzędów się nie zmieni.
+Zacznij od nowa
+Usuń wzór tekstowy
+Tekst i postęp zostaną usunięte.
+Dodaj link do wzoru
+Zapisz stronę lub film ze wzorem i otwieraj go stąd.
+Nazwa (opcjonalnie)
+Zapisz link
+Wpisz adres strony, np. ravelry.com/patterns/…
+Link zapisany
+Link do wzoru
+Dodaj do Loopkeeper
+Do którego projektu dodać?
+Wzór PDF
+Wzór ze zdjęcia
+Pliki: {a}
+Trzymaj kopię w bezpiecznym miejscu, np. na Dysku Google, aby przywrócić ją na nowym telefonie.
+Wyślij na Dysk Google lub do innej aplikacji
+W menu udostępniania wybierz Dysk, e-mail lub czat
+Zapisz na tym telefonie
+Trafi do folderu Pobrane
+Ostatnia kopia: {x}
+Zrób kopię projektów
+Ostatnia kopia ma ponad 2 tygodnie.
+Trzymaj kopię na Dysku Google na wypadek zgubienia lub zmiany telefonu.
+Zrób kopię
+Przypomnij później
+Znacznik kolumny: wł.
+Znacznik kolumny: wył.
+Przeciągnij znacznik kolumny na oczko, które właśnie robisz
+Znacznik kolumny ukryty
+Filtruj według tagu
+Poradnik ściegów
+Podstawy dziergania i szydełkowania krok po kroku, z filmami
+Obejrzyj film
+na drutach tutorial
+szydełko tutorial
+Nabieranie z długim końcem
+Oczko prawe (k)
+Oczko lewe (p)
+Dwa oczka razem na prawo (k2tog)
+Zsuń, zsuń, przerób (ssk)
+Narzut (yo)
+Zamykanie oczek
+Węzeł startowy
+Oczko łańcuszka (ch)
+Oczko ścisłe (sl st)
+Półsłupek (sc)
+Półsłupek z narzutem (hdc)
+Słupek (dc)
+Magiczne kółko
+Półsłupki razem (sc2tog)
+Zrób węzeł na drucie, zostawiając koniec ok. 3 razy dłuższy niż szerokość robótki.
+Koniec przełóż przez kciuk, a nitkę roboczą przez palec wskazujący.
+Wprowadź drut w pętlę na kciuku, zahacz nitkę z palca wskazującego i przeciągnij.
+Zsuń pętlę z kciuka i lekko zaciśnij. Powtarzaj dla każdego oczka.
+Z nitką z tyłu wbij prawy drut od przodu do tyłu w pierwsze oczko.
+Owiń nitkę wokół prawego drutu przeciwnie do ruchu wskazówek zegara.
+Przeciągnij nową pętlę i zsuń stare oczko z lewego drutu.
+Z nitką z przodu wbij prawy drut od tyłu do przodu w pierwsze oczko.
+Przepchnij nową pętlę do tyłu i zsuń stare oczko z lewego drutu.
+Wbij prawy drut na prawo w dwa kolejne oczka naraz.
+Przerób je razem jak jedno oczko. To gubienie pochyla się w prawo.
+Zsuń dwa oczka na prawo, po jednym, na prawy drut.
+Wbij lewy drut w przednie ścianki obu oczek i przerób je razem. To gubienie pochyla się w lewo.
+Przełóż nitkę między drutami do przodu.
+Przerób następne oczko. Nitka przechodzi przez drut i tworzy nowe oczko z małą dziurką.
+Przerób dwa oczka.
+Przełóż pierwsze oczko przez drugie i zsuń z drutu.
+Przerób kolejne oczko i powtarzaj. Na końcu obetnij nitkę i przeciągnij przez ostatnie oczko.
+Zrób pętlę tak, by koniec nitki przechodził nad nitką roboczą.
+Szydełkiem przeciągnij nitkę roboczą przez pętlę i zaciśnij.
+Z pętlą na szydełku zrób narzut.
+Przeciągnij go przez pętlę na szydełku. To jedno oczko łańcuszka.
+Wbij szydełko w oczko.
+Zrób narzut i przeciągnij jednocześnie przez oczko i pętlę na szydełku.
+Wbij szydełko w oczko, zrób narzut i wyciągnij pętlę (2 pętle na szydełku).
+Zrób narzut i przeciągnij przez obie pętle.
+Narzut, wbij szydełko w oczko, narzut i wyciągnij pętlę (3 pętle).
+Zrób narzut i przeciągnij przez wszystkie 3 pętle.
+Zrób narzut i przeciągnij przez 2 pętle.
+Zrób narzut i przeciągnij przez ostatnie 2 pętle.
+Owiń nitkę dwa razy wokół dwóch palców, tworząc kółko.
+Wbij szydełko pod kółko, wyciągnij pętlę i zrób 1 oczko łańcuszka.
+Wykonaj oczka w kółku, a potem pociągnij koniec, by je zamknąć.
+Wbij szydełko w kolejne oczko i wyciągnij pętlę.
+Wbij szydełko w następne oczko i wyciągnij kolejną pętlę (3 pętle na szydełku).

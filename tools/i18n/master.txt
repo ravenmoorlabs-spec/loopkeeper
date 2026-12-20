@@ -903,3 +903,120 @@ Track every skein, plus gauge, increase/decrease, substitution and palette tools
 You can also swipe left or right to switch sections.
 Estimated from {a} stitches and {b} rows per 10 cm, about {c} cm of yarn per stitch, plus 10% extra.
 Estimated from {a} stitches and {b} rows per 4 in, about {c} in of yarn per stitch, plus 10% extra.
+Share project card
+Finished! Well done
+Update your stash with the yarn this project used:
+Update stash
+Stash updated: 1 yarn
+Stash updated: {a} yarns
+Preparing your card…
+Card saved to your downloads
+Made with Loopkeeper
+crafting time
+Add a written pattern
+Paste the text and tick off each step as you go.
+All steps done!
+Step {a} of {b}
+Edit written pattern
+Written pattern
+Paste the pattern text. Each line becomes a step you can tick off.
+Pattern name
+Row 1: ch 21, sc in 2nd ch from hook…
+Get the text from my PDF
+Reading the PDF…
+No text found in this PDF. It may be a scan; try typing or pasting the text.
+Choose a PDF
+Paste or type the pattern first
+Each step also adds a row to the counter
+Previous step
+Step done
+Edit text
+Start again from step 1
+Start again?
+All steps will be unticked. Your row counter stays the same.
+Start again
+Remove written pattern
+The text and your progress will be removed.
+Add a pattern link
+Save a pattern web page or video to open it from here.
+Name (optional)
+Save link
+Enter a web address, like ravelry.com/patterns/…
+Link saved
+Pattern link
+Add to Loopkeeper
+Add it to which project?
+PDF pattern
+Photo pattern
+{a} files
+Keep a copy somewhere safe, like Google Drive, so you can restore it on a new phone.
+Send to Google Drive or another app
+Choose Drive, email or a chat in the share menu
+Save to this phone
+Goes to your Downloads folder
+Last backup: {x}
+Back up your projects
+Your last backup is more than 2 weeks old.
+Keep a copy in Google Drive in case you lose or change your phone.
+Back up
+Remind me later
+Column marker: on
+Column marker: off
+Drag the column marker to the stitch you are working
+Column marker hidden
+Filter by tag
+Stitch guide
+Step-by-step basics for knitting and crochet, with videos
+Watch a video
+knitting tutorial
+crochet tutorial
+Long-tail cast on
+Knit stitch (k)
+Purl stitch (p)
+Knit two together (k2tog)
+Slip, slip, knit (ssk)
+Yarn over (yo)
+Bind off
+Slip knot
+Chain (ch)
+Slip stitch (sl st)
+Single crochet (sc)
+Half double crochet (hdc)
+Double crochet (dc)
+Magic ring
+Single crochet decrease (sc2tog)
+Make a slip knot on the needle, leaving a tail about 3 times the width of your piece.
+Hold the tail over your thumb and the working yarn over your index finger.
+Go up through the thumb loop, catch the yarn from your finger and pull it through.
+Drop the thumb loop and gently tighten. Repeat for each stitch.
+With the yarn at the back, insert the right needle from front to back into the first stitch.
+Wrap the yarn around the right needle counterclockwise.
+Pull the new loop through and slide the old stitch off the left needle.
+With the yarn at the front, insert the right needle from back to front into the first stitch.
+Push the new loop back through and slide the old stitch off the left needle.
+Insert the right needle knitwise into the next two stitches at once.
+Knit them together as one stitch. This decrease leans to the right.
+Slip two stitches knitwise, one at a time, to the right needle.
+Insert the left needle into the front of both and knit them together. This decrease leans to the left.
+Bring the yarn to the front between the needles.
+Knit the next stitch. The yarn goes over the needle and makes a new stitch with a small hole.
+Knit two stitches.
+Lift the first stitch over the second and off the needle.
+Knit one more stitch and repeat. At the end, cut the yarn and pull it through the last stitch.
+Make a loop so the tail crosses over the working yarn.
+Pull the working yarn through the loop with your hook and tighten.
+With a loop on the hook, wrap the yarn over the hook.
+Pull it through the loop on the hook. That is one chain.
+Insert the hook into the stitch.
+Yarn over and pull through the stitch and the loop on the hook in one go.
+Insert the hook into the stitch, yarn over and pull up a loop (2 loops on the hook).
+Yarn over and pull through both loops.
+Yarn over, insert the hook into the stitch, yarn over and pull up a loop (3 loops on the hook).
+Yarn over and pull through all 3 loops.
+Yarn over and pull through 2 loops.
+Yarn over and pull through the last 2 loops.
+Wrap the yarn twice around two fingers to make a ring.
+Insert the hook under the ring, pull up a loop and chain 1.
+Work your stitches into the ring, then pull the tail to close it.
+Insert the hook into the next stitch and pull up a loop.
+Insert the hook into the following stitch and pull up another loop (3 loops on the hook).

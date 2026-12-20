@@ -2,7 +2,7 @@
 // Odak modu: tam ekran, karanlık, dev rakam. Ekranın herhangi bir yerine dokunmak = +1 sıra.
 import { putProject, prefs } from '../db.js';
 import { icon } from '../icons.js';
-import { esc, $, toast, buzz, backLayer } from '../ui.js';
+import { esc, $, toast, buzz, backLayer, NEXT_KEYS, BACK_KEYS } from '../ui.js';
 import { advanceRows } from '../rows.js';
 import { normalize, hitsAt, nextAfter, restore } from '../counters.js';
 import { logActivity } from '../stats.js';
@@ -96,8 +96,9 @@ export function openFocus(p, onClose) {
   };
   const onKey = e => {
     if (e.key === 'Escape') close();
-    else if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowUp') { e.preventDefault(); plus(); }
-    else if (e.key === 'ArrowDown') minus();
+    else if (e.repeat || ((e.key === ' ' || e.key === 'Enter') && e.target.closest?.('button, a'))) return;
+    else if (NEXT_KEYS.has(e.key)) { e.preventDefault(); plus(); }
+    else if (BACK_KEYS.has(e.key)) { e.preventDefault(); minus(); }
   };
   document.addEventListener('keydown', onKey);
   $('#foClose', el).onclick = close;

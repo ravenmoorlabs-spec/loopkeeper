@@ -102,6 +102,10 @@ export function toast(msg, action) {
 
 /* ---------- Alttan açılan pencere ---------- */
 // html: pencere içeriği. Döndürdüğü {el, close} ile içerideki butonlara bağlanılır.
+// Bluetooth sayfa çevirici / kamera deklanşörü / medya kumandası tuşları (sayaç için)
+export const NEXT_KEYS = new Set([' ', 'Enter', 'ArrowUp', 'ArrowRight', 'PageDown', 'AudioVolumeUp', 'MediaTrackNext', 'MediaPlayPause', 'MediaPlay']);
+export const BACK_KEYS = new Set(['ArrowDown', 'ArrowLeft', 'PageUp', 'AudioVolumeDown', 'MediaTrackPrevious', 'Backspace']);
+
 // Android geri tuşu: açık pencere/menü varsa önce onu kapatsın, sayfadan çıkmasın
 const layers = [];
 let curState = history.state, lastUrl = location.href;

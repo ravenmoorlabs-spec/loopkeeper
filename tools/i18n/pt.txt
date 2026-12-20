@@ -903,3 +903,120 @@ Acompanhe cada novelo e use as ferramentas de amostra, aumentos/diminuições, s
 Você também pode deslizar para a esquerda ou para a direita para trocar de seção.
 Estimativa com {a} pontos e {b} carreiras por 10 cm, cerca de {c} cm de fio por ponto, mais 10% de folga.
 Estimativa com {a} pontos e {b} carreiras por 4 polegadas, cerca de {c} polegadas de fio por ponto, mais 10% de folga.
+Compartilhar cartão do projeto
+Concluído! Muito bem
+Atualize seu estoque com o fio usado neste projeto:
+Atualizar estoque
+Estoque atualizado: 1 fio
+Estoque atualizado: {a} fios
+Preparando seu cartão…
+Cartão salvo nos seus downloads
+Feito com o Loopkeeper
+tempo de trabalho
+Adicionar receita escrita
+Cole o texto e marque cada passo conforme avança.
+Todos os passos concluídos!
+Passo {a} de {b}
+Editar receita escrita
+Receita escrita
+Cole o texto da receita. Cada linha vira um passo para marcar.
+Nome da receita
+Carreira 1: 21 corr, pb na 2ª corr a partir da agulha…
+Pegar o texto do meu PDF
+Lendo o PDF…
+Nenhum texto encontrado neste PDF. Pode ser uma digitalização; tente digitar ou colar o texto.
+Escolha um PDF
+Primeiro cole ou digite a receita
+Cada passo também soma uma carreira ao contador
+Passo anterior
+Passo feito
+Editar texto
+Recomeçar do passo 1
+Recomeçar?
+Todos os passos serão desmarcados. Seu contador continua igual.
+Recomeçar
+Remover receita escrita
+O texto e seu progresso serão removidos.
+Adicionar link da receita
+Salve a página ou o vídeo da receita para abrir daqui.
+Nome (opcional)
+Salvar link
+Digite um endereço web, como ravelry.com/patterns/…
+Link salvo
+Link da receita
+Adicionar ao Loopkeeper
+Adicionar a qual projeto?
+Receita em PDF
+Receita em foto
+{a} arquivos
+Guarde uma cópia em um lugar seguro, como o Google Drive, para restaurar em um celular novo.
+Enviar para o Google Drive ou outro app
+Escolha Drive, e-mail ou um chat no menu de compartilhar
+Salvar neste celular
+Vai para a pasta Downloads
+Último backup: {x}
+Faça backup dos seus projetos
+Seu último backup tem mais de 2 semanas.
+Guarde uma cópia no Google Drive caso perca ou troque de celular.
+Fazer backup
+Lembrar mais tarde
+Marcador de coluna: ativado
+Marcador de coluna: desativado
+Arraste o marcador de coluna até o ponto que está fazendo
+Marcador de coluna oculto
+Filtrar por etiqueta
+Guia de pontos
+O básico de tricô e crochê passo a passo, com vídeos
+Ver um vídeo
+tricô passo a passo
+crochê passo a passo
+Montagem de cauda longa
+Ponto meia (k)
+Ponto tricô (p)
+Duas laçadas juntas em meia (k2tog)
+Deslizar, deslizar, tricotar (ssk)
+Laçada (yo)
+Arremate
+Nó corrediço
+Correntinha (ch)
+Ponto baixíssimo (sl st)
+Ponto baixo (sc)
+Meio ponto alto (hdc)
+Ponto alto (dc)
+Anel mágico
+Diminuição de ponto baixo (sc2tog)
+Faça um nó corrediço na agulha deixando uma ponta de cerca de 3 vezes a largura da peça.
+Passe a ponta pelo polegar e o fio de trabalho pelo indicador.
+Passe pela laçada do polegar, pegue o fio do indicador e puxe.
+Solte a laçada do polegar e aperte de leve. Repita para cada ponto.
+Com o fio atrás, insira a agulha direita da frente para trás no primeiro ponto.
+Enrole o fio na agulha direita no sentido anti-horário.
+Puxe a nova laçada e deixe o ponto antigo sair da agulha esquerda.
+Com o fio na frente, insira a agulha direita de trás para a frente no primeiro ponto.
+Empurre a nova laçada para trás e deixe o ponto antigo sair da agulha esquerda.
+Insira a agulha direita como em meia nos dois próximos pontos de uma vez.
+Tricote-os juntos como um só ponto. Esta diminuição inclina para a direita.
+Deslize dois pontos como em meia, um de cada vez, para a agulha direita.
+Insira a agulha esquerda na frente dos dois e tricote-os juntos. Esta diminuição inclina para a esquerda.
+Traga o fio para a frente entre as agulhas.
+Tricote o próximo ponto. O fio passa por cima da agulha e cria um novo ponto com um furinho.
+Tricote dois pontos.
+Passe o primeiro ponto por cima do segundo e tire da agulha.
+Tricote mais um ponto e repita. No fim, corte o fio e passe pelo último ponto.
+Faça uma laçada de modo que a ponta cruze sobre o fio de trabalho.
+Puxe o fio de trabalho pela laçada com a agulha e aperte.
+Com uma laçada na agulha, passe o fio sobre a agulha.
+Puxe pela laçada da agulha. Isso é uma correntinha.
+Insira a agulha no ponto.
+Passe o fio e puxe de uma vez pelo ponto e pela laçada da agulha.
+Insira a agulha no ponto, passe o fio e puxe uma laçada (2 laçadas na agulha).
+Passe o fio e puxe pelas duas laçadas.
+Passe o fio, insira a agulha no ponto, passe o fio e puxe uma laçada (3 laçadas).
+Passe o fio e puxe pelas 3 laçadas.
+Passe o fio e puxe por 2 laçadas.
+Passe o fio e puxe pelas 2 últimas laçadas.
+Enrole o fio duas vezes em dois dedos para formar um anel.
+Insira a agulha sob o anel, puxe uma laçada e faça 1 correntinha.
+Faça os pontos dentro do anel e depois puxe a ponta para fechá-lo.
+Insira a agulha no próximo ponto e puxe uma laçada.
+Insira a agulha no ponto seguinte e puxe outra laçada (3 laçadas na agulha).

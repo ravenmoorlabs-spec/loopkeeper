@@ -72,12 +72,21 @@ export function cleanProject(p) {
         pts: s.pts.slice(0, 3000).map(v => num(v, 0, 1, 0)).slice(0, s.pts.length - (s.pts.length % 2))
       }),
       key: m.key && typeof m.key === 'object' ? { page: int(m.key.page, 1, 2000, 1), y: num(m.key.y, 0, 1, 0), h: num(m.key.h, .01, 1, .1), open: m.key.open !== false } : null,
-      zoom: oneOf(m.zoom, [1, 1.4, 2], 1), follow: m.follow !== false, addedAt: time(m.addedAt) ?? Date.now(), sample: bool(m.sample)
+      zoom: oneOf(m.zoom, [1, 1.4, 2, 3], 1), col: { x: num(m.col?.x, 0, 1, .5), on: bool(m.col?.on) }, follow: m.follow !== false, addedAt: time(m.addedAt) ?? Date.now(), sample: bool(m.sample)
     }),
     timeSpent: num(p.timeSpent, 0, 1e12), timerStart: time(p.timerStart),
     createdAt: time(p.createdAt) ?? Date.now(), updatedAt: time(p.updatedAt) ?? Date.now(), lastWorkedAt: time(p.lastWorkedAt),
     log: log(p.log),
-    sample: bool(p.sample)
+    sample: bool(p.sample),
+    // Yazılı kalıp (adım adım) ve kalıp bağlantıları
+    written: p.written && typeof p.written === 'object' && Array.isArray(p.written.steps) && p.written.steps.length ? {
+      name: str(p.written.name, 80) || 'Written pattern', text: str(p.written.text, 200000),
+      steps: p.written.steps.slice(0, 2000).map(x => str(x, 600)).filter(Boolean),
+      at: int(p.written.at, 0, 2000), rows: p.written.rows !== false
+    } : undefined,
+    links: list(p.links, 30, l => l && typeof l === 'object' && /^https?:\/\//i.test(String(l.url || '')) && {
+      id: idOr(l.id, newId), url: str(l.url, 2000), name: str(l.name, 80), addedAt: time(l.addedAt) ?? Date.now()
+    })
   };
 }
 

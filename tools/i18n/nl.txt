@@ -903,3 +903,120 @@ Houd elke streng bij en gebruik stekenverhouding, meer-/minderen, vervanging en 
 Je kunt ook naar links of rechts vegen om van onderdeel te wisselen.
 Geschat op {a} steken en {b} toeren per 10 cm, ongeveer {c} cm garen per steek, plus 10% extra.
 Geschat op {a} steken en {b} toeren per 4 inch, ongeveer {c} inch garen per steek, plus 10% extra.
+Projectkaart delen
+Klaar! Goed gedaan
+Werk je voorraad bij met het garen dat dit project gebruikte:
+Voorraad bijwerken
+Voorraad bijgewerkt: 1 garen
+Voorraad bijgewerkt: {a} garens
+Kaart wordt gemaakt…
+Kaart opgeslagen in je downloads
+Gemaakt met Loopkeeper
+werktijd
+Geschreven patroon toevoegen
+Plak de tekst en vink elke stap af terwijl je werkt.
+Alle stappen klaar!
+Stap {a} van {b}
+Geschreven patroon bewerken
+Geschreven patroon
+Plak de patroontekst. Elke regel wordt een stap die je kunt afvinken.
+Naam van het patroon
+Toer 1: 21 l, v in de 2e l vanaf de haak…
+Tekst uit mijn pdf halen
+Pdf wordt gelezen…
+Geen tekst gevonden in deze pdf. Misschien is het een scan; typ of plak de tekst.
+Kies een pdf
+Plak of typ eerst het patroon
+Elke stap telt ook een toer op
+Vorige stap
+Stap klaar
+Tekst bewerken
+Opnieuw beginnen bij stap 1
+Opnieuw beginnen?
+Alle vinkjes worden weggehaald. Je toerenteller blijft hetzelfde.
+Opnieuw beginnen
+Geschreven patroon verwijderen
+De tekst en je voortgang worden verwijderd.
+Patroonlink toevoegen
+Bewaar een patroonpagina of video om die hier te openen.
+Naam (optioneel)
+Link opslaan
+Voer een webadres in, zoals ravelry.com/patterns/…
+Link opgeslagen
+Patroonlink
+Toevoegen aan Loopkeeper
+Aan welk project toevoegen?
+Pdf-patroon
+Fotopatroon
+{a} bestanden
+Bewaar een kopie op een veilige plek, zoals Google Drive, zodat je die op een nieuwe telefoon kunt terugzetten.
+Naar Google Drive of een andere app sturen
+Kies Drive, e-mail of een chat in het deelmenu
+Op deze telefoon opslaan
+Komt in je map Downloads
+Laatste back-up: {x}
+Maak een back-up van je projecten
+Je laatste back-up is meer dan 2 weken oud.
+Bewaar een kopie in Google Drive voor als je je telefoon kwijtraakt of vervangt.
+Back-up maken
+Herinner me later
+Kolommarkering: aan
+Kolommarkering: uit
+Sleep de kolommarkering naar de steek waar je mee bezig bent
+Kolommarkering verborgen
+Filteren op label
+Stekengids
+De basis van breien en haken stap voor stap, met video’s
+Bekijk een video
+breien uitleg
+haken uitleg
+Opzetten met lange draad
+Rechte steek (k)
+Averechte steek (p)
+Twee steken recht samenbreien (k2tog)
+Afhalen, afhalen, breien (ssk)
+Omslag (yo)
+Afkanten
+Schuifknoop
+Losse (ch)
+Halve vaste (sl st)
+Vaste (sc)
+Half stokje (hdc)
+Stokje (dc)
+Magische ring
+Vaste minderen (sc2tog)
+Maak een schuifknoop op de naald en laat een draad van ongeveer 3 keer de breedte van je werk.
+Leg de draad over je duim en de werkdraad over je wijsvinger.
+Ga omhoog door de lus op je duim, pak de draad van je wijsvinger en haal die door.
+Laat de lus van je duim los en trek zachtjes aan. Herhaal voor elke steek.
+Met de draad achter steek je de rechternaald van voor naar achter in de eerste steek.
+Sla de draad tegen de klok in om de rechternaald.
+Haal de nieuwe lus door en laat de oude steek van de linkernaald glijden.
+Met de draad voor steek je de rechternaald van achter naar voor in de eerste steek.
+Duw de nieuwe lus terug door en laat de oude steek van de linkernaald glijden.
+Steek de rechternaald recht in de volgende twee steken tegelijk.
+Brei ze samen als één steek. Deze mindering helt naar rechts.
+Haal twee steken één voor één recht af naar de rechternaald.
+Steek de linkernaald door de voorkant van beide en brei ze samen. Deze mindering helt naar links.
+Breng de draad tussen de naalden naar voren.
+Brei de volgende steek. De draad gaat over de naald en maakt een nieuwe steek met een gaatje.
+Brei twee steken.
+Haal de eerste steek over de tweede en van de naald.
+Brei nog een steek en herhaal. Knip aan het eind de draad af en haal die door de laatste steek.
+Maak een lus zodat de draad over de werkdraad kruist.
+Haal de werkdraad met de haak door de lus en trek aan.
+Met een lus op de haak sla je de draad om.
+Haal hem door de lus op de haak. Dat is één losse.
+Steek de haak in de steek.
+Sla om en haal in één keer door de steek en de lus op de haak.
+Steek in de steek, sla om en haal een lus op (2 lussen op de haak).
+Sla om en haal door beide lussen.
+Sla om, steek in de steek, sla om en haal een lus op (3 lussen).
+Sla om en haal door alle 3 lussen.
+Sla om en haal door 2 lussen.
+Sla om en haal door de laatste 2 lussen.
+Wikkel de draad twee keer om twee vingers zodat er een ring ontstaat.
+Steek de haak onder de ring, haal een lus op en haak 1 losse.
+Haak je steken in de ring en trek dan aan de draad om hem te sluiten.
+Steek de haak in de volgende steek en haal een lus op.
+Steek de haak in de steek daarna en haal nog een lus op (3 lussen op de haak).

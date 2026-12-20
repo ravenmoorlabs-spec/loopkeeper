@@ -4,7 +4,7 @@ import { themeButton, bindThemeButton } from '../themeMenu.js';
 // EKRAN: Ana sayfa paneli — kaldığın proje, haftalık özet, aktivite grafiği,
 import { locale, td } from '../i18n.js';
 // devam eden projeler, yaklaşan teslim tarihleri ve son bitenler.
-import { allProjects, putProject, photoUrl } from '../db.js';
+import { allProjects, putProject, photoUrl, prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, coverArt, fmtDuration, fmtHours, fmtDate, timeAgo, toast, buzz } from '../ui.js';
 import { progress, touch } from '../model.js';
@@ -48,6 +48,9 @@ export async function renderHome(root) {
       <div class="card start-card"><h2>Start something new</h2><p class="muted">Create a project to count rows, time your sessions and keep photos and notes together.</p>
       <div class="start-actions"><a class="btn btn-accent" href="#/new">${icon('plus')}New project</a>
       <button class="btn btn-ghost" id="trySample">Try a sample project</button></div></div>`}
+
+    ${backupDue(projects) ? `<div class="card bk-card" id="bkCard">${icon('shield')}<div class="grow"><b>Back up your projects</b><p class="tiny">${prefs.get('last-backup', 0) ? 'Your last backup is more than 2 weeks old.' : 'Keep a copy in Google Drive in case you lose or change your phone.'}</p></div>
+      <div class="bk-btns"><button class="btn btn-primary small" id="bkNow">Back up</button><button class="icon-btn" id="bkLater" aria-label="Remind me later">${icon('close')}</button></div></div>` : ''}
 
     <section class="kpis">
       ${kpi('Rows this week', wk.rows.toLocaleString(locale()), delta(wk.rows, wk.prevRows))}
@@ -131,6 +134,11 @@ export async function renderHome(root) {
     renderHome(root);
   };
   bindThemeButton(root);
+  $('#bkNow', root)?.addEventListener('click', async () => {
+    const { exportBackup } = await import('./settings.js');
+    if (await exportBackup('share')) $('#bkCard', root)?.remove();
+  });
+  $('#bkLater', root)?.addEventListener('click', () => { prefs.set('backup-snooze', Date.now()); $('#bkCard', root)?.remove(); });
   maybeTour('home', root);
 }
 
@@ -188,4 +196,13 @@ function dueRow(p) {
     <span class="grow"><b>${esc(p.name)}</b><br><span class="tiny">${when}${pct !== null ? ` · ${pct}% done` : ''}</span></span>
     ${icon('chev', 'class="ic-more"')}
   </a>`;
+}
+
+// Yedek hatırlatması: Pro kullanıcı, en az 1 gerçek proje, son yedek 14 günden eski, "sonra" denmişse 7 gün sus
+function backupDue(projects) {
+  if (!isPro() || !projects.some(p => !p.sample)) return false;
+  const now = Date.now(), last = prefs.get('last-backup', 0), snooze = prefs.get('backup-snooze', 0);
+  const first = prefs.get('first-seen', 0) || (prefs.set('first-seen', now), now);
+  if (now - snooze < 7 * 864e5) return false;
+  return last ? now - last > 14 * 864e5 : now - first > 7 * 864e5;
 }
