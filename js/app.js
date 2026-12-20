@@ -68,6 +68,15 @@ function showError() {
 async function route() {
   try { await routeInner(); } catch (err) { console.warn('Route failed', err); showError(); }
   document.dispatchEvent(new Event('lks-routed'));
+  warmImages();
+}
+// Bölüm görsellerini boşta önceden yükle: kaydırınca resimler sonradan "pat" diye belirmesin
+let warmed = false;
+function warmImages() {
+  if (warmed) return; warmed = true;
+  const go = () => ['empty-projects', 'empty-stash', 'tool-planner', 'tool-gauge', 'tool-spread', 'tool-substitute', 'tool-sizes', 'tool-convert']
+    .forEach(n => { const i = new Image(); i.decoding = 'async'; i.src = `img/photos/${n}.jpg`; i.decode?.().catch(() => {}); });
+  (window.requestIdleCallback || (f => setTimeout(f, 1500)))(go, { timeout: 4000 });
 }
 
 async function routeInner() {

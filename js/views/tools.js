@@ -38,9 +38,9 @@ export function renderTools(root, id) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
-    <div class="tgrid">${TOOLS.map(t => `
+    <div class="tgrid">${TOOLS.map((t, i) => `
       <a class="tcard t-${t.tone}" href="#/tools/${t.id}">
-        <span class="tcard-img"><img src="img/photos/tool-${t.id}.jpg" alt="" loading="lazy" decoding="async"></span>
+        <span class="tcard-img"><img src="img/photos/tool-${t.id}.jpg" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
         <span class="tcard-ic">${icon(t.ic)}</span>
         ${t.pro && !isPro() ? `<span class="lock">${icon('star')}Pro</span>` : ''}
         <b>${t.title}</b><span class="tiny">${t.text}</span>
