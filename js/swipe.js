@@ -34,6 +34,13 @@ function blocked(t) {
 }
 
 let s = null, busy = false;
+// Kaydırma sırasında sayfanın kendi giriş efektleri (solma, resim belirme) çalışmasın.
+// Sınıfı kaldırmadan önce bu öğelerin efektini kalıcı kapat; yoksa efekt baştan oynar ve ekran "gelip gider".
+const freeze = () => document.documentElement.classList.add('sw-nav');
+const unfreeze = () => {
+  document.querySelectorAll('#app .page, #app .page img').forEach(n => { n.style.animation = 'none'; });
+  document.documentElement.classList.remove('sw-nav');
+};
 const EASE_OUT = 'cubic-bezier(.22,.8,.24,1)', EASE_IN = 'cubic-bezier(.4,0,.9,.6)';
 const css = (el, tf, op, tr = '') => { el.style.transition = tr; el.style.transform = tf; el.style.opacity = op; };
 const clear = el => { if (!el) return; el.style.transition = el.style.transform = el.style.opacity = el.style.willChange = ''; };
@@ -87,7 +94,7 @@ addEventListener('touchend', () => {
   if (reduce.matches) { clear(tg.el); go(); return; }
 
   busy = true;
-  setTimeout(() => { if (busy) { busy = false; clear(document.getElementById('app')); clear(document.getElementById('pane')); document.documentElement.classList.remove('sw-nav'); } }, 1600);
+  setTimeout(() => { if (busy) { busy = false; clear(document.getElementById('app')); clear(document.getElementById('pane')); unfreeze(); } }, 1600);
   const W = innerWidth * 0.28;
   // 1) Eski içerik parmağın yönünde kayarak çıkar
   css(tg.el, `translateX(${dir * W}px)`, '0', `transform .16s ${EASE_IN}, opacity .16s ${EASE_IN}`);
@@ -95,15 +102,15 @@ addEventListener('touchend', () => {
     const enter = () => {
       const el = tg.page ? document.getElementById('app') : document.getElementById('pane');
       if (!el) { busy = false; return; }
-      document.documentElement.classList.add('sw-nav');           // sayfanın kendi giriş animasyonu çakışmasın
       css(el, `translateX(${-dir * W}px)`, '0'); el.style.willChange = 'transform, opacity';
       void el.offsetWidth;
       // 2) Yeni içerik karşı taraftan yumuşakça gelir
       requestAnimationFrame(() => {
         css(el, 'translateX(0)', '1', `transform .3s ${EASE_OUT}, opacity .24s ease-out`);
-        after(el, 300, () => { clear(el); document.documentElement.classList.remove('sw-nav'); busy = false; });
+        after(el, 300, () => { clear(el); unfreeze(); busy = false; });
       });
     };
+    freeze();
     if (tg.page) {
       document.addEventListener('lks-routed', () => requestAnimationFrame(enter), { once: true });
       clear(tg.el); tg.el.style.opacity = '0';
