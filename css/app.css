@@ -85,7 +85,8 @@
 
 /* ---------- 2. Temel kurallar ---------- */
 * { box-sizing: border-box; min-width: 0; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; overscroll-behavior-y: none; }
+body { overscroll-behavior-y: none; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
   font: 16px/1.5 var(--font-body); overflow-x: clip; font-feature-settings: 'cv11';
@@ -209,7 +210,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .scrim { position: fixed; inset: 0; z-index: 50; background: rgba(15,10,20,.5); display: flex; align-items: flex-end; justify-content: center; animation: fade .18s; }
 @keyframes fade { from { opacity: 0; } }
 .sheet {
-  width: 100%; max-width: 560px; max-height: 88dvh; overflow-y: auto;
+  width: 100%; max-width: 560px; max-height: 88dvh; overflow-y: auto; overscroll-behavior: contain;
   background: var(--surface); border-radius: var(--r-xl) var(--r-xl) 0 0;
   padding: 10px 20px calc(20px + var(--safe-b)); animation: up .24s cubic-bezier(.2,.9,.3,1);
 }

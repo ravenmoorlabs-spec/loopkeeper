@@ -682,7 +682,7 @@ body.no-scroll { overflow: hidden; }
 .rd-key-h svg { width: 16px; height: 16px; }
 .rd-key-h svg:last-child { rotate: -90deg; transition: rotate .2s; }
 .rd-key.closed .rd-key-h svg:last-child { rotate: 90deg; }
-.rd-key-body { max-height: 26vh; overflow: auto; background: #fff; }
+.rd-key-body { max-height: 26vh; overflow: auto; overscroll-behavior: contain; background: #fff; }
 .rd-key.closed .rd-key-body { display: none; }
 .rd-key canvas { display: block; width: 100%; height: auto; }
 .reader > .rd-bar { grid-row: 1; } .reader > .rd-key { grid-row: 2; } .reader > .rd-scroll { grid-row: 3; } .reader > .rd-dock { grid-row: 4; }
@@ -693,7 +693,7 @@ body.no-scroll { overflow: hidden; }
 .rd-next:empty { display: none; }
 .rd-tools { justify-content: space-between; }
 .rd-hint { pointer-events: none; }
-.lang-list { display: grid; max-height: 60vh; overflow: auto; margin: 0 -6px; }
+.lang-list { display: grid; max-height: 60vh; overflow: auto; overscroll-behavior: contain; margin: 0 -6px; }
 .lang-opt { display: flex; align-items: center; min-height: 50px; padding: 0 12px; border-radius: 12px; background: none; border: 0; font: 500 16px/1.2 inherit; color: var(--ink); text-align: left; }
 .lang-opt.on { background: var(--surface-2); font-weight: 650; }
 .lang-opt svg { width: 20px; height: 20px; color: var(--coral); }
