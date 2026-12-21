@@ -1369,3 +1369,41 @@ Rempli depuis l’étiquette. Vérifie avant d’enregistrer.
 Étiquette illisible. Essaie une photo plus nette avec une bonne lumière.
 Mets à jour Loopkeeper sur Google Play pour scanner les étiquettes
 Fait, étape suivante
+Monte {a} m. au montage à l’italienne (fil long).
+Rang 1 : tout à l’endroit ({a} m.).
+Répète le rang 1 jusqu’à ce que l’écharpe mesure environ {a} cm.
+Rabats toutes les mailles à l’endroit, souplement.
+Rentre les fils. Ajoute des franges aux deux extrémités si tu veux.
+Monte {a} m.
+Rang 1 : *1 m. end., 1 m. env.* jusqu’à la dernière m., 1 m. end.
+Répète le rang 1 jusqu’à ce que la lavette mesure environ {a} cm de haut.
+Rabats en suivant le point et rentre les fils.
+Monte {a} m. sur une aiguille circulaire de {b} cm. Place un marqueur et joins en rond sans vriller.
+Tour 1 : *2 m. end., 2 m. env.* tout le tour. Répète jusqu’à ce que la bordure mesure {a} cm.
+Tricote tous les tours à l’endroit jusqu’à ce que le bonnet mesure {a} cm depuis le montage.
+Sommet, tour {a} : *{b} m. end., 2 m. ens. à l’end.* ({c} m.). Tricote le tour suivant à l’endroit.
+Sommet, tour {a} : *{b} m. end., 2 m. ens. à l’end.* ({c} m.).
+Sommet, tour {a} : 2 m. ens. à l’end. tout le tour ({b} m.). Passe aux aiguilles double pointe quand ça serre.
+Coupe le fil, passe-le dans les {a} m. restantes, serre et rentre les fils.
+Tour 1 : *2 m. end., 2 m. env.* tout le tour. Répète ce tour {a} fois de plus.
+Tricote tous les tours à l’endroit jusqu’à ce que le snood mesure {a} cm.
+Tour suivant : *2 m. end., 2 m. env.* tout le tour. Répète {a} fois de plus.
+Rabats souplement en suivant le point et rentre les fils.
+Fais un cercle magique.
+Tour 1 : 3 ml (comptent pour 1 B), 2 B dans le cercle, *2 ml, 3 B dans le cercle* 3 fois, 2 ml, ferme par 1 mc dans la 3e ml (12 B).
+Tour 2 : mc jusqu’à l’arceau d’angle, (3 ml, 2 B, 2 ml, 3 B) dans le même arceau, *1 ml, (3 B, 2 ml, 3 B) dans l’angle suivant* 3 fois, 1 ml, ferme (24 B).
+Tour 3 : mc jusqu’à l’arceau d’angle, (3 ml, 2 B, 2 ml, 3 B) dans le même arceau, *1 ml, 3 B dans l’arceau de 1 ml suivant, 1 ml, (3 B, 2 ml, 3 B) dans l’angle suivant* 3 fois, 1 ml, 3 B dans l’arceau de 1 ml suivant, 1 ml, ferme (36 B).
+Tour 4 : comme le tour 3, avec 3 B dans chaque arceau de 1 ml sur les côtés (48 B).
+Tour {a} : comme le tour 4 ({b} B).
+Arrête le fil et rentre les fils.
+{a} ml.
+Rang 1 : 1 ms dans la 2e ml à partir du crochet et dans chaque ml ({a} ms).
+Rang 2 : 1 ml, tourne, 1 ms dans chaque m. ({a} ms).
+Répète le rang 2 jusqu’à ce que la lavette mesure environ {a} cm de haut.
+Bordure : 1 ml, ms régulièrement tout autour, 3 ms dans chaque angle. Ferme par 1 mc.
+Rang 1 : 1 dB dans la 3e ml à partir du crochet et dans chaque ml ({a} dB).
+Rang 2 : 2 ml, tourne, 1 dB dans le brin arrière de chaque m. ({a} dB).
+Répète le rang 2 jusqu’à ce que la bande mesure environ {a} cm ou entoure bien la tête.
+Plie la bande en deux dans la longueur, puis entrelace les deux petits côtés pour former la torsade.
+Couds les extrémités ensemble à travers toutes les épaisseurs, retourne sur l’endroit et rentre les fils.
+{a} jour

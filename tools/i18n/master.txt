@@ -1369,3 +1369,41 @@ Filled in from the label. Check the details before saving.
 Couldn’t read the label. Try a sharper photo in good light.
 Update Loopkeeper from Google Play to scan labels
 Done, next step
+Cast on {a} sts using the long-tail cast on.
+Row 1: knit across ({a} sts).
+Repeat Row 1 until the scarf measures about {a} cm.
+Bind off all sts knitwise, loosely.
+Weave in the ends. Add fringe to both ends if you like.
+Cast on {a} sts.
+Row 1: *k1, p1* rep to last st, k1.
+Repeat Row 1 until the cloth is about {a} cm tall.
+Bind off in pattern and weave in the ends.
+Cast on {a} sts on a {b} cm circular needle. Place a marker and join in the round without twisting.
+Rnd 1: *k2, p2* around. Repeat this rnd until the brim measures {a} cm.
+Knit every rnd until the hat measures {a} cm from the cast-on edge.
+Crown rnd {a}: *k{b}, k2tog* around ({c} sts). Knit the next rnd.
+Crown rnd {a}: *k{b}, k2tog* around ({c} sts).
+Crown rnd {a}: k2tog around ({b} sts). Change to double-pointed needles when the stitches get tight.
+Cut the yarn, thread it through the remaining {a} sts, pull tight and weave in the ends.
+Rnd 1: *k2, p2* around. Repeat this rnd {a} more times.
+Knit every rnd until the cowl measures {a} cm.
+Next rnd: *k2, p2* around. Repeat this rnd {a} more times.
+Bind off loosely in pattern and weave in the ends.
+Make a magic ring.
+Rnd 1: ch 3 (counts as 1 dc), 2 dc in ring, *ch 2, 3 dc in ring* 3 times, ch 2, join with sl st to top of ch-3 (12 dc).
+Rnd 2: sl st to the corner space, (ch 3, 2 dc, ch 2, 3 dc) in same space, *ch 1, (3 dc, ch 2, 3 dc) in next corner* 3 times, ch 1, join (24 dc).
+Rnd 3: sl st to the corner space, (ch 3, 2 dc, ch 2, 3 dc) in same space, *ch 1, 3 dc in next ch-1 space, ch 1, (3 dc, ch 2, 3 dc) in next corner* 3 times, ch 1, 3 dc in next ch-1 space, ch 1, join (36 dc).
+Rnd 4: work as Rnd 3, with 3 dc in each ch-1 space along the sides (48 dc).
+Rnd {a}: work as Rnd 4 ({b} dc).
+Fasten off and weave in the ends.
+Ch {a}.
+Row 1: sc in 2nd ch from hook and in each ch across ({a} sc).
+Row 2: ch 1, turn, sc in each st across ({a} sc).
+Repeat Row 2 until the cloth is about {a} cm tall.
+Edging: ch 1, sc evenly around the cloth with 3 sc in each corner. Join with sl st.
+Row 1: hdc in 3rd ch from hook and in each ch across ({a} hdc).
+Row 2: ch 2, turn, hdc in the back loop of each st across ({a} hdc).
+Repeat Row 2 until the band measures about {a} cm, or wraps snugly around the head.
+Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.
+Sew the ends together through all layers, turn right side out and weave in the ends.
+{a} day

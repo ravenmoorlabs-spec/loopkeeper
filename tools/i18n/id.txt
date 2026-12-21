@@ -1369,3 +1369,41 @@ Diisi dari label. Periksa detailnya sebelum menyimpan.
 Label tidak terbaca. Coba foto lebih tajam dengan cahaya cukup.
 Perbarui Loopkeeper dari Google Play untuk memindai label
 Selesai, langkah berikutnya
+Buat {a} tusuk awal dengan metode long-tail.
+Baris 1: rajut semua ({a} tusuk).
+Ulangi baris 1 sampai syal sekitar {a} cm.
+Matikan semua tusuk dengan rajut, longgar.
+Rapikan ujung benang. Tambahkan rumbai di kedua ujung bila suka.
+Buat {a} tusuk awal.
+Baris 1: *1 rajut, 1 purl* ulangi sampai tusuk terakhir, 1 rajut.
+Ulangi baris 1 sampai lap setinggi sekitar {a} cm.
+Matikan sesuai pola dan rapikan ujung benang.
+Buat {a} tusuk di jarum melingkar {b} cm. Pasang penanda dan sambung melingkar tanpa terpuntir.
+Putaran 1: *2 rajut, 2 purl* keliling. Ulangi sampai tepian {a} cm.
+Rajut semua putaran sampai kupluk {a} cm dari tepi awal.
+Puncak putaran {a}: *{b} rajut, 2 rajut bersama* keliling ({c} tusuk). Rajut putaran berikutnya.
+Puncak putaran {a}: *{b} rajut, 2 rajut bersama* keliling ({c} tusuk).
+Puncak putaran {a}: 2 rajut bersama keliling ({b} tusuk). Ganti ke jarum dua ujung saat tusuk mulai rapat.
+Potong benang, masukkan melalui {a} tusuk tersisa, tarik kencang dan rapikan ujungnya.
+Putaran 1: *2 rajut, 2 purl* keliling. Ulangi {a} kali lagi.
+Rajut semua putaran sampai kerah {a} cm.
+Putaran berikutnya: *2 rajut, 2 purl* keliling. Ulangi {a} kali lagi.
+Matikan longgar sesuai pola dan rapikan ujung benang.
+Buat lingkaran ajaib (magic ring).
+Putaran 1: 3 rantai (dihitung 1 tusuk tiga), 2 tusuk tiga di lingkaran, *2 rantai, 3 tusuk tiga di lingkaran* 3 kali, 2 rantai, sambung dengan tusuk slip ke rantai ke-3 (12 tusuk tiga).
+Putaran 2: tusuk slip ke ruang sudut, (3 rantai, 2 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang yang sama, *1 rantai, (3 tusuk tiga, 2 rantai, 3 tusuk tiga) di sudut berikutnya* 3 kali, 1 rantai, sambung (24 tusuk tiga).
+Putaran 3: tusuk slip ke ruang sudut, (3 rantai, 2 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang yang sama, *1 rantai, 3 tusuk tiga di ruang 1 rantai berikutnya, 1 rantai, (3 tusuk tiga, 2 rantai, 3 tusuk tiga) di sudut berikutnya* 3 kali, 1 rantai, 3 tusuk tiga di ruang 1 rantai berikutnya, 1 rantai, sambung (36 tusuk tiga).
+Putaran 4: seperti putaran 3, dengan 3 tusuk tiga di tiap ruang 1 rantai di sisi (48 tusuk tiga).
+Putaran {a}: seperti putaran 4 ({b} tusuk tiga).
+Matikan benang dan rapikan ujungnya.
+{a} rantai.
+Baris 1: tusuk tunggal di rantai ke-2 dari hakpen dan di setiap rantai ({a} tusuk tunggal).
+Baris 2: 1 rantai, balik, tusuk tunggal di setiap tusuk ({a} tusuk tunggal).
+Ulangi baris 2 sampai lap setinggi sekitar {a} cm.
+Tepian: 1 rantai, tusuk tunggal merata keliling, 3 tusuk tunggal di tiap sudut. Sambung dengan tusuk slip.
+Baris 1: tusuk setengah tiga di rantai ke-3 dari hakpen dan di setiap rantai ({a} tusuk).
+Baris 2: 2 rantai, balik, tusuk setengah tiga di lubang belakang setiap tusuk ({a} tusuk).
+Ulangi baris 2 sampai pita sekitar {a} cm atau pas melingkari kepala.
+Lipat pita memanjang, lalu kaitkan kedua ujung pendek satu sama lain untuk membuat simpul.
+Jahit kedua ujung melalui semua lapisan, balik ke sisi kanan dan rapikan ujung benang.
+{a} hari

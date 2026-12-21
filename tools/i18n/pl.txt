@@ -1369,3 +1369,41 @@ Uzupełniono z etykiety. Sprawdź dane przed zapisaniem.
 Nie udało się odczytać etykiety. Spróbuj ostrzejszego zdjęcia przy dobrym świetle.
 Zaktualizuj Loopkeeper w Google Play, aby skanować etykiety
 Gotowe, następny krok
+Nabierz {a} oczek metodą długiego końca.
+Rząd 1: wszystkie oczka prawe ({a} o.).
+Powtarzaj rząd 1, aż szalik będzie miał ok. {a} cm.
+Zamknij wszystkie oczka na prawo, luźno.
+Wpleć końce. Jeśli chcesz, dodaj frędzle na obu końcach.
+Nabierz {a} oczek.
+Rząd 1: *1 p, 1 l* powtarzaj do ostatniego oczka, 1 p.
+Powtarzaj rząd 1, aż ściereczka będzie miała ok. {a} cm wysokości.
+Zamknij oczka zgodnie ze wzorem i wpleć końce.
+Nabierz {a} oczek na druty z żyłką {b} cm. Umieść znacznik i połącz w okrążenie, nie skręcając.
+Okr. 1: *2 p, 2 l* dookoła. Powtarzaj, aż ściągacz będzie miał {a} cm.
+Przerabiaj wszystkie okrążenia na prawo, aż czapka będzie miała {a} cm od brzegu.
+Denko, okr. {a}: *{b} p, 2 razem na prawo* dookoła ({c} o.). Następne okrążenie na prawo.
+Denko, okr. {a}: *{b} p, 2 razem na prawo* dookoła ({c} o.).
+Denko, okr. {a}: 2 razem na prawo dookoła ({b} o.). Gdy oczka się napną, przejdź na druty pończosznicze.
+Odetnij nitkę, przeciągnij przez pozostałe {a} oczek, ściągnij i wpleć końce.
+Okr. 1: *2 p, 2 l* dookoła. Powtórz jeszcze {a} razy.
+Przerabiaj okrążenia na prawo, aż komin będzie miał {a} cm.
+Następne okr.: *2 p, 2 l* dookoła. Powtórz jeszcze {a} razy.
+Luźno zamknij oczka zgodnie ze wzorem i wpleć końce.
+Zrób magiczne kółko.
+Okr. 1: 3 oł (liczą się jako 1 sł), 2 sł w kółko, *2 oł, 3 sł w kółko* 3 razy, 2 oł, połącz oczkiem ścisłym z 3. oł (12 sł).
+Okr. 2: oczkami ścisłymi do łuku narożnika, (3 oł, 2 sł, 2 oł, 3 sł) w ten sam łuk, *1 oł, (3 sł, 2 oł, 3 sł) w następny narożnik* 3 razy, 1 oł, połącz (24 sł).
+Okr. 3: oczkami ścisłymi do łuku narożnika, (3 oł, 2 sł, 2 oł, 3 sł) w ten sam łuk, *1 oł, 3 sł w następny łuk z 1 oł, 1 oł, (3 sł, 2 oł, 3 sł) w następny narożnik* 3 razy, 1 oł, 3 sł w następny łuk z 1 oł, 1 oł, połącz (36 sł).
+Okr. 4: jak okr. 3, z 3 sł w każdy łuk z 1 oł po bokach (48 sł).
+Okr. {a}: jak okr. 4 ({b} sł).
+Zakończ i wpleć końce.
+{a} oł.
+Rząd 1: półsłupek w 2. oł od szydełka i w każde oł ({a} półsł.).
+Rząd 2: 1 oł, obróć, półsłupek w każde oczko ({a} półsł.).
+Powtarzaj rząd 2, aż myjka będzie miała ok. {a} cm wysokości.
+Brzeg: 1 oł, półsłupki równomiernie dookoła, po 3 w każdy narożnik. Połącz oczkiem ścisłym.
+Rząd 1: półsłupek z narzutem w 3. oł od szydełka i w każde oł ({a} półsł. z narz.).
+Rząd 2: 2 oł, obróć, półsłupek z narzutem za tylną nitkę każdego oczka ({a} półsł. z narz.).
+Powtarzaj rząd 2, aż pasek będzie miał ok. {a} cm lub ciasno obejmie głowę.
+Złóż pasek wzdłuż na pół i przełóż oba krótkie końce przez siebie, tworząc skręt.
+Zszyj końce przez wszystkie warstwy, wywróć na prawą stronę i wpleć końce.
+{a} dzień

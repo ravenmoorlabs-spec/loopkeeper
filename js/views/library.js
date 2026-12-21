@@ -16,20 +16,20 @@ export const PATTERNS = [
     weight: 'aran', grams: 200, tool: 5.5, size: 'About 18 × 150 cm', lines: [
       'Cast on 30 sts using the long-tail cast on.',
       'Row 1: knit across (30 sts).',
-      'Repeat Row 1 until the scarf measures about 150 cm (59 in).',
+      'Repeat Row 1 until the scarf measures about 150 cm.',
       'Bind off all sts knitwise, loosely.',
       'Weave in the ends. Add fringe to both ends if you like.'] },
   { id: 'dishcloth', craft: 'knit', level: 'Beginner', img: 'seed', title: 'Seed stitch dishcloth', blurb: 'A soft, bumpy texture made with knit and purl.',
     weight: 'worsted', grams: 50, tool: 4.5, size: 'About 22 × 22 cm', lines: [
       'Cast on 35 sts.',
       'Row 1: *k1, p1* rep to last st, k1.',
-      'Repeat Row 1 until the cloth is about 22 cm (8.5 in) tall.',
+      'Repeat Row 1 until the cloth is about 22 cm tall.',
       'Bind off in pattern and weave in the ends.'] },
   { id: 'beanie', craft: 'knit', level: 'Easy', img: 'beanie', title: 'Ribbed beanie', blurb: 'Knit in the round with a simple crown.',
     weight: 'worsted', grams: 100, tool: 4.5, size: 'Fits a 54–58 cm head', lines: [
       'Cast on 96 sts on a 40 cm circular needle. Place a marker and join in the round without twisting.',
       'Rnd 1: *k2, p2* around. Repeat this rnd until the brim measures 6 cm.',
-      'Knit every rnd until the hat measures 18 cm (7 in) from the cast-on edge.',
+      'Knit every rnd until the hat measures 18 cm from the cast-on edge.',
       'Crown rnd 1: *k6, k2tog* around (84 sts). Knit the next rnd.',
       'Crown rnd 3: *k5, k2tog* around (72 sts). Knit the next rnd.',
       'Crown rnd 5: *k4, k2tog* around (60 sts). Knit the next rnd.',
@@ -42,7 +42,7 @@ export const PATTERNS = [
     weight: 'bulky', grams: 200, tool: 8, size: 'About 60 cm around, 25 cm tall', lines: [
       'Cast on 80 sts on a 60 cm circular needle. Place a marker and join in the round without twisting.',
       'Rnd 1: *k2, p2* around. Repeat this rnd 5 more times.',
-      'Knit every rnd until the cowl measures 21 cm (8 in).',
+      'Knit every rnd until the cowl measures 21 cm.',
       'Next rnd: *k2, p2* around. Repeat this rnd 5 more times.',
       'Bind off loosely in pattern and weave in the ends.'] },
   { id: 'granny', craft: 'crochet', level: 'Easy', img: 'granny', title: 'Classic granny square', blurb: 'Make one for a coaster or many for a blanket.',
@@ -60,7 +60,7 @@ export const PATTERNS = [
       'Ch 31.',
       'Row 1: sc in 2nd ch from hook and in each ch across (30 sc).',
       'Row 2: ch 1, turn, sc in each st across (30 sc).',
-      'Repeat Row 2 until the cloth is about 22 cm (8.5 in) tall.',
+      'Repeat Row 2 until the cloth is about 22 cm tall.',
       'Edging: ch 1, sc evenly around the cloth with 3 sc in each corner. Join with sl st.',
       'Fasten off and weave in the ends.'] },
   { id: 'headband', craft: 'crochet', level: 'Easy', img: 'headband', title: 'Twisted ear warmer', blurb: 'A ribbed headband with a twist at the front.',
@@ -68,13 +68,15 @@ export const PATTERNS = [
       'Ch 23.',
       'Row 1: hdc in 3rd ch from hook and in each ch across (21 hdc).',
       'Row 2: ch 2, turn, hdc in the back loop of each st across (21 hdc).',
-      'Repeat Row 2 until the band measures about 48 cm (19 in), or wraps snugly around the head.',
+      'Repeat Row 2 until the band measures about 48 cm, or wraps snugly around the head.',
       'Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.',
       'Sew the ends together through all layers, turn right side out and weave in the ends.'] },
   { id: 'ball', craft: 'crochet', level: 'Easy', img: 'ball', title: 'Amigurumi ball', blurb: 'A stuffed ball worked in a spiral. Great for toys.',
     weight: 'dk', grams: 20, tool: 3, size: 'About 7 cm across', lines: null },
 ];
 const linesOf = p => p.lines || makeRounds('ball', 7, 0, 20, 22, 10).lines;
+// Kendi kalıplarımızın satırları sözlükte tam çevrili; yoksa (top) kalıp çevirmeni
+export const loc = l => { const t = td(l); return t !== l ? t : translateLine(l); };
 const toolText = p => p.craft === 'knit' ? `${fmtNum(p.tool)} mm needles` : `${fmtNum(p.tool)} mm hook`;
 
 export function renderLibrary(root, id) {
@@ -106,13 +108,13 @@ function renderOne(root, p) {
     </div>
     <button class="btn btn-primary btn-block" id="libStart">${icon('plus')}Start this project</button>
     <h3 class="yl-h">Pattern</h3>
-    <div class="card tr-out" translate="no">${lines.map(l => { const y = translateLine(l); return `<span class="tr-l">${esc(y)}${y !== l ? `<small>${esc(l)}</small>` : ''}</span>`; }).join('')}</div>
+    <div class="card tr-out" translate="no">${lines.map(l => { const y = loc(l); return `<span class="tr-l">${esc(y)}${y !== l ? `<small>${esc(l)}</small>` : ''}</span>`; }).join('')}</div>
     <p class="tiny" style="margin-top:10px">A free pattern by Loopkeeper. Make it, gift it, sell what you make.</p>
   </div>`;
   $('#libStart', root).onclick = async () => {
     if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
     const btn = $('#libStart', root); btn.disabled = true;
-    const name = td(p.title), text = lines.join('\n');
+    const name = td(p.title), text = lines.map(loc).join('\n');
     const proj = newProject({ name, craft: p.craft, status: 'active', startDate: dayKey(), tool: td(toolText(p)), yarn: td(weightLabel(p.weight)) + ` · ${fmtNum(p.grams)} g`,
       notes: td(p.size) });
     proj.written = { name, text, steps: splitSteps(text), at: 0, rows: true };

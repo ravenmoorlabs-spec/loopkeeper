@@ -1369,3 +1369,41 @@ Etiketten dolduruldu. Kaydetmeden önce bilgileri kontrol et.
 Etiket okunamadı. İyi ışıkta daha net bir fotoğraf dene.
 Etiket taramak için Loopkeeper’ı Google Play’den güncelle
 Tamam, sonraki adım
+Uzun kuyruk yöntemiyle {a} ilmek başlat.
+1. sıra: baştan sona düz ör ({a} ilmek).
+Atkı yaklaşık {a} cm olana kadar 1. sırayı tekrarla.
+Tüm ilmekleri düz örerek gevşekçe kapat.
+İp uçlarını gizle. İstersen iki uca da püskül ekle.
+{a} ilmek başlat.
+1. sıra: *1 düz, 1 ters* son ilmeğe kadar tekrarla, 1 düz.
+Bez yaklaşık {a} cm boyuna gelene kadar 1. sırayı tekrarla.
+Desene uygun şekilde kapat ve ip uçlarını gizle.
+{b} cm misinalı şişe {a} ilmek başlat. İşaretçi tak ve ilmekleri bükmeden yuvarlak birleştir.
+1. tur: *2 düz, 2 ters* tur boyunca. Kenar {a} cm olana kadar bu turu tekrarla.
+Bere başlangıç kenarından {a} cm olana kadar her turu düz ör.
+Tepe {a}. tur: *{b} düz, 2 ilmek birlikte düz* tur boyunca ({c} ilmek). Sonraki turu düz ör.
+Tepe {a}. tur: *{b} düz, 2 ilmek birlikte düz* tur boyunca ({c} ilmek).
+Tepe {a}. tur: tur boyunca 2 ilmek birlikte düz ({b} ilmek). İlmekler sıkışınca çorap şişlerine geç.
+İpi kes, kalan {a} ilmeğin içinden geçir, sıkıca çek ve uçları gizle.
+1. tur: *2 düz, 2 ters* tur boyunca. Bu turu {a} kez daha tekrarla.
+Boyunluk {a} cm olana kadar her turu düz ör.
+Sonraki tur: *2 düz, 2 ters* tur boyunca. Bu turu {a} kez daha tekrarla.
+Desene uygun şekilde gevşekçe kapat ve ip uçlarını gizle.
+Sihirli halka yap.
+1. tur: 3 zincir (1 çubuk sayılır), halkaya 2 çubuk, *2 zincir, halkaya 3 çubuk* 3 kez, 2 zincir, 3. zincirin tepesine kaydırma ilmeğiyle birleştir (12 çubuk).
+2. tur: köşe boşluğuna kadar kaydırma ilmeği, aynı boşluğa (3 zincir, 2 çubuk, 2 zincir, 3 çubuk), *1 zincir, sonraki köşeye (3 çubuk, 2 zincir, 3 çubuk)* 3 kez, 1 zincir, birleştir (24 çubuk).
+3. tur: köşe boşluğuna kadar kaydırma ilmeği, aynı boşluğa (3 zincir, 2 çubuk, 2 zincir, 3 çubuk), *1 zincir, sonraki 1 zincirlik boşluğa 3 çubuk, 1 zincir, sonraki köşeye (3 çubuk, 2 zincir, 3 çubuk)* 3 kez, 1 zincir, sonraki 1 zincirlik boşluğa 3 çubuk, 1 zincir, birleştir (36 çubuk).
+4. tur: 3. tur gibi çalış, kenarlardaki her 1 zincirlik boşluğa 3 çubuk (48 çubuk).
+{a}. tur: 4. tur gibi çalış ({b} çubuk).
+İpi kesip bitir ve uçları gizle.
+{a} zincir.
+1. sıra: tığdan itibaren 2. zincire ve her zincire sık iğne ({a} sık iğne).
+2. sıra: 1 zincir, çevir, her ilmeğe sık iğne ({a} sık iğne).
+Bez yaklaşık {a} cm boyuna gelene kadar 2. sırayı tekrarla.
+Kenar: 1 zincir, bezin çevresine eşit aralıklarla sık iğne, her köşeye 3 sık iğne. Kaydırma ilmeğiyle birleştir.
+1. sıra: tığdan itibaren 3. zincire ve her zincire yarım çubuk ({a} yarım çubuk).
+2. sıra: 2 zincir, çevir, her ilmeğin arka iplik halkasına yarım çubuk ({a} yarım çubuk).
+Bant yaklaşık {a} cm olana ya da başı sıkıca saracak uzunluğa gelene kadar 2. sırayı tekrarla.
+Bandı uzunlamasına ikiye katla, sonra iki kısa ucu birbirinin içinden geçirerek burguyu oluştur.
+Uçları tüm katlardan geçirerek birbirine dik, düz yüzüne çevir ve ip uçlarını gizle.
+{a} gün

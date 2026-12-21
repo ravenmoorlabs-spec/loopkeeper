@@ -958,6 +958,7 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 /* Rozetler */
 .bd-link { display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: inherit; margin-top: 12px; }
 .bd-link > svg:first-child { width: 24px; height: 24px; color: #e0a526; }
+.bd-link > svg:last-child { width: 18px; height: 18px; flex: none; color: var(--ink-3); }
 .bd-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
 .bd { display: grid; justify-items: center; text-align: center; gap: 4px; padding: 16px 10px 14px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,.08)); }
 .bd b { font-size: 14.5px; }

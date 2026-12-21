@@ -1369,3 +1369,41 @@ Udfyldt fra etiketten. Tjek detaljerne, før du gemmer.
 Kunne ikke læse etiketten. Prøv et skarpere foto i godt lys.
 Opdater Loopkeeper fra Google Play for at scanne etiketter
 Færdig, næste trin
+Slå {a} m op med langtrådsopslag.
+Pind 1: ret pinden ud ({a} m).
+Gentag pind 1, til tørklædet måler ca. {a} cm.
+Luk alle m løst af med ret.
+Hæft enderne. Sæt frynser i begge ender, hvis du vil.
+Slå {a} m op.
+Pind 1: *1 r, 1 vr* gentag til sidste m, 1 r.
+Gentag pind 1, til kluden er ca. {a} cm høj.
+Luk af i mønster og hæft enderne.
+Slå {a} m op på en {b} cm rundpind. Sæt en markør og saml til omgang uden at sno.
+Omg 1: *2 r, 2 vr* rundt. Gentag denne omg, til kanten måler {a} cm.
+Strik ret hver omg, til huen måler {a} cm fra opslagskanten.
+Isse, omg {a}: *{b} r, 2 r sm* rundt ({c} m). Strik næste omg ret.
+Isse, omg {a}: *{b} r, 2 r sm* rundt ({c} m).
+Isse, omg {a}: 2 r sm hele omg ({b} m). Skift til strømpepinde, når maskerne bliver stramme.
+Klip garnet, træk det gennem de resterende {a} m, stram til og hæft enderne.
+Omg 1: *2 r, 2 vr* rundt. Gentag denne omg {a} gange mere.
+Strik ret hver omg, til halsedissen måler {a} cm.
+Næste omg: *2 r, 2 vr* rundt. Gentag denne omg {a} gange mere.
+Luk løst af i mønster og hæft enderne.
+Lav en magisk ring.
+Omg 1: 3 lm (tæller som 1 stm), 2 stm i ringen, *2 lm, 3 stm i ringen* 3 gange, 2 lm, luk med kædemaske i 3. lm (12 stm).
+Omg 2: kædemasker til hjørnebuen, (3 lm, 2 stm, 2 lm, 3 stm) i samme bue, *1 lm, (3 stm, 2 lm, 3 stm) i næste hjørne* 3 gange, 1 lm, luk (24 stm).
+Omg 3: kædemasker til hjørnebuen, (3 lm, 2 stm, 2 lm, 3 stm) i samme bue, *1 lm, 3 stm i næste 1-lm-bue, 1 lm, (3 stm, 2 lm, 3 stm) i næste hjørne* 3 gange, 1 lm, 3 stm i næste 1-lm-bue, 1 lm, luk (36 stm).
+Omg 4: som omg 3, med 3 stm i hver 1-lm-bue langs siderne (48 stm).
+Omg {a}: som omg 4 ({b} stm).
+Afslut og hæft enderne.
+{a} lm.
+Række 1: fm i 2. lm fra nålen og i hver lm ud ({a} fm).
+Række 2: 1 lm, vend, fm i hver m ud ({a} fm).
+Gentag række 2, til kluden er ca. {a} cm høj.
+Kant: 1 lm, fm jævnt hele vejen rundt med 3 fm i hvert hjørne. Luk med kædemaske.
+Række 1: hstm i 3. lm fra nålen og i hver lm ud ({a} hstm).
+Række 2: 2 lm, vend, hstm i bageste maskeled i hver m ud ({a} hstm).
+Gentag række 2, til båndet måler ca. {a} cm eller sidder tæt om hovedet.
+Fold båndet på langs, og før de to korte ender gennem hinanden for at lave twistet.
+Sy enderne sammen gennem alle lag, vend retsiden ud og hæft enderne.
+{a} dag

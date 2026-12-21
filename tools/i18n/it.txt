@@ -1369,3 +1369,41 @@ Compilato dall’etichetta. Controlla i dati prima di salvare.
 Impossibile leggere l’etichetta. Prova una foto più nitida con buona luce.
 Aggiorna Loopkeeper da Google Play per scansionare le etichette
 Fatto, passo successivo
+Avvia {a} m. con l’avvio a coda lunga.
+Ferro 1: tutto a diritto ({a} m.).
+Ripeti il ferro 1 finché la sciarpa misura circa {a} cm.
+Chiudi tutte le m. a diritto, morbidamente.
+Nascondi i fili. Se vuoi, aggiungi le frange a entrambe le estremità.
+Avvia {a} m.
+Ferro 1: *1 dir., 1 rov.* ripeti fino all’ultima m., 1 dir.
+Ripeti il ferro 1 finché il panno è alto circa {a} cm.
+Chiudi seguendo il punto e nascondi i fili.
+Avvia {a} m. su un ferro circolare da {b} cm. Metti un segnapunti e chiudi in tondo senza attorcigliare.
+Giro 1: *2 dir., 2 rov.* per tutto il giro. Ripeti finché il bordo misura {a} cm.
+Lavora tutti i giri a diritto finché il berretto misura {a} cm dall’avvio.
+Cima, giro {a}: *{b} dir., 2 insieme a dir.* ({c} m.). Lavora il giro seguente a diritto.
+Cima, giro {a}: *{b} dir., 2 insieme a dir.* ({c} m.).
+Cima, giro {a}: 2 insieme a dir. per tutto il giro ({b} m.). Passa ai ferri a doppia punta quando le maglie tirano.
+Taglia il filo, passalo nelle {a} m. rimaste, stringi e nascondi i fili.
+Giro 1: *2 dir., 2 rov.* per tutto il giro. Ripeti ancora {a} volte.
+Lavora tutti i giri a diritto finché lo scaldacollo misura {a} cm.
+Giro successivo: *2 dir., 2 rov.* per tutto il giro. Ripeti ancora {a} volte.
+Chiudi morbidamente seguendo il punto e nascondi i fili.
+Fai un anello magico.
+Giro 1: 3 cat (valgono come 1 m.a.), 2 m.a. nell’anello, *2 cat, 3 m.a. nell’anello* 3 volte, 2 cat, chiudi con m.bss nella 3ª cat (12 m.a.).
+Giro 2: m.bss fino all’arco d’angolo, (3 cat, 2 m.a., 2 cat, 3 m.a.) nello stesso arco, *1 cat, (3 m.a., 2 cat, 3 m.a.) nell’angolo seguente* 3 volte, 1 cat, chiudi (24 m.a.).
+Giro 3: m.bss fino all’arco d’angolo, (3 cat, 2 m.a., 2 cat, 3 m.a.) nello stesso arco, *1 cat, 3 m.a. nel successivo arco di 1 cat, 1 cat, (3 m.a., 2 cat, 3 m.a.) nell’angolo seguente* 3 volte, 1 cat, 3 m.a. nel successivo arco di 1 cat, 1 cat, chiudi (36 m.a.).
+Giro 4: come il giro 3, con 3 m.a. in ogni arco di 1 cat sui lati (48 m.a.).
+Giro {a}: come il giro 4 ({b} m.a.).
+Taglia il filo e nascondi le code.
+{a} cat.
+Ferro 1: m.b. nella 2ª cat dall’uncinetto e in ogni cat ({a} m.b.).
+Ferro 2: 1 cat, gira, m.b. in ogni m. ({a} m.b.).
+Ripeti il ferro 2 finché il panno è alto circa {a} cm.
+Bordo: 1 cat, m.b. distribuite tutto intorno, 3 m.b. in ogni angolo. Chiudi con m.bss.
+Ferro 1: m.m.a. nella 3ª cat dall’uncinetto e in ogni cat ({a} m.m.a.).
+Ferro 2: 2 cat, gira, m.m.a. nel filo posteriore di ogni m. ({a} m.m.a.).
+Ripeti il ferro 2 finché la fascia misura circa {a} cm o avvolge bene la testa.
+Piega la fascia a metà per il lungo, poi intreccia le due estremità corte per formare il nodo.
+Cuci le estremità attraverso tutti gli strati, rivolta sul diritto e nascondi i fili.
+{a} giorno

@@ -1369,3 +1369,41 @@ Täytetty etiketistä. Tarkista tiedot ennen tallennusta.
 Etikettiä ei voitu lukea. Kokeile terävämpää kuvaa hyvässä valossa.
 Päivitä Loopkeeper Google Playsta skannataksesi etikettejä
 Valmis, seuraava vaihe
+Luo {a} s ns. pitkähäntäisellä luomisella.
+Krs 1: neulo kaikki oikein ({a} s).
+Toista krs 1, kunnes huivi on noin {a} cm.
+Päätä kaikki s löysästi oikein.
+Päättele langanpäät. Lisää halutessasi hapsut kumpaankin päähän.
+Luo {a} s.
+Krs 1: *1 o, 1 n*, toista viimeiseen s asti, 1 o.
+Toista krs 1, kunnes liina on noin {a} cm korkea.
+Päätä silmukat mallin mukaan ja päättele langanpäät.
+Luo {a} s {b} cm pyöröpuikolle. Lisää merkki ja yhdistä suljetuksi neuleeksi kiertämättä.
+Krs 1: *2 o, 2 n* koko kierros. Toista, kunnes resori on {a} cm.
+Neulo kaikki kerrokset oikein, kunnes pipo on {a} cm luomisreunasta.
+Latva, krs {a}: *{b} o, 2 o yhteen* koko kierros ({c} s). Neulo seuraava krs oikein.
+Latva, krs {a}: *{b} o, 2 o yhteen* koko kierros ({c} s).
+Latva, krs {a}: 2 o yhteen koko kierros ({b} s). Vaihda sukkapuikoille, kun silmukat kiristyvät.
+Katkaise lanka, pujota se jäljellä olevien {a} s läpi, kiristä ja päättele.
+Krs 1: *2 o, 2 n* koko kierros. Toista vielä {a} kertaa.
+Neulo kaikki kerrokset oikein, kunnes kauluri on {a} cm.
+Seuraava krs: *2 o, 2 n* koko kierros. Toista vielä {a} kertaa.
+Päätä silmukat löysästi mallin mukaan ja päättele langanpäät.
+Tee taikalenkki.
+Krs 1: 3 kjs (= 1 p), 2 p renkaaseen, *2 kjs, 3 p renkaaseen* 3 kertaa, 2 kjs, yhdistä ps:lla 3. kjs:aan (12 p).
+Krs 2: ps:ia kulmakaareen, (3 kjs, 2 p, 2 kjs, 3 p) samaan kaareen, *1 kjs, (3 p, 2 kjs, 3 p) seuraavaan kulmaan* 3 kertaa, 1 kjs, yhdistä (24 p).
+Krs 3: ps:ia kulmakaareen, (3 kjs, 2 p, 2 kjs, 3 p) samaan kaareen, *1 kjs, 3 p seuraavaan 1 kjs:n kaareen, 1 kjs, (3 p, 2 kjs, 3 p) seuraavaan kulmaan* 3 kertaa, 1 kjs, 3 p seuraavaan 1 kjs:n kaareen, 1 kjs, yhdistä (36 p).
+Krs 4: kuten krs 3, 3 p jokaiseen 1 kjs:n kaareen sivuilla (48 p).
+Krs {a}: kuten krs 4 ({b} p).
+Katkaise lanka ja päättele langanpäät.
+{a} kjs.
+Krs 1: ks 2. kjs:aan koukusta ja jokaiseen kjs:aan ({a} ks).
+Krs 2: 1 kjs, käännä, ks jokaiseen s ({a} ks).
+Toista krs 2, kunnes lappu on noin {a} cm korkea.
+Reunus: 1 kjs, ks tasaisesti ympäri, 3 ks jokaiseen kulmaan. Yhdistä ps:lla.
+Krs 1: puolip 3. kjs:aan koukusta ja jokaiseen kjs:aan ({a} puolip).
+Krs 2: 2 kjs, käännä, puolip jokaisen s:n takareunaan ({a} puolip).
+Toista krs 2, kunnes nauha on noin {a} cm tai kiertää tiiviisti pään ympäri.
+Taita nauha pituussuunnassa kahtia ja pujota lyhyet päät toistensa läpi kierteeksi.
+Ompele päät yhteen kaikkien kerrosten läpi, käännä oikein päin ja päättele langanpäät.
+{a} päivä

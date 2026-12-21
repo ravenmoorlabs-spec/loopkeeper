@@ -1369,3 +1369,41 @@ Fylt inn fra etiketten. Sjekk detaljene før du lagrer.
 Kunne ikke lese etiketten. Prøv et skarpere bilde i godt lys.
 Oppdater Loopkeeper fra Google Play for å skanne etiketter
 Ferdig, neste trinn
+Legg opp {a} m med langtrådsopplegg.
+Pinne 1: strikk rett hele pinnen ({a} m).
+Gjenta pinne 1 til skjerfet måler ca. {a} cm.
+Fell av alle m løst med rett.
+Fest trådendene. Sett på frynser i begge ender hvis du vil.
+Legg opp {a} m.
+Pinne 1: *1 r, 1 vr* gjenta til siste m, 1 r.
+Gjenta pinne 1 til kluten er ca. {a} cm høy.
+Fell av i mønster og fest trådendene.
+Legg opp {a} m på en {b} cm rundpinne. Sett en markør og strikk sammen til rundt uten å vri.
+Omg 1: *2 r, 2 vr* rundt. Gjenta til kanten måler {a} cm.
+Strikk rett hver omg til luen måler {a} cm fra oppleggskanten.
+Isse, omg {a}: *{b} r, 2 r sm* rundt ({c} m). Strikk neste omg rett.
+Isse, omg {a}: *{b} r, 2 r sm* rundt ({c} m).
+Isse, omg {a}: 2 r sm hele omg ({b} m). Bytt til strømpepinner når maskene blir stramme.
+Klipp garnet, trekk det gjennom de resterende {a} m, stram til og fest trådene.
+Omg 1: *2 r, 2 vr* rundt. Gjenta denne omg {a} ganger til.
+Strikk rett hver omg til halsen måler {a} cm.
+Neste omg: *2 r, 2 vr* rundt. Gjenta {a} ganger til.
+Fell løst av i mønster og fest trådendene.
+Lag en magisk ring.
+Omg 1: 3 lm (teller som 1 st), 2 st i ringen, *2 lm, 3 st i ringen* 3 ganger, 2 lm, lukk med kjm i 3. lm (12 st).
+Omg 2: kjm til hjørnebuen, (3 lm, 2 st, 2 lm, 3 st) i samme bue, *1 lm, (3 st, 2 lm, 3 st) i neste hjørne* 3 ganger, 1 lm, lukk (24 st).
+Omg 3: kjm til hjørnebuen, (3 lm, 2 st, 2 lm, 3 st) i samme bue, *1 lm, 3 st i neste 1-lm-bue, 1 lm, (3 st, 2 lm, 3 st) i neste hjørne* 3 ganger, 1 lm, 3 st i neste 1-lm-bue, 1 lm, lukk (36 st).
+Omg 4: som omg 3, med 3 st i hver 1-lm-bue langs sidene (48 st).
+Omg {a}: som omg 4 ({b} st).
+Avslutt og fest trådendene.
+{a} lm.
+Rad 1: fm i 2. lm fra nålen og i hver lm ut raden ({a} fm).
+Rad 2: 1 lm, snu, fm i hver m ut raden ({a} fm).
+Gjenta rad 2 til kluten er ca. {a} cm høy.
+Kant: 1 lm, fm jevnt rundt hele kluten med 3 fm i hvert hjørne. Lukk med kjm.
+Rad 1: hst i 3. lm fra nålen og i hver lm ut raden ({a} hst).
+Rad 2: 2 lm, snu, hst i bakre maskeledd i hver m ut raden ({a} hst).
+Gjenta rad 2 til båndet måler ca. {a} cm eller sitter tett rundt hodet.
+Brett båndet på langs og trekk de to korte endene gjennom hverandre for å lage vrien.
+Sy endene sammen gjennom alle lag, vreng til retten og fest trådendene.
+{a} dag

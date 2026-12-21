@@ -1369,3 +1369,41 @@ Vyplněno z etikety. Před uložením údaje zkontrolujte.
 Etiketu se nepodařilo přečíst. Zkuste ostřejší fotku při dobrém světle.
 Pro skenování etiket aktualizujte Loopkeeper z Google Play
 Hotovo, další krok
+Nahoďte {a} ok dlouhým koncem.
+Řada 1: vše hladce ({a} ok).
+Opakujte řadu 1, dokud šála nemá asi {a} cm.
+Všechna oka volně uzavřete hladce.
+Zapošijte konce. Na oba konce můžete přidat třásně.
+Nahoďte {a} ok.
+Řada 1: *1 hladce, 1 obrace* opakujte do posledního oka, 1 hladce.
+Opakujte řadu 1, dokud utěrka nemá na výšku asi {a} cm.
+Uzavřete oka ve vzoru a zapošijte konce.
+Nahoďte {a} ok na kruhové jehlice {b} cm. Umístěte značku a spojte do kruhu, aniž byste oka přetočili.
+Kruh 1: *2 hladce, 2 obrace* dokola. Opakujte, dokud lem nemá {a} cm.
+Pleťte každý kruh hladce, dokud čepice nemá od nahozu {a} cm.
+Temeno, kruh {a}: *{b} hladce, 2 spolu hladce* dokola ({c} ok). Další kruh hladce.
+Temeno, kruh {a}: *{b} hladce, 2 spolu hladce* dokola ({c} ok).
+Temeno, kruh {a}: dokola 2 spolu hladce ({b} ok). Když jsou oka napnutá, přejděte na ponožkové jehlice.
+Odstřihněte přízi, provlékněte ji zbývajícími {a} oky, utáhněte a zapošijte konce.
+Kruh 1: *2 hladce, 2 obrace* dokola. Tento kruh opakujte ještě {a}×.
+Pleťte každý kruh hladce, dokud nákrčník nemá {a} cm.
+Další kruh: *2 hladce, 2 obrace* dokola. Opakujte ještě {a}×.
+Volně uzavřete oka ve vzoru a zapošijte konce.
+Udělejte magický kroužek.
+Kruh 1: 3 řetízková oka (= 1 dlouhý sloupek), 2 dl. sloupky do kroužku, *2 řet. oka, 3 dl. sloupky do kroužku* 3×, 2 řet. oka, spojte pevným okem do 3. řet. oka (12 dl. sloupků).
+Kruh 2: pevnými oky do rohového oblouku, (3 řet. oka, 2 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do téhož oblouku, *1 řet. oko, (3 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do dalšího rohu* 3×, 1 řet. oko, spojte (24 dl. sloupků).
+Kruh 3: pevnými oky do rohového oblouku, (3 řet. oka, 2 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do téhož oblouku, *1 řet. oko, 3 dl. sloupky do dalšího oblouku z 1 řet. oka, 1 řet. oko, (3 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do dalšího rohu* 3×, 1 řet. oko, 3 dl. sloupky do dalšího oblouku, 1 řet. oko, spojte (36 dl. sloupků).
+Kruh 4: jako kruh 3, se 3 dl. sloupky do každého oblouku z 1 řet. oka po stranách (48 dl. sloupků).
+Kruh {a}: jako kruh 4 ({b} dl. sloupků).
+Ukončete práci a zapošijte konce.
+{a} řetízkových ok.
+Řada 1: krátký sloupek do 2. oka od háčku a do každého dalšího oka ({a} kr. sloupků).
+Řada 2: 1 řet. oko, otočte, krátký sloupek do každého oka ({a} kr. sloupků).
+Opakujte řadu 2, dokud žínka nemá na výšku asi {a} cm.
+Lem: 1 řet. oko, krátkými sloupky rovnoměrně kolem dokola, do každého rohu 3 kr. sloupky. Spojte pevným okem.
+Řada 1: polodlouhý sloupek do 3. oka od háčku a do každého dalšího oka ({a} pol. sloupků).
+Řada 2: 2 řet. oka, otočte, polodlouhý sloupek za zadní nit každého oka ({a} pol. sloupků).
+Opakujte řadu 2, dokud pruh nemá asi {a} cm nebo těsně neobepne hlavu.
+Pruh přeložte podélně napůl a oba krátké konce provlékněte jeden druhým, aby vzniklo přetočení.
+Konce sešijte přes všechny vrstvy, obraťte na líc a zapošijte konce.
+{a} den

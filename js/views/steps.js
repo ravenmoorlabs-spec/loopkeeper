@@ -18,7 +18,7 @@ export function splitSteps(text) {
     if (!line) continue;
     if (line.length <= 260) { out.push(line); continue; }
     let buf = '';
-    for (const part of line.split(/(?<=[.;!?。])\s+/)) {
+    for (const part of line.split(/(?<=[^\d\s][.;!?。])\s+/)) {
       if ((buf + ' ' + part).trim().length > 260 && buf) { out.push(buf.trim()); buf = part; } else buf = (buf + ' ' + part).trim();
     }
     if (buf) out.push(buf.trim());

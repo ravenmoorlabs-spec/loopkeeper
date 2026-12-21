@@ -1369,3 +1369,41 @@ Preenchido pelo rótulo. Confira antes de salvar.
 Não foi possível ler o rótulo. Tente uma foto mais nítida com boa luz.
 Atualize o Loopkeeper pelo Google Play para escanear rótulos
 Feito, próximo passo
+Monte {a} pontos com a montagem de cauda longa.
+Carreira 1: tricô em todos os pontos ({a} p.).
+Repita a carreira 1 até o cachecol medir cerca de {a} cm.
+Arremate todos os pontos em tricô, sem apertar.
+Arremate as pontas. Se quiser, coloque franjas nas duas pontas.
+Monte {a} pontos.
+Carreira 1: *1 tricô, 1 tricô reverso* repita até o último ponto, 1 tricô.
+Repita a carreira 1 até o pano ter cerca de {a} cm de altura.
+Arremate seguindo o ponto e esconda as pontas.
+Monte {a} pontos numa agulha circular de {b} cm. Coloque um marcador e una em círculo sem torcer.
+Volta 1: *2 tricô, 2 tricô reverso* em toda a volta. Repita até a barra medir {a} cm.
+Faça tricô em todas as voltas até o gorro medir {a} cm desde a montagem.
+Coroa, volta {a}: *{b} tricô, 2 juntos em tricô* ({c} p.). Faça a volta seguinte em tricô.
+Coroa, volta {a}: *{b} tricô, 2 juntos em tricô* ({c} p.).
+Coroa, volta {a}: 2 juntos em tricô em toda a volta ({b} p.). Passe para agulhas de pontas duplas quando apertar.
+Corte o fio, passe-o pelos {a} pontos restantes, puxe bem e esconda as pontas.
+Volta 1: *2 tricô, 2 tricô reverso* em toda a volta. Repita mais {a} vezes.
+Faça tricô em todas as voltas até a gola medir {a} cm.
+Volta seguinte: *2 tricô, 2 tricô reverso*. Repita mais {a} vezes.
+Arremate sem apertar seguindo o ponto e esconda as pontas.
+Faça um anel mágico.
+Volta 1: 3 corr (contam como 1 pa), 2 pa no anel, *2 corr, 3 pa no anel* 3 vezes, 2 corr, una com pbx na 3.ª corr (12 pa).
+Volta 2: pbx até o espaço do canto, (3 corr, 2 pa, 2 corr, 3 pa) no mesmo espaço, *1 corr, (3 pa, 2 corr, 3 pa) no canto seguinte* 3 vezes, 1 corr, una (24 pa).
+Volta 3: pbx até o espaço do canto, (3 corr, 2 pa, 2 corr, 3 pa) no mesmo espaço, *1 corr, 3 pa no espaço de 1 corr seguinte, 1 corr, (3 pa, 2 corr, 3 pa) no canto seguinte* 3 vezes, 1 corr, 3 pa no espaço de 1 corr seguinte, 1 corr, una (36 pa).
+Volta 4: como a volta 3, com 3 pa em cada espaço de 1 corr nas laterais (48 pa).
+Volta {a}: como a volta 4 ({b} pa).
+Arremate e esconda as pontas.
+{a} correntinhas.
+Carreira 1: pb na 2.ª corr a partir da agulha e em cada corr ({a} pb).
+Carreira 2: 1 corr, vire, pb em cada ponto ({a} pb).
+Repita a carreira 2 até o pano ter cerca de {a} cm de altura.
+Acabamento: 1 corr, pb de forma uniforme em volta, com 3 pb em cada canto. Una com pbx.
+Carreira 1: meio ponto alto na 3.ª corr a partir da agulha e em cada corr ({a} mpa).
+Carreira 2: 2 corr, vire, mpa na alça de trás de cada ponto ({a} mpa).
+Repita a carreira 2 até a faixa medir cerca de {a} cm ou envolver bem a cabeça.
+Dobre a faixa ao meio no comprimento e entrelace as duas pontas curtas para formar o nó.
+Costure as pontas atravessando todas as camadas, desvire para o lado direito e esconda as pontas.
+{a} dia

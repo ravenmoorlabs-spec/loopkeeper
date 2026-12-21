@@ -1369,3 +1369,41 @@ Aus dem Etikett übernommen. Prüfe die Angaben vor dem Speichern.
 Etikett nicht lesbar. Versuch ein schärferes Foto bei gutem Licht.
 Aktualisiere Loopkeeper über Google Play, um Etiketten zu scannen
 Fertig, nächster Schritt
+{a} M. mit dem Kreuzanschlag anschlagen.
+R 1: alle M. rechts stricken ({a} M.).
+R 1 wiederholen, bis der Schal etwa {a} cm lang ist.
+Alle M. locker rechts abketten.
+Fäden vernähen. Nach Wunsch an beiden Enden Fransen anbringen.
+{a} M. anschlagen.
+R 1: *1 M. re, 1 M. li* bis zur letzten M. wiederholen, 1 M. re.
+R 1 wiederholen, bis das Tuch etwa {a} cm hoch ist.
+Im Muster abketten und die Fäden vernähen.
+{a} M. auf eine {b}-cm-Rundnadel anschlagen. Marker setzen und zur Runde schließen, ohne zu verdrehen.
+Rd 1: *2 M. re, 2 M. li* rundum. Diese Rd wiederholen, bis der Bund {a} cm misst.
+Jede Rd rechts stricken, bis die Mütze ab Anschlag {a} cm misst.
+Spitze Rd {a}: *{b} M. re, 2 M. re zusammen* rundum ({c} M.). Nächste Rd rechts.
+Spitze Rd {a}: *{b} M. re, 2 M. re zusammen* rundum ({c} M.).
+Spitze Rd {a}: rundum 2 M. re zusammen ({b} M.). Auf Nadelspiel wechseln, wenn es eng wird.
+Faden abschneiden, durch die restlichen {a} M. ziehen, festziehen und vernähen.
+Rd 1: *2 M. re, 2 M. li* rundum. Diese Rd noch {a}-mal wiederholen.
+Jede Rd rechts stricken, bis der Loop {a} cm misst.
+Nächste Rd: *2 M. re, 2 M. li* rundum. Noch {a}-mal wiederholen.
+Locker im Muster abketten und die Fäden vernähen.
+Einen Fadenring machen.
+Rd 1: 3 Lm (zählen als 1 Stb), 2 Stb in den Ring, *2 Lm, 3 Stb in den Ring* 3-mal, 2 Lm, mit Km in die 3. Lm schließen (12 Stb).
+Rd 2: mit Km bis zum Eckbogen, (3 Lm, 2 Stb, 2 Lm, 3 Stb) in denselben Bogen, *1 Lm, (3 Stb, 2 Lm, 3 Stb) in die nächste Ecke* 3-mal, 1 Lm, schließen (24 Stb).
+Rd 3: mit Km bis zum Eckbogen, (3 Lm, 2 Stb, 2 Lm, 3 Stb) in denselben Bogen, *1 Lm, 3 Stb in den nächsten 1-Lm-Bogen, 1 Lm, (3 Stb, 2 Lm, 3 Stb) in die nächste Ecke* 3-mal, 1 Lm, 3 Stb in den nächsten 1-Lm-Bogen, 1 Lm, schließen (36 Stb).
+Rd 4: wie Rd 3, mit 3 Stb in jeden 1-Lm-Bogen an den Seiten (48 Stb).
+Rd {a}: wie Rd 4 ({b} Stb).
+Faden abschneiden, durchziehen und vernähen.
+{a} Lm anschlagen.
+R 1: fM in die 2. Lm ab Nadel und in jede weitere Lm ({a} fM).
+R 2: 1 Lm, wenden, fM in jede M. ({a} fM).
+R 2 wiederholen, bis das Tuch etwa {a} cm hoch ist.
+Rand: 1 Lm, gleichmäßig fM rundum, mit 3 fM in jede Ecke. Mit Km schließen.
+R 1: hStb in die 3. Lm ab Nadel und in jede weitere Lm ({a} hStb).
+R 2: 2 Lm, wenden, hStb ins hintere Maschenglied jeder M. ({a} hStb).
+R 2 wiederholen, bis das Band etwa {a} cm misst oder eng um den Kopf passt.
+Das Band längs falten und die beiden kurzen Enden ineinander verschlingen, um den Twist zu formen.
+Die Enden durch alle Lagen zusammennähen, auf rechts wenden und die Fäden vernähen.
+{a} Tag
