@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Garnsamler",
  "Add {a} yarns to your stash": "Føj {a} garner til dit lager",
  "Height": "Højde",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Oversæt engelske opskrifter, tilpas dem til din fasthed, gør fotos til diagrammer og lav amigurumi-opskrifter på få sekunder.",
+ "Keep the yarn moving": "Hold garnet i gang",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Sæt et dagligt mål, optjen badges, få en blid påmindelse og gør dine fremskridtsfotos til en video.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

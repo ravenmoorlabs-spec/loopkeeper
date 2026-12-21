@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "실 수집가",
  "Add {a} yarns to your stash": "실 재고에 {a}개 추가",
  "Height": "키",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "영어 도안을 번역하고, 게이지에 맞게 바꾸고, 사진을 도안으로 만들고, 아미구루미 도안도 몇 초 만에 만들어요.",
+ "Keep the yarn moving": "실을 계속 움직여요",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "하루 목표를 정하고, 배지를 모으고, 알림을 받고, 진행 사진을 동영상으로 만들어 보세요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

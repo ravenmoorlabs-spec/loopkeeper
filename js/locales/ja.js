@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "毛糸コレクター",
  "Add {a} yarns to your stash": "在庫に毛糸を{a}個追加",
  "Height": "身長",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "英語の編み図を翻訳し、ゲージに合わせて書き直し、写真を図案にして、あみぐるみの編み図も数秒で作れます。",
+ "Keep the yarn moving": "毛糸を動かし続けよう",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "毎日の目標を決めて、バッジを集め、やさしい通知を受け取り、進み具合の写真を動画にしよう。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

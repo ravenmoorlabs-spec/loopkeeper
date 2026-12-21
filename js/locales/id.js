@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Kolektor benang",
  "Add {a} yarns to your stash": "Tambahkan {a} benang ke stokmu",
  "Height": "Tinggi badan",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Terjemahkan pola bahasa Inggris, sesuaikan dengan gauge-mu, ubah foto jadi diagram, dan buat pola amigurumi dalam hitungan detik.",
+ "Keep the yarn moving": "Terus merajut",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Atur target harian, raih lencana, dapatkan pengingat lembut, dan ubah foto perkembanganmu jadi video.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

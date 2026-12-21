@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Kolekcjonerka włóczek",
  "Add {a} yarns to your stash": "Dodaj {a} włóczek do zapasu",
  "Height": "Wzrost",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Tłumacz angielskie wzory, przeliczaj je na swoją próbkę, zamieniaj zdjęcia w schematy i twórz wzory amigurumi w kilka sekund.",
+ "Keep the yarn moving": "Niech włóczka nie leży",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Ustaw dzienny cel, zdobywaj odznaki, dostawaj delikatne przypomnienia i zrób film ze zdjęć postępów.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

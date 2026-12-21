@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Lankakeräilijä",
  "Add {a} yarns to your stash": "Lisää {a} lankaa varastoon",
  "Height": "Pituus",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Käännä englanninkieliset ohjeet, muunna ne neuletiheydellesi, tee kuvista kaavioita ja luo amigurumi-ohjeita sekunneissa.",
+ "Keep the yarn moving": "Pidä lanka liikkeessä",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Aseta päivätavoite, ansaitse merkkejä, saa lempeä muistutus ja tee edistymiskuvistasi video.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

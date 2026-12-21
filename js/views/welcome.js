@@ -8,7 +8,8 @@ const SLIDES = [
   { img: 'samples/granny-1.jpg', title: 'Patterns that remember for you', text: 'Repeat counters and row reminders tell you exactly when to increase, decrease or change colour.' },
   { img: 'samples/bunny-1.jpg', title: 'Every project, beautifully kept', text: 'Photos, notes, time and progress for each piece — stored privately on your phone.' },
   { img: 'samples/beanie-1.jpg', title: 'Count without touching the screen', text: 'Knock twice on the table, say “next” or press a volume button. Your hands stay on the yarn.' },
-  { img: 'img/photos/tool-translate.jpg', title: 'Any pattern, made for you', text: 'Read English patterns in your language, rewrite them for your gauge and find out if your yarn will last.' }
+  { img: 'img/photos/tool-translate.jpg', title: 'Any pattern, made for you', text: 'Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.' },
+  { img: 'samples/granny-2.jpg', title: 'Keep the yarn moving', text: 'Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.' }
 ];
 
 export function renderWelcome(root) {

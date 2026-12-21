@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Garenverzamelaar",
  "Add {a} yarns to your stash": "Voeg {a} garens toe aan je voorraad",
  "Height": "Lengte",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Vertaal Engelse patronen, reken ze om naar jouw stekenverhouding, maak van foto’s telpatronen en maak amigurumipatronen in seconden.",
+ "Keep the yarn moving": "Blijf breien",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Stel een dagdoel in, verdien badges, krijg een zacht duwtje en maak van je voortgangsfoto’s een video.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "İp koleksiyoncusu",
  "Add {a} yarns to your stash": "Stoğuna {a} ip ekle",
  "Height": "Boy",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "İngilizce kalıpları çevir, örgü sıklığına göre uyarla, fotoğrafları şemaya dönüştür ve saniyeler içinde amigurumi kalıbı oluştur.",
+ "Keep the yarn moving": "İplik hiç durmasın",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Günlük hedef belirle, rozet kazan, nazik bir hatırlatma al ve ilerleme fotoğraflarını videoya dönüştür.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

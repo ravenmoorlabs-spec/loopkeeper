@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "毛线收藏家",
  "Add {a} yarns to your stash": "向库存添加 {a} 种毛线",
  "Height": "身高",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "翻译英文图解、按你的密度换算、把照片变成图解，几秒就能生成玩偶图解。",
+ "Keep the yarn moving": "让毛线动起来",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "设定每日目标、赢取徽章、接收温柔提醒，还能把进度照片做成视频。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

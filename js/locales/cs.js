@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Sběratelka příze",
  "Add {a} yarns to your stash": "Přidejte {a} přízí do zásoby",
  "Height": "Výška",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Překládejte anglické návody, přepočítejte je na svou hustotu, udělejte z fotek schémata a vytvořte návody na amigurumi během pár vteřin.",
+ "Keep the yarn moving": "Ať příze nezahálí",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Nastavte si denní cíl, získávejte odznaky, nechte si jemně připomenout a udělejte z fotek pokroku video.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

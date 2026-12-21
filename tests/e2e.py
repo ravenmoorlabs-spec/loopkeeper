@@ -78,7 +78,7 @@ async def onboarding(b):
     async with Ctx(b, onboarded=False) as c:
         await c.go('', 1500)
         check('#/welcome' in await c.hash(), 'welcome not shown on first run')
-        for _ in range(4): await c.pg.click('#next'); await c.pg.wait_for_timeout(700)
+        for _ in range(5): await c.pg.click('#next'); await c.pg.wait_for_timeout(700)
         check('Get started' in await c.text('#next'), 'last slide button')
         await c.pg.click('#next'); await c.pg.wait_for_selector('.home', timeout=5000)
         await c.pg.reload(); await c.pg.wait_for_timeout(1500)

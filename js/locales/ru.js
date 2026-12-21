@@ -1332,6 +1332,9 @@ export default {
  "Yarn collector": "Коллекционер пряжи",
  "Add {a} yarns to your stash": "Добавьте {a} мотков в запасы",
  "Height": "Рост",
+ "Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.": "Переводите английские схемы, пересчитывайте их под свою плотность, превращайте фото в схемы и создавайте амигуруми за секунды.",
+ "Keep the yarn moving": "Пусть пряжа не скучает",
+ "Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.": "Задайте цель на день, получайте значки и напоминания и превращайте фото прогресса в видео.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

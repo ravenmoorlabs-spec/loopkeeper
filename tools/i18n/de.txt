@@ -1331,3 +1331,6 @@ Füge einem Projekt eine Anleitung hinzu
 Garnsammlerin
 Füge deinem Vorrat {a} Garne hinzu
 Körpergröße
+Übersetze englische Anleitungen, rechne sie auf deine Maschenprobe um, mach aus Fotos Strickschriften und erstelle Amigurumi-Anleitungen in Sekunden.
+Bleib am Garn
+Setze ein Tagesziel, sammle Abzeichen, lass dich sanft erinnern und mach aus deinen Fortschrittsfotos ein Video.

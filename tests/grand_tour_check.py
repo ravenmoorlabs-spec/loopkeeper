@@ -17,7 +17,7 @@ async def m():
       bad=set()
       for t in await pg.locator('.slide h1, .slide p').all_inner_texts():
         if lg!='en' and t.strip() in en: bad.add(t)
-      for k in range(5): await pg.tap('#slides',position={'x':300,'y':200}); await pg.wait_for_timeout(700)
+      for k in range(6): await pg.tap('#slides',position={'x':300,'y':200}); await pg.wait_for_timeout(700)
       await pg.wait_for_selector('.tour-card b',timeout=10000)
       seen=[]; n=0
       while n<60:
