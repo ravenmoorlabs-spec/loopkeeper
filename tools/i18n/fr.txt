@@ -1204,3 +1204,130 @@ Entretiens-la avec quelques rangs par jour
 Change-la à tout moment dans les Réglages
 Privé
 Tout reste sur ton téléphone
+Grille depuis une photo
+Transforme n’importe quelle image en grille
+Créateur d’amigurumis
+Modèles tour par tour pour boules, cercles et tubes
+Carnet de mesures
+Les mesures de tes proches, plus des tableaux de tailles
+Largeur en mailles :
+Nombre de couleurs :
+Point de croix
+{a} mailles
+{a} mailles de large × {b} rangs
+Enregistrer la grille
+Ajouter à un projet
+Le rang 1 est en bas. Lis les grilles de tricot de droite à gauche sur les rangs endroit. Les images simples aux formes nettes donnent le meilleur résultat.
+Préparation de ta grille…
+Impossible de lire cette photo
+Boule
+Cercle plat
+Tube
+Diamètre ({x})
+Longueur ({x})
+Ton échantillon en mailles serrées (idéalement un petit carré travaillé en rond) :
+{a} tours, jusqu’à {b} mailles
+Indique la taille et ton échantillon.
+sc = maille serrée, inc = 2 sc dans la même maille, dec = 2 sc ensemble. Travaille en spirale sans fermer les tours ; un marqueur aide.
+Ajouter une personne
+Modifier les mesures
+Mesures
+Quelqu’un
+Tête
+Tête ({x})
+Cou
+Cou ({x})
+Poitrine
+Poitrine ({x})
+Taille
+Taille ({x})
+Hanches
+Hanches ({x})
+Longueur de bras
+Longueur de bras ({x})
+Main
+Main ({x})
+Longueur du pied
+Longueur du pied ({x})
+Taille du corps ({x})
+Pointure
+Pointure (EU)
+Enregistre les tours de tête, de poitrine et la longueur des pieds de tes proches. Fini les devinettes pour les cadeaux.
+Tableaux de tailles
+Bonnets
+Pulls
+Chaussettes
+Taille
+Femmes ({x})
+Hommes ({x})
+Bébé prématuré
+Nouveau-né
+Bébé, 3–6 mois
+Bébé, 6–12 mois
+Bambin
+Enfant
+Ado
+Femme
+Homme
+Fais les bonnets 2,5–5 cm (1–2 in) plus petits que la tête pour qu’ils tiennent bien.
+Tour de poitrine du corps. Ajoute de l’aisance : environ 5–10 cm (2–4 in) pour une coupe classique, plus pour un style oversize.
+Tricote les chaussettes environ 10 % plus étroites que le pied pour qu’elles tiennent.
+Vidéo de progression
+Transforme tes photos en courte vidéo ou en collage à partager
+Enregistrer la vidéo
+Enregistrer le collage
+Enregistrement de ta vidéo…
+Impossible de créer la vidéo. Essaie le collage.
+Enregistré dans tes téléchargements
+Fixe un objectif quotidien
+Quelques rangs par jour, ça s’additionne. Gagne des badges en chemin.
+Fixer l’objectif
+Objectif du jour
+Objectif du jour atteint !
+{a} sur {b} rangs
+{a} rangs aujourd’hui
+Objectif quotidien
+Combien de rangs veux-tu tricoter ou crocheter par jour ?
+Non
+Ou saisis le tien
+Rappel quotidien
+Un petit coup de pouce pour reprendre ton fil
+Heure du rappel
+L’heure du tricot ? 🧶
+Quelques rangs aujourd’hui et ta série continue.
+Autorise les notifications dans les réglages du téléphone pour recevoir des rappels
+Mets à jour Loopkeeper sur Google Play pour recevoir des rappels
+Objectif quotidien et rappel
+Rangs par jour et un petit rappel
+Badges
+Les étapes franchies et les prochaines
+{a} sur {b} obtenus
+Nouveau badge !
+Premier rang
+Compte ton premier rang
+Échauffement
+Coureuse de rangs
+Légende des rangs
+Compte {a} rangs
+Premier ouvrage fini
+Termine un projet
+Créatrice
+Créatrice confirmée
+Termine {a} projets
+Du temps bien employé
+Passionnée
+Crée pendant {a} heures
+Sur une lancée
+Inarrêtable
+Crée {a} jours d’affilée
+Objectif atteint
+Pro des objectifs
+Atteins ton objectif du jour
+Atteins ton objectif du jour {a} fois
+Montre ton ouvrage
+Ajoute une photo à un projet
+Dans les règles
+Ajoute un modèle à un projet
+Collectionneuse de fil
+Ajoute {a} fils à ton stock
+Taille du corps

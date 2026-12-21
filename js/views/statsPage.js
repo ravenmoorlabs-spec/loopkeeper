@@ -24,6 +24,7 @@ export async function renderStats(root) {
   <div class="page stats">
     <header class="page-head"><div class="grow"><h1>Stats${mascot()}</h1><p class="sub">Your crafting, in numbers</p></div></header>
     ${wy && !wy.empty ? `<a class="card wr-link" href="#/wrapped/${wy.Y}"><span class="wr-ly">${wy.Y}</span><span class="grow"><b>Your ${wy.Y} in yarn</b><br><span class="tiny">Your year in rows, hours and projects, ready to share</span></span>${icon('chev')}</a>` : ''}
+    <a class="card bd-link" href="#/badges">${icon('star')}<span class="grow"><b>Badges</b><br><span class="tiny">Milestones you’ve reached and what’s next</span></span>${icon('chev')}</a>
     <div class="seg" id="period">${PERIODS.map(([k, l]) => `<button data-p="${k}" class="${k === period ? 'on' : ''}">${l}${k !== 'week' && !isPro() ? ' ' + icon('star', 'class="seg-lock"') : ''}</button>`).join('')}</div>
     <section class="kpis four" id="kpis"></section>
     <section class="card chart-card">

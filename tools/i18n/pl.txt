@@ -1204,3 +1204,130 @@ Podtrzymuj ją kilkoma rzędami dziennie
 Zmień w dowolnej chwili w Ustawieniach
 Prywatnie
 Wszystko zostaje w telefonie
+Schemat ze zdjęcia
+Zamień dowolny obraz w schemat
+Kreator amigurumi
+Wzory okrążenie po okrążeniu dla kul, kół i tub
+Notes z wymiarami
+Wymiary bliskich i tabele rozmiarów
+Szerokość w oczkach:
+Liczba kolorów:
+Haft krzyżykowy
+{a} oczek
+{a} oczek szerokości × {b} rzędów
+Zapisz schemat
+Dodaj do projektu
+Rząd 1 jest na dole. Schematy na drutach czytaj na prawej stronie od prawej do lewej. Najlepiej sprawdzają się proste obrazy o wyraźnych kształtach.
+Przygotowuję schemat…
+Nie udało się odczytać zdjęcia
+Kula
+Płaskie koło
+Tuba
+Średnica ({x})
+Długość ({x})
+Twoja próbka półsłupków (najlepiej mała próbka robiona na okrągło):
+{a} okrążeń, do {b} oczek
+Wpisz rozmiar i próbkę.
+sc = półsłupek, inc = 2 sc w to samo oczko, dec = 2 sc przerobione razem. Rób spiralnie bez łączenia; pomaga znacznik.
+Dodaj osobę
+Edytuj wymiary
+Wymiary
+Ktoś
+Głowa
+Głowa ({x})
+Szyja
+Szyja ({x})
+Klatka piersiowa
+Klatka piersiowa ({x})
+Talia
+Talia ({x})
+Biodra
+Biodra ({x})
+Długość ręki
+Długość ręki ({x})
+Dłoń
+Dłoń ({x})
+Długość stopy
+Długość stopy ({x})
+Wzrost ({x})
+Rozmiar buta
+Rozmiar buta (EU)
+Zapisz obwody głowy, klatki i długość stóp osób, dla których dziergasz. Koniec zgadywania przy prezentach.
+Tabele rozmiarów
+Czapki
+Swetry
+Skarpetki
+Rozmiar
+Kobiety ({x})
+Mężczyźni ({x})
+Wcześniak
+Noworodek
+Niemowlę, 3–6 miesięcy
+Niemowlę, 6–12 miesięcy
+Maluch
+Dziecko
+Nastolatek
+Kobieta
+Mężczyzna
+Czapki rób o 2,5–5 cm (1–2 in) mniejsze niż obwód głowy, by dobrze leżały.
+Obwód klatki ciała. Dodaj luz: ok. 5–10 cm (2–4 in) dla klasycznego kroju, więcej dla oversize.
+Skarpetki rób w obwodzie ok. 10% węższe niż stopa, by nie zsuwały się.
+Film z postępów
+Zrób z zdjęć krótki film lub kolaż do udostępnienia
+Zapisz film
+Zapisz kolaż
+Nagrywam film…
+Nie udało się utworzyć filmu. Spróbuj kolażu.
+Zapisano w pobranych
+Ustaw dzienny cel
+Kilka rzędów dziennie robi różnicę. Zdobywaj odznaki po drodze.
+Ustaw cel
+Dzisiejszy cel
+Dzienny cel osiągnięty!
+{a} z {b} rzędów
+Dziś {a} rzędów
+Dzienny cel
+Ile rzędów chcesz robić dziennie?
+Wył.
+Albo wpisz własny
+Codzienne przypomnienie
+Delikatne przypomnienie, by sięgnąć po włóczkę
+Godzina przypomnienia
+Czas na włóczkę? 🧶
+Kilka rzędów dziś podtrzyma twoją serię.
+Zezwól na powiadomienia w ustawieniach telefonu, aby dostawać przypomnienia
+Zaktualizuj Loopkeeper w Google Play, aby dostawać przypomnienia
+Dzienny cel i przypomnienie
+Rzędy dziennie i delikatne przypomnienie
+Odznaki
+Osiągnięte kamienie milowe i co dalej
+Zdobyto {a} z {b}
+Nowa odznaka!
+Pierwszy rząd
+Policz swój pierwszy rząd
+Rozgrzewka
+Rzędowa biegaczka
+Legenda rzędów
+Policz {a} rzędów
+Pierwsze ukończenie
+Ukończ projekt
+Twórczyni
+Mistrzyni
+Ukończ {a} projektów
+Dobrze spędzony czas
+Oddana
+Twórz przez {a} godzin
+Na fali
+Nie do zatrzymania
+Twórz {a} dni z rzędu
+Celująca w cel
+Pogromczyni celów
+Osiągnij dzienny cel
+Osiągnij dzienny cel {a} razy
+Pochwal się
+Dodaj zdjęcie do projektu
+Zgodnie ze wzorem
+Dodaj wzór do projektu
+Kolekcjonerka włóczek
+Dodaj {a} włóczek do zapasu
+Wzrost

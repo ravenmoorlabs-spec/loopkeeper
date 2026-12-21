@@ -1204,3 +1204,130 @@ Pidä se käynnissä muutamalla kerroksella päivässä
 Vaihda milloin tahansa Asetuksissa
 Yksityinen
 Kaikki pysyy puhelimessasi
+Kaavio kuvasta
+Tee mistä tahansa kuvasta silmukkakaavio
+Amigurumi-työkalu
+Kierros kierrokselta ohjeet palloille, ympyröille ja putkille
+Mittavihko
+Läheistesi mitat ja kokotaulukot
+Leveys silmukoina:
+Värien määrä:
+Ristipisto
+{a} silmukkaa
+{a} silmukkaa leveä × {b} kerrosta
+Tallenna kaavio
+Lisää projektiin
+Kerros 1 on alimpana. Lue neulekaavioita oikealta vasemmalle oikean puolen kerroksilla. Yksinkertaiset kuvat selkein muodoin toimivat parhaiten.
+Valmistellaan kaaviota…
+Kuvaa ei voitu lukea
+Pallo
+Litteä ympyrä
+Putki
+Halkaisija ({x})
+Pituus ({x})
+Kiinteiden silmukoiden neuletiheys (pieni pyöröneuleena virkattu tilkku on paras):
+{a} kierrosta, enintään {b} silmukkaa
+Täytä koko ja neuletiheys.
+sc = kiinteä silmukka, inc = 2 sc samaan silmukkaan, dec = 2 sc yhteen. Virkkaa spiraalina yhdistämättä; silmukkamerkki auttaa.
+Lisää henkilö
+Muokkaa mittoja
+Mitat
+Joku
+Pää
+Pää ({x})
+Kaula
+Kaula ({x})
+Rinta
+Rinta ({x})
+Vyötärö
+Vyötärö ({x})
+Lantio
+Lantio ({x})
+Käsivarren pituus
+Käsivarren pituus ({x})
+Käsi
+Käsi ({x})
+Jalan pituus
+Jalan pituus ({x})
+Pituus ({x})
+Kengän koko
+Kengän koko (EU)
+Tallenna niiden ihmisten pää-, rinta- ja jalkamitat, joille neulot. Ei enää arvailua lahjaa tehdessä.
+Kokotaulukot
+Pipot
+Neuleet
+Sukat
+Koko
+Naiset ({x})
+Miehet ({x})
+Keskonen
+Vastasyntynyt
+Vauva, 3–6 kk
+Vauva, 6–12 kk
+Taapero
+Lapsi
+Nuori
+Nainen
+Mies
+Neulo pipot 2,5–5 cm (1–2 in) päätä pienemmiksi, niin ne istuvat hyvin.
+Kehon rinnanympärys. Lisää väljyyttä: noin 5–10 cm (2–4 in) klassiseen malliin, enemmän väljään.
+Neulo sukat noin 10 % jalkaa kapeammiksi, niin ne pysyvät ylhäällä.
+Edistymisvideo
+Tee kuvistasi lyhyt video tai kollaasi jaettavaksi
+Tallenna video
+Tallenna kollaasi
+Videota tallennetaan…
+Videota ei voitu tehdä. Kokeile kollaasia.
+Tallennettu latauksiin
+Aseta päivätavoite
+Muutama kerros päivässä kertyy. Ansaitse merkkejä matkan varrella.
+Aseta tavoite
+Päivän tavoite
+Päivätavoite saavutettu!
+{a}/{b} kerrosta
+{a} kerrosta tänään
+Päivätavoite
+Montako kerrosta haluat neuloa tai virkata päivittäin?
+Pois
+Tai kirjoita oma
+Päivittäinen muistutus
+Lempeä muistutus tarttua lankaan
+Muistutuksen aika
+Lankahetken aika? 🧶
+Muutama kerros tänään pitää putkesi käynnissä.
+Salli ilmoitukset puhelimen asetuksista saadaksesi muistutuksia
+Päivitä Loopkeeper Google Playsta saadaksesi muistutuksia
+Päivätavoite ja muistutus
+Kerroksia päivässä ja lempeä muistutus
+Merkit
+Saavuttamasi virstanpylväät ja mitä seuraavaksi
+{a}/{b} ansaittu
+Uusi merkki!
+Ensimmäinen kerros
+Laske ensimmäinen kerroksesi
+Lämmittely
+Kerrosjuoksija
+Kerroslegenda
+Laske {a} kerrosta
+Ensimmäinen valmis
+Saa projekti valmiiksi
+Tekijä
+Mestaritekijä
+Saa {a} projektia valmiiksi
+Hyvin käytetty aika
+Omistautunut
+Tee käsitöitä {a} tuntia
+Vauhdissa
+Pysäyttämätön
+Tee käsitöitä {a} päivää putkeen
+Tavoitteen saavuttaja
+Tavoitteiden murskaaja
+Saavuta päivätavoitteesi
+Saavuta päivätavoite {a} kertaa
+Näytä ja kerro
+Lisää kuva projektiin
+Ohjeen mukaan
+Lisää ohje projektiin
+Lankakeräilijä
+Lisää {a} lankaa varastoon
+Pituus

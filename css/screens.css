@@ -912,3 +912,74 @@ html.sw-nav .page, html.sw-nav .page img { animation: none !important; }
 .rz-text { white-space: pre-wrap; font-size: 14.5px; line-height: 1.6; max-height: 60vh; overflow: auto; }
 .rz-new { color: var(--coral); background: rgba(255,122,89,.12); border-radius: 4px; padding: 0 3px; }
 .rz-old { opacity: .45; font-size: .8em; margin-left: 2px; }
+
+/* Fotoğraftan şema */
+.ch-out { margin-top: 14px; }
+.ch-sum { font-weight: 700; margin: 0 0 8px; }
+.ch-wrap { overflow: auto; max-height: 70vh; background: #fff; border-radius: 10px; }
+.ch-wrap canvas { display: block; }
+.ch-leg { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; font-size: 13px; }
+.ch-li { display: inline-flex; align-items: center; gap: 6px; }
+.ch-li i { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; font-style: normal; font-size: 12px; color: rgba(0,0,0,.6); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+input[type=range] { width: 100%; accent-color: var(--coral); }
+.pick-list { display: grid; gap: 4px; max-height: 55vh; overflow: auto; }
+.rd-out .rz-sum { white-space: normal; }
+/* Ölçü defteri */
+.ms-list { display: grid; gap: 10px; margin: 12px 0 6px; }
+.ms-p { display: grid; gap: 8px; text-align: left; padding: 14px; }
+.ms-p b { font-size: 16px; }
+.ms-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ms-chips .chip { height: auto; padding: 4px 9px; font-size: 12.5px; }
+.ms-chips .chip i { font-style: normal; font-weight: 700; margin-left: 3px; }
+.ms-t { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ms-t th { text-align: left; font-size: 12px; color: var(--ink-3); font-weight: 700; padding: 6px 4px; }
+.ms-t td { padding: 7px 4px; border-top: 1px solid var(--line); }
+/* İlerleme videosu */
+.story-btn { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 14px; padding: 14px; text-align: left; }
+.story-btn > svg:first-child { width: 22px; height: 22px; color: var(--coral); }
+.story-prev { display: grid; place-items: center; }
+.story-prev canvas { width: min(62vw, 260px); aspect-ratio: 9 / 16; height: auto; border-radius: 16px; background: #1d1210; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.story-bar { margin-top: 12px; display: grid; gap: 6px; }
+.story-bar i { display: block; height: 6px; border-radius: 3px; background: var(--coral); width: 0; transition: width .25s linear; }
+/* Günlük hedef */
+.gl-card { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.gl-card > svg:first-child { width: 26px; height: 26px; color: var(--coral); flex: none; }
+.gl-card b { font-size: 15px; }
+.gl-card .tiny { margin: 2px 0 0; }
+.gl-ring { position: relative; width: 58px; height: 58px; flex: none; display: grid; place-items: center; }
+.gl-ring svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.gl-ring span { font-size: 13px; font-weight: 800; }
+.gl-ring > svg:last-child:not(:first-child) { position: static; transform: none; width: 22px; height: 22px; color: #3f9b6a; }
+.gl-track { fill: none; stroke: var(--surface-2); stroke-width: 7; }
+.gl-fill { fill: none; stroke: var(--coral); stroke-width: 7; stroke-linecap: round; transition: stroke-dashoffset .5s ease; }
+.gl-done .gl-fill { stroke: #3f9b6a; }
+.gl-badges { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; border-radius: 12px; background: var(--surface-2); color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 700; }
+.gl-badges svg { width: 18px; height: 18px; color: #e0a526; }
+/* Rozetler */
+.bd-link { display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: inherit; margin-top: 12px; }
+.bd-link > svg:first-child { width: 24px; height: 24px; color: #e0a526; }
+.bd-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.bd { display: grid; justify-items: center; text-align: center; gap: 4px; padding: 16px 10px 14px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,.08)); }
+.bd b { font-size: 14.5px; }
+.bd .tiny { line-height: 1.3; }
+.bd-medal { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--surface-2); color: var(--ink-3); margin-bottom: 4px; filter: grayscale(1); opacity: .6; }
+.bd-medal svg { width: 26px; height: 26px; }
+.bd.on .bd-medal { filter: none; opacity: 1; color: #fff; box-shadow: 0 6px 16px rgba(0,0,0,.18), inset 0 -4px 0 rgba(0,0,0,.12); }
+.bd.on.t-coral .bd-medal { background: linear-gradient(145deg, #ff9a7e, #e8604c); }
+.bd.on.t-sun .bd-medal { background: linear-gradient(145deg, #ffd97a, #e0a526); }
+.bd.on.t-sage .bd-medal { background: linear-gradient(145deg, #9fd8b8, #3f9b6a); }
+.bd.on.t-sky .bd-medal { background: linear-gradient(145deg, #a9c8ff, #4f7fd9); }
+.bd.on.t-plum .bd-medal { background: linear-gradient(145deg, #d4a8f0, #9b5cc4); }
+.bd-bar { width: 80%; height: 5px; border-radius: 3px; background: var(--surface-2); overflow: hidden; margin-top: 4px; }
+.bd-bar i { display: block; height: 100%; background: var(--coral); }
+/* Kutlama */
+.cele { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; background: rgba(20,10,8,.35); animation: tour-in .25s ease both; }
+.cele.out { opacity: 0; transition: opacity .3s; }
+.cele-card { display: grid; justify-items: center; gap: 6px; padding: 26px 30px 22px; border-radius: 24px; background: var(--surface); box-shadow: 0 20px 50px rgba(0,0,0,.3); text-align: center; max-width: 300px; animation: celePop .5s cubic-bezier(.2,1.4,.4,1) both; }
+.cele-card b { font-size: 20px; }
+.cele-card span { font-size: 14px; color: var(--ink-2); }
+.cele-medal { position: relative; display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; background: linear-gradient(145deg, #ffd97a, #e0a526); color: #fff; margin-bottom: 6px; box-shadow: 0 8px 20px rgba(224,165,38,.45); }
+.cele-medal svg { width: 38px; height: 38px; }
+.cele-medal i { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; border-radius: 2px; background: var(--c); transform: rotate(var(--a)) translateY(0); animation: confetti .9s var(--d) ease-out both; }
+@keyframes celePop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes confetti { from { transform: rotate(var(--a)) translateY(0) scale(1); opacity: 1; } to { transform: rotate(var(--a)) translateY(-90px) scale(.6); opacity: 0; } }

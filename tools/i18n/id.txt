@@ -1204,3 +1204,130 @@ Jaga dengan beberapa baris sehari
 Ganti kapan saja di Pengaturan
 Privat
 Semua tetap di ponselmu
+Diagram dari foto
+Ubah gambar apa pun jadi diagram tusukan
+Pembuat amigurumi
+Pola putaran demi putaran untuk bola, lingkaran, dan tabung
+Buku ukuran
+Ukuran orang tersayang plus tabel ukuran
+Lebar dalam tusukan:
+Jumlah warna:
+Kristik
+{a} tusukan
+Lebar {a} tusukan × {b} baris
+Simpan diagram
+Tambahkan ke proyek
+Baris 1 ada di bawah. Baca diagram rajut dari kanan ke kiri pada baris sisi kanan. Gambar sederhana dengan bentuk jelas paling cocok.
+Menyiapkan diagram…
+Foto tidak bisa dibaca
+Bola
+Lingkaran datar
+Tabung
+Diameter ({x})
+Panjang ({x})
+Gauge tusukan tunggalmu (paling baik contoh kecil yang dirajut melingkar):
+{a} putaran, hingga {b} tusukan
+Isi ukuran dan gauge-mu.
+sc = tusuk tunggal, inc = 2 sc di tusukan yang sama, dec = 2 sc disatukan. Rajut spiral tanpa menyambung; penanda tusukan membantu.
+Tambah orang
+Ubah ukuran
+Ukuran
+Seseorang
+Kepala
+Kepala ({x})
+Leher
+Leher ({x})
+Dada
+Dada ({x})
+Pinggang
+Pinggang ({x})
+Pinggul
+Pinggul ({x})
+Panjang lengan
+Panjang lengan ({x})
+Tangan
+Tangan ({x})
+Panjang kaki
+Panjang kaki ({x})
+Tinggi badan ({x})
+Ukuran sepatu
+Ukuran sepatu (EU)
+Simpan ukuran kepala, dada, dan kaki orang yang kamu rajutkan. Tak perlu menebak lagi saat membuat hadiah.
+Tabel ukuran
+Topi
+Sweter
+Kaus kaki
+Ukuran
+Wanita ({x})
+Pria ({x})
+Bayi prematur
+Bayi baru lahir
+Bayi, 3–6 bulan
+Bayi, 6–12 bulan
+Balita
+Anak
+Remaja
+Wanita
+Pria
+Buat topi 2,5–5 cm (1–2 in) lebih kecil dari kepala agar pas.
+Lingkar dada badan. Tambahkan kelonggaran: sekitar 5–10 cm (2–4 in) untuk potongan klasik, lebih untuk oversized.
+Rajut kaus kaki sekitar 10% lebih kecil dari lingkar kaki agar tidak melorot.
+Video perkembangan
+Ubah fotomu jadi video pendek atau kolase untuk dibagikan
+Simpan video
+Simpan kolase
+Merekam videomu…
+Video gagal dibuat. Coba kolase saja.
+Tersimpan di unduhan
+Atur target harian
+Beberapa baris sehari lama-lama banyak. Raih lencana sambil jalan.
+Atur target
+Target hari ini
+Target harian tercapai!
+{a} dari {b} baris
+{a} baris hari ini
+Target harian
+Berapa baris yang ingin kamu rajut setiap hari?
+Mati
+Atau ketik sendiri
+Pengingat harian
+Dorongan lembut untuk mulai merajut
+Waktu pengingat
+Waktunya merajut? 🧶
+Beberapa baris hari ini menjaga rentetanmu.
+Izinkan notifikasi di pengaturan ponsel untuk menerima pengingat
+Perbarui Loopkeeper dari Google Play untuk menerima pengingat
+Target harian dan pengingat
+Baris per hari dan pengingat lembut
+Lencana
+Pencapaian yang sudah diraih dan berikutnya
+{a} dari {b} diraih
+Lencana baru!
+Baris pertama
+Hitung baris pertamamu
+Pemanasan
+Pelari baris
+Legenda baris
+Hitung {a} baris
+Selesai pertama
+Selesaikan sebuah proyek
+Pembuat
+Pembuat ahli
+Selesaikan {a} proyek
+Waktu yang berharga
+Tekun
+Merajut selama {a} jam
+Sedang semangat
+Tak terhentikan
+Merajut {a} hari berturut-turut
+Pencapai target
+Penakluk target
+Capai target harianmu
+Capai target harian {a} kali
+Pamerkan karyamu
+Tambahkan foto ke proyek
+Sesuai pola
+Tambahkan pola ke proyek
+Kolektor benang
+Tambahkan {a} benang ke stokmu
+Tinggi badan

@@ -1204,3 +1204,130 @@ Håll igång med några varv om dagen
 Ändra när som helst i Inställningar
 Privat
 Allt stannar på din telefon
+Diagram från foto
+Gör vilken bild som helst till ett diagram
+Amigurumi-verktyg
+Varv för varv-mönster för bollar, cirklar och rör
+Måttbok
+Mått på dina nära och storlekstabeller
+Bredd i maskor:
+Antal färger:
+Korsstygn
+{a} maskor
+{a} maskor bred × {b} varv
+Spara diagram
+Lägg till i ett projekt
+Varv 1 är längst ner. Läs stickdiagram från höger till vänster på rätsidans varv. Enkla bilder med tydliga former fungerar bäst.
+Förbereder diagrammet…
+Kunde inte läsa fotot
+Boll
+Platt cirkel
+Rör
+Diameter ({x})
+Längd ({x})
+Din täthet i fasta maskor (helst ett litet prov virkat runt):
+{a} varv, upp till {b} maskor
+Fyll i storlek och täthet.
+sc = fast maska, inc = 2 sc i samma maska, dec = 2 sc virkade ihop. Virka i spiral utan att sluta varven; en markör hjälper.
+Lägg till en person
+Redigera mått
+Mått
+Någon
+Huvud
+Huvud ({x})
+Hals
+Hals ({x})
+Bröst
+Bröst ({x})
+Midja
+Midja ({x})
+Höfter
+Höfter ({x})
+Armlängd
+Armlängd ({x})
+Hand
+Hand ({x})
+Fotlängd
+Fotlängd ({x})
+Längd ({x})
+Skostorlek
+Skostorlek (EU)
+Spara huvud-, bröst- och fotmått för dem du stickar åt. Slut på gissningar när du gör en present.
+Storlekstabeller
+Mössor
+Tröjor
+Sockor
+Storlek
+Dam ({x})
+Herr ({x})
+För tidigt född bebis
+Nyfödd
+Bebis, 3–6 månader
+Bebis, 6–12 månader
+Småbarn
+Barn
+Tonåring
+Kvinna
+Man
+Sticka mössor 2,5–5 cm (1–2 in) mindre än huvudet så att de sitter tätt.
+Kroppens bröstmått. Lägg till rörelsevidd: cirka 5–10 cm (2–4 in) för klassisk passform, mer för oversized.
+Sticka sockor cirka 10 % trängre än foten så att de sitter kvar.
+Framstegsvideo
+Gör dina foton till en kort video eller ett collage att dela
+Spara video
+Spara collage
+Spelar in videon…
+Kunde inte skapa videon. Prova collaget.
+Sparat i dina hämtade filer
+Sätt ett dagligt mål
+Några varv om dagen blir mycket. Samla märken på vägen.
+Sätt mål
+Dagens mål
+Dagens mål uppnått!
+{a} av {b} varv
+{a} varv i dag
+Dagligt mål
+Hur många varv vill du sticka eller virka per dag?
+Av
+Eller skriv ditt eget
+Daglig påminnelse
+En vänlig knuff att plocka fram garnet
+Tid för påminnelse
+Dags för lite garn? 🧶
+Några varv i dag håller din svit igång.
+Tillåt aviseringar i telefonens inställningar för att få påminnelser
+Uppdatera Loopkeeper från Google Play för att få påminnelser
+Dagligt mål och påminnelse
+Varv per dag och en vänlig knuff
+Märken
+Milstolpar du nått och vad som väntar
+{a} av {b} intjänade
+Nytt märke!
+Första varvet
+Räkna ditt första varv
+Uppvärmning
+Varvlöpare
+Varvlegend
+Räkna {a} varv
+Första färdiga
+Slutför ett projekt
+Skapare
+Mästerskapare
+Slutför {a} projekt
+Väl använd tid
+Hängiven
+Handarbeta i {a} timmar
+På rulle
+Ostoppbar
+Handarbeta {a} dagar i rad
+Målmedveten
+Målkrossare
+Nå ditt dagliga mål
+Nå ditt dagliga mål {a} gånger
+Visa upp
+Lägg till ett foto i ett projekt
+Enligt boken
+Lägg till ett mönster i ett projekt
+Garnsamlare
+Lägg till {a} garner i ditt lager
+Längd

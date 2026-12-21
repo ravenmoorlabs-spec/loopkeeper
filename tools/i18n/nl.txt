@@ -1204,3 +1204,130 @@ Hou hem vol met een paar toeren per dag
 Wijzig het altijd via Instellingen
 Privé
 Alles blijft op je telefoon
+Telpatroon van foto
+Maak van elke afbeelding een telpatroon
+Amigurumi-maker
+Toer-voor-toer patronen voor bollen, cirkels en buizen
+Maatboekje
+Maten van je dierbaren plus maattabellen
+Breedte in steken:
+Aantal kleuren:
+Kruissteek
+{a} steken
+{a} steken breed × {b} toeren
+Telpatroon opslaan
+Toevoegen aan een project
+Toer 1 staat onderaan. Lees breipatronen op de goede kant van rechts naar links. Eenvoudige afbeeldingen met duidelijke vormen werken het best.
+Telpatroon wordt gemaakt…
+Kon de foto niet lezen
+Bol
+Platte cirkel
+Buis
+Diameter ({x})
+Lengte ({x})
+Je stekenverhouding in vasten (bij voorkeur een klein proefje in de rondte):
+{a} toeren, tot {b} steken
+Vul de maat en je stekenverhouding in.
+sc = vaste, inc = 2 sc in dezelfde steek, dec = 2 sc samen haken. Haak in een spiraal zonder te sluiten; een steekmarkeerder helpt.
+Persoon toevoegen
+Maten bewerken
+Maten
+Iemand
+Hoofd
+Hoofd ({x})
+Hals
+Hals ({x})
+Borst
+Borst ({x})
+Taille
+Taille ({x})
+Heupen
+Heupen ({x})
+Armlengte
+Armlengte ({x})
+Hand
+Hand ({x})
+Voetlengte
+Voetlengte ({x})
+Lengte ({x})
+Schoenmaat
+Schoenmaat (EU)
+Bewaar hoofd-, borst- en voetmaten van de mensen voor wie je breit. Nooit meer gokken bij een cadeau.
+Maattabellen
+Mutsen
+Truien
+Sokken
+Maat
+Dames ({x})
+Heren ({x})
+Prematuur
+Pasgeborene
+Baby, 3–6 maanden
+Baby, 6–12 maanden
+Peuter
+Kind
+Tiener
+Vrouw
+Man
+Brei mutsen 2,5–5 cm (1–2 in) kleiner dan het hoofd zodat ze goed passen.
+Borstomvang van het lichaam. Tel ruimte op: ongeveer 5–10 cm (2–4 in) voor een klassieke pasvorm, meer voor oversized.
+Brei sokken ongeveer 10% nauwer dan de voet zodat ze blijven zitten.
+Voortgangsvideo
+Maak van je foto’s een korte video of collage om te delen
+Video opslaan
+Collage opslaan
+Video wordt opgenomen…
+Kon de video niet maken. Probeer de collage.
+Opgeslagen in je downloads
+Stel een dagdoel in
+Een paar toeren per dag tellen op. Verdien badges onderweg.
+Doel instellen
+Doel van vandaag
+Dagdoel gehaald!
+{a} van {b} toeren
+{a} toeren vandaag
+Dagdoel
+Hoeveel toeren wil je per dag breien of haken?
+Uit
+Of typ je eigen
+Dagelijkse herinnering
+Een zacht duwtje om je garen op te pakken
+Tijd van herinnering
+Tijd voor wat garen? 🧶
+Een paar toeren vandaag houden je reeks in stand.
+Sta meldingen toe in je telefooninstellingen om herinneringen te krijgen
+Werk Loopkeeper bij via Google Play om herinneringen te krijgen
+Dagdoel en herinnering
+Toeren per dag en een zacht duwtje
+Badges
+Mijlpalen die je bereikt hebt en wat volgt
+{a} van {b} verdiend
+Nieuwe badge!
+Eerste toer
+Tel je eerste toer
+Opwarmen
+Toerenloper
+Toerenlegende
+Tel {a} toeren
+Eerste afgerond
+Rond een project af
+Maker
+Meestermaker
+Rond {a} projecten af
+Goed bestede tijd
+Toegewijd
+{a} uur handwerken
+Lekker bezig
+Niet te stoppen
+{a} dagen op rij handwerken
+Doelgericht
+Doelenkampioen
+Haal je dagdoel
+Haal je dagdoel {a} keer
+Laat zien
+Voeg een foto toe aan een project
+Volgens het boekje
+Voeg een patroon toe aan een project
+Garenverzamelaar
+Voeg {a} garens toe aan je voorraad
+Lengte

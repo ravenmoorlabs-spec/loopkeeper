@@ -1204,3 +1204,130 @@ Halte sie mit ein paar Reihen am Tag
 Jederzeit in den Einstellungen änderbar
 Privat
 Alles bleibt auf deinem Handy
+Strickschrift aus Foto
+Mach aus jedem Bild ein Strickschrift-Raster
+Amigurumi-Generator
+Runde-für-Runde-Anleitungen für Kugeln, Kreise und Röhren
+Maßheft
+Maße deiner Liebsten plus Größentabellen
+Breite in Maschen:
+Anzahl Farben:
+Kreuzstich
+{a} Maschen
+{a} Maschen breit × {b} Reihen
+Strickschrift speichern
+Zu einem Projekt hinzufügen
+Reihe 1 ist unten. Lies Strickschriften in Hinreihen von rechts nach links. Einfache Bilder mit klaren Formen eignen sich am besten.
+Strickschrift wird erstellt…
+Foto konnte nicht gelesen werden
+Kugel
+Flacher Kreis
+Röhre
+Durchmesser ({x})
+Länge ({x})
+Deine Maschenprobe mit festen Maschen (am besten eine kleine Probe in Runden):
+{a} Runden, bis zu {b} Maschen
+Gib Größe und Maschenprobe ein.
+sc = feste Masche, inc = 2 sc in dieselbe Masche, dec = 2 sc zusammen abmaschen. In Spiralrunden ohne Schließen arbeiten; ein Maschenmarkierer hilft.
+Person hinzufügen
+Maße bearbeiten
+Maße
+Jemand
+Kopf
+Kopf ({x})
+Hals
+Hals ({x})
+Brust
+Brust ({x})
+Taille
+Taille ({x})
+Hüfte
+Hüfte ({x})
+Armlänge
+Armlänge ({x})
+Hand
+Hand ({x})
+Fußlänge
+Fußlänge ({x})
+Körpergröße ({x})
+Schuhgröße
+Schuhgröße (EU)
+Speichere Kopf-, Brust- und Fußmaße der Menschen, für die du strickst. Kein Raten mehr bei Geschenken.
+Größentabellen
+Mützen
+Pullover
+Socken
+Größe
+Damen ({x})
+Herren ({x})
+Frühchen
+Neugeborenes
+Baby, 3–6 Monate
+Baby, 6–12 Monate
+Kleinkind
+Kind
+Jugendliche
+Frau
+Mann
+Mützen 2,5–5 cm (1–2 in) kleiner als den Kopf stricken, damit sie gut sitzen.
+Körpermaße der Brust. Bewegungszugabe: etwa 5–10 cm (2–4 in) für klassische Passform, mehr für oversized.
+Socken im Umfang etwa 10 % kleiner als den Fuß stricken, damit sie nicht rutschen.
+Fortschrittsvideo
+Mach aus deinen Fotos ein kurzes Video oder eine Collage zum Teilen
+Video speichern
+Collage speichern
+Video wird aufgenommen…
+Video konnte nicht erstellt werden. Versuch die Collage.
+In deinen Downloads gespeichert
+Tagesziel setzen
+Ein paar Reihen am Tag summieren sich. Sammle unterwegs Abzeichen.
+Ziel setzen
+Heutiges Ziel
+Tagesziel erreicht!
+{a} von {b} Reihen
+Heute {a} Reihen
+Tagesziel
+Wie viele Reihen möchtest du täglich stricken oder häkeln?
+Aus
+Oder eigenen Wert eingeben
+Tägliche Erinnerung
+Ein sanfter Anstoß, zum Garn zu greifen
+Uhrzeit der Erinnerung
+Zeit für etwas Garn? 🧶
+Ein paar Reihen heute halten deine Serie am Leben.
+Erlaube Benachrichtigungen in den Handy-Einstellungen, um Erinnerungen zu bekommen
+Aktualisiere Loopkeeper über Google Play, um Erinnerungen zu bekommen
+Tagesziel und Erinnerung
+Reihen pro Tag und ein sanfter Anstoß
+Abzeichen
+Erreichte Meilensteine und was als Nächstes kommt
+{a} von {b} verdient
+Neues Abzeichen!
+Erste Reihe
+Zähle deine erste Reihe
+Aufgewärmt
+Reihen-Läuferin
+Reihen-Legende
+Zähle {a} Reihen
+Erstes fertiges Stück
+Schließe ein Projekt ab
+Macherin
+Meistermacherin
+Schließe {a} Projekte ab
+Gut investierte Zeit
+Mit Hingabe
+{a} Stunden Handarbeit
+Im Flow
+Unaufhaltsam
+{a} Tage in Folge handarbeiten
+Zielsicher
+Ziel-Profi
+Erreiche dein Tagesziel
+Erreiche dein Tagesziel {a}-mal
+Zeig her
+Füge einem Projekt ein Foto hinzu
+Nach Anleitung
+Füge einem Projekt eine Anleitung hinzu
+Garnsammlerin
+Füge deinem Vorrat {a} Garne hinzu
+Körpergröße

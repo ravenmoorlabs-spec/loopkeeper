@@ -15,6 +15,12 @@ import { canAddProject } from '../pro.js';
 import { STITCH_GUIDE } from '../stitches.js';
 import { translateLine } from '../patternTr.js';
 import { resizePattern } from '../resize.js';
+import { makeChart, drawChart, hex } from '../chart.js';
+import { makeRounds } from '../rounds.js';
+import { shareBlob } from '../shareCard.js';
+import { importPattern, canAddPattern } from '../patterns.js';
+import { sheet } from '../ui.js';
+import { uid } from '../db.js';
 import { allProjects, getProject } from '../db.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
@@ -26,6 +32,9 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'chart', title: 'Chart from photo', text: 'Turn any picture into a stitch chart', ic: 'grid', pro: true, tone: 'sky' },
+  { id: 'rounds', title: 'Amigurumi maker', text: 'Round-by-round patterns for balls, circles and tubes', ic: 'hook', tone: 'sage' },
+  { id: 'measure', title: 'Size notebook', text: 'Measurements of your loved ones, plus size charts', ic: 'note', tone: 'plum' },
   { id: 'yarnleft', title: 'Will my yarn last?', text: 'Weigh your ball and see the row where it runs out', ic: 'yarn', tone: 'sun' },
   { id: 'resize', title: 'Pattern resizer', text: 'Rewrite a whole pattern for your own gauge', ic: 'grid', pro: true, tone: 'coral' },
   { id: 'translate', title: 'Pattern translator', text: 'Read English patterns in your own language', ic: 'translate', tone: 'plum' },
@@ -303,6 +312,110 @@ function renderTool(root, t) {
     };
   }
 
+  if (t.id === 'chart') {
+    const st = prefs.get('chart', { w: 60, n: 6, craft: 'k' });
+    shell(root, t, `
+      <label class="btn btn-primary btn-block" style="margin-top:4px">${icon('image')}Choose a photo<input type="file" accept="image/*" class="sr" id="chIn"></label>
+      <div class="seg" id="chCraft" style="margin-top:12px">${[['k', 'Knitting'], ['c', 'Crochet'], ['x', 'Cross-stitch']].map(([k, l]) => `<button data-k="${k}" class="${st.craft === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <label class="field" style="margin-top:12px"><span>Width in stitches: <b id="chWv" translate="no">${st.w}</b></span><input type="range" id="chW" min="20" max="150" step="1" value="${st.w}"></label>
+      <label class="field"><span>Number of colours: <b id="chNv" translate="no">${st.n}</b></span><input type="range" id="chN" min="2" max="12" step="1" value="${st.n}"></label>
+      <div class="card ch-out" id="chOut" hidden>
+        <p class="ch-sum" id="chSum"></p>
+        <div class="ch-wrap"><canvas id="chCv"></canvas></div>
+        <div class="ch-leg" id="chLeg"></div>
+      </div>
+      <div class="grid2" id="chBtns" style="margin-top:12px" hidden>
+        <button class="btn btn-soft" id="chSave">${icon('download')}Save chart</button>
+        <button class="btn btn-primary" id="chAdd">${icon('book')}Add to a project</button>
+      </div>
+      <p class="tiny" style="margin-top:10px">Row 1 is at the bottom. Read knitting charts from right to left on right-side rows. Simple pictures with clear shapes work best.</p>`);
+    let img = null, ch = null, tt;
+    const build = () => {
+      if (!img) return;
+      ch = makeChart(img, st.w, st.n, st.craft);
+      $('#chOut', root).hidden = false; $('#chBtns', root).hidden = false;
+      $('#chSum', root).textContent = `${fmtNum(ch.W)} stitches wide × ${fmtNum(ch.H)} rows`;
+      const cv = $('#chCv', root), cw = Math.max(2, Math.min(14, ($('.ch-wrap', root).clientWidth - 50) / ch.W));
+      drawChart(cv, ch, cw, { numbers: true, symbols: true });
+      $('#chLeg', root).innerHTML = ch.palette.map(p => `<span class="ch-li"><i style="background:${hex(p.rgb)}" translate="no">${p.sym}</i>${fmtNum(p.count)} stitches</span>`).join('');
+    };
+    const later = () => { clearTimeout(tt); tt = setTimeout(build, 120); };
+    $('#chIn', root).onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      try { img = await createImageBitmap(f); build(); } catch (err) { toast('Could not read that photo'); }
+    };
+    $('#chW', root).oninput = e => { st.w = +e.target.value; $('#chWv', root).textContent = st.w; prefs.set('chart', st); later(); };
+    $('#chN', root).oninput = e => { st.n = +e.target.value; $('#chNv', root).textContent = st.n; prefs.set('chart', st); later(); };
+    $('#chCraft', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; st.craft = b.dataset.k; prefs.set('chart', st);
+      $$('#chCraft button', root).forEach(x => x.classList.toggle('on', x === b)); build(); };
+    // Büyük, simgeli ve renk listeli baskı sürümü
+    const bigChart = () => new Promise(res => {
+      const c = document.createElement('canvas'), cw = Math.max(12, Math.min(24, Math.floor(2400 / ch.W)));
+      drawChart(c, ch, cw, { numbers: true, symbols: true, legend: { cols: 3, row: 44, top: 40, font: 22, label: p => td(`${fmtNum(p.count)} stitches`) } });
+      c.toBlob(res, 'image/png');
+    });
+    $('#chSave', root).onclick = async () => { if (!ch) return; toast(td('Preparing your chart…')); shareBlob(await bigChart(), 'Loopkeeper chart.png', 'Loopkeeper'); };
+    $('#chAdd', root).onclick = async () => {
+      if (!ch) return;
+      if (!(await canAddPattern())) { location.hash = '#/pro/feature'; return; }
+      const ps = (await allProjects()).filter(p => p.status !== 'done').sort((a, b) => (b.lastWorkedAt || 0) - (a.lastWorkedAt || 0));
+      if (!ps.length) { toast('Create a project first'); return; }
+      const s = sheet(`<h2>Add to a project</h2><div class="pick-list">${ps.map(p => `<button class="set-row" data-id="${esc(p.id)}"><span class="grow" translate="no">${esc(p.name)}</span>${icon('chev')}</button>`).join('')}</div>`, { label: 'Add to a project' });
+      s.el.addEventListener('click', async e => {
+        const b = e.target.closest('[data-id]'); if (!b) return; s.close();
+        const p = await getProject(b.dataset.id); if (!p) return;
+        const blob = await bigChart();
+        const m = await importPattern(p, new File([blob], td('Chart from photo') + '.png', { type: 'image/png' }));
+        await putProject(p); location.hash = `#/project/${p.id}/pattern/${m.id}`;
+      });
+    };
+  }
+
+  if (t.id === 'rounds') {
+    const st = { shape: 'ball', d: metric() ? 8 : 3, len: metric() ? 6 : 2.5, s: metric() ? 20 : 8, r: metric() ? 22 : 9, ...prefs.get('rounds', {}) };
+    shell(root, t, `
+      <div class="seg" id="rdShape">${[['ball', 'Ball'], ['circle', 'Flat circle'], ['tube', 'Tube']].map(([k, l]) => `<button data-k="${k}" class="${st.shape === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <div class="grid2" style="margin-top:12px">${field('rdD', `Diameter (${U})`, st.d)}<span id="rdLenBox">${field('rdL', `Length (${U})`, st.len)}</span></div>
+      <p class="tiny">Your single crochet gauge (a small swatch worked in the round is best):</p>
+      <div class="grid2">${field('rdS', `Stitches in ${base} ${U}`, st.s)}${field('rdR', `Rows in ${base} ${U}`, st.r)}</div>
+      <div class="card rd-out tr-out" id="rdOut" style="margin-top:12px"></div>
+      <div class="grid2" style="margin-top:12px">
+        <button class="btn btn-soft" id="rdCopy">${icon('copy')}Copy</button>
+        <button class="btn btn-primary" id="rdUse">${icon('list')}Follow it step by step</button>
+      </div>
+      <p class="tiny" style="margin-top:10px">sc = single crochet, inc = 2 sc in the same stitch, dec = single crochet 2 together. Work in a spiral without joining; a stitch marker helps.</p>`);
+    let text = '';
+    const draw = () => {
+      st.d = num($('#rdD', root)); st.len = num($('#rdL', root)); st.s = num($('#rdS', root)); st.r = num($('#rdR', root));
+      prefs.set('rounds', st);
+      $('#rdLenBox', root).style.visibility = st.shape === 'tube' ? '' : 'hidden';
+      const out = $('#rdOut', root);
+      if (!(st.d > 0 && st.s > 0 && st.r > 0 && (st.shape !== 'tube' || st.len > 0))) { out.innerHTML = '<p class="err">Fill in the size and your gauge.</p>'; text = ''; return; }
+      const r = makeRounds(st.shape, st.d, st.len, st.s, st.r, base);
+      text = r.lines.join('\n');
+      out.innerHTML = `<p class="rz-sum">${fmtNum(r.rounds)} rounds, up to ${fmtNum(r.max)} stitches</p><div translate="no">${r.lines.map(l => { const y = translateLine(l); return `<span class="tr-l">${esc(y)}${y !== l ? `<small>${esc(l)}</small>` : ''}</span>`; }).join('')}</div>`;
+    };
+    page(root).addEventListener('input', draw);
+    $('#rdShape', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; st.shape = b.dataset.k;
+      $$('#rdShape button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
+    $('#rdCopy', root).onclick = async () => {
+      try { await navigator.clipboard.writeText(text); }
+      catch (e) { const ta = document.createElement('textarea'); ta.value = text; ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove(); }
+      toast('Copied');
+    };
+    $('#rdUse', root).onclick = async () => {
+      if (!text) return;
+      const c = await caches.open('lk-share'); for (const k of await c.keys()) await c.delete(k);
+      const baseUrl = new URL('./', location.href).href;
+      const title = { ball: 'Ball', circle: 'Flat circle', tube: 'Tube' }[st.shape];
+      await c.put(baseUrl + '__share/meta', new Response(JSON.stringify({ title: td(title), text, url: '', files: [], at: Date.now() }), { headers: { 'content-type': 'application/json' } }));
+      location.hash = '#/share';
+    };
+    draw();
+  }
+
+  if (t.id === 'measure') renderMeasure(root, t, shell);
+
   if (t.id === 'yarnleft') {
     const W = metric() ? 'g' : 'oz', saved = prefs.get('yl', {});
     const wf = (id, label, v, step = 'any') => `<label class="field"><span>${label}</span><input class="input" id="${id}" type="number" inputmode="decimal" min="0" step="${step}" value="${v ?? ''}"></label>`;
@@ -495,4 +608,59 @@ async function extractPalette(file, k) {
   const hex = q => '#' + q.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
   return cent.map((q, j) => ({ hex: hex(q), share: Math.round(counts[j] / px.length * 100) }))
     .filter(x => x.share > 0).sort((a, b) => b.share - a.share);
+}
+
+
+/* ---------- Ölçü defteri ---------- */
+const MEAS = [['head', 'Head'], ['neck', 'Neck'], ['chest', 'Chest'], ['waist', 'Waist'], ['hips', 'Hips'], ['arm', 'Arm length'], ['hand', 'Hand'], ['foot', 'Foot length'], ['height', 'Height']];
+const HEAD = [['Premature baby', 30, 33], ['Newborn', 33, 36], ['Baby, 3–6 months', 36, 43], ['Baby, 6–12 months', 41, 48], ['Toddler', 46, 51], ['Child', 48, 53], ['Teen', 51, 56], ['Woman', 53, 56], ['Man', 56, 58]];
+const CHEST = [['XS', 71, 76, 0], ['S', 81, 86, 86], ['M', 91, 97, 97], ['L', 102, 107, 107], ['XL', 112, 117, 117], ['2XL', 122, 127, 127], ['3XL', 132, 137, 137], ['4XL', 142, 147, 0], ['5XL', 152, 157, 0]];
+export function renderMeasure(root, t, shell) {
+  const M = metric(), u = M ? 'cm' : 'in', cv = v => M ? v : Math.round(v / 2.54 * 10) / 10;
+  const people = () => prefs.get('people', []);
+  shell(root, t, `
+    <button class="btn btn-primary btn-block" id="msAdd">${icon('plus')}Add a person</button>
+    <div class="ms-list" id="msList"></div>
+    <h3 class="yl-h">Size charts</h3>
+    <div class="seg" id="msTab"><button data-k="head" class="on">Hats</button><button data-k="chest">Sweaters</button><button data-k="foot">Socks</button></div>
+    <div class="card" id="msChart" style="margin-top:10px"></div>`);
+  const fmt = v => v == null || v === '' ? '' : fmtNum(cv(v));
+  const drawList = () => {
+    const ps = people();
+    $('#msList', root).innerHTML = ps.length ? ps.map(p => `
+      <button class="card ms-p" data-id="${esc(p.id)}">
+        <b translate="no">${esc(p.name || '—')}</b>
+        <span class="ms-chips">${MEAS.filter(([k]) => p[k] != null && p[k] !== '').slice(0, 6).map(([k, l]) => `<span class="chip">${l} <i translate="no">${fmt(p[k])} ${u}</i></span>`).join('')}${p.shoe ? `<span class="chip">Shoe size <i translate="no">${esc(String(p.shoe))}</i></span>` : ''}</span>
+      </button>`).join('') : '<p class="muted center" style="margin:14px 0">Save head, chest and foot sizes of the people you knit for. No more guessing when you make a gift.</p>';
+    $$('.ms-p', root).forEach(b => b.onclick = () => edit(b.dataset.id));
+  };
+  const edit = id => {
+    const p = people().find(x => x.id === id) || { id: uid() };
+    const s = sheet(`<h2>${id ? 'Edit measurements' : 'Add a person'}</h2>
+      <label class="field"><span>Name</span><input class="input" id="msName" maxlength="60" value="${esc(p.name || '')}" translate="no"></label>
+      <div class="grid2">${MEAS.map(([k, l]) => `<label class="field"><span>${l} (${u})</span><input class="input" data-k="${k}" type="number" inputmode="decimal" min="0" step="any" value="${fmt(p[k])}"></label>`).join('')}
+        <label class="field"><span>Shoe size</span><input class="input" id="msShoe" maxlength="10" value="${esc(p.shoe || '')}" translate="no"></label></div>
+      <label class="field"><span>Notes</span><textarea class="textarea" id="msNotes" maxlength="1000" translate="no">${esc(p.notes || '')}</textarea></label>
+      <div class="acts">${id ? `<button class="btn btn-danger" data-del>${icon('trash')}Delete</button>` : ''}<button class="btn btn-primary" data-ok>Save</button></div>`, { label: 'Measurements' });
+    $('[data-ok]', s.el).onclick = () => {
+      p.name = $('#msName', s.el).value.trim().slice(0, 60) || td('Someone');
+      for (const el of $$('[data-k]', s.el)) { const v = parseFloat(el.value.replace(',', '.')); p[el.dataset.k] = Number.isFinite(v) && v > 0 ? Math.round((M ? v : v * 2.54) * 10) / 10 : null; }
+      p.shoe = $('#msShoe', s.el).value.trim().slice(0, 10); p.notes = $('#msNotes', s.el).value.slice(0, 1000);
+      const list = people().filter(x => x.id !== p.id); list.push(p); list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+      prefs.set('people', list.slice(0, 100)); s.close(); toast('Saved'); drawList();
+    };
+    $('[data-del]', s.el)?.addEventListener('click', () => { prefs.set('people', people().filter(x => x.id !== p.id)); s.close(); drawList(); });
+  };
+  const charts = {
+    head: () => `<table class="ms-t"><tr><th></th><th>Head (${u})</th></tr>${HEAD.map(([l, a, b]) => `<tr><td>${l}</td><td translate="no">${fmtNum(cv(a))}–${fmtNum(cv(b))}</td></tr>`).join('')}</table>
+      <p class="tiny">Make hats 2.5–5 cm (1–2 in) smaller than the head so they fit snugly.</p>`,
+    chest: () => `<table class="ms-t"><tr><th>Size</th><th>Women (${u})</th><th>Men (${u})</th></tr>${CHEST.map(([l, a, b, m]) => `<tr><td translate="no">${l}</td><td translate="no">${fmtNum(cv(a))}–${fmtNum(cv(b))}</td><td translate="no">${m ? `${fmtNum(cv(m - 5))}–${fmtNum(cv(m))}` : '—'}</td></tr>`).join('')}</table>
+      <p class="tiny">Body chest measurements. Add ease: about 5–10 cm (2–4 in) for a classic fit, more for oversized.</p>`,
+    foot: () => `<table class="ms-t"><tr><th>Shoe size (EU)</th><th>Foot length (${u})</th></tr>${[20, 22, 24, 26, 28, 30, 32, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46].map(e => `<tr><td translate="no">${e}</td><td translate="no">${fmtNum(cv(Math.round((e / 1.5 - 1.5) * 10) / 10))}</td></tr>`).join('')}</table>
+      <p class="tiny">Knit socks about 10% shorter around than the foot so they stay up.</p>`
+  };
+  const drawChart_ = k => { $('#msChart', root).innerHTML = charts[k](); };
+  $('#msTab', root).onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; $$('#msTab button', root).forEach(x => x.classList.toggle('on', x === b)); drawChart_(b.dataset.k); };
+  $('#msAdd', root).onclick = () => edit(null);
+  drawList(); drawChart_('head');
 }

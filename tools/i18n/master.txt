@@ -1204,3 +1204,130 @@ Keep it going, a few rows a day
 Change it any time in Settings
 Private
 Everything stays on your phone
+Chart from photo
+Turn any picture into a stitch chart
+Amigurumi maker
+Round-by-round patterns for balls, circles and tubes
+Size notebook
+Measurements of your loved ones, plus size charts
+Width in stitches:
+Number of colours:
+Cross-stitch
+{a} stitches
+{a} stitches wide × {b} rows
+Save chart
+Add to a project
+Row 1 is at the bottom. Read knitting charts from right to left on right-side rows. Simple pictures with clear shapes work best.
+Preparing your chart…
+Could not read that photo
+Ball
+Flat circle
+Tube
+Diameter ({x})
+Length ({x})
+Your single crochet gauge (a small swatch worked in the round is best):
+{a} rounds, up to {b} stitches
+Fill in the size and your gauge.
+sc = single crochet, inc = 2 sc in the same stitch, dec = single crochet 2 together. Work in a spiral without joining; a stitch marker helps.
+Add a person
+Edit measurements
+Measurements
+Someone
+Head
+Head ({x})
+Neck
+Neck ({x})
+Chest
+Chest ({x})
+Waist
+Waist ({x})
+Hips
+Hips ({x})
+Arm length
+Arm length ({x})
+Hand
+Hand ({x})
+Foot length
+Foot length ({x})
+Height ({x})
+Shoe size
+Shoe size (EU)
+Save head, chest and foot sizes of the people you knit for. No more guessing when you make a gift.
+Size charts
+Hats
+Sweaters
+Socks
+Size
+Women ({x})
+Men ({x})
+Premature baby
+Newborn
+Baby, 3–6 months
+Baby, 6–12 months
+Toddler
+Child
+Teen
+Woman
+Man
+Make hats 2.5–5 cm (1–2 in) smaller than the head so they fit snugly.
+Body chest measurements. Add ease: about 5–10 cm (2–4 in) for a classic fit, more for oversized.
+Knit socks about 10% shorter around than the foot so they stay up.
+Progress video
+Turn your photos into a short video or a collage to share
+Save video
+Save collage
+Recording your video…
+Could not make the video. Try the collage instead.
+Saved to your downloads
+Set a daily goal
+A few rows a day add up. Earn badges as you go.
+Set goal
+Today’s goal
+Daily goal reached!
+{a} of {b} rows
+{a} rows today
+Daily goal
+How many rows would you like to knit or crochet each day?
+Off
+Or type your own
+Daily reminder
+A gentle nudge to pick up your yarn
+Reminder time
+Time for some yarn? 🧶
+A few rows today keep your streak going.
+Allow notifications in your phone settings to get reminders
+Update Loopkeeper from Google Play to get reminders
+Daily goal and reminder
+Rows per day and a gentle nudge
+Badges
+Milestones you’ve reached and what’s next
+{a} of {b} earned
+New badge!
+First row
+Count your first row
+Warming up
+Row runner
+Row legend
+Count {a} rows
+First finish
+Finish a project
+Maker
+Master maker
+Finish {a} projects
+Time well spent
+Dedicated
+Craft for {a} hours
+On a roll
+Unstoppable
+Craft {a} days in a row
+Goal getter
+Goal crusher
+Reach your daily goal
+Reach your daily goal {a} times
+Show and tell
+Add a photo to a project
+By the book
+Add a pattern to a project
+Yarn collector
+Add {a} yarns to your stash
+Height

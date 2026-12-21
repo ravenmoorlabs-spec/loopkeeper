@@ -1204,3 +1204,130 @@ Mantienila con qualche ferro al giorno
 Cambiala quando vuoi dalle Impostazioni
 Privato
 Tutto resta sul tuo telefono
+Schema da foto
+Trasforma qualsiasi immagine in uno schema
+Crea amigurumi
+Schemi giro per giro per sfere, cerchi e tubi
+Quaderno delle misure
+Le misure dei tuoi cari e le tabelle taglie
+Larghezza in maglie:
+Numero di colori:
+Punto croce
+{a} maglie
+{a} maglie di larghezza × {b} ferri
+Salva schema
+Aggiungi a un progetto
+Il ferro 1 è in basso. Leggi gli schemi a maglia da destra a sinistra sui ferri di diritto. Funzionano meglio immagini semplici con forme nette.
+Preparo lo schema…
+Impossibile leggere la foto
+Sfera
+Cerchio piatto
+Tubo
+Diametro ({x})
+Lunghezza ({x})
+Il tuo campione a maglia bassa (meglio un piccolo campione lavorato in tondo):
+{a} giri, fino a {b} maglie
+Inserisci misura e campione.
+sc = maglia bassa, inc = 2 sc nella stessa maglia, dec = 2 sc chiuse insieme. Lavora a spirale senza chiudere; un segnapunti aiuta.
+Aggiungi una persona
+Modifica misure
+Misure
+Qualcuno
+Testa
+Testa ({x})
+Collo
+Collo ({x})
+Petto
+Petto ({x})
+Vita
+Vita ({x})
+Fianchi
+Fianchi ({x})
+Lunghezza braccio
+Lunghezza braccio ({x})
+Mano
+Mano ({x})
+Lunghezza piede
+Lunghezza piede ({x})
+Altezza ({x})
+Numero di scarpe
+Numero di scarpe (EU)
+Salva le misure di testa, petto e piedi delle persone per cui lavori. Niente più tentativi quando fai un regalo.
+Tabelle taglie
+Cappelli
+Maglioni
+Calze
+Taglia
+Donna ({x})
+Uomo ({x})
+Neonato prematuro
+Neonato
+Bebè, 3–6 mesi
+Bebè, 6–12 mesi
+Bimbo piccolo
+Bambino
+Adolescente
+Donna
+Uomo
+Fai i cappelli 2,5–5 cm (1–2 in) più piccoli della testa perché calzino bene.
+Circonferenza del petto. Aggiungi agio: circa 5–10 cm (2–4 in) per una vestibilità classica, di più per l’oversize.
+Lavora le calze circa il 10% più strette del piede perché restino su.
+Video dei progressi
+Trasforma le foto in un breve video o un collage da condividere
+Salva video
+Salva collage
+Registrazione del video…
+Impossibile creare il video. Prova il collage.
+Salvato nei download
+Imposta un obiettivo giornaliero
+Pochi ferri al giorno fanno tanto. Guadagna badge strada facendo.
+Imposta
+Obiettivo di oggi
+Obiettivo raggiunto!
+{a} di {b} ferri
+{a} ferri oggi
+Obiettivo giornaliero
+Quanti ferri vuoi lavorare ogni giorno?
+No
+Oppure scrivi il tuo
+Promemoria giornaliero
+Una piccola spinta per riprendere il filato
+Orario del promemoria
+È ora di sferruzzare? 🧶
+Qualche ferro oggi mantiene viva la tua serie.
+Consenti le notifiche nelle impostazioni del telefono per ricevere promemoria
+Aggiorna Loopkeeper da Google Play per ricevere promemoria
+Obiettivo e promemoria
+Ferri al giorno e una piccola spinta
+Badge
+Traguardi raggiunti e i prossimi
+{a} di {b} ottenuti
+Nuovo badge!
+Primo ferro
+Conta il tuo primo ferro
+Riscaldamento
+Maratoneta dei ferri
+Leggenda dei ferri
+Conta {a} ferri
+Primo finito
+Finisci un progetto
+Creativa
+Maestra creativa
+Finisci {a} progetti
+Tempo ben speso
+Appassionata
+Lavora per {a} ore
+In serie
+Inarrestabile
+Lavora {a} giorni di fila
+Obiettivo centrato
+Asso degli obiettivi
+Raggiungi l’obiettivo giornaliero
+Raggiungi l’obiettivo {a} volte
+Mostra e racconta
+Aggiungi una foto a un progetto
+Da manuale
+Aggiungi uno schema a un progetto
+Collezionista di filati
+Aggiungi {a} filati alla scorta
+Altezza

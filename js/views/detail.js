@@ -9,6 +9,7 @@ import { canAddProject } from '../pro.js';
 import { importPattern, removePattern, getFile, canAddPattern } from '../patterns.js';
 import { allYarns, putYarn } from '../db.js';
 import { shareCard } from '../shareCard.js';
+import { td } from '../i18n.js';
 import { editWritten } from './steps.js';
 import { yarnArt, displayName, fmtSkeins, fmtLen, weightLabel } from '../yarn.js';
 
@@ -169,7 +170,8 @@ function panePhotos(pane, p, save) {
       <label class="ph-add">${icon('camera')}<span>Add photos</span><input type="file" accept="image/*" multiple class="sr" id="phIn"></label>
       ${p.photoIds.map(pid => `<button class="ph" data-id="${esc(pid)}" aria-label="Open photo">${pid === p.coverId ? `<span class="ph-badge">Cover</span>` : ''}</button>`).join('')}
     </div>
-    ${p.photoIds.length ? '' : '<p class="muted center">Snap your progress — the first photo becomes the cover.</p>'}`;
+    ${p.photoIds.length ? '' : '<p class="muted center">Snap your progress — the first photo becomes the cover.</p>'}
+    ${p.photoIds.length >= 2 ? `<button class="card story-btn" id="phStory">${icon('play')}<span class="grow"><b>Progress video</b><br><span class="tiny">Turn your photos into a short video or a collage to share</span></span>${icon('chev')}</button>` : ''}`;
     for (const el of $$('.ph', pane)) {
       const u = await photoUrl(el.dataset.id, 'thumb');
       if (u) el.insertAdjacentHTML('afterbegin', `<img src="${u}" alt="">`);
@@ -188,6 +190,7 @@ function panePhotos(pane, p, save) {
       } catch (err) { toast('Could not add that photo'); }
     };
     $$('.ph', pane).forEach(b => b.onclick = () => viewer(b.dataset.id));
+    $('#phStory', pane)?.addEventListener('click', () => story(p));
   };
 
   const viewer = async pid => {
@@ -314,4 +317,33 @@ export function addLink(p, save, done, preset = {}) {
     (p.links ||= []).push({ id: uid(), url, name: $('#lName', s.el).value.trim(), addedAt: Date.now() });
     await save(); s.close(); toast('Link saved'); done?.();
   };
+}
+
+
+// İlerleme videosu / kolaj
+async function story(p) {
+  const S = await import('../story.js');
+  const { shareBlob } = await import('../shareCard.js');
+  const s = sheet(`<h2>Progress video</h2>
+    <div class="story-prev"><canvas id="stCv"></canvas></div>
+    <div class="story-bar" id="stBar" hidden><i></i><span class="tiny" id="stMsg">Recording your video…</span></div>
+    <div class="acts">
+      ${S.canRecord() ? `<button class="btn btn-primary" id="stVid">${icon('play')}Save video</button>` : ''}
+      <button class="btn btn-soft" id="stCol">${icon('image')}Save collage</button>
+    </div>`, { label: 'Progress video' });
+  let stop = await S.preview($('#stCv', s.el), p);
+  const obs = new MutationObserver(() => { if (!s.el.isConnected) { stop(); obs.disconnect(); } });
+  obs.observe(document.body, { childList: true });
+  const file = ext => `${(p.name || 'project').replace(/[^\p{L}\p{N} _-]+/gu, '').trim().slice(0, 40) || 'project'} - Loopkeeper.${ext}`;
+  $('#stCol', s.el).onclick = async () => { toast(td('Preparing your card…')); shareBlob(await S.makeCollage(p), file('jpg'), p.name); };
+  $('#stVid', s.el)?.addEventListener('click', async e => {
+    const btn = e.currentTarget; btn.disabled = true; stop();
+    const bar = $('#stBar', s.el); bar.hidden = false;
+    try {
+      const v = await S.makeVideo(p, f => { const i = bar.querySelector('i'); if (i) i.style.width = Math.round(f * 100) + '%'; });
+      bar.hidden = true; btn.disabled = false;
+      await shareBlob(v.blob, file(v.ext), p.name);
+    } catch (err) { bar.hidden = true; btn.disabled = false; toast('Could not make the video. Try the collage instead.'); }
+    if (s.el.isConnected) stop = await S.preview($('#stCv', s.el), p);
+  });
 }

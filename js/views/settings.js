@@ -9,7 +9,7 @@ import { isNative, N } from '../native.js';
 import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.2.0';
+export const VERSION = '1.2.1';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -44,6 +44,7 @@ async function backupBlob() {
     photos: await Promise.all(photos.map(async ph => ({ id: ph.id, projectId: ph.projectId, createdAt: ph.createdAt, blob: await blobToData(ph.blob), thumb: await blobToData(ph.thumb) }))),
     yarns: await allYarns(),
     shop: prefs.get('shop', []),
+    people: prefs.get('people', []),
     files: await Promise.all((await allFiles()).map(async f => ({ ...f, blob: await blobToData(f.blob), thumb: f.thumb ? await blobToData(f.thumb) : null })))
   };
   return JSON.stringify(data);
@@ -112,6 +113,7 @@ export async function renderSettings(root) {
 
     <h2 class="set-h">Counting</h2>
     <div class="card set-card">
+      <button class="set-row link-row" id="goalRow">${icon('flame')}<span class="grow"><b>Daily goal and reminder</b><br><span class="tiny">Rows per day and a gentle nudge</span></span>${icon('chev', 'class="ic-more"')}</button>
       <label class="set-row toggle">${icon('vibrate')}<span class="grow"><b>Vibration</b><br><span class="tiny">Buzz on every row, stronger on reminders</span></span>
         <input type="checkbox" id="haptics" ${prefs.get('haptics', true) ? 'checked' : ''}><i></i></label>
       <label class="set-row toggle">${icon('screen')}<span class="grow"><b>Keep screen on</b><br><span class="tiny">While a project is open</span></span>
@@ -160,6 +162,7 @@ export async function renderSettings(root) {
     const b = e.target.closest('[data-v]'); if (!b) return;
     prefs.set('units', b.dataset.v); $$('#units button', root).forEach(x => x.classList.toggle('on', x === b));
   };
+  $('#goalRow', root).onclick = async () => (await import('../goal.js')).goalSheet();
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
   maybeTour('settings', root);
@@ -247,6 +250,17 @@ export async function renderSettings(root) {
       for (const x of data.files) await putFile({ id: x.id, projectId: x.projectId, type: x.type, name: String(x.name || 'Pattern').slice(0, 60), pages: Math.max(1, Math.min(2000, parseInt(x.pages) || 1)), createdAt: Number(x.createdAt) || Date.now(), blob: dataToBlob(x.blob), thumb: x.thumb ? dataToBlob(x.thumb) : null });
       for (const yy of data.yarns) await putYarn(yy);
       if (Array.isArray(data.shop)) prefs.set('shop', data.shop.filter(x => x && typeof x.text === 'string').slice(0, 300).map(x => ({ id: String(x.id || Date.now()).slice(0, 20), text: x.text.slice(0, 120), done: !!x.done })));
+      if (Array.isArray(data.people)) {
+        const num = v => { const n = Number(v); return Number.isFinite(n) && n > 0 && n < 1000 ? Math.round(n * 10) / 10 : null; };
+        const keep = new Map(prefs.get('people', []).map(x => [x.id, x]));
+        for (const x of data.people.slice(0, 100)) {
+          if (!x || typeof x !== 'object' || !isId(x.id)) continue;
+          const c = { id: x.id, name: String(x.name || '').slice(0, 60), shoe: String(x.shoe || '').slice(0, 10), notes: String(x.notes || '').slice(0, 1000) };
+          for (const k of ['head', 'neck', 'chest', 'waist', 'hips', 'arm', 'hand', 'foot', 'height']) c[k] = num(x[k]);
+          keep.set(c.id, c);
+        }
+        prefs.set('people', [...keep.values()].slice(0, 100));
+      }
       for (const p of data.projects) await putProject(p);
       toast('Backup restored'); renderSettings(root);
     } catch (err) { toast('That file is not a Loopkeeper backup'); }

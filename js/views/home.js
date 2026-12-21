@@ -13,6 +13,7 @@ import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
 import { weekSummary, streak, delta, logActivity } from '../stats.js';
 import { isPro } from '../pro.js';
 import { advanceRows } from '../rows.js';
+import { goalCard, bindGoal } from '../goal.js';
 
 const DAY = 86400000;
 
@@ -60,6 +61,8 @@ export async function renderHome(root) {
       ${kpi('Time this week', fmtShort(wk.ms), delta(wk.ms, wk.prevMs))}
       ${kpi('Day streak', st, st ? (st === 1 ? 'day' : 'days') : 'Start today', true)}
     </section>
+
+    ${goalCard(projects)}
 
     <section class="card chart-card">
       <div class="card-head"><h3 class="grow">Last 7 days</h3>
@@ -114,6 +117,7 @@ export async function renderHome(root) {
     }).join('');
     $('#chartNote', root).textContent = wk.activeDays ? `Active on ${wk.activeDays} of the last 7 days` : 'Count a row or start the timer to fill this chart';
   };
+  bindGoal(root, () => renderHome(root));
   const tryBtn = $('#trySample', root);
   if (tryBtn) tryBtn.onclick = async () => {
     tryBtn.disabled = true;

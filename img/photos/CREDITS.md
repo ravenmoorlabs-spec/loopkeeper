@@ -21,3 +21,6 @@ All photos are from Unsplash and used under the Unsplash License (free for comme
 - tool-translate.jpg — Monia Bachetti on Unsplash (https://unsplash.com/photos/Ii6fRwPV1WM)
 - tool-yarnleft.jpg — Alexandr Popadin, https://unsplash.com/photos/Y4S57gk4g0s (Unsplash License)
 - tool-resize.jpg — Patricia Serna, https://unsplash.com/photos/zPZ9vqqDNBA (Unsplash License)
+- tool-chart.jpg — Ronin, https://unsplash.com/photos/dOIAbk3KtjA (Unsplash License)
+- tool-rounds.jpg — Oscar Helgstrand, https://unsplash.com/photos/F68sBbY7p3I (Unsplash License)
+- tool-measure.jpg — Ekaterina Grosheva, https://unsplash.com/photos/tnbdRX9Yaxk (Unsplash License)

@@ -1204,3 +1204,130 @@ Udržujte ji pár řadami denně
 Kdykoli ho změníte v Nastavení
 Soukromé
 Vše zůstává ve vašem telefonu
+Schéma z fotky
+Udělejte z jakéhokoli obrázku schéma
+Tvůrce amigurumi
+Návody po kolech pro koule, kruhy a trubice
+Zápisník měr
+Míry vašich blízkých a tabulky velikostí
+Šířka v okách:
+Počet barev:
+Křížková výšivka
+{a} ok
+{a} ok na šířku × {b} řad
+Uložit schéma
+Přidat do projektu
+Řada 1 je dole. Pletařská schémata čtěte na lícových řadách zprava doleva. Nejlépe fungují jednoduché obrázky s jasnými tvary.
+Připravuji schéma…
+Fotku se nepodařilo načíst
+Koule
+Plochý kruh
+Trubice
+Průměr ({x})
+Délka ({x})
+Vaše hustota krátkých sloupků (nejlépe malý vzorek háčkovaný v kruhu):
+{a} kol, až {b} ok
+Vyplňte velikost a hustotu.
+sc = krátký sloupek, inc = 2 sc do stejného oka, dec = 2 sc spojit. Háčkujte ve spirále bez spojování; pomůže značka.
+Přidat osobu
+Upravit míry
+Míry
+Někdo
+Hlava
+Hlava ({x})
+Krk
+Krk ({x})
+Hrudník
+Hrudník ({x})
+Pas
+Pas ({x})
+Boky
+Boky ({x})
+Délka paže
+Délka paže ({x})
+Ruka
+Ruka ({x})
+Délka chodidla
+Délka chodidla ({x})
+Výška ({x})
+Velikost bot
+Velikost bot (EU)
+Uložte si míry hlavy, hrudníku a chodidel lidí, pro které pletete. Žádné hádání při výrobě dárku.
+Tabulky velikostí
+Čepice
+Svetry
+Ponožky
+Velikost
+Ženy ({x})
+Muži ({x})
+Předčasně narozené miminko
+Novorozenec
+Miminko, 3–6 měsíců
+Miminko, 6–12 měsíců
+Batole
+Dítě
+Teenager
+Žena
+Muž
+Čepice pleťte o 2,5–5 cm (1–2 in) menší než obvod hlavy, aby dobře seděly.
+Míry hrudníku těla. Přidejte volnost: asi 5–10 cm (2–4 in) pro klasický střih, víc pro oversized.
+Ponožky pleťte v obvodu asi o 10 % užší než noha, aby nepadaly.
+Video pokroku
+Udělejte z fotek krátké video nebo koláž ke sdílení
+Uložit video
+Uložit koláž
+Nahrávám video…
+Video se nepodařilo vytvořit. Zkuste koláž.
+Uloženo do stažených souborů
+Nastavte si denní cíl
+Pár řad denně se nasčítá. Cestou získáte odznaky.
+Nastavit cíl
+Dnešní cíl
+Denní cíl splněn!
+{a} z {b} řad
+Dnes {a} řad
+Denní cíl
+Kolik řad chcete denně upléct nebo uháčkovat?
+Vypnuto
+Nebo zadejte vlastní
+Denní připomínka
+Jemné postrčení, abyste vzali přízi do ruky
+Čas připomínky
+Čas na přízi? 🧶
+Pár řad dnes udrží vaši sérii.
+Pro připomínky povolte oznámení v nastavení telefonu
+Pro připomínky aktualizujte Loopkeeper z Google Play
+Denní cíl a připomínka
+Řady za den a jemné připomenutí
+Odznaky
+Milníky, kterých jste dosáhli, a co bude dál
+Získáno {a} z {b}
+Nový odznak!
+První řada
+Napočítejte svou první řadu
+Rozehřívání
+Řadový běžec
+Legenda řad
+Napočítejte {a} řad
+První dokončení
+Dokončete projekt
+Tvůrkyně
+Mistrovská tvůrkyně
+Dokončete {a} projektů
+Dobře strávený čas
+Oddaná
+Tvořte {a} hodin
+V tahu
+Nezastavitelná
+Tvořte {a} dní v řadě
+Cílevědomá
+Drtička cílů
+Splňte denní cíl
+Splňte denní cíl {a}×
+Ukaž a pochlub se
+Přidejte k projektu fotku
+Podle návodu
+Přidejte k projektu návod
+Sběratelka příze
+Přidejte {a} přízí do zásoby
+Výška

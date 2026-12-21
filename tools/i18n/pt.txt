@@ -1204,3 +1204,130 @@ Mantenha com algumas carreiras por dia
 Mude quando quiser em Ajustes
 Privado
 Tudo fica no seu celular
+Gráfico a partir de foto
+Transforme qualquer imagem em gráfico de pontos
+Criador de amigurumi
+Receitas volta a volta para bolas, círculos e tubos
+Caderno de medidas
+Medidas de quem você ama e tabelas de tamanhos
+Largura em pontos:
+Número de cores:
+Ponto cruz
+{a} pontos
+{a} pontos de largura × {b} carreiras
+Salvar gráfico
+Adicionar a um projeto
+A carreira 1 fica embaixo. Leia gráficos de tricô da direita para a esquerda nas carreiras do direito. Imagens simples com formas claras funcionam melhor.
+Preparando seu gráfico…
+Não foi possível ler a foto
+Bola
+Círculo plano
+Tubo
+Diâmetro ({x})
+Comprimento ({x})
+Sua amostra de ponto baixo (melhor uma pequena amostra feita em círculo):
+{a} voltas, até {b} pontos
+Preencha o tamanho e sua amostra.
+sc = ponto baixo, inc = 2 sc no mesmo ponto, dec = 2 sc juntos. Trabalhe em espiral sem fechar; um marcador ajuda.
+Adicionar pessoa
+Editar medidas
+Medidas
+Alguém
+Cabeça
+Cabeça ({x})
+Pescoço
+Pescoço ({x})
+Peito
+Peito ({x})
+Cintura
+Cintura ({x})
+Quadril
+Quadril ({x})
+Comprimento do braço
+Comprimento do braço ({x})
+Mão
+Mão ({x})
+Comprimento do pé
+Comprimento do pé ({x})
+Altura ({x})
+Número do calçado
+Número do calçado (EU)
+Salve as medidas de cabeça, peito e pés das pessoas para quem você tricota. Nada de adivinhar ao fazer um presente.
+Tabelas de tamanhos
+Gorros
+Suéteres
+Meias
+Tamanho
+Feminino ({x})
+Masculino ({x})
+Bebê prematuro
+Recém-nascido
+Bebê, 3–6 meses
+Bebê, 6–12 meses
+Criança pequena
+Criança
+Adolescente
+Mulher
+Homem
+Faça os gorros 2,5–5 cm (1–2 in) menores que a cabeça para ficarem justos.
+Medidas do peito do corpo. Some folga: cerca de 5–10 cm (2–4 in) para caimento clássico, mais para oversized.
+Tricote as meias cerca de 10% mais justas que o pé para não caírem.
+Vídeo do progresso
+Transforme suas fotos em um vídeo curto ou colagem para compartilhar
+Salvar vídeo
+Salvar colagem
+Gravando seu vídeo…
+Não foi possível criar o vídeo. Tente a colagem.
+Salvo nos seus downloads
+Defina uma meta diária
+Algumas carreiras por dia fazem diferença. Ganhe medalhas pelo caminho.
+Definir meta
+Meta de hoje
+Meta diária alcançada!
+{a} de {b} carreiras
+{a} carreiras hoje
+Meta diária
+Quantas carreiras você quer fazer por dia?
+Desligado
+Ou digite o seu
+Lembrete diário
+Um empurrãozinho para pegar o fio
+Horário do lembrete
+Hora do tricô? 🧶
+Algumas carreiras hoje mantêm sua sequência.
+Permita notificações nas configurações do celular para receber lembretes
+Atualize o Loopkeeper pelo Google Play para receber lembretes
+Meta diária e lembrete
+Carreiras por dia e um lembrete gentil
+Medalhas
+Marcos alcançados e o que vem a seguir
+{a} de {b} conquistadas
+Nova medalha!
+Primeira carreira
+Conte sua primeira carreira
+Aquecendo
+Corredora de carreiras
+Lenda das carreiras
+Conte {a} carreiras
+Primeira conclusão
+Conclua um projeto
+Criadora
+Mestre criadora
+Conclua {a} projetos
+Tempo bem gasto
+Dedicada
+Trabalhe por {a} horas
+Embalada
+Imparável
+Trabalhe {a} dias seguidos
+Focada na meta
+Destruidora de metas
+Alcance sua meta diária
+Alcance sua meta diária {a} vezes
+Mostre seu trabalho
+Adicione uma foto a um projeto
+Seguindo a receita
+Adicione uma receita a um projeto
+Colecionadora de fios
+Adicione {a} fios ao estoque
+Altura

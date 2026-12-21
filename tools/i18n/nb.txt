@@ -1204,3 +1204,130 @@ Hold den i gang med noen omganger om dagen
 Endre når som helst i Innstillinger
 Privat
 Alt blir på telefonen din
+Diagram fra bilde
+Gjør et hvilket som helst bilde om til et diagram
+Amigurumi-verktøy
+Oppskrifter omgang for omgang til kuler, sirkler og rør
+Målebok
+Mål på dine kjære og størrelsestabeller
+Bredde i masker:
+Antall farger:
+Korssting
+{a} masker
+{a} masker bred × {b} omganger
+Lagre diagram
+Legg til i et prosjekt
+Omgang 1 er nederst. Les strikkediagrammer fra høyre mot venstre på retten. Enkle bilder med tydelige former fungerer best.
+Lager diagrammet…
+Kunne ikke lese bildet
+Kule
+Flat sirkel
+Rør
+Diameter ({x})
+Lengde ({x})
+Strikkefastheten din i fastmasker (best med en liten prøve heklet rundt):
+{a} omganger, opptil {b} masker
+Fyll inn størrelse og strikkefasthet.
+sc = fastmaske, inc = 2 sc i samme maske, dec = 2 sc heklet sammen. Hekle i spiral uten å lukke; en maskemarkør hjelper.
+Legg til en person
+Rediger mål
+Mål
+Noen
+Hode
+Hode ({x})
+Hals
+Hals ({x})
+Bryst
+Bryst ({x})
+Liv
+Liv ({x})
+Hofter
+Hofter ({x})
+Armlengde
+Armlengde ({x})
+Hånd
+Hånd ({x})
+Fotlengde
+Fotlengde ({x})
+Høyde ({x})
+Skostørrelse
+Skostørrelse (EU)
+Lagre hode-, bryst- og fotmål for dem du strikker til. Slutt på gjetting når du lager en gave.
+Størrelsestabeller
+Luer
+Gensere
+Sokker
+Størrelse
+Dame ({x})
+Herre ({x})
+For tidlig født baby
+Nyfødt
+Baby, 3–6 måneder
+Baby, 6–12 måneder
+Småbarn
+Barn
+Tenåring
+Kvinne
+Mann
+Strikk luer 2,5–5 cm (1–2 in) mindre enn hodet så de sitter godt.
+Kroppens brystmål. Legg til bevegelsesvidde: ca. 5–10 cm (2–4 in) for klassisk passform, mer for oversized.
+Strikk sokker ca. 10 % trangere enn foten så de holder seg oppe.
+Fremdriftsvideo
+Gjør bildene dine om til en kort video eller collage å dele
+Lagre video
+Lagre collage
+Tar opp videoen…
+Kunne ikke lage videoen. Prøv collagen i stedet.
+Lagret i nedlastinger
+Sett et daglig mål
+Noen omganger om dagen blir mye. Tjen merker underveis.
+Sett mål
+Dagens mål
+Dagsmålet er nådd!
+{a} av {b} omganger
+{a} omganger i dag
+Daglig mål
+Hvor mange omganger vil du strikke eller hekle om dagen?
+Av
+Eller skriv ditt eget
+Daglig påminnelse
+En liten påminnelse om å ta frem garnet
+Tidspunkt for påminnelse
+Tid for litt garn? 🧶
+Noen omganger i dag holder rekken din i gang.
+Tillat varsler i telefonens innstillinger for å få påminnelser
+Oppdater Loopkeeper fra Google Play for å få påminnelser
+Daglig mål og påminnelse
+Omganger per dag og en liten påminnelse
+Merker
+Milepæler du har nådd og hva som kommer
+{a} av {b} oppnådd
+Nytt merke!
+Første omgang
+Tell din første omgang
+Varmer opp
+Omgangsløper
+Omgangslegende
+Tell {a} omganger
+Første ferdige
+Fullfør et prosjekt
+Skaper
+Mesterskaper
+Fullfør {a} prosjekter
+Godt brukt tid
+Dedikert
+Driv med håndarbeid i {a} timer
+På rulle
+Ustoppelig
+Driv med håndarbeid {a} dager på rad
+Målbevisst
+Målknuser
+Nå ditt daglige mål
+Nå ditt daglige mål {a} ganger
+Vis og fortell
+Legg til et bilde i et prosjekt
+Etter boka
+Legg til en oppskrift i et prosjekt
+Garnsamler
+Legg til {a} garn i lageret
+Høyde

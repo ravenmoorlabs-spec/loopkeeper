@@ -81,7 +81,7 @@ function compile() {
     if (k.includes('\n')) { exact.set(norm(k), v); continue; }
     if (/\{\w+\}/.test(k)) {
       const names = [];
-      const re = new RegExp('^' + k.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{(\w+)\\?\}/g, (m, n) => { names.push(n); return /^[a-d]$/.test(n) ? '([-+−]?[\\d.,]+)' : '(.+?)'; }) + '$');
+      const re = new RegExp('^' + k.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{(\w+)\\?\}/g, (m, n) => { names.push(n); return /^[a-d]$/.test(n) ? '([-+−]?\\d+(?:[.,\\s]\\d+)*)' : '(.+?)'; }) + '$');
       templates.push({ re, names, v, fixed: k.replace(/\{\w+\}/g, '').length });
     } else exact.set(k, v);
   }

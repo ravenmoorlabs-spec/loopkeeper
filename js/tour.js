@@ -14,6 +14,7 @@ const TOURS = {
     { sel: '#nav', title: 'Everything in one place', text: ['Projects, your yarn stash, handy calculators and your stats are down here.', 'You can also swipe left or right to switch sections.'] },
     { sel: '#nav', v: 2, onlyNew: true, title: 'Swipe between sections', text: 'You can also swipe left or right to switch sections.' },
     { sel: '#themeBtn', v: 2, title: 'Light or dark', text: 'Choose a light or dark look, or follow your phone’s setting.' },
+    { sel: '#goalCard', v: 6, title: 'Set a daily goal', text: 'A few rows a day add up. Earn badges as you go.' },
     { sel: '#wrBan', v: 4, title: 'Your year in yarn', text: 'See your year in rows, hours and projects, and share it.' },
     { sel: '#bkCard', v: 2, title: 'Keep a backup', text: 'Send a copy of your projects to Google Drive in one tap.' },
     { v: 3, nativeOnly: true, title: 'Widget and notifications', text: 'Add the Loopkeeper widget to your home screen, or turn on the row counter in notifications in Settings.' },
@@ -38,6 +39,9 @@ const TOURS = {
     { sel: '.pat-add', title: 'PDF and photo patterns', text: 'In the pattern reader, a highlighter follows your rows. Turn on the column marker in the ⋯ menu for charts.' },
   ],
   tools: [
+    { sel: 'a.tcard[href="#/tools/chart"]', v: 4, title: 'Chart from photo', text: 'Turn any picture into a stitch chart' },
+    { sel: 'a.tcard[href="#/tools/rounds"]', v: 4, title: 'Amigurumi maker', text: 'Round-by-round patterns for balls, circles and tubes' },
+    { sel: 'a.tcard[href="#/tools/measure"]', v: 4, title: 'Size notebook', text: 'Measurements of your loved ones, plus size charts' },
     { sel: 'a.tcard[href="#/tools/yarnleft"]', v: 3, title: 'Will my yarn last?', text: 'Weigh your ball twice, a few rows apart. Loopkeeper tells you the row where it runs out and how many balls to buy.' },
     { sel: 'a.tcard[href="#/tools/resize"]', v: 3, title: 'Pattern resizer', text: 'Different gauge than the pattern? Paste it and every stitch and row count is rewritten for you.' },
     { sel: 'a.tcard[href="#/tools/translate"]', v: 2, title: 'Pattern translator', text: 'Read English patterns in your own language. Paste a pattern and every abbreviation is explained.' },
@@ -49,6 +53,7 @@ const TOURS = {
     { sel: '.set-row:has(#notifCounter)', nativeOnly: true, title: 'Row counter in notifications', text: 'Add rows from the notification and lock screen' },
   ],
   stats: [
+    { sel: '.bd-link', v: 2, title: 'Badges', text: 'Milestones you’ve reached and what’s next' },
     { sel: '.wr-link', title: 'Your year in yarn', text: 'See your year in rows, hours and projects, and share it.' },
   ],
   steps: [
@@ -118,7 +123,7 @@ export async function startGrandTour() {
   const steps = [
     { go: '#/home', chapter: 'Home', sel: ['.start-card .btn-accent', '#quickRow', '.cont'], title: 'Hi, I’m your knitting buddy!', text: 'Here’s everything Loopkeeper can do, in under a minute.',
       list: [['projects', 'Projects', 'Rows, time, photos and notes for each piece'], ['stats', 'Your week at a glance', 'Rows, crafting time and your day streak'],
-        ['moon', 'Light or dark', 'Or follow your phone’s setting'], ['arrow', 'Swipe between sections', 'Left or right, anywhere in the app']] },
+        ['flame', 'Set a daily goal', 'A few rows a day add up. Earn badges as you go.'], ['moon', 'Light or dark', 'Or follow your phone’s setting'], ['arrow', 'Swipe between sections', 'Left or right, anywhere in the app']] },
     { go: P, chapter: 'Counter', sel: '#plus', title: 'Count a row', text: 'Tap + Row after every row. Watch, I’ll do one for you.', demo: () => document.querySelector('#plus')?.click(),
       list: [['undo', 'Undo', 'Puts counters and reminders back exactly'], ['bell', 'Pattern reminders', '“Decrease every 6 rows” and repeat counters'],
         ['clock', 'Timer', 'See how long each project takes'], ['expand', 'Focus mode', 'The whole screen becomes one big button']] },
@@ -127,21 +132,23 @@ export async function startGrandTour() {
         ['plus', 'Volume buttons', 'Up adds a row, down undoes it'], ['link', 'Bluetooth remote', 'A page turner or camera remote works too'],
         ['home', 'Widget and notifications', 'Count from your home or lock screen']] },
     { go: P, chapter: 'Counter', sel: '#forecast', title: 'When will it be done?', text: 'Loopkeeper uses your pace to estimate the finish date, and tells you how many rows a day you need to meet your due date.',
-      list: [['check', 'Share and finish', 'Mark it finished and update your stash'], ['share', 'Project card', 'Share a pretty card of your work']] },
+      list: [['check', 'Share and finish', 'Mark it finished and update your stash'], ['share', 'Project card', 'Share a pretty card of your work'],
+        ['play', 'Progress video', 'Turn your photos into a short video or a collage to share']] },
     { go: P, chapter: 'Pattern', sel: ['#addWritten', '.pat-w'], ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); },
       title: 'Your patterns', text: 'Every kind of pattern, with your place always marked.',
       list: [['list', 'Written patterns', 'Tick off each step as you go'], ['translate', 'Show in my language', 'English abbreviations in your language'],
         ['marker', 'PDF and photo patterns', 'A highlighter follows your rows'], ['link', 'Pattern links', 'Save pages and videos, or share from any app']] },
     { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', ready: '#w1', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
       act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); },
-      list: [['grid', 'Pattern resizer', 'Rewrite a whole pattern for your own gauge'], ['needles', 'Project planner', 'What to make, how many stitches to start, how long it gets'],
-        ['yarn', 'Yarn substitution', 'How many skeins of your yarn to buy'], ['palette', 'Colour palette from photo', 'Pull yarn colours out of any picture']] },
+      list: [['image', 'Chart from photo', 'Turn any picture into a stitch chart'], ['hook', 'Amigurumi maker', 'Round-by-round patterns for balls, circles and tubes'],
+        ['grid', 'Pattern resizer', 'Rewrite a whole pattern for your own gauge'], ['needles', 'Project planner', 'What to make, how many stitches to start, how long it gets']] },
     { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', ready: '#trIn', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
       act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.'),
-      list: [['book', 'Stitch guide', 'Step-by-step basics for knitting and crochet, with videos'], ['info', 'Abbreviations & symbols', 'Look up any pattern abbreviation or chart symbol'],
-        ['grid', 'Gauge calculator', 'How many stitches and rows for your size'], ['sort', 'Increase & decrease evenly', 'Exact instructions to spread changes across a row']] },
+      list: [['note', 'Size notebook', 'Measurements of your loved ones, plus size charts'], ['book', 'Stitch guide', 'Step-by-step basics for knitting and crochet, with videos'],
+        ['yarn', 'Yarn substitution', 'How many skeins of your yarn to buy'], ['palette', 'Colour palette from photo', 'Pull yarn colours out of any picture'],
+        ['info', 'Abbreviations & symbols', 'Look up any pattern abbreviation or chart symbol']] },
     { go: '#/stats', chapter: 'Stats', sel: '#period', title: 'Your progress over time', text: 'See your rows and crafting time by week, month or year.',
-      list: [['star', 'Your year in yarn', 'See your year and share it'], ['stash', 'Stash', 'Every ball of yarn you own, with what’s left'],
+      list: [['star', 'Badges', 'Milestones you’ve reached and what’s next'], ['calendar', 'Your year in yarn', 'See your year and share it'], ['stash', 'Stash', 'Every ball of yarn you own, with what’s left'],
         ['flame', 'Day streak', 'Keep it going, a few rows a day']] },
     { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!',
       list: [['globe', '20 languages', 'Change it any time in Settings'], ['upload', 'Keep a backup', 'Send a copy of your projects to Google Drive in one tap.'],
@@ -203,8 +210,11 @@ function run(name, root, chain = null) {
     spot.style.cssText = `left:${L}px;top:${T}px;width:${R - L}px;height:${Bm - T}px;border-radius:${Math.min(22, (Bm - T) / 2)}px;`;
     const ch = card.offsetHeight || 200;
     const below = r.bottom + pad + 14, above = r.top - pad - 14 - ch;
-    if (below + ch < H - 12 || above < 12) { card.style.top = Math.min(below, H - ch - 12) + 'px'; card.style.bottom = ''; }
-    else { card.style.top = Math.max(12, above) + 'px'; card.style.bottom = ''; }
+    if (below + ch < H - 12) card.style.top = below + 'px';
+    else if (above >= 12) card.style.top = above + 'px';
+    // ikisine de sığmıyorsa öğenin daha az kapanacağı tarafa koy
+    else card.style.top = ((r.top + r.bottom) / 2 > H / 2 ? 12 : Math.max(12, H - ch - 12)) + 'px';
+    card.style.bottom = '';
   }
 
   // Spot'u bulunduğu yerde küçültür (karartma kalır, parlama kaybolur) — sayfa değişirken sıçramasın
@@ -258,6 +268,11 @@ function run(name, root, chain = null) {
       if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); follow(600); }
     }
     requestAnimationFrame(place);
+    // Kart çok uzunsa ve öğenin altına da üstüne de sığmıyorsa öğeyi ekranın üstüne kaydır
+    if (el) requestAnimationFrame(() => {
+      const ch = card.offsetHeight, r = el.getBoundingClientRect();
+      if (r.bottom + ch + 40 > innerHeight && r.top - ch - 40 < 0 && r.top > 100) { scrollBy({ top: r.top - 90, behavior: 'smooth' }); follow(700); }
+    });
     // Gösterek anlat: kısa bir bekleyişten sonra düğmeye kendisi basar
     if (s.demo) demoT = setTimeout(() => { if (my === token) { s.demo(); follow(400); } }, 900);
   }

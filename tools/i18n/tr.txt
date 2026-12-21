@@ -1204,3 +1204,130 @@ Günde birkaç sırayla seriyi sürdür
 Ayarlar’dan istediğin zaman değiştir
 Gizli
 Her şey telefonunda kalır
+Fotoğraftan şema
+Her resmi ilmek şemasına çevir
+Amigurumi yapıcı
+Top, daire ve tüp için tur tur kalıplar
+Ölçü defteri
+Sevdiklerinin ölçüleri ve beden tabloları
+Genişlik (ilmek):
+Renk sayısı:
+Kanaviçe
+{a} ilmek
+{a} ilmek genişlik × {b} sıra
+Şemayı kaydet
+Bir projeye ekle
+1. sıra en alttadır. Örgü şemalarını ön yüz sıralarında sağdan sola oku. Net şekilli, sade resimler en iyi sonucu verir.
+Şeman hazırlanıyor…
+Fotoğraf okunamadı
+Top
+Düz daire
+Tüp
+Çap ({x})
+Uzunluk ({x})
+Sık iğne örgü sıklığın (en iyisi yuvarlak örülmüş küçük bir numune):
+{a} tur, en fazla {b} ilmek
+Boyutu ve örgü sıklığını gir.
+sc = sık iğne, inc = aynı ilmeğe 2 sc, dec = 2 sc birlikte. Birleştirmeden spiral ör; bir ilmek işaretleyici işini kolaylaştırır.
+Kişi ekle
+Ölçüleri düzenle
+Ölçüler
+Biri
+Baş
+Baş ({x})
+Boyun
+Boyun ({x})
+Göğüs
+Göğüs ({x})
+Bel
+Bel ({x})
+Kalça
+Kalça ({x})
+Kol boyu
+Kol boyu ({x})
+El
+El ({x})
+Ayak boyu
+Ayak boyu ({x})
+Boy ({x})
+Ayakkabı numarası
+Ayakkabı numarası (EU)
+Örgü ördüğün kişilerin baş, göğüs ve ayak ölçülerini kaydet. Hediye örerken artık tahmin etmene gerek yok.
+Beden tabloları
+Bereler
+Kazaklar
+Çoraplar
+Beden
+Kadın ({x})
+Erkek ({x})
+Prematüre bebek
+Yenidoğan
+Bebek, 3–6 ay
+Bebek, 6–12 ay
+Küçük çocuk
+Çocuk
+Genç
+Kadın
+Erkek
+Bereleri başın 2,5–5 cm (1–2 in) altında ör ki tam otursun.
+Vücut göğüs ölçüleri. Bolluk ekle: klasik kalıp için yaklaşık 5–10 cm (2–4 in), oversize için daha fazla.
+Çorapları ayaktan yaklaşık %10 dar ör ki kaymasın.
+İlerleme videosu
+Fotoğraflarını paylaşmak için kısa bir videoya ya da kolaja dönüştür
+Videoyu kaydet
+Kolajı kaydet
+Videon kaydediliyor…
+Video oluşturulamadı. Bunun yerine kolajı dene.
+İndirilenlere kaydedildi
+Günlük hedef belirle
+Günde birkaç sıra birikir. Bu arada rozetler kazan.
+Hedef belirle
+Bugünün hedefi
+Günlük hedefe ulaştın!
+{b} sıranın {a} tanesi
+bugün {a} sıra
+Günlük hedef
+Her gün kaç sıra örmek istersin?
+Kapalı
+Ya da kendin yaz
+Günlük hatırlatma
+İpini eline alman için nazik bir hatırlatma
+Hatırlatma saati
+Örgü zamanı mı? 🧶
+Bugün birkaç sıra, serini sürdürür.
+Hatırlatma almak için telefon ayarlarından bildirimlere izin ver
+Hatırlatmalar için Loopkeeper’ı Google Play’den güncelle
+Günlük hedef ve hatırlatma
+Günlük sıra sayısı ve nazik hatırlatma
+Rozetler
+Ulaştığın kilometre taşları ve sıradakiler
+{b} rozetten {a} tanesi kazanıldı
+Yeni rozet!
+İlk sıra
+İlk sıranı say
+Isınma
+Sıra koşucusu
+Sıra efsanesi
+{a} sıra say
+İlk bitiş
+Bir projeyi bitir
+Üretici
+Usta üretici
+{a} proje bitir
+İyi değerlendirilmiş zaman
+Kendini adamış
+{a} saat el işi yap
+Seri yakaladın
+Durdurulamaz
+{a} gün üst üste ör
+Hedef avcısı
+Hedef ustası
+Günlük hedefine ulaş
+Günlük hedefine {a} kez ulaş
+Göster ve anlat
+Bir projeye fotoğraf ekle
+Kitabına uygun
+Bir projeye kalıp ekle
+İp koleksiyoncusu
+Stoğuna {a} ip ekle
+Boy

@@ -115,3 +115,15 @@ export async function shareCard(p) {
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   toast(td('Card saved to your downloads'));
 }
+
+// Herhangi bir dosyayı paylaşım menüsüyle gönder; olmazsa indir
+export async function shareBlob(blob, filename, title = '') {
+  const file = new File([blob], filename, { type: blob.type || 'application/octet-stream' });
+  try {
+    if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], title }); return 'shared'; }
+  } catch (e) { if (e.name === 'AbortError') return 'cancel'; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000);
+  toast(td('Saved to your downloads'));
+  return 'saved';
+}

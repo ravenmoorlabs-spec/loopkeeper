@@ -1204,3 +1204,130 @@ Hold den i gang med et par pinde om dagen
 Skift når som helst under Indstillinger
 Privat
 Alt bliver på din telefon
+Diagram fra foto
+Gør ethvert billede til et diagram
+Amigurumi-værktøj
+Opskrifter omgang for omgang til kugler, cirkler og rør
+Målebog
+Mål på dine kære plus størrelsestabeller
+Bredde i masker:
+Antal farver:
+Korssting
+{a} masker
+{a} masker bred × {b} pinde
+Gem diagram
+Føj til et projekt
+Pind 1 er nederst. Læs strikkediagrammer fra højre mod venstre på retsidepinde. Enkle billeder med klare former virker bedst.
+Forbereder dit diagram…
+Kunne ikke læse billedet
+Kugle
+Flad cirkel
+Rør
+Diameter ({x})
+Længde ({x})
+Din fasthed i fastmasker (en lille prøve hæklet rundt er bedst):
+{a} omgange, op til {b} masker
+Udfyld størrelse og fasthed.
+sc = fastmaske, inc = 2 sc i samme maske, dec = 2 sc hæklet sammen. Hækl i spiral uden at lukke; en maskemarkør hjælper.
+Tilføj en person
+Rediger mål
+Mål
+En person
+Hoved
+Hoved ({x})
+Hals
+Hals ({x})
+Bryst
+Bryst ({x})
+Talje
+Talje ({x})
+Hofter
+Hofter ({x})
+Armlængde
+Armlængde ({x})
+Hånd
+Hånd ({x})
+Fodlængde
+Fodlængde ({x})
+Højde ({x})
+Skostørrelse
+Skostørrelse (EU)
+Gem hoved-, bryst- og fodmål for dem, du strikker til. Slut med at gætte, når du laver en gave.
+Størrelsestabeller
+Huer
+Trøjer
+Sokker
+Størrelse
+Kvinder ({x})
+Mænd ({x})
+For tidligt født baby
+Nyfødt
+Baby, 3–6 måneder
+Baby, 6–12 måneder
+Tumling
+Barn
+Teenager
+Kvinde
+Mand
+Strik huer 2,5–5 cm (1–2 in) mindre end hovedet, så de sidder tæt.
+Kroppens brystmål. Læg bevægelsesvidde til: ca. 5–10 cm (2–4 in) til klassisk pasform, mere til oversized.
+Strik sokker ca. 10 % mindre i omkreds end foden, så de bliver siddende.
+Fremskridtsvideo
+Gør dine fotos til en kort video eller collage, du kan dele
+Gem video
+Gem collage
+Optager din video…
+Kunne ikke lave videoen. Prøv collagen i stedet.
+Gemt i dine overførsler
+Sæt et dagligt mål
+Et par pinde om dagen løber op. Optjen badges undervejs.
+Sæt mål
+Dagens mål
+Dagens mål er nået!
+{a} af {b} pinde
+{a} pinde i dag
+Dagligt mål
+Hvor mange pinde vil du strikke eller hækle om dagen?
+Fra
+Eller skriv dit eget
+Daglig påmindelse
+Et blidt puf til at tage garnet frem
+Tidspunkt for påmindelse
+Tid til lidt garn? 🧶
+Et par pinde i dag holder din stime i gang.
+Tillad notifikationer i telefonens indstillinger for at få påmindelser
+Opdater Loopkeeper fra Google Play for at få påmindelser
+Dagligt mål og påmindelse
+Pinde om dagen og et blidt puf
+Badges
+Milepæle du har nået, og hvad der venter
+{a} af {b} optjent
+Nyt badge!
+Første pind
+Tæl din første pind
+Varmer op
+Pindeløber
+Pindelegende
+Tæl {a} pinde
+Første færdige
+Gør et projekt færdigt
+Skaber
+Mesterskaber
+Gør {a} projekter færdige
+Godt givet tid
+Dedikeret
+Lav håndarbejde i {a} timer
+I gang
+Ustoppelig
+Lav håndarbejde {a} dage i træk
+Målbevidst
+Målknuser
+Nå dit daglige mål
+Nå dit daglige mål {a} gange
+Vis og fortæl
+Føj et foto til et projekt
+Efter bogen
+Føj en opskrift til et projekt
+Garnsamler
+Føj {a} garner til dit lager
+Højde

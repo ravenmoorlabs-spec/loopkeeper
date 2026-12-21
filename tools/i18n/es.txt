@@ -1204,3 +1204,130 @@ Mantenla con unas vueltas al día
 Cámbialo cuando quieras en Ajustes
 Privado
 Todo se queda en tu móvil
+Gráfico desde foto
+Convierte cualquier imagen en un gráfico de puntos
+Creador de amigurumis
+Patrones vuelta a vuelta para bolas, círculos y tubos
+Libreta de medidas
+Medidas de tus seres queridos y tablas de tallas
+Ancho en puntos:
+Número de colores:
+Punto de cruz
+{a} puntos
+{a} puntos de ancho × {b} vueltas
+Guardar gráfico
+Añadir a un proyecto
+La vuelta 1 está abajo. Lee los gráficos de punto de derecha a izquierda en las vueltas del derecho. Funcionan mejor las imágenes sencillas con formas claras.
+Preparando tu gráfico…
+No se pudo leer la foto
+Bola
+Círculo plano
+Tubo
+Diámetro ({x})
+Largo ({x})
+Tu muestra de punto bajo (mejor una pequeña muestra tejida en redondo):
+{a} vueltas, hasta {b} puntos
+Indica el tamaño y tu muestra.
+sc = punto bajo, inc = 2 sc en el mismo punto, dec = 2 sc juntos. Teje en espiral sin cerrar; un marcador ayuda.
+Añadir una persona
+Editar medidas
+Medidas
+Alguien
+Cabeza
+Cabeza ({x})
+Cuello
+Cuello ({x})
+Pecho
+Pecho ({x})
+Cintura
+Cintura ({x})
+Cadera
+Cadera ({x})
+Largo de brazo
+Largo de brazo ({x})
+Mano
+Mano ({x})
+Largo del pie
+Largo del pie ({x})
+Altura ({x})
+Talla de zapato
+Talla de zapato (EU)
+Guarda las medidas de cabeza, pecho y pies de las personas para las que tejes. Se acabó adivinar al hacer un regalo.
+Tablas de tallas
+Gorros
+Jerséis
+Calcetines
+Talla
+Mujer ({x})
+Hombre ({x})
+Bebé prematuro
+Recién nacido
+Bebé, 3–6 meses
+Bebé, 6–12 meses
+Niño pequeño
+Niño
+Adolescente
+Mujer
+Hombre
+Haz los gorros 2,5–5 cm (1–2 in) más pequeños que la cabeza para que ajusten bien.
+Medidas del contorno de pecho. Añade holgura: unos 5–10 cm (2–4 in) para un corte clásico, más para oversize.
+Teje los calcetines un 10 % más estrechos que el pie para que no se caigan.
+Vídeo de progreso
+Convierte tus fotos en un vídeo corto o un collage para compartir
+Guardar vídeo
+Guardar collage
+Grabando tu vídeo…
+No se pudo crear el vídeo. Prueba con el collage.
+Guardado en tus descargas
+Fija una meta diaria
+Unas vueltas al día suman mucho. Gana insignias por el camino.
+Fijar meta
+Meta de hoy
+¡Meta diaria cumplida!
+{a} de {b} vueltas
+{a} vueltas hoy
+Meta diaria
+¿Cuántas vueltas quieres tejer cada día?
+No
+O escribe el tuyo
+Recordatorio diario
+Un empujoncito para retomar la lana
+Hora del recordatorio
+¿Hora de tejer? 🧶
+Unas vueltas hoy mantienen tu racha.
+Permite las notificaciones en los ajustes del móvil para recibir recordatorios
+Actualiza Loopkeeper desde Google Play para recibir recordatorios
+Meta diaria y recordatorio
+Vueltas al día y un empujoncito
+Insignias
+Hitos alcanzados y lo que viene
+{a} de {b} conseguidas
+¡Nueva insignia!
+Primera vuelta
+Cuenta tu primera vuelta
+Calentando
+Corredora de vueltas
+Leyenda de las vueltas
+Cuenta {a} vueltas
+Primer final
+Termina un proyecto
+Creadora
+Maestra creadora
+Termina {a} proyectos
+Tiempo bien invertido
+Dedicada
+Teje durante {a} horas
+En racha
+Imparable
+Teje {a} días seguidos
+A por la meta
+Arrasa metas
+Cumple tu meta diaria
+Cumple tu meta diaria {a} veces
+Muestra y cuenta
+Añade una foto a un proyecto
+Al pie de la letra
+Añade un patrón a un proyecto
+Coleccionista de lana
+Añade {a} lanas a tu alijo
+Altura

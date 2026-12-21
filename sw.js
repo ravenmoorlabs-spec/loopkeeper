@@ -4,16 +4,16 @@
 //     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v77';
+const CACHE = 'loopkeeper-v78';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
   './fonts/inter-Regular.woff', './fonts/inter-Medium.woff', './fonts/inter-SemiBold.woff', './fonts/inter-Bold.woff',
-  './js/app.js', './js/native.js', './js/mascot.js', './js/themeMenu.js', './js/swipe.js', './js/shareCard.js', './js/views/steps.js', './js/views/share.js', './js/stitches.js', './js/patternTr.js', './js/knock.js', './js/resize.js', './js/views/wrapped.js', './js/tour.js', './js/boot.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
+  './js/app.js', './js/native.js', './js/mascot.js', './js/themeMenu.js', './js/swipe.js', './js/shareCard.js', './js/views/steps.js', './js/views/share.js', './js/stitches.js', './js/patternTr.js', './js/knock.js', './js/resize.js', './js/chart.js', './js/rounds.js', './js/story.js', './js/badges.js', './js/goal.js', './js/views/wrapped.js', './js/tour.js', './js/boot.js', './js/db.js', './js/model.js', './js/ui.js', './js/icons.js',
   './js/counters.js', './js/views/list.js', './js/views/form.js', './js/views/detail.js', './js/views/counterTab.js', './js/views/home.js', './js/views/settings.js', './js/views/welcome.js', './js/stats.js', './js/pro.js', './js/voice.js', './js/i18n.js', './js/locales/en.js', './js/views/focus.js', './js/glossary.js', './js/navicons.js', './img/yarn-shade.png', './img/yarn-hl.png', './img/yarn-mask.png', './js/views/ink.js', './js/sanitize.js', './js/rows.js', './js/patterns.js', './js/views/reader.js', './js/yarn.js', './js/views/stash.js', './js/calc.js', './js/views/tools.js', './js/views/statsPage.js',
   './vendor/pdfjs/pdf.min.mjs', './vendor/pdfjs/pdf.worker.min.mjs', './samples/granny-square-pattern.pdf', './js/views/paywall.js', './samples/granny-2.jpg',
   './samples/cardigan-1.jpg', './samples/granny-1.jpg', './samples/bunny-1.jpg',
-  './img/photos/empty-projects.jpg', './img/photos/empty-shop.jpg', './img/photos/empty-stash.jpg', './img/photos/tool-convert.jpg', './img/photos/tool-gauge.jpg', './img/photos/tool-glossary.jpg', './img/photos/tool-palette.jpg', './img/photos/tool-planner.jpg', './img/photos/tool-sizes.jpg', './img/photos/tool-spread.jpg', './img/photos/tool-substitute.jpg', './img/photos/tool-terms.jpg', './img/photos/tool-translate.jpg', './img/photos/tool-yarnleft.jpg', './img/photos/tool-resize.jpg'
+  './img/photos/empty-projects.jpg', './img/photos/empty-shop.jpg', './img/photos/empty-stash.jpg', './img/photos/tool-convert.jpg', './img/photos/tool-gauge.jpg', './img/photos/tool-glossary.jpg', './img/photos/tool-palette.jpg', './img/photos/tool-planner.jpg', './img/photos/tool-sizes.jpg', './img/photos/tool-spread.jpg', './img/photos/tool-substitute.jpg', './img/photos/tool-terms.jpg', './img/photos/tool-translate.jpg', './img/photos/tool-yarnleft.jpg', './img/photos/tool-resize.jpg', './img/photos/tool-chart.jpg', './img/photos/tool-rounds.jpg', './img/photos/tool-measure.jpg'
 ];
 
 self.addEventListener('install', e => {
