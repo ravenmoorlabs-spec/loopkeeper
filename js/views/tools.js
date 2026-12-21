@@ -32,6 +32,7 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
+  { id: 'library', href: '#/library', title: 'Free patterns', text: 'Easy patterns to start today', ic: 'book', tone: 'coral' },
   { id: 'chart', title: 'Chart from photo', text: 'Turn any picture into a stitch chart', ic: 'grid', pro: true, tone: 'sky' },
   { id: 'rounds', title: 'Amigurumi maker', text: 'Round-by-round patterns for balls, circles and tubes', ic: 'hook', tone: 'sage' },
   { id: 'measure', title: 'Size notebook', text: 'Measurements of your loved ones, plus size charts', ic: 'note', tone: 'plum' },
@@ -57,8 +58,8 @@ export function renderTools(root, id) {
   <div class="page">
     <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
     <div class="tgrid">${TOOLS.map((t, i) => `
-      <a class="tcard t-${t.tone}" href="#/tools/${t.id}">
-        <span class="tcard-img"><img src="img/photos/tool-${t.id}.jpg" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
+      <a class="tcard t-${t.tone}" href="${t.href || `#/tools/${t.id}`}">
+        <span class="tcard-img"><img src="${t.id === 'library' ? 'img/patterns/granny.jpg' : `img/photos/tool-${t.id}.jpg`}" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
         <span class="tcard-ic">${icon(t.ic)}</span>
         ${t.pro && !isPro() ? `<span class="lock">${icon('star')}Pro</span>` : ''}
         <b>${t.title}</b><span class="tiny">${t.text}</span>

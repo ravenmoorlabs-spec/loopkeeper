@@ -1,6 +1,7 @@
 import { maybeTour } from '../tour.js';
 // EKRAN: Proje detayı — sayaç, çalışma süresi, fotoğraflar, notlar ve bilgiler.
 import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, uid } from '../db.js';
+import { prefs as P2 } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, CRAFT, STATUS, pill, fmtDate, fmtDuration, timeAgo, coverArt, toast, sheet, confirmSheet, actionMenu, today } from '../ui.js';
 import { totalTime, newProject } from '../model.js';
@@ -10,6 +11,7 @@ import { importPattern, removePattern, getFile, canAddPattern } from '../pattern
 import { allYarns, putYarn } from '../db.js';
 import { shareCard } from '../shareCard.js';
 import { td } from '../i18n.js';
+import { translateLine } from '../patternTr.js';
 import { editWritten } from './steps.js';
 import { yarnArt, displayName, fmtSkeins, fmtLen, weightLabel } from '../yarn.js';
 
@@ -43,7 +45,7 @@ export async function renderDetail(root, id, tab) {
     <div class="page detail-body">
       <nav class="tabs" role="tablist" aria-label="Project sections">${TABS.map(([k, l]) =>
         `<button role="tab" data-t="${k}" aria-selected="${k === tab}" class="${k === tab ? 'on' : ''}">${l}${k === 'photos' && p.photoIds.length ? ` <b>${p.photoIds.length}</b>` : ''}</button>`).join('')}</nav>
-      <section id="pane"></section>
+      <div class="split"><section id="pane"></section><aside id="side" class="side-pane" hidden></aside></div>
     </div>
   </div>`;
 
@@ -56,7 +58,30 @@ export async function renderDetail(root, id, tab) {
     $$('.tabs button', root).forEach(b => { const on = b.dataset.t === t; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
     const pane = $('#pane', root);
     cleanup = ({ counter: paneCounter, pattern: panePattern, photos: panePhotos, notes: paneNotes, details: paneDetails })[t](pane, p, save) || (() => {});
+    drawSide();
   };
+  // Tablette sayacın yanında kalıp
+  const wide = matchMedia('(min-width: 900px)');
+  const drawSide = () => {
+    const side = $('#side', root); if (!side) return;
+    const on = wide.matches && tab === 'counter';
+    side.hidden = !on; root.querySelector('.split')?.classList.toggle('two', on);
+    if (!on) { side.innerHTML = ''; return; }
+    if (p.written?.steps?.length) {
+      const w = p.written, at = Math.min(w.at || 0, w.steps.length - 1);
+      side.innerHTML = `<div class="side-head">${icon('list')}<b translate="no">${esc(w.name || td('Pattern'))}</b><span class="grow"></span><a class="btn btn-soft small" href="#/project/${esc(p.id)}/steps">${icon('expand')}Open</a></div>
+        <ol class="side-steps" translate="no">${w.steps.map((s, i) => { const y = P2.get('stepsTr', true) ? translateLine(s) : s;
+          return `<li class="${i < at ? 'done' : i === at ? 'now' : ''}" data-i="${i}">${esc(y)}</li>`; }).join('')}</ol>
+        <button class="btn btn-primary btn-block" id="sideNext">${icon('check')}Done, next step</button>`;
+      side.querySelector('.now')?.scrollIntoView({ block: 'center' });
+      side.onclick = async e => {
+        const li = e.target.closest('[data-i]');
+        if (li) { w.at = +li.dataset.i; await save(); drawSide(); return; }
+        if (e.target.closest('#sideNext')) { w.at = Math.min(w.steps.length - 1, at + 1); await save(); drawSide(); }
+      };
+    } else panePattern(side, p, save);
+  };
+  wide.addEventListener?.('change', drawSide);
   $('.tabs', root).onclick = e => { const b = e.target.closest('[data-t]'); if (b) show(b.dataset.t); };
 
   // "Daha fazla" menüsü

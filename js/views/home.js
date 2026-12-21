@@ -49,7 +49,8 @@ export async function renderHome(root) {
     ${current ? continueCard(current) : `
       <div class="card start-card"><h2>Start something new</h2><p class="muted">Create a project to count rows, time your sessions and keep photos and notes together.</p>
       <div class="start-actions"><a class="btn btn-accent" href="#/new">${icon('plus')}New project</a>
-      <button class="btn btn-ghost" id="trySample">Try a sample project</button></div></div>`}
+      <button class="btn btn-ghost" id="trySample">Try a sample project</button></div>
+      <a class="lib-link" href="#/library">${icon('book')}<span class="grow">Browse free patterns</span>${icon('chev')}</a></div>`}
 
     ${backupDue(projects) ? `<div class="card bk-card" id="bkCard">${icon('shield')}<div class="grow"><b>Back up your projects</b><p class="tiny">${prefs.get('last-backup', 0) ? 'Your last backup is more than 2 weeks old.' : 'Keep a copy in Google Drive in case you lose or change your phone.'}</p></div>
       <div class="bk-btns"><button class="btn btn-primary small" id="bkNow">Back up</button><button class="icon-btn" id="bkLater" aria-label="Remind me later">${icon('close')}</button></div></div>` : ''}

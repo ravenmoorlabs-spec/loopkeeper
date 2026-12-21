@@ -983,3 +983,56 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 .cele-medal i { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; border-radius: 2px; background: var(--c); transform: rotate(var(--a)) translateY(0); animation: confetti .9s var(--d) ease-out both; }
 @keyframes celePop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @keyframes confetti { from { transform: rotate(var(--a)) translateY(0) scale(1); opacity: 1; } to { transform: rotate(var(--a)) translateY(-90px) scale(.6); opacity: 0; } }
+
+/* Etiket tarayıcı */
+.scan-card { display: flex; align-items: center; gap: 12px; padding: 14px; cursor: pointer; border: 1.5px dashed var(--coral); background: rgba(255,122,89,.06); }
+.scan-card > svg { width: 24px; height: 24px; color: var(--coral); flex: none; }
+.scan-card.busy { opacity: .7; pointer-events: none; }
+.scan-card.busy > svg:first-child { animation: spin 1s linear infinite; }
+.input.filled { box-shadow: 0 0 0 2px rgba(63,155,106,.45); }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Ücretsiz kalıplar */
+.lib-link { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 12px 4px 2px; border-top: 1px solid var(--line); color: var(--coral); font-weight: 700; text-decoration: none; }
+.lib-link svg { width: 20px; height: 20px; }
+.lib-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.lib-card { display: grid; border-radius: 18px; overflow: hidden; background: var(--surface); box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,.08)); color: inherit; text-decoration: none; }
+.lib-img { aspect-ratio: 4 / 3; background: var(--surface-2) center / cover; }
+.lib-body { display: grid; gap: 6px; padding: 10px 12px 12px; }
+.lib-body b { font-size: 14.5px; line-height: 1.25; }
+.lib-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.lib-tags i { font-style: normal; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: rgba(255,122,89,.12); color: var(--coral); }
+.lib-hero { position: relative; aspect-ratio: 4 / 3; margin: -8px -16px 14px; background: var(--surface-2) center / cover; }
+.lib-hero .icon-btn { position: absolute; top: calc(10px + env(safe-area-inset-top)); left: 12px; }
+.lib-facts { display: grid; gap: 8px; margin: 14px 0; }
+.lib-facts span { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: var(--surface); }
+.lib-facts svg { width: 20px; height: 20px; color: var(--coral); flex: none; }
+.lib-facts b { font-size: 14px; }
+.lib-facts i { margin-left: auto; font-style: normal; font-size: 13px; color: var(--ink-2); text-align: right; }
+
+/* ---------- Tablet ve geniş ekran ---------- */
+.side-pane { display: grid; gap: 12px; align-content: start; }
+.side-head { display: flex; align-items: center; gap: 10px; }
+.side-head > svg { width: 22px; height: 22px; color: var(--coral); }
+.side-steps { margin: 0; padding: 6px 6px 6px 30px; max-height: 58vh; overflow-y: auto; background: var(--surface); border-radius: var(--r-lg); box-shadow: var(--shadow); }
+.side-steps li { padding: 10px 8px; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.45; cursor: pointer; }
+.side-steps li.done { color: var(--ink-3); text-decoration: line-through; }
+.side-steps li.now { background: var(--coral-soft); border-radius: 10px; font-weight: 700; }
+@media (min-width: 900px) {
+  :root { --nav-h: 0px; }
+  #app { padding-left: 96px; }
+  .nav { top: 0; right: auto; width: 96px; height: auto; padding: 24px 0 var(--safe-b); border-top: 0; border-right: 1px solid var(--line);
+    grid-template-columns: 1fr; grid-auto-rows: 78px; align-content: center; }
+  .nav a.on::before { top: 6px; }
+  .page { max-width: 1040px; padding: 0 28px 40px; }
+  .hero { max-width: 1100px; }
+  .split.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  .split.two .side-pane { position: sticky; top: 16px; }
+  .tgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lib-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bd-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lib-hero { margin: 0 0 16px; border-radius: var(--r-xl); max-height: 380px; aspect-ratio: auto; height: 380px; }
+  .tour-card { max-width: 460px; }
+  .fab { bottom: 28px; }
+}
+@media (min-width: 1300px) { .tgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

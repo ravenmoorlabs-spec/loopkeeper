@@ -1334,3 +1334,38 @@ Körpergröße
 Übersetze englische Anleitungen, rechne sie auf deine Maschenprobe um, mach aus Fotos Strickschriften und erstelle Amigurumi-Anleitungen in Sekunden.
 Bleib am Garn
 Setze ein Tagesziel, sammle Abzeichen, lass dich sanft erinnern und mach aus deinen Fortschrittsfotos ein Video.
+Kostenlose Anleitungen
+Einfache Anleitungen für heute
+Einfache Anleitungen für heute. Jede wird zu einem Projekt, das du Schritt für Schritt nacharbeitest.
+Kostenlose Anleitungen ansehen
+Anfänger
+Leicht
+Eine kostenlose Anleitung von Loopkeeper. Mach sie, verschenk sie, verkauf, was du machst.
+Projekt erstellt. Viel Spaß beim Machen!
+Etwa {a} × {b} cm
+Passt für 54–58 cm Kopfumfang
+Etwa {a} cm Umfang, {b} cm hoch
+Etwa {a} cm Durchmesser
+Kraus gestrickter Schal
+Nur rechte Maschen. Das perfekte erste Projekt.
+Spültuch im Perlmuster
+Eine weiche Noppenstruktur aus rechten und linken Maschen.
+Rippenmütze
+In Runden gestrickt, mit einfacher Spitze.
+Dicker Loop
+Ein schneller, kuscheliger Loop aus dickem Garn.
+Klassisches Granny Square
+Eins als Untersetzer oder viele für eine Decke.
+Waschlappen aus festen Maschen
+Nur Reihen fester Maschen, sonst nichts.
+Stirnband mit Twist
+Ein geripptes Stirnband mit Twist vorne.
+Amigurumi-Ball
+Ein gefüllter Ball in Spiralrunden. Toll für Spielzeug.
+Etikett scannen
+Fotografiere das Garnetikett, wir füllen die Angaben aus
+Etikett wird gelesen…
+Aus dem Etikett übernommen. Prüfe die Angaben vor dem Speichern.
+Etikett nicht lesbar. Versuch ein schärferes Foto bei gutem Licht.
+Aktualisiere Loopkeeper über Google Play, um Etiketten zu scannen
+Fertig, nächster Schritt

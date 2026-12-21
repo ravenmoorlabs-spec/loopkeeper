@@ -9,7 +9,7 @@ import { isNative, N } from '../native.js';
 import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.2.1';
+export const VERSION = '1.2.2';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {

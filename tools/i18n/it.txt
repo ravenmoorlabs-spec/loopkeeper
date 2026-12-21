@@ -1334,3 +1334,38 @@ Altezza
 Traduci schemi inglesi, adattali al tuo campione, trasforma le foto in schemi e crea amigurumi in pochi secondi.
 Non fermare il filo
 Imposta un obiettivo giornaliero, guadagna badge, ricevi un promemoria e trasforma le foto dei progressi in un video.
+Schemi gratuiti
+Schemi facili per iniziare oggi
+Schemi facili per iniziare oggi. Ognuno diventa un progetto da seguire passo dopo passo.
+Sfoglia gli schemi gratuiti
+Principiante
+Facile
+Uno schema gratuito di Loopkeeper. Realizzalo, regalalo, vendi ciò che crei.
+Progetto creato. Buon lavoro!
+Circa {a} × {b} cm
+Per una testa di 54–58 cm
+Circa {a} cm di circonferenza, {b} cm di altezza
+Circa {a} cm di diametro
+Sciarpa a punto legaccio
+Solo maglie diritte. Il primo progetto perfetto.
+Strofinaccio a punto riso
+Una texture morbida e granulosa con diritto e rovescio.
+Berretto a coste
+Lavorato in tondo con una cima semplice.
+Scaldacollo grosso
+Uno scaldacollo veloce e caldo in filato grosso.
+Classica mattonella della nonna
+Una per un sottobicchiere o tante per una coperta.
+Pezzuola a maglia bassa
+Solo ferri di maglia bassa.
+Fascia con nodo
+Una fascia a coste con un nodo davanti.
+Pallina amigurumi
+Una pallina imbottita lavorata a spirale. Ottima per i giochi.
+Scansiona l’etichetta
+Fotografa l’etichetta del filato e compiliamo i dati
+Lettura dell’etichetta…
+Compilato dall’etichetta. Controlla i dati prima di salvare.
+Impossibile leggere l’etichetta. Prova una foto più nitida con buona luce.
+Aggiorna Loopkeeper da Google Play per scansionare le etichette
+Fatto, passo successivo

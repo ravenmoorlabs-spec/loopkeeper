@@ -1,4 +1,6 @@
 import { mascot } from '../mascot.js';
+import { isNative, N } from '../native.js';
+import { parseLabel, imageToData } from '../label.js';
 // EKRANLAR: İplik stoku — liste, iplik detayı ve ekleme/düzenleme formu.
 import { td } from '../i18n.js';
 import { allYarns, getYarn, putYarn, deleteYarnRaw, allProjects, addPhoto, deletePhoto, photoUrl, prefs } from '../db.js';
@@ -188,6 +190,7 @@ export async function renderYarnForm(root, id) {
       <button class="btn btn-primary" id="save" style="min-height:44px">Save</button>
     </header>
     <form id="f" class="stack" novalidate>
+      ${isNative ? `<label class="card scan-card" id="scanBox">${icon('scan')}<span class="grow"><b>Scan the label</b><br><span class="tiny" id="scanMsg">Take a photo of the yarn label and we’ll fill in the details</span></span>${icon('camera')}<input type="file" accept="image/*" capture="environment" id="scanIn" class="sr"></label>` : ''}
       <div class="cover-pick">
         <div class="cover-prev yprev" id="prev">${yarnArt(y.color)}</div>
         <div class="cover-acts">
@@ -237,6 +240,28 @@ export async function renderYarnForm(root, id) {
     $('#prev', root).innerHTML = `<img src="${URL.createObjectURL(file)}" alt="">`; $('#phLbl', root).textContent = 'Change photo'; $('#phRm', root).hidden = false;
   };
   $('#phRm', root).onclick = () => { pending = null; removePhoto = true; preview(); $('#phLbl', root).textContent = 'Add a photo'; $('#phRm', root).hidden = true; };
+
+  $('#scanIn', root)?.addEventListener('change', async e => {
+    const file = e.target.files[0]; if (!file) return;
+    const box = $('#scanBox', root), msg = $('#scanMsg', root);
+    box.classList.add('busy'); msg.textContent = td('Reading the label…');
+    try {
+      if (typeof N?.recognizeText !== 'function') throw Object.assign(new Error('old'), { code: 'UNIMPLEMENTED' });
+      const r = await N.recognizeText({ data: await imageToData(file) });
+      const d = parseLabel(r.text, r.lines || []);
+      const set = (name, v) => { if (v != null && v !== '' && f[name]) { f[name].value = v; f[name].classList.add('filled'); } };
+      set('brand', d.brand); set('name', d.name); set('colorName', d.colorName); set('dyeLot', d.dyeLot);
+      set('grams', d.grams); if (d.meters) set('len', lenToInput(d.meters)); set('fiber', d.fiber); if (d.weight) set('weight', d.weight);
+      if (d.needleText && !/mm/i.test(f.notes.value)) f.notes.value = (f.notes.value ? f.notes.value + '\n' : '') + td('Needles') + ': ' + d.needleText;
+      if (!pending && !y.photoId) { pending = file; $('#prev', root).innerHTML = `<img src="${URL.createObjectURL(file)}" alt="">`; $('#phLbl', root).textContent = td('Change photo'); $('#phRm', root).hidden = false; }
+      const n = ['brand', 'name', 'colorName', 'dyeLot', 'grams', 'meters', 'fiber', 'weight'].filter(k => d[k] != null).length;
+      msg.textContent = n ? td('Filled in from the label. Check the details before saving.') : td('Couldn’t read the label. Try a sharper photo in good light.');
+      if (n) $('#nameErr', root).hidden = true;
+    } catch (err) {
+      msg.textContent = err?.code === 'UNIMPLEMENTED' || /not implemented/i.test(err?.message || '') ? td('Update Loopkeeper from Google Play to scan labels') : td('Couldn’t read the label. Try a sharper photo in good light.');
+    }
+    box.classList.remove('busy'); e.target.value = '';
+  });
 
   const save = async e => {
     e?.preventDefault();

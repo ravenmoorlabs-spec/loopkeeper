@@ -24,3 +24,7 @@ All photos are from Unsplash and used under the Unsplash License (free for comme
 - tool-chart.jpg — Ronin, https://unsplash.com/photos/dOIAbk3KtjA (Unsplash License)
 - tool-rounds.jpg — Oscar Helgstrand, https://unsplash.com/photos/F68sBbY7p3I (Unsplash License)
 - tool-measure.jpg — Ekaterina Grosheva, https://unsplash.com/photos/tnbdRX9Yaxk (Unsplash License)
+- patterns/scarf.jpg, patterns/seed.jpg — engin akyurt, https://unsplash.com/photos/-ikp7hwRJ_M and https://unsplash.com/photos/YouWp12gBCQ (Unsplash License)
+- patterns/wash.jpg — Shelter, https://unsplash.com/photos/nvU0TjYQoBY (Unsplash License)
+- patterns/headband.jpg — Yuliia Pakhomova, https://unsplash.com/photos/dGezk2g_SQk (Unsplash License)
+- patterns/cowl.jpg — Tasha Kostyuk, https://unsplash.com/photos/kSTu58jwnSY (Unsplash License)

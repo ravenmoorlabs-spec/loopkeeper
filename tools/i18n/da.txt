@@ -1334,3 +1334,38 @@ Højde
 Oversæt engelske opskrifter, tilpas dem til din fasthed, gør fotos til diagrammer og lav amigurumi-opskrifter på få sekunder.
 Hold garnet i gang
 Sæt et dagligt mål, optjen badges, få en blid påmindelse og gør dine fremskridtsfotos til en video.
+Gratis opskrifter
+Nemme opskrifter at starte på i dag
+Nemme opskrifter at starte på i dag. Hver bliver et projekt, du kan følge trin for trin.
+Se gratis opskrifter
+Begynder
+Let
+En gratis opskrift fra Loopkeeper. Lav den, giv den væk, sælg det, du laver.
+Projekt oprettet. God fornøjelse!
+Ca. {a} × {b} cm
+Passer til et hoved på 54–58 cm
+Ca. {a} cm rundt, {b} cm høj
+Ca. {a} cm i diameter
+Retstrikket halstørklæde
+Kun retmasker. Det perfekte første projekt.
+Perlestrikket karklud
+En blød, knudret struktur af ret og vrang.
+Rib-hue
+Strikket rundt med en enkel isse.
+Tyk halsedisse
+En hurtig, hyggelig halsedisse i tykt garn.
+Klassisk mormorfirkant
+Lav én til en bordskåner eller mange til et tæppe.
+Vaskeklud i fastmasker
+Pinde af fastmasker, intet andet.
+Pandebånd med twist
+Et ribbet pandebånd med et twist foran.
+Amigurumi-kugle
+En udstoppet kugle hæklet i spiral. God til legetøj.
+Scan etiketten
+Tag et foto af garnets etiket, så udfylder vi detaljerne
+Læser etiketten…
+Udfyldt fra etiketten. Tjek detaljerne, før du gemmer.
+Kunne ikke læse etiketten. Prøv et skarpere foto i godt lys.
+Opdater Loopkeeper fra Google Play for at scanne etiketter
+Færdig, næste trin

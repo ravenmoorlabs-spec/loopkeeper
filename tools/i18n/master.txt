@@ -1334,3 +1334,38 @@ Height
 Translate English patterns, resize them for your gauge, turn photos into charts and make amigurumi patterns in seconds.
 Keep the yarn moving
 Set a daily goal, earn badges, get a gentle reminder and turn your progress photos into a video.
+Free patterns
+Easy patterns to start today
+Easy patterns to start today. Each one becomes a project you can follow step by step.
+Browse free patterns
+Beginner
+Easy
+A free pattern by Loopkeeper. Make it, gift it, sell what you make.
+Project created. Happy making!
+About {a} × {b} cm
+Fits a 54–58 cm head
+About {a} cm around, {b} cm tall
+About {a} cm across
+Garter stitch scarf
+Only knit stitches. The perfect first project.
+Seed stitch dishcloth
+A soft, bumpy texture made with knit and purl.
+Ribbed beanie
+Knit in the round with a simple crown.
+Chunky cowl
+A quick, cosy cowl in thick yarn.
+Classic granny square
+Make one for a coaster or many for a blanket.
+Single crochet washcloth
+Rows of single crochet, nothing else.
+Twisted ear warmer
+A ribbed headband with a twist at the front.
+Amigurumi ball
+A stuffed ball worked in a spiral. Great for toys.
+Scan the label
+Take a photo of the yarn label and we’ll fill in the details
+Reading the label…
+Filled in from the label. Check the details before saving.
+Couldn’t read the label. Try a sharper photo in good light.
+Update Loopkeeper from Google Play to scan labels
+Done, next step

@@ -1334,3 +1334,38 @@ Pituus
 Käännä englanninkieliset ohjeet, muunna ne neuletiheydellesi, tee kuvista kaavioita ja luo amigurumi-ohjeita sekunneissa.
 Pidä lanka liikkeessä
 Aseta päivätavoite, ansaitse merkkejä, saa lempeä muistutus ja tee edistymiskuvistasi video.
+Ilmaiset ohjeet
+Helppoja ohjeita aloitettavaksi heti
+Helppoja ohjeita aloitettavaksi heti. Jokaisesta tulee projekti, jota seuraat vaihe vaiheelta.
+Selaa ilmaisia ohjeita
+Aloittelija
+Helppo
+Loopkeeperin ilmainen ohje. Tee, lahjoita tai myy tekemäsi.
+Projekti luotu. Mukavia käsityöhetkiä!
+Noin {a} × {b} cm
+Sopii 54–58 cm päähän
+Ympärys noin {a} cm, korkeus {b} cm
+Halkaisija noin {a} cm
+Ainaoikeinneulottu kaulaliina
+Pelkkiä oikeita silmukoita. Täydellinen ensimmäinen työ.
+Helmineuleinen tiskirätti
+Pehmeä, nyppyinen pinta oikeista ja nurjista.
+Joustinneulepipo
+Neulotaan suljettuna neuleena, helppo latvakavennus.
+Paksu kauluri
+Nopea ja lämmin kauluri paksusta langasta.
+Klassinen isoäidinneliö
+Yksi lasinalusena tai monta peitoksi.
+Kiinteistä silmukoista virkattu pesulappu
+Vain kiinteitä silmukoita, ei muuta.
+Kiertynyt otsapanta
+Ribattu otsapanta, jossa kierre edessä.
+Amigurumi-pallo
+Spiraalina virkattu täytetty pallo. Sopii leluihin.
+Skannaa etiketti
+Ota kuva lankaetiketistä, niin täytämme tiedot
+Luetaan etikettiä…
+Täytetty etiketistä. Tarkista tiedot ennen tallennusta.
+Etikettiä ei voitu lukea. Kokeile terävämpää kuvaa hyvässä valossa.
+Päivitä Loopkeeper Google Playsta skannataksesi etikettejä
+Valmis, seuraava vaihe
