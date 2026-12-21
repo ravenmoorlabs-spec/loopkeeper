@@ -378,3 +378,9 @@ html.m-waking .mascot .m-awake { animation: m-stretch .7s ease-out; }
 .tour-ch span { color: var(--ink-3, #999); letter-spacing: 0; }
 .tour-bar { height: 3px; border-radius: 2px; background: var(--surface-2); margin-bottom: 10px; overflow: hidden; }
 .tour-bar i { display: block; height: 100%; background: var(--coral); transition: width .3s ease; }
+.tour-list { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; gap: 8px; }
+.tour-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.35; }
+.tour-list svg { width: 18px; height: 18px; flex: none; margin-top: 1px; padding: 5px; box-sizing: content-box; border-radius: 9px; background: rgba(255,122,89,.14); color: var(--coral); }
+.tour-list b { display: block; font-size: 13.5px; }
+.tour-list span { color: var(--ink-2); }
+.tour-card { max-height: calc(100vh - 24px); overflow-y: auto; }

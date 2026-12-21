@@ -3,6 +3,7 @@
 import { prefs } from './db.js';
 import { td, locale } from './i18n.js';
 import { mascot } from './mascot.js';
+import { icon } from './icons.js';
 
 const TOURS = {
   home: [
@@ -113,20 +114,38 @@ export async function startGrandTour() {
   const old = prefs.get('tour-temp', null); if (old) { try { await deleteProject(old); } catch (e) {} }
   await putProject(p); prefs.set('tour-temp', p.id);
   const P = '#/project/' + p.id;
-  // Kısa tur: sadece en önemli özellikler (ayrıntılar sayfalarda kendini anlatır)
-  const pick = (name, sel, go, chapter, extra = {}) => ({ ...TOURS[name].find(st => [].concat(st.sel).includes(sel) && !st.v), go, chapter, ...extra });
+  // Kısa ama eksiksiz tur: az adım, her kartta o sayfadaki bütün özellikler listelenir
   const steps = [
-    { ...TOURS.home[0], go: '#/home', chapter: 'Home' },
-    pick('home', '.start-card .btn-accent', '#/home', 'Home'),
-    pick('counter', '#plus', P, 'Counter', { demo: () => document.querySelector('#plus')?.click() }),
-    { go: P, chapter: 'Counter', sel: ['#knockBtn', '#micBtn'], title: 'Count hands-free', text: 'Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.' },
-    { ...TOURS.counter.find(st => st.sel === '#forecast'), go: P, chapter: 'Counter' },
-    pick('pattern', '#addWritten', P, 'Pattern', { ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); } }),
+    { go: '#/home', chapter: 'Home', sel: ['.start-card .btn-accent', '#quickRow', '.cont'], title: 'Hi, I’m your knitting buddy!', text: 'Here’s everything Loopkeeper can do, in under a minute.',
+      list: [['projects', 'Projects', 'Rows, time, photos and notes for each piece'], ['stats', 'Your week at a glance', 'Rows, crafting time and your day streak'],
+        ['moon', 'Light or dark', 'Or follow your phone’s setting'], ['arrow', 'Swipe between sections', 'Left or right, anywhere in the app']] },
+    { go: P, chapter: 'Counter', sel: '#plus', title: 'Count a row', text: 'Tap + Row after every row. Watch, I’ll do one for you.', demo: () => document.querySelector('#plus')?.click(),
+      list: [['undo', 'Undo', 'Puts counters and reminders back exactly'], ['bell', 'Pattern reminders', '“Decrease every 6 rows” and repeat counters'],
+        ['clock', 'Timer', 'See how long each project takes'], ['expand', 'Focus mode', 'The whole screen becomes one big button']] },
+    { go: P, chapter: 'Counter', sel: ['#knockBtn', '#micBtn'], title: 'Count hands-free', text: 'Your hands stay on the yarn. Pick whatever suits you:',
+      list: [['knock', 'Knock to count', 'Knock twice on the table'], ['mic', 'Count with your voice', 'Say “next” or “back”'],
+        ['plus', 'Volume buttons', 'Up adds a row, down undoes it'], ['link', 'Bluetooth remote', 'A page turner or camera remote works too'],
+        ['home', 'Widget and notifications', 'Count from your home or lock screen']] },
+    { go: P, chapter: 'Counter', sel: '#forecast', title: 'When will it be done?', text: 'Loopkeeper uses your pace to estimate the finish date, and tells you how many rows a day you need to meet your due date.',
+      list: [['check', 'Share and finish', 'Mark it finished and update your stash'], ['share', 'Project card', 'Share a pretty card of your work']] },
+    { go: P, chapter: 'Pattern', sel: ['#addWritten', '.pat-w'], ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); },
+      title: 'Your patterns', text: 'Every kind of pattern, with your place always marked.',
+      list: [['list', 'Written patterns', 'Tick off each step as you go'], ['translate', 'Show in my language', 'English abbreviations in your language'],
+        ['marker', 'PDF and photo patterns', 'A highlighter follows your rows'], ['link', 'Pattern links', 'Save pages and videos, or share from any app']] },
     { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', ready: '#w1', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
-      act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); } },
+      act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); },
+      list: [['grid', 'Pattern resizer', 'Rewrite a whole pattern for your own gauge'], ['needles', 'Project planner', 'What to make, how many stitches to start, how long it gets'],
+        ['yarn', 'Yarn substitution', 'How many skeins of your yarn to buy'], ['palette', 'Colour palette from photo', 'Pull yarn colours out of any picture']] },
     { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', ready: '#trIn', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
-      act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.') },
-    { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!' },
+      act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.'),
+      list: [['book', 'Stitch guide', 'Step-by-step basics for knitting and crochet, with videos'], ['info', 'Abbreviations & symbols', 'Look up any pattern abbreviation or chart symbol'],
+        ['grid', 'Gauge calculator', 'How many stitches and rows for your size'], ['sort', 'Increase & decrease evenly', 'Exact instructions to spread changes across a row']] },
+    { go: '#/stats', chapter: 'Stats', sel: '#period', title: 'Your progress over time', text: 'See your rows and crafting time by week, month or year.',
+      list: [['star', 'Your year in yarn', 'See your year and share it'], ['stash', 'Stash', 'Every ball of yarn you own, with what’s left'],
+        ['flame', 'Day streak', 'Keep it going, a few rows a day']] },
+    { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!',
+      list: [['globe', '20 languages', 'Change it any time in Settings'], ['upload', 'Keep a backup', 'Send a copy of your projects to Google Drive in one tap.'],
+        ['shield', 'Private', 'Everything stays on your phone']] },
   ];
   run('home', document.body, { steps, done: async () => {
     Object.keys(TOURS).forEach(n => prefs.set('tour-' + n, latest(n)));
@@ -225,6 +244,7 @@ function run(name, root, chain = null) {
       ${prog}
       <div class="tour-head">${mascot()}<b>${td(s.title)}</b></div>
       <p>${[].concat(s.text).map(td).join(/^(ja|zh)/.test(locale()) ? '' : ' ')}</p>
+      ${s.list ? `<ul class="tour-list">${s.list.map(([ic, t, x]) => `<li>${icon(ic)}<span><b>${td(t)}</b>${td(x)}</span></li>`).join('')}</ul>` : ''}
       ${chain ? '' : `<div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>`}
       <div class="tour-btns">
         ${last ? '<span></span>' : `<button class="link" data-t="skip">${td('Skip')}</button>`}

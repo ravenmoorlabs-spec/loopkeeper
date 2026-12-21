@@ -29,11 +29,12 @@ async def m():
         ch=await pg.inner_text('.tour-ch') if await pg.locator('.tour-ch').count() else ''
         t=await pg.inner_text('.tour-card b'); h=await pg.evaluate('location.hash')
         seen.append((ch.replace('\n',' '),t,h.split('/')[1] if '/' in h else h))
-        for x in [t, await pg.inner_text('.tour-card p')]:
+        parts=await pg.evaluate("[...document.querySelectorAll('.tour-list li span')].flatMap(sp=>[sp.querySelector('b').textContent, sp.lastChild.textContent])")
+        for x in [t, await pg.inner_text('.tour-card p')]+parts:
           if lg!='en' and x.strip() in en: bad.add(x)
         if n in (0,): pass
         if 'project' in h and n<30 and not any('shot' in x for x in []): pass
-        pass
+        await pg.screenshot(path=f'/tmp/gt-{lg}-{n:02d}.png')
         await pg.mouse.click(195,30); n+=1
         await pg.wait_for_timeout(350)
       if len(L)==1:
