@@ -14,7 +14,7 @@ async def run():
         pg.on('pageerror', lambda e: errs.append(str(e)))
         async def go(h, w=1400): await pg.goto(B + h); await pg.wait_for_timeout(w)
         async def shot(n):
-            await pg.add_style_tag(content='.tip,.rd-tip,.toast,.cele,#wrBan{display:none!important}'); await pg.wait_for_timeout(250)
+            await pg.evaluate('window.scrollTo(0,0); document.querySelectorAll("*").forEach(e=>{if(e.scrollTop)e.scrollTop=0})'); await pg.add_style_tag(content='.tip,.rd-tip,.toast,.cele,#wrBan{display:none!important}'); await pg.wait_for_timeout(250)
             await pg.screenshot(path=f'{OUT}/{n}.png')
         def fill(sel, v): return pg.evaluate("([s,v])=>{const e=document.querySelector(s);e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))}", [sel, v])
         await go('', 3500)

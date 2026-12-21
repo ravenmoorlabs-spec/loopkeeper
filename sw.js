@@ -4,7 +4,7 @@
 //     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v81';
+const CACHE = 'loopkeeper-v82';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',

@@ -1037,3 +1037,9 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
   .fab { bottom: 28px; }
 }
 @media (min-width: 1300px) { .tgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Yatay tablet: kapak görseli kısa, sayaç ve adımlar ilk ekranda tam görünsün */
+@media (min-width: 900px) and (max-height: 1000px) {
+  .hero { height: min(30vh, 230px); }
+  .hero.yhero { height: 230px; }
+  .lib-hero { height: 260px !important; }
+}
