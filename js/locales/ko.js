@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "밴드를 길게 반으로 접고, 짧은 양 끝을 서로 끼워 꼬임을 만들어요.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "모든 겹을 통과해 양 끝을 꿰매고, 겉면이 나오게 뒤집은 뒤 실 끝을 정리해요.",
  "{a} day": "{a}일",
+ "pt:in a magic ring": "매직링에",
+ "pt:to form a ring": "고리를 만들어요",
+ "pt:magic ring": "매직링",
+ "pt:ring": "고리",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

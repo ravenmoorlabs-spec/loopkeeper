@@ -1407,3 +1407,7 @@ Repeat Row 2 until the band measures about {a} cm, or wraps snugly around the he
 Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.
 Sew the ends together through all layers, turn right side out and weave in the ends.
 {a} day
+pt:in a magic ring
+pt:to form a ring
+pt:magic ring
+pt:ring

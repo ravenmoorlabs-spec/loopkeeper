@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Складіть смугу вздовж навпіл і протягніть короткі кінці один крізь одного, щоб вийшов перекрут.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Зшийте кінці крізь усі шари, виверніть на лицьовий бік і сховайте кінці.",
  "{a} day": "{a} день",
+ "pt:in a magic ring": "у кільце амігурумі",
+ "pt:to form a ring": "у кільце",
+ "pt:magic ring": "кільце амігурумі",
+ "pt:ring": "кільце",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

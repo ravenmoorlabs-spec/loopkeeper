@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Dobla la tira a lo largo y entrelaza los dos extremos cortos para formar el nudo.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Cose los extremos atravesando todas las capas, da la vuelta al derecho y remata las hebras.",
  "{a} day": "{a} día",
+ "pt:in a magic ring": "en un anillo mágico",
+ "pt:to form a ring": "para formar un anillo",
+ "pt:magic ring": "anillo mágico",
+ "pt:ring": "el anillo",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "将发带纵向对折，再把两个短端互相穿过，形成扭结。",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "穿过所有层把两端缝合，翻回正面，藏好线头。",
  "{a} day": "{a} 天",
+ "pt:in a magic ring": "在魔术环中",
+ "pt:to form a ring": "成环",
+ "pt:magic ring": "魔术环",
+ "pt:ring": "环",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

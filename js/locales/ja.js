@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "帯を縦半分に折り、短い両端を互いにくぐらせてねじりを作る。",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "すべての層を通して両端を縫い合わせ、表に返して糸始末をする。",
  "{a} day": "{a}日",
+ "pt:in a magic ring": "わの作り目に",
+ "pt:to form a ring": "輪にする",
+ "pt:magic ring": "わの作り目",
+ "pt:ring": "輪",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

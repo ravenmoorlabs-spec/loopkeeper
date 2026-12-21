@@ -1407,3 +1407,7 @@ Toista krs 2, kunnes nauha on noin {a} cm tai kiertää tiiviisti pään ympäri
 Taita nauha pituussuunnassa kahtia ja pujota lyhyet päät toistensa läpi kierteeksi.
 Ompele päät yhteen kaikkien kerrosten läpi, käännä oikein päin ja päättele langanpäät.
 {a} päivä
+taikalenkkiin
+renkaaksi
+taikalenkki
+renkaaseen

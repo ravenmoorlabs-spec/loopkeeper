@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Das Band längs falten und die beiden kurzen Enden ineinander verschlingen, um den Twist zu formen.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Die Enden durch alle Lagen zusammennähen, auf rechts wenden und die Fäden vernähen.",
  "{a} day": "{a} Tag",
+ "pt:in a magic ring": "in einen Fadenring",
+ "pt:to form a ring": "zum Ring",
+ "pt:magic ring": "Fadenring",
+ "pt:ring": "den Ring",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

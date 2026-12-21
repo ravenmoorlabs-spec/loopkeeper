@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Bandı uzunlamasına ikiye katla, sonra iki kısa ucu birbirinin içinden geçirerek burguyu oluştur.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Uçları tüm katlardan geçirerek birbirine dik, düz yüzüne çevir ve ip uçlarını gizle.",
  "{a} day": "{a} gün",
+ "pt:in a magic ring": "sihirli halkaya",
+ "pt:to form a ring": "halka oluşturacak şekilde",
+ "pt:magic ring": "sihirli halka",
+ "pt:ring": "halka",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Pruh přeložte podélně napůl a oba krátké konce provlékněte jeden druhým, aby vzniklo přetočení.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Konce sešijte přes všechny vrstvy, obraťte na líc a zapošijte konce.",
  "{a} day": "{a} den",
+ "pt:in a magic ring": "do magického kroužku",
+ "pt:to form a ring": "a vytvořte kroužek",
+ "pt:magic ring": "magický kroužek",
+ "pt:ring": "kroužku",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

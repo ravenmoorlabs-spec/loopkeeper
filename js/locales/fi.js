@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Taita nauha pituussuunnassa kahtia ja pujota lyhyet päät toistensa läpi kierteeksi.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Ompele päät yhteen kaikkien kerrosten läpi, käännä oikein päin ja päättele langanpäät.",
  "{a} day": "{a} päivä",
+ "pt:in a magic ring": "taikalenkkiin",
+ "pt:to form a ring": "renkaaksi",
+ "pt:magic ring": "taikalenkki",
+ "pt:ring": "renkaaseen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

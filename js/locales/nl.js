@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Vouw de band in de lengte dubbel en haal de twee korte uiteinden door elkaar voor de draai.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Naai de uiteinden door alle lagen aan elkaar, keer om naar de goede kant en werk de draden weg.",
  "{a} day": "{a} dag",
+ "pt:in a magic ring": "in een magische ring",
+ "pt:to form a ring": "tot een ring",
+ "pt:magic ring": "magische ring",
+ "pt:ring": "de ring",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

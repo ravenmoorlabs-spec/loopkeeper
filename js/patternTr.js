@@ -11,6 +11,7 @@ const SHORT = new Set(['k', 'p', 'm', 'sl', 'sp', 'tr', 'alt', 'm1']);
 
 // Kısaltma dışındaki sık kelimeler (sırası önemli: uzun ifadeler önce)
 export const PHRASES = [
+  ['in a magic ring', 'pt:in a magic ring'], ['to form a ring', 'pt:to form a ring'], ['magic ring', 'pt:magic ring'], ['ring', 'pt:ring'],
   ['weave in ends', 'pt:weave in ends'], ['fasten off', 'pt:Fasten off'], ['from hook', 'pt:from hook'], ['to end', 'pt:to end'],
   ['knitwise', 'pt:knitwise'], ['purlwise', 'pt:purlwise'], ['across', 'pt:across'], ['around', 'pt:around'], ['turn', 'pt:turn'],
   ['times', 'pt:times'], ['each', 'pt:each'], ['next', 'pt:next'], ['join', 'pt:join'], ['every', 'pt:every'], ['and', 'pt:and'], ['all', 'pt:all'],

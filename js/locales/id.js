@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Lipat pita memanjang, lalu kaitkan kedua ujung pendek satu sama lain untuk membuat simpul.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Jahit kedua ujung melalui semua lapisan, balik ke sisi kanan dan rapikan ujung benang.",
  "{a} day": "{a} hari",
+ "pt:in a magic ring": "di lingkaran ajaib",
+ "pt:to form a ring": "membentuk lingkaran",
+ "pt:magic ring": "lingkaran ajaib",
+ "pt:ring": "lingkaran",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

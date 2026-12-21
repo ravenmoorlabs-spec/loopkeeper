@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Złóż pasek wzdłuż na pół i przełóż oba krótkie końce przez siebie, tworząc skręt.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Zszyj końce przez wszystkie warstwy, wywróć na prawą stronę i wpleć końce.",
  "{a} day": "{a} dzień",
+ "pt:in a magic ring": "w magiczne kółko",
+ "pt:to form a ring": "tworząc kółko",
+ "pt:magic ring": "magiczne kółko",
+ "pt:ring": "kółko",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

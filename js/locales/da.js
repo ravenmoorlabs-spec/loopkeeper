@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Fold båndet på langs, og før de to korte ender gennem hinanden for at lave twistet.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Sy enderne sammen gennem alle lag, vend retsiden ud og hæft enderne.",
  "{a} day": "{a} dag",
+ "pt:in a magic ring": "i en magisk ring",
+ "pt:to form a ring": "og danner en ring",
+ "pt:magic ring": "magisk ring",
+ "pt:ring": "ringen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1407,6 +1407,10 @@ export default {
  "Fold the band in half lengthwise, then loop the two short ends through each other to make the twist.": "Plie la bande en deux dans la longueur, puis entrelace les deux petits côtés pour former la torsade.",
  "Sew the ends together through all layers, turn right side out and weave in the ends.": "Couds les extrémités ensemble à travers toutes les épaisseurs, retourne sur l’endroit et rentre les fils.",
  "{a} day": "{a} jour",
+ "pt:in a magic ring": "dans un cercle magique",
+ "pt:to form a ring": "pour former un cercle",
+ "pt:magic ring": "cercle magique",
+ "pt:ring": "le cercle",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
