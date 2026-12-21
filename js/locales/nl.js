@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Je kunt deze rondleiding altijd opnieuw bekijken via Instellingen. Veel breiplezier!",
  "Your progress over time": "Je voortgang door de tijd",
  "See your rows and crafting time by week, month or year.": "Bekijk je toeren en handwerktijd per week, maand of jaar.",
+ "Count hands-free": "Handsfree tellen",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Klop twee keer op tafel, tik op de microfoon of gebruik de volumeknoppen. Je handen blijven bij het garen.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

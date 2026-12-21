@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "このツアーは設定からいつでも見直せます。楽しい編み物を！",
  "Your progress over time": "時間ごとの進み具合",
  "See your rows and crafting time by week, month or year.": "段数と作業時間を週・月・年ごとに確認できます。",
+ "Count hands-free": "ハンズフリーでカウント",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "机を2回ノック、マイクをタップ、または音量ボタンで。手は毛糸から離れません。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

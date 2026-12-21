@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Voit katsoa tämän esittelyn uudelleen milloin tahansa Asetuksista. Mukavia neulehetkiä!",
  "Your progress over time": "Edistymisesi ajan mittaan",
  "See your rows and crafting time by week, month or year.": "Katso kerroksesi ja käsityöaikasi viikoittain, kuukausittain tai vuosittain.",
+ "Count hands-free": "Laske ilman käsiä",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Koputa pöytään kahdesti, napauta mikrofonia tai käytä äänenvoimakkuuspainikkeita. Kädet pysyvät langassa.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

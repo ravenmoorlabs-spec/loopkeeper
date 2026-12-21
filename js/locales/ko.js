@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "이 둘러보기는 설정에서 언제든 다시 볼 수 있어요. 즐거운 뜨개 되세요!",
  "Your progress over time": "시간에 따른 진행",
  "See your rows and crafting time by week, month or year.": "주, 월, 연 단위로 단 수와 뜨개 시간을 확인하세요.",
+ "Count hands-free": "손 없이 세기",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "탁자를 두 번 두드리거나, 마이크를 누르거나, 볼륨 버튼을 쓰세요. 손은 실에서 떼지 않아도 돼요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

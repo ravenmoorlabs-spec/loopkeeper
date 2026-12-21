@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Ten przewodnik możesz obejrzeć ponownie w Ustawieniach. Miłego dziergania!",
  "Your progress over time": "Twoje postępy w czasie",
  "See your rows and crafting time by week, month or year.": "Zobacz rzędy i czas robótek w tygodniach, miesiącach lub latach.",
+ "Count hands-free": "Licz bez użycia rąk",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Zapukaj dwa razy w stół, dotknij mikrofonu albo użyj przycisków głośności. Ręce zostają przy włóczce.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

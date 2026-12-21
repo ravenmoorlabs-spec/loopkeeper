@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Bu turu istediğin zaman Ayarlar’dan tekrar izleyebilirsin. İyi örgüler!",
  "Your progress over time": "Zaman içindeki ilerlemen",
  "See your rows and crafting time by week, month or year.": "Sıralarını ve el işi süreni haftaya, aya ya da yıla göre gör.",
+ "Count hands-free": "Elini kullanmadan say",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Masaya iki kez vur, mikrofona dokun ya da ses tuşlarını kullan. Ellerin ipten ayrılmasın.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

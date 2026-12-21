@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Du kan se rundturen igen när som helst i Inställningar. Trevlig stickning!",
  "Your progress over time": "Dina framsteg över tid",
  "See your rows and crafting time by week, month or year.": "Se dina varv och din handarbetstid per vecka, månad eller år.",
+ "Count hands-free": "Räkna utan händer",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Knacka två gånger i bordet, tryck på mikrofonen eller använd volymknapparna. Händerna stannar på garnet.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

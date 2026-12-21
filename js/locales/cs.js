@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Prohlídku si můžete kdykoli znovu pustit v Nastavení. Příjemné pletení!",
  "Your progress over time": "Váš pokrok v čase",
  "See your rows and crafting time by week, month or year.": "Prohlédněte si řady a čas tvoření po týdnech, měsících nebo letech.",
+ "Count hands-free": "Počítejte bez rukou",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Dvakrát ťukněte na stůl, klepněte na mikrofon nebo použijte tlačítka hlasitosti. Ruce zůstanou u příze.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

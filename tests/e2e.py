@@ -145,8 +145,8 @@ async def guided_tour(b):
             if not await c.count('.tour'): break
             pages.add((await c.hash()).split('/')[1] if '/' in await c.hash() else '')
             await c.pg.click('.tour-card [data-t=next]'); await c.pg.wait_for_timeout(450); n += 1
-        check(n >= 20, 'grand tour steps: %d' % n)
-        check({'home', 'project', 'tools', 'stats', 'settings'} <= pages, 'tour did not visit pages: %r' % pages)
+        check(8 <= n <= 12, 'grand tour steps: %d' % n)
+        check({'home', 'project', 'tools', 'settings'} <= pages, 'tour did not visit pages: %r' % pages)
         check(await c.count('.tour') == 0, 'tour did not close')
         check(await c.pg.evaluate("localStorage.getItem('lks-tour-home')") not in (None, 'false', '0'), 'home tour not saved')
         check(await c.pg.evaluate("(async()=>{const m=await import('./js/db.js');return (await m.allProjects()).length})()") == 0, 'tour sample project left behind')

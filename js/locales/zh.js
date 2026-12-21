@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "你可以随时在设置中再次观看本导览。编织愉快！",
  "Your progress over time": "你的进度变化",
  "See your rows and crafting time by week, month or year.": "按周、月或年查看你的行数和编织时间。",
+ "Count hands-free": "免手动计数",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "在桌上敲两下、点麦克风或使用音量键，双手不用离开毛线。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

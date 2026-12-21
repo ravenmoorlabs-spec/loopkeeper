@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Цей тур можна переглянути знову в Налаштуваннях. Приємного в’язання!",
  "Your progress over time": "Твій прогрес із часом",
  "See your rows and crafting time by week, month or year.": "Переглядайте ряди й час рукоділля за тижнями, місяцями чи роками.",
+ "Count hands-free": "Рахуйте без рук",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Двічі постукайте по столу, торкніться мікрофона або скористайтеся кнопками гучності. Руки лишаються на пряжі.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

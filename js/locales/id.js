@@ -1170,6 +1170,8 @@ export default {
  "You can watch this tour again any time from Settings. Happy knitting!": "Kamu bisa melihat tur ini lagi kapan saja dari Pengaturan. Selamat merajut!",
  "Your progress over time": "Kemajuanmu dari waktu ke waktu",
  "See your rows and crafting time by week, month or year.": "Lihat baris dan waktu merajutmu per minggu, bulan, atau tahun.",
+ "Count hands-free": "Hitung tanpa tangan",
+ "Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.": "Ketuk meja dua kali, ketuk mikrofon, atau gunakan tombol volume. Tanganmu tetap di benang.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

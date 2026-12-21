@@ -104,7 +104,6 @@ export async function startGrandTour() {
   const { newProject } = await import('./model.js');
   const { putProject, deleteProject } = await import('./db.js');
   const { newReminder } = await import('./counters.js');
-  const { isPro } = await import('./pro.js');
   const { dayKey } = await import('./stats.js');
   // Turun gösterebilmesi için geçici bir örnek proje; tur bitince silinir
   const p = newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', sample: true, startDate: dayKey(new Date()),
@@ -113,22 +112,20 @@ export async function startGrandTour() {
   p.log = {}; for (let d = 1; d <= 6; d++) p.log[dayKey(new Date(Date.now() - d * 864e5))] = { r: 2, m: 20 * 60000 };
   const old = prefs.get('tour-temp', null); if (old) { try { await deleteProject(old); } catch (e) {} }
   await putProject(p); prefs.set('tour-temp', p.id);
-  const P = '#/project/' + p.id, pro = isPro();
-  const ch = (name, go, label, extra = {}) => TOURS[name].filter(st => !st.onlyNew).map(st => ({ ...st, go, chapter: label, ...extra }));
+  const P = '#/project/' + p.id;
+  // Kısa tur: sadece en önemli özellikler (ayrıntılar sayfalarda kendini anlatır)
+  const pick = (name, sel, go, chapter, extra = {}) => ({ ...TOURS[name].find(st => [].concat(st.sel).includes(sel) && !st.v), go, chapter, ...extra });
   const steps = [
-    ...ch('home', '#/home', 'Home').filter(st => st.sel !== '#trySample' && st.sel !== '#bkCard'),
-    ...ch('counter', P, 'Counter').map(st => st.sel === '#plus' && !st.v ? { ...st, demo: () => document.querySelector('#plus')?.click() } : st),
-    ...ch('pattern', P, 'Pattern').map((st, k) => k ? st : { ...st, ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); } }),
-    ...ch('tools', '#/tools', 'Tools'),
+    { ...TOURS.home[0], go: '#/home', chapter: 'Home' },
+    pick('home', '.start-card .btn-accent', '#/home', 'Home'),
+    pick('counter', '#plus', P, 'Counter', { demo: () => document.querySelector('#plus')?.click() }),
+    { go: P, chapter: 'Counter', sel: ['#knockBtn', '#micBtn'], title: 'Count hands-free', text: 'Knock twice on the table, tap the microphone or use the volume buttons. Your hands stay on the yarn.' },
+    { ...TOURS.counter.find(st => st.sel === '#forecast'), go: P, chapter: 'Counter' },
+    pick('pattern', '#addWritten', P, 'Pattern', { ready: '.tabs [data-t="pattern"]', act: () => { const t = document.querySelector('.tabs [data-t="pattern"]'); if (t && !t.classList.contains('on')) t.click(); } }),
     { go: '#/tools/yarnleft', chapter: 'Tools', sel: '#ylR', ready: '#w1', title: 'Will my yarn last?', text: 'Here’s an example: weighed at row 20 and again at row 60. Loopkeeper works out the rest.',
       act: () => { [['#w1', 100], ['#r1', 20], ['#w2', 82], ['#r2', 60], ['#tot', 200], ['#spare', 0]].forEach(([k, v]) => fill(k, v)); } },
-    ...(pro ? [{ go: '#/tools/resize', chapter: 'Tools', sel: '#rzOut', ready: '#rzIn', title: 'Pattern resizer', text: 'Every changed number is marked, with the pattern’s number next to it.',
-      act: () => fill('#rzIn', 'CO 88 (96, 104) sts.\nWork in rib for 20 rows.\nNext row: k10, k2tog, knit to end (87 sts).') }] : []),
     { go: '#/tools/translate', chapter: 'Tools', sel: '#trOut', ready: '#trIn', title: 'Pattern translator', text: 'Paste an English pattern and read it in your language, line by line.',
       act: () => fill('#trIn', 'Row 1: K2tog, yo, ssk, k5, p2, rep to end.\nRow 2: Purl.') },
-    { go: '#/stats', chapter: 'Stats', sel: '#period', title: 'Your progress over time', text: 'See your rows and crafting time by week, month or year.' },
-    ...ch('stats', '#/stats', 'Stats'),
-    ...ch('settings', '#/settings', 'Settings'),
     { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!' },
   ];
   run('home', document.body, { steps, done: async () => {
