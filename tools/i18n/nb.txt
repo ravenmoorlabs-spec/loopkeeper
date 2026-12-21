@@ -1411,3 +1411,5 @@ i en magisk ring
 og lag en ring
 magisk ring
 ringen
+Vurder Loopkeeper
+En kort anmeldelse hjelper andre strikkere å finne oss

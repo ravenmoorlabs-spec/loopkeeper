@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "в кольцо",
  "pt:magic ring": "кольцо амигуруми",
  "pt:ring": "кольцо",
+ "Rate Loopkeeper": "Оценить Loopkeeper",
+ "A quick review helps other knitters find us": "Короткий отзыв поможет другим мастерицам найти нас",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

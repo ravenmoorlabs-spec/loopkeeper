@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "halka oluşturacak şekilde",
  "pt:magic ring": "sihirli halka",
  "pt:ring": "halka",
+ "Rate Loopkeeper": "Loopkeeper’ı puanla",
+ "A quick review helps other knitters find us": "Kısa bir yorum, başka örgücülerin bizi bulmasına yardım eder",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

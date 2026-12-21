@@ -1411,3 +1411,5 @@ pt:in a magic ring
 pt:to form a ring
 pt:magic ring
 pt:ring
+Rate Loopkeeper
+A quick review helps other knitters find us

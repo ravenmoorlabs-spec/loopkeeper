@@ -1411,3 +1411,5 @@ sihirli halkaya
 halka oluşturacak şekilde
 sihirli halka
 halka
+Loopkeeper’ı puanla
+Kısa bir yorum, başka örgücülerin bizi bulmasına yardım eder

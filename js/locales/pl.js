@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "tworząc kółko",
  "pt:magic ring": "magiczne kółko",
  "pt:ring": "kółko",
+ "Rate Loopkeeper": "Oceń Loopkeeper",
+ "A quick review helps other knitters find us": "Krótka opinia pomoże innym nas znaleźć",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

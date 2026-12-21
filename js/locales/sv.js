@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "till en ring",
  "pt:magic ring": "magisk ring",
  "pt:ring": "ringen",
+ "Rate Loopkeeper": "Betygsätt Loopkeeper",
+ "A quick review helps other knitters find us": "En snabb recension hjälper andra stickare att hitta oss",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

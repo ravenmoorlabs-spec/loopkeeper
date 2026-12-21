@@ -1411,3 +1411,5 @@ taikalenkkiin
 renkaaksi
 taikalenkki
 renkaaseen
+Arvioi Loopkeeper
+Lyhyt arvio auttaa muita neulojia löytämään meidät

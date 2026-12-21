@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "輪にする",
  "pt:magic ring": "わの作り目",
  "pt:ring": "輪",
+ "Rate Loopkeeper": "Loopkeeperを評価",
+ "A quick review helps other knitters find us": "短いレビューが、ほかの編み物好きの方の目にとまる助けになります",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

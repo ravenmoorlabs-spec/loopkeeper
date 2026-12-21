@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "per formare un anello",
  "pt:magic ring": "anello magico",
  "pt:ring": "l’anello",
+ "Rate Loopkeeper": "Valuta Loopkeeper",
+ "A quick review helps other knitters find us": "Una breve recensione aiuta altre persone a trovarci",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

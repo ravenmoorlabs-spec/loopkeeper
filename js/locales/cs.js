@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "a vytvořte kroužek",
  "pt:magic ring": "magický kroužek",
  "pt:ring": "kroužku",
+ "Rate Loopkeeper": "Ohodnoťte Loopkeeper",
+ "A quick review helps other knitters find us": "Krátké hodnocení pomůže ostatním pletařkám nás najít",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

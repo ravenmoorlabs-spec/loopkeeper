@@ -4,6 +4,7 @@ import { dayKey, longestStreak } from './stats.js';
 import { td, fmtNum } from './i18n.js';
 import { icon } from './icons.js';
 import { buzz } from './ui.js';
+import { maybeAskReview, markInstall } from './rate.js';
 
 export const BADGES = [
   { id: 'row1', ic: 'plus', tone: 'coral', title: 'First row', text: 'Count your first row', k: 'rows', n: 1 },
@@ -60,6 +61,7 @@ let busy = false, queued = false;
 export async function checkBadges() {
   if (busy) { queued = true; return; }
   busy = true;
+  let happy = false;
   try {
     const s = await badgeStats();
     // günlük hedef
@@ -68,6 +70,7 @@ export async function checkBadges() {
       prefs.set('goal-day', today); prefs.set('goal-hits', (+prefs.get('goal-hits', 0) || 0) + 1); s.goals++;
       celebrate('Daily goal reached!', td(`${fmtNum(goal)} rows today`), 'star');
       await new Promise(r => setTimeout(r, 3800));
+      happy = true;
     }
     const have = new Set(prefs.get('badges', []));
     const first = !prefs.get('badges-init', false);
@@ -75,15 +78,18 @@ export async function checkBadges() {
     if (fresh.length) {
       fresh.forEach(b => have.add(b.id)); prefs.set('badges', [...have]);
       // ilk kurulumda eski başarılar sessizce işaretlenir
-      if (!first) { const b = fresh[fresh.length - 1]; celebrate('New badge!', `${td(b.title)} · ${badgeText(b)}`, b.ic); }
+      if (!first) { const b = fresh[fresh.length - 1]; celebrate('New badge!', `${td(b.title)} · ${badgeText(b)}`, b.ic); happy = true; }
     }
     prefs.set('badges-init', true);
+    // mutlu bir anın ardından, kutlama kapanınca değerlendirme iste
+    if (happy) setTimeout(maybeAskReview, 4200);
   } catch (e) { /* rozetler kritik değil */ }
   busy = false;
   if (queued) { queued = false; setTimeout(checkBadges, 500); }
 }
 
 export function startBadges() {
+  markInstall();
   let t; addEventListener('lks-project-saved', () => { clearTimeout(t); t = setTimeout(checkBadges, 900); });
   setTimeout(checkBadges, 2500);
 }

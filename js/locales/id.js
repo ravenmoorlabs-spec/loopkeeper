@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "membentuk lingkaran",
  "pt:magic ring": "lingkaran ajaib",
  "pt:ring": "lingkaran",
+ "Rate Loopkeeper": "Beri nilai Loopkeeper",
+ "A quick review helps other knitters find us": "Ulasan singkat membantu perajut lain menemukan kami",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

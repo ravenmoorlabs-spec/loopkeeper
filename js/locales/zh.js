@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "成环",
  "pt:magic ring": "魔术环",
  "pt:ring": "环",
+ "Rate Loopkeeper": "为 Loopkeeper 评分",
+ "A quick review helps other knitters find us": "简短的评价能帮助其他编织爱好者找到我们",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

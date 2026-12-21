@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "고리를 만들어요",
  "pt:magic ring": "매직링",
  "pt:ring": "고리",
+ "Rate Loopkeeper": "Loopkeeper 평가하기",
+ "A quick review helps other knitters find us": "짧은 리뷰가 다른 뜨개인들이 우리를 찾는 데 도움이 돼요",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

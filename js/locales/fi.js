@@ -1411,6 +1411,8 @@ export default {
  "pt:to form a ring": "renkaaksi",
  "pt:magic ring": "taikalenkki",
  "pt:ring": "renkaaseen",
+ "Rate Loopkeeper": "Arvioi Loopkeeper",
+ "A quick review helps other knitters find us": "Lyhyt arvio auttaa muita neulojia löytämään meidät",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

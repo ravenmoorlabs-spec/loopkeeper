@@ -1411,3 +1411,5 @@ i en magisk ring
 till en ring
 magisk ring
 ringen
+Betygsätt Loopkeeper
+En snabb recension hjälper andra stickare att hitta oss
