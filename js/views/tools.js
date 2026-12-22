@@ -466,7 +466,7 @@ function renderTool(root, t) {
     allProjects().then(ps => {
       const sel = $('#ylP', root); if (!sel) return;
       ps.filter(p => p.status !== 'done').sort((a, b) => (b.lastWorkedAt || 0) - (a.lastWorkedAt || 0))
-        .forEach(p => sel.insertAdjacentHTML('beforeend', `<option value="${esc(p.id)}">${esc(p.name || '')}</option>`));
+        .forEach(p => sel.insertAdjacentHTML('beforeend', `<option value="${esc(p.id)}">${esc(td(p.name || ''))}</option>`));
       sel.onchange = async () => {
         proj = sel.value || null; if (!proj) return;
         const p = await getProject(proj); if (!p) return;

@@ -143,7 +143,7 @@ export async function renderYarn(root, id) {
       if (!open.length) { toast('Create a project first'); return; }
       const s = sheet(`<h2>Use in a project</h2>
         <div class="stack">
-          <label class="field"><span>Project</span><select class="input select" id="pp">${open.map(p => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('')}</select></label>
+          <label class="field"><span>Project</span><select class="input select" id="pp">${open.map(p => `<option value="${esc(p.id)}">${esc(td(p.name))}</option>`).join('')}</select></label>
           <label class="field"><span>Skeins</span><input class="input" id="sk" type="number" inputmode="decimal" min="0.25" step="0.25" value="${Math.min(1, available(y)) || 1}"></label>
           <p class="tiny">${available(y)} skeins free in your stash</p>
         </div>
