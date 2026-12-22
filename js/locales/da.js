@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Gem sider og videoer, eller del fra enhver app",
  "Every ball of yarn you own, with what’s left": "Hvert nøgle garn du ejer, med hvad der er tilbage",
  "Keep it going, a few rows a day": "Hold den i gang med et par pinde om dagen",
- "25 languages": "25 sprog",
+ "33 languages": "33 sprog",
  "Change it any time in Settings": "Skift når som helst under Indstillinger",
  "Private": "Privat",
  "Everything stays on your phone": "Alt bliver på din telefon",

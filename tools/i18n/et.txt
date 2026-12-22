@@ -1,0 +1,1415 @@
+Sulge
+Rida
+Lisa rida
+−1 rida
+Võta tagasi
+/ {goal}
+Edasi
+{row}. rida
+Fookusrežiim
+Puuduta ükskõik kus, et rida loendada
+Fookus
+Häälega loendamine
+Kuulan — ütle „edasi“, „tagasi“ või „võta tagasi“
+Luba mikrofoni kasutamine, et häälega loendada
+Häälega loendamiseks on vaja Google Chrome'i Androidis
+edasi, järgmine, pluss, rida, lisa, üles, loe, jah, valmis, üks
+tagasi, miinus, alla, eelmine, eemalda
+võta tagasi, oih, tühista
+Avaleht
+Projektid
+Varud
+Tööriistad
+Statistika
+Seaded
+Tagasi
+Tühista
+Salvesta
+Salvesta muudatused
+Salvestatud
+Salvestan…
+Salvestub automaatselt
+Kustuta
+Eemalda
+Nimeta ümber
+Muuda
+Lisa
+Valmis
+Jätka
+Edasi
+Jäta vahele
+Ava
+Sulge
+Kopeeri
+Otsi
+Rohkem
+Vähem
+Määra
+Lähtesta
+Taasta
+Tühjenda
+Valikuline
+Puudub
+Kõik
+Täna
+Just praegu
+Kokku
+Alustame
+Alusta täna
+Tagasi rakendusse
+Tagasi projektide juurde
+Tagasi varude juurde
+Tagasi tööriistade juurde
+Muud toimingud
+Peida vihje
+Muuda paigutust
+Iga projekt — hoolikalt hoitud
+Jälgi ridu, aega, fotosid ja märkmeid kõige jaoks, mis heegelnõelal või varrastel.
+Iga rida loendatud
+Üks suur nupp loendab ridu ja silmuseid. Eksisid? Võta ühe puudutusega tagasi.
+Mustrid, mis mäletavad sinu eest
+Korduste loendurid ja reameeldetuletused ütlevad täpselt, millal kasvatada, kahandada või värvi vahetada.
+Fotod, märkmed, aeg ja edenemine iga töö jaoks — privaatselt sinu telefonis.
+Ilma kontota, ilma jälgimiseta, ilma reklaamideta
+Slaid {a} / {b}
+Tere hommikust
+Tere päevast
+Tere õhtust
+Laadin projekte…
+Peagi
+Hiljuti lõpetatud
+Ridu sel nädalal
+Aeg sel nädalal
+Päevade seeria
+{a} % võrreldes eelmise nädalaga
+Aktiivne {a} päeval viimasest {b} päevast
+Tähtaeg {x}
+Tähtajani {a} päeva
+Tähtajani {a} päeva · {b} % valmis
+Tähtaeg täna
+Tähtaeg homme
+Hilinenud
+Viimati töös
+Alusta oma esimest projekti
+Hoia iga pooleliolevat tööd, valmis eset ja ideed
+Uus projekt
+Loo projekt
+Muuda projekti
+Projekt
+Projekti nimi *
+Anna projektile nimi.
+Projekti ei leitud
+Võib-olla on see kustutatud.
+Projekt loodud
+Projekt kustutatud
+Projekt dubleeritud
+Muudatused salvestatud
+Projekti toimingud
+Projekti jaotised
+Projekti märkmed
+Projekti foto
+Dubleeri
+Märgi lõpetatuks
+Märgi pooleliolevaks
+Märgitud pooleliolevaks
+Valmis! Tubli töö 🎉
+Kustuta projekt
+Kas kustutada see projekt?
+„{x}“, selle loendur, fotod ja märkmed eemaldatakse jäädavalt.
+Seda ei saa tagasi võtta.
+Otsi projekte
+Otsi nime, lõnga, silti…
+Sordi projekte
+Sordi
+Viimati töös
+Viimati lisatud
+Uuemad enne
+Nimi (A–Ü)
+Filtreeri oleku järgi
+Olek
+Plaanis
+Pooleli
+Ootel
+Lõpetatud
+Alustamata
+Tehnika
+Kudumine
+Heegeldamine
+Tüüp
+Tasapinnaline (read)
+Ringselt
+Heegelnõel
+Vardad
+Lõng
+Muster
+Mustri nimi või autor
+Sildid
+Eralda sildid komadega.
+kingitus, tekk, talv
+Tähtaeg
+Alustatud
+Kaanepilt
+Lisa kaanefoto
+nt Pühapäevane kampsun
+Ridade eesmärk
+Määra eesmärk
+{a}. rida
+{a}. rida / {b}
+{x} · {a}. rida / {b}
+{x} · {a}. rida
+{a} projekti · {b} pooleli
+{a} t tagasi
+{a} päeva tagasi
+{x} · {a} t tagasi
+{x} · Just praegu
+Heegelnõel {a} mm
+Vardad {a} mm
+Ringvardad {a} mm
+Loendur
+Märkmed
+Fotod
+Üksikasjad
+Read
+Silmused
+Aeg
+Taimer
+Käivita taimer
+Peata taimer
+Taimer töötab
+Seanss salvestatud
+Lisa üks silmus
+Eemalda üks silmus
+Lisa rida
+Eemalda rida
+Määra ridade arv
+Kas lähtestada read väärtusele {a}?
+Lähtesta väärtusele {a}
+Seotud loendurid lähtestatakse samuti. Saad ikka tagasi võtta.
+Saad ikka tagasi võtta.
+Loendur lähtestatud
+Eesmärk saavutatud
+aeg kokku
+Mustri abilised
+Tee keerulised mustrid lihtsaks.
+<b>Tee keerulised mustrid lihtsaks.</b> Lisa <b>loendur</b> korduste või osade jaoks (nt „Kõrvad valmis“) või <b>meeldetuletus</b> nagu „Kasvata iga 6 rea järel“ — märgime õige rea.
+Puuduta <b>+ Rida</b> iga kord, kui rea lõpetad. Eksisid? <b>Võta tagasi</b> taastab kõik.
+Lisa loendur
+Lisa meeldetuletus
+Uus loendur
+Muuda loendurit
+Kustuta loendur
+See loendur eemaldatakse.
+Loendur lisatud
+Nimi
+nt Mustri kordus, Kõrvad valmis
+Loe üles
+Kordus
+Osad
+Korduse pikkus (read)
+Mitu osa (nt 2 kõrva)
+Eesmärk (valikuline)
+Seo ridade loenduriga
+Suureneb, kui lisad rea
+Seotud
+Anna loendurile nimi.
+Määra väärtus
+Muuda: {x}
+Pluss üks
+Miinus üks
+Osa valmis
+Lõpeta osa
+/ {a} · {b} kordus valmis
+/ {a} · {b} kordust valmis
+/ {a} · valmis
+/ {a}
+rida · osa {a} / {b}
+kõik {a} osa valmis
+{x}: osa {a} / {b}
+Kõik {a} {x} valmis
+Meeldetuletus
+Uus meeldetuletus
+Muuda meeldetuletust
+Kustuta meeldetuletus
+Meeldetuletus kustutatud
+Mida teha
+nt Kasvata 4 silmust
+Kirjuta, mille jaoks meeldetuletus on.
+Iga … rea järel
+Alates reast
+Mitu korda (valikuline)
+Jäta tühjaks, kui piirangut pole
+Iga {a} rea järel alates {b}. reast
+Iga {a} rea järel alates {b}. reast
+Iga {a} rea järel alates {b}. reast · {c} korda
+Iga {a} rea järel alates {b}. reast · {c} korda
+{a}. rida: {x}
+{a}. kord
+{a}. kord
+{a}. kord
+{a}. kord
+Järgmine:
+Järgmine: {x} · {a}. rida
+({a} pärast)
+Read {x} …
+Fookus
+Hääl
+Lisa foto
+Lisa fotod
+Foto
+Fotod lisatud
+Lisan {a} foto…
+Lisan {a} fotot…
+Fotot ei õnnestunud lisada
+Salvestamine ebaõnnestus. Proovi väiksemat fotot.
+Kustuta foto
+Kas kustutada see foto?
+Foto kustutatud
+Ava foto
+Eemalda foto
+See on kaanefoto
+Kaanepilt uuendatud
+Pildista edenemist — esimesest fotost saab kaanepilt.
+Märge salvestatud
+Silmuste arvud, muudatused, meeldetuletused…
+Lisa oma muster
+PDF või paberil mustri foto. Seejärel jälgi seda reamarkeri, märkmete ja ridade loenduriga.
+Lisa veel üks muster
+Lisan mustrit…
+Faili ei õnnestunud lugeda. Proovi PDF-i või fotot.
+Seda PDF-i ei õnnestunud avada
+PDF · {a} lk · {b} märge
+PDF · {a} lk · {b} märge
+PDF · {a} lk · {b} märget
+PDF · {a} lk · {b} märget
+Foto · {a} märget
+Foto · {a} märge
+Mustrilugeja
+Mustri valikud
+Sulge muster
+Lehekülg {a} / {b}
+Laadin lehekülge…
+Suurenda
+Vähenda
+Üles
+Alla
+Rida
+Märge
+Joonista
+Marker üks rida üles
+Marker üks rida alla
+Lohista <b>kollane joon</b> reale, kus oled, või puuduta mustrit, et seda liigutada. See liigub iga <b>+ Rida</b> puudutusega.
+Puuduta mustris ükskõik kus, et lisada märge
+Uus märge
+Muuda märget
+Märge {a}
+Salvesta märge
+nt Siin vaheta värvile B
+Markeri suurus: väike
+Markeri suurus: keskmine
+Markeri suurus: suur
+Markeri suurus muudetud
+Marker järgib ridu: sees
+Marker järgib ridu: väljas
+Marker liigub iga reaga
+Marker jääb paigale
+Nimeta muster ümber
+Kustuta muster
+Kas kustutada see muster?
+Fail, markeri asukoht ja märkmed eemaldatakse.
+Muster kustutatud
+Muster eemaldatud
+Kas eemaldada see muster?
+Joonistustööriistad
+Pliiats
+Marker
+Kustutuskumm
+Võta joon tagasi
+Kustuta kõik joonistused
+Kas kustutada kõik joonistused?
+Kõik pliiatsi- ja markerijäljed selles mustris eemaldatakse.
+Kinnita skeemi legend üles
+Kinnita teine legend
+Eemalda kinnitatud legend
+Skeemi legend
+Legend kinnitatud
+Lohista üle skeemi legendi, et see kinnitada
+Lohista veidi kaugemale, et legend valida
+punane
+sinine
+roheline
+must
+kollane
+roosa
+türkiis
+Lõng sinu varudest
+Lõnga pole veel seotud
+Ava lõng varudes ja puuduta „Kasuta projektis“
+Ava lõng ja puuduta <b>Kasuta projektis</b>, et tokke kõrvale panna. Näed alati, mis tegelikult vaba on.
+Jälgi iga tokki ja kasuta kudumiskalkulaatoreid
+Otsi lõnga
+Otsi tootjat, värvi, kiudu…
+Sordi lõngu
+Enim tokke
+Tootja (A–Ü)
+Lisa lõng
+Muuda lõnga
+Kustuta lõng
+Kas kustutada see lõng?
+„{x}“ eemaldatakse sinu varudest.
+Lõng kustutatud
+Lisatud varudesse
+Lisa varudesse
+Lõnga nimi
+nt Merino DK
+Tootja
+nt Hearthside
+Lisa tootja või lõnga nimi.
+Tootja, jämedus, värv
+Värv
+Värvi nimi
+Värv {x}
+Vali ükskõik milline värv
+nt Rooste, 2311
+Jämedus
+Kiud
+nt 80 % vill
+Värvipartii
+Tokid
+Toki kohta
+Toki pikkus (m)
+Toki pikkus (yd)
+Grammi tokis
+Sildilt, nt 100
+Asukoht
+nt Sinine kast, 2. riiul
+Lisa üks tokk
+Eemalda pool tokki
+Kasuta projektis
+Kasuta projektis
+Kasutatud
+Pane kõrvale
+Pane projekti jaoks kõrvale
+Vabasta projektist
+Tagastatud varudesse
+Loo esmalt projekt
+Pole veel kasutatud
+tokid
+tokki varudes
+{a} tokk · {b} m
+{a} tokki · {b} m
+{a} tokk · {b} yd
+{a} tokki · {b} yd
+{x} · {a} tokki
+{x} · {a} tokk · {b} yd
+{x} · {a} tokki · {b} yd
+Kasutatud {a} / {b} tokist
+{a} tokki
+{a} kasutatud
+{a} vaba
+{a} m vaba
+{a} yd vaba
+{a} vaba tokki varudes
+{a} m · {b} g
+{a} yd · {b} g
+m vaja kokku
+yd vaja kokku
+kokku
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Ostunimekiri
+Lisa ostunimekirja
+Lisatud ostunimekirja
+Lisa lõnga, vardaid, nööpe…
+{a} vaja osta
+Ostetud
+Kustuta ostetud
+Praegu pole midagi osta
+Lisa asjad siia või ava lõng ja vali „Lisa ostunimekirja“.
+Kalkulaatorid ja kiirviited
+Koetiheduse kalkulaator
+Mitu silmust ja rida sinu suuruse jaoks
+Ühtlane kasvatamine ja kahandamine
+Täpsed juhised muudatuste jaotamiseks reas
+Lõnga asendamine
+Mitu tokki sinu lõnga osta
+Varraste ja heegelnõelte suurused
+Meetrilised, USA ja Briti suurused kõrvuti
+Ühikute teisendaja
+Sentimeetrid, tollid, jardid, grammid ja untsid
+Heegeldusterminid US ↔ UK
+Ära aja enam segi double ja treble
+Lühendid ja sümbolid
+Leia iga mustrilühend või skeemisümbol
+Värvipalett fotost
+Võta lõngavärvid ükskõik millisest pildist
+Mõõda proovitükk {a} cm laiuselt.
+Mõõda proovitükk {a} in laiuselt.
+Silmused {a} cm
+Silmused {a} in
+Read {a} cm
+Read {a} in
+Soovitud laius (cm)
+Soovitud laius (in)
+Soovitud pikkus (cm)
+Soovitud pikkus (in)
+silmust loomiseks
+rida kudumiseks
+{a} × {b} cm. Lisa ääresilmused, kui muster neid nõuab.
+{a} × {b} in. Lisa ääresilmused, kui muster neid nõuab.
+Kohanda mustrit
+Sinu koetihedus erineb mustrist? Arvuta silmuste arv ümber.
+Muster: silmused {a} cm
+Muster: silmused {a} in
+Sina: silmused {a} cm
+Sina: silmused {a} in
+Silmuste arv mustris
+silmust sinu koetiheduse järgi
+Kasuta seda kõikjal, kus mustris on {a} silmust.
+Silmuseid praegu
+Kasvata ühtlaselt {a} silmust →
+Kahanda ühtlaselt {a} silmust →
+Kasvata ühtlaselt {a} s
+silmust
+{x} — korda {a} korda
+M1 = kasvata üks silmus. K2tog = kaks kokku (kahandamine). Heegeldades loe „K“ kui „1 silmus igasse“, M1 kui „2 silmust järgmisse“ ja K2tog kui „2 silmust kokku“.
+Mustrist:
+Sinu lõng:
+Vajalikud tokid
+Varu
+tokki osta
+Täpselt {a} tokki, ümardatud üles koos varuga.
+Asenda sama jämedusega lõngaga ja kontrolli koetihedust proovitükiga. Võimalusel osta samast värvipartiist.
+Kudumisvardad
+Heegelnõelad
+Suurused Craft Yarn Councili tabeli järgi. Tootjad võivad veidi erineda; meetriline suurus on kõige usaldusväärsem.
+Pikkus
+Ühikud
+Meetrilised
+Imperiaalsed
+Ühel silmusel võib olla mitu nime. Kontrolli, milliseid termineid muster kasutab — tavaliselt on see kirjas alguses.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Heegeldusskeemide sümbolid
+Tulemusi pole
+Vali foto
+Päikeseloojang, lill, tuba, mida armastad — leiame selle värvid
+Kopeeritud {x}
+Fotot ei õnnestunud lugeda
+Sinu foto
+Vaheldumisi
+Umbes
+Algus
+Mahakudumine — ääre lõpetamine, et silmused lahti ei hargneks
+Kontrastvärv
+Ahelsilmus
+Ahelsilmuste kaar — vahe ahelsilmuste all
+Õhksilmus
+Jätka
+Double crochet (US) · treble Briti terminites
+Kahandamine — kitsendab rida
+Sukavardad
+Double treble (US)
+Ainult eesmine aas
+Ainult tagumine aas
+Järgmine
+Half double crochet (US) · half treble Briti terminites
+Kasvatamine — laiendab rida
+Parempidine silmus
+Kaks parempidi kokku — paremale kalduv kahandus
+Koo sama silmuse eesmisest ja tagumisest aasast — kasvatamine
+Vasak (varras)
+Marker
+Kasvata silmus — tõsta silmuste vaheline lõng üles ja koo
+Vasakule kalduv kasvatus
+Paremale kalduv kasvatus
+Põhivärv
+Võluring — reguleeritav algus ringselt heegeldamiseks
+Pahempidine silmus
+Kaks pahempidi kokku — kahandamine
+Aseta marker
+Tõsta kõrvale jäetud silmus üle
+Ülejäänud
+Ring
+Parem (varras)
+Parem pool — nähtav pool
+Single crochet (US) · double crochet Briti terminites
+Kaks single crochet'd kokku — kahandamine
+Tõsta
+Aassilmus
+Tõsta marker
+Vahe
+Tõsta, tõsta, koo — vasakule kalduv kahandus
+Silmus(ed)
+Parempidine kude — paremal pool parempidi, pahemal pahempidi
+Tagumisest aasast
+Kokku
+Treble (US) · double treble Briti terminites
+Pahem pool — sisekülg
+Lõng töö taga
+Lõng töö ees
+Õhksilmus
+Nähtamatu kahandus — läbi eesmiste aasade, korralik amigurumi jaoks
+Reljeefne sammas eest
+Reljeefne sammas tagant
+Puhvsilmus — mitu lõdva aasa koos läbi tõmmatud
+Nupp — mitu lõpetamata silmust koos suletud
+Pikoo — väike dekoratiivne ahelsilmuste aas
+Palmik — silmused ristatud abivardaga
+Palmik 4 ees — 2 silmust ees
+Palmik 4 taga — 2 silmust taga
+Mähi ja pööra — lühendatud ridade jaoks
+Koetihedus — silmused ja read 10 cm / 4 in kohta
+Sinu käsitöö numbrites
+Käsitöö ajalugu, seeriad ja varukoopia ühe puudutusega
+Viimased 7 päeva
+Viimased 30 päeva
+Viimased 12 kuud
+Kuude kaupa
+Kogu aeg
+Nädal
+Kuu
+Aasta
+Kulutatud aeg
+Aeg projektide kaupa
+ridu loendatud
+aktiivset päeva
+praegune seeria
+pikim seeria
+lõpetatud projekti
+lõpetatud projekti kohta
+Tegevus viimase {a} nädala jooksul
+{x}: {a} rida
+{x}: {a} min
+{x}: {a} t {b} min
+{a} t {b} min
+{a} min
+{a} t {b} min · {c} rida
+{a} min · {b} rida
+{a} päeva
+{a} kuud
+päev
+päeva
+rida
+lõng
+loendur
+meeldetuletus
+käsitöö
+lõpetatud
+Välimus
+Teema
+Hele
+Tume
+Süsteemi
+Keel
+Automaatne (seadme keel)
+Tõlked on uued — anna teada, kui midagi kõlab imelikult.
+Vibratsioon
+Vibreerib iga rea juures, tugevamalt meeldetuletuste puhul
+Ekraan jääb sisse
+Kui projekt on avatud
+Imperiaalsed (yd, in)
+Meetrilised (m, cm)
+Lõnga pikkuste ja tööriistade jaoks
+Sinu andmed
+Kõik hoitakse privaatselt selles seadmes. Enne telefoni vahetamist tee varukoopia.
+Ekspordi varukoopia
+{a} projekti koos fotode ja mustritega ühes failis
+{a} projekti koos fotode ja mustritega ühes failis · Pro
+Valmistan varukoopiat…
+Varukoopia salvestatud allalaadimistesse
+Varukoopiat ei õnnestunud teha
+Taasta varukoopiast
+Lisab projektid Loopkeeperi varukoopiast
+Kas taastada {a} projekt?
+Kas taastada {a} projekti?
+Need lisatakse sinu olemasolevate projektide kõrvale.
+Varukoopia taastatud
+See fail ei ole Loopkeeperi varukoopia
+See fail on Loopkeeperi varukoopiaks liiga suur
+Eemalda näidisprojektid
+Kas eemaldada näidisprojektid?
+Eemaldatakse ainult näidisprojektid. Sinu projektid jäävad alles.
+{a} näidist eemaldamiseks
+Näidised eemaldatud
+Näita tervitusekraane uuesti
+Teave
+Loonud Ravenmoor Labs
+Privaatsuspoliitika
+Privaatsus
+Tingimused
+Kontakt
+Salvestamine ebaõnnestus
+Loopkeeper Pro
+Kasutad Loopkeeper Pro'd
+Mine üle Loopkeeper Pro'le
+Proovi Loopkeeper Pro'd {a} päeva tasuta
+Piiramatult projekte, mustrilugeja, varud ja palju muud
+Piiramatult projekte, mustrilugeja, lõngavarud ja palju muud
+Ruumi igale projektile
+Piiramatult projekte
+Piiramatult loendureid ja meeldetuletusi
+PDF-mustrid reamarkeri ja märkmetega
+Kordused, seotud loendurid ja reahoiatused keeruliste mustrite jaoks
+Lõngavarud ja tööriistad
+Täielik statistika ja varukoopiad
+Vali pakett
+Aastane
+Kuine
+Eluaegne
+Parim pakkumine
+Maksa üks kord, sinu igaveseks
+Tühista igal ajal
+/ kuu
+/ aasta
+{price} / kuu
+Alusta {a}-päevast tasuta prooviperioodi
+Kuutellimus
+Tasuta {a} päeva, seejärel {price} aastas. Tühista Google Plays igal ajal enne prooviperioodi lõppu ja sinult tasu ei võeta.
+{price} kuus. Uueneb automaatselt, kuni tühistad Google Plays.
+Taasta ostud
+Halda tellimust
+Ostud töötavad Loopkeeperi Google Play versioonis
+Ava Google Play versioon, et oste taastada
+Ost ebaõnnestus. Proovi uuesti.
+Tere tulemast Loopkeeper Pro'sse!
+Tasuta paketis on {a} projekti. Pro'ga on projekte piiramatult.
+Tasuta paketis on {a} lisaloendur projekti kohta.
+Tasuta paketis on {a} meeldetuletus projekti kohta.
+Varukoopiad on osa Loopkeeper Pro'st.
+See funktsioon on osa Loopkeeper Pro'st.
+Eelvaaterežiim (testimiseks)
+Eelvaaterežiim on testimiseks sisse lülitatud.
+Kuulan…
+Mikrofon väljas
+Midagi läks valesti
+Proovi uuesti
+Lehte ei leitud
+Loendamine
+Selles brauseris pole salvestusruumi, seega muudatusi ei salvestata.
+{a} projekt koos fotode ja mustritega ühes failis
+Kudumine {a} %
+Heegeldamine {a} %
+{x} · {y}
+Lõpetatud {x}
+Sildilt, nt {a}
+nt {a} % vill
+nt Kasvata {a} silmust
+nt Rooste, {a}
+{x} ✓
+Pane tokid projekti jaoks kõrvale, et teada, mis tegelikult vaba on
+Silmused suuruse jaoks
+Vajalikud silmused
+Aktiivne
+Peamine
+Võta tagasi
+üks kord
+{a}. real
+vaba tokki
+−{a} rida
+· {a} min
+· {a} t {b} min
++ Rida
+tekk
+kampsun
+müts
+mänguasi
+kingitus
+Rida
+/ {a} · jäänud {b}
+Head ööd
+Palmikutega kampsun
+Vanaema ruutudest tekk
+Soonikmüts
+Amigurumi jänes
+Klassikaline vanaema ruut
+Lai palmikutega kampsun
+Näidisprojekt. Rista palmik iga 8. rea järel.\nLisasin varrukatele 2 cm.
+Näidisprojekt. Vaheta värvi iga 4 rea järel.\nÜhenda ruudud aassilmustega.
+Näidisprojekt. 2x2 soonik 12 cm, seejärel parempidine kude.
+Näidisprojekt. Heegelda katkematute ringidena. Märgi esimene silmus.
+Villasegu, aran-jämedus, 9 tokki
+Paks akrüül, 6 värvi
+Merino DK, 1 tokk
+Puuvill 4-ply, valge ja roosa
+Värviline triip
+Ruudud ühendatud
+Soonik (2x2)
+Kõrvad valmis
+Käed valmis
+Vaheta värvi
+Pealae kahandusring
+Kasvata ühtlaselt 6 s
+Vürts
+Teksasinine
+Helehall
+Lumivalge
+Vanaroosa
+Viigimari
+100 % akrüül
+100 % meriinovill
+100 % puuvill
+Akrüül ja vill
+Korv diivani kõrval
+2. sahtel
+Jäi kampsunist üle.
+Paks
+Merino DK
+Puuvill 4-ply
+Väga paks
+Nimetu lõng
+Iga rida, iga silmus, iga tokk — kõik sinu kudumis- ja heegeldusprojektid ühes kohas, ilma kontota, ilma reklaamideta.
+Projektiplaneerija
+Mida teha, mitu silmust alustuseks, kui pikk see tuleb
+Mida sa valmistad?
+Vannikäsn
+Nõudekäsn
+Klaasialus
+Padjapüür
+Sall
+Rätik
+Beebitekk
+Tekk
+Kohandatud suurus
+Laius (cm)
+Laius (in)
+Pikkus (cm)
+Pikkus (in)
+Silmus
+Tean oma koetihedust
+Ripskude (iga rida parempidi)
+Parempidine kude (üks rida parempidi, üks pahempidi)
+Single crochet (kinnissilmus)
+Double crochet (sammas)
+silmust alustuseks
+lõnga
+Loo {a} silmust.
+Heegelda {a} ahelsilmust, seejärel alusta 2. ahelsilmusest nõelast.
+Jätka umbes {a} rida.
+Kui pikk see tuleb?
+Seni tehtud read
+{a} rida ≈ {b} cm
+{a} rida ≈ {b} in
+Need on hinnangud keskmisele kudujale. Koo väike proovitükk ja sisesta oma koetihedus täpsete numbrite saamiseks.
+Alusta seda projekti
+Võrreldes eelm. nädalaga
+Google Playga ei saadud ühendust. Sulge Loopkeeper, ava see uuesti ja proovi veel kord.
+{price} üks kord. Ilma tellimuseta — Pro jääb sulle.
+Aastapakett · aktiivne
+Kuupakett · aktiivne
+Eluaegne pakett · aktiivne
+Muuda või tühista Google Plays
+Alusta midagi uut
+Loo projekt, et loendada ridu, mõõta aega ning hoida fotod ja märkmed koos.
+Loenda rida või käivita taimer, et seda graafikut täita
+Loo oma lõngavarud
+Hoia iga tokki koos värvi, jämeduse, värvipartii ja pikkusega — ja näe, mis on järgmiseks projektiks vaba.
+{x} võrreldes eelm. nädalaga
+{a} rida
+{a} päeva hilinenud
+1 päev hilinenud
+Ava {x}
+Tähtaeg
+Muuda fotot
+Seda ekraani ei õnnestunud laadida. Sinu projektid on turvalised.
+Tagasi avalehele
+Sisesta mõlemad silmuste arvud.
+Arvud on samad — pole midagi muuta.
+See on rohkem kui kahekordne. Jaota see kahele reale.
+Ühes reas saad kahandada kõige rohkem poole silmustest.
+See pole pilt
+Liiga suur
+Nimetu projekt
+Kinnita
+Dialoog
+Määra „{x}“
+Kas kustutada „{x}“?
+Loendur salvestatud
+Meeldetuletus lisatud
+Meeldetuletus salvestatud
+Osta eluaegne ligipääs
+Pro taastatud
+Sellel Google'i kontol varasemat ostu ei leitud
+Mustri lehekülg
+Kõik kasutusel
+Kõrvale pandud — see on rohkem, kui sul varudes on
+Lõng salvestatud
+Selles perioodis pole veel tegevust.
+Täida proovitüki andmed, et tulemusi näha.
+Täida kõik kolm arvu.
+Täida kõik kolm pikkust.
+Kopeeritud
+nt 2
+{a} selles telefonis asendatakse varukoopia versiooniga.
+Kustuta märge
+Read {x}
+7-päevane tasuta prooviperiood
+Eile
+{a} %
+Proovi näidisprojekti
+Tere, olen sinu kudumissõber!
+Lase mul Loopkeeperit tutvustada. See võtab vaid mõne sekundi.
+Alusta projekti
+Loo projekt iga töö jaoks. Sinu read, aeg, fotod ja märkmed püsivad koos.
+Ainult vaatad?
+Ava valmis näidisprojekt ja proovi kõike enne oma projekti alustamist.
+Sinu nädal ühe pilguga
+Read, käsitööaeg ja päevade seeria uuenevad töö käigus.
+Kõik ühes kohas
+Projektid, lõngavarud, käepärased kalkulaatorid ja statistika on siin all.
+Keel, teema, vibratsioon ja varukoopiad on siin. Seda tutvustust saad korrata ka seadetes.
+Loenda rida
+Puuduta <b>+ Rida</b> iga kord, kui rea lõpetad. Ring täitub, kui eesmärgile lähened.
+Eksisid?
+<b>Võta tagasi</b> taastab kõik täpselt nii, nagu oli, ka loendurid ja meeldetuletused.
+Mõõda oma aega
+Käivita taimer töö ajal, et näha, kui kaua iga projekt võtab.
+Fookusrežiim
+Suur ja lihtne loendur. Kogu ekraan muutub nupuks — ideaalne, kui lõng on käes.
+Loenda häälega
+Puuduta mikrofoni ja Loopkeeper loendab ridu sinu hääle järgi, käed jäävad lõngale.
+Mustri meeldetuletused
+Lisa meeldetuletusi nagu „kahanda iga 6 rea järel“ ja lisaloendureid korduste jaoks.
+Näita tutvustust uuesti
+Heegelda {a} ahelsilmust, seejärel alusta 3. ahelsilmusest nõelast.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Uutele tellijatele 7 päeva tasuta, seejärel {price} aastas. Uueneb automaatselt igal aastal, kuni tühistad Google Plays. Tühista enne prooviperioodi lõppu ja sinult tasu ei võeta.
+Ilma Pro'ta saad ikka kasutada kuni 3 projekti, 1 PDF-mustrit ja 5 lõnga koos ridade loenduri, taimeri ja põhitööriistadega.
+Piiramatult PDF-mustreid
+Lisa kõik oma mustrid ja kinnita töö ajal skeemi legend
+Täielikud varud ja kõik kalkulaatorid
+Jälgi iga tokki, lisaks koetiheduse, kasvatamise/kahandamise, asendamise ja paleti tööriistad
+Jaotiste vahetamiseks võid ka vasakule või paremale libistada.
+Arvutatud {a} silmuse ja {b} rea järgi 10 cm kohta, umbes {c} cm lõnga silmuse kohta, pluss 10 % varu.
+Arvutatud {a} silmuse ja {b} rea järgi 4 in kohta, umbes {c} in lõnga silmuse kohta, pluss 10 % varu.
+Jaga projektikaarti
+Valmis! Tubli töö
+Uuenda varusid lõngaga, mida see projekt kasutas:
+Uuenda varusid
+Varud uuendatud: 1 lõng
+Varud uuendatud: {a} lõnga
+Valmistan kaarti…
+Kaart salvestatud allalaadimistesse
+Tehtud Loopkeeperiga
+käsitööaeg
+Lisa kirjalik muster
+Kleebi tekst ja märgi töö käigus iga samm tehtuks.
+Kõik sammud tehtud!
+Samm {a} / {b}
+Muuda kirjalikku mustrit
+Kirjalik muster
+Kleebi mustri tekst. Igast reast saab samm, mille saad tehtuks märkida.
+Mustri nimi
+Row 1: ch 21, sc in 2nd ch from hook…
+Võta tekst minu PDF-ist
+Loen PDF-i…
+Selles PDF-is teksti ei leitud. See võib olla skaneering; proovi tekst sisestada või kleepida.
+Vali PDF
+Kleebi või sisesta esmalt muster
+Iga samm lisab ka loendurile rea
+Eelmine samm
+Samm tehtud
+Muuda teksti
+Alusta uuesti 1. sammust
+Kas alustada uuesti?
+Kõigilt sammudelt eemaldatakse märge. Ridade loendur jääb samaks.
+Alusta uuesti
+Eemalda kirjalik muster
+Tekst ja sinu edenemine eemaldatakse.
+Lisa mustri link
+Salvesta mustri veebileht või video, et seda siit avada.
+Nimi (valikuline)
+Salvesta link
+Sisesta veebiaadress, nt ravelry.com/patterns/…
+Link salvestatud
+Mustri link
+Lisa Loopkeeperisse
+Millisesse projekti lisada?
+PDF-muster
+Fotomuster
+{a} faili
+Hoia koopiat turvalises kohas, nt Google Drive'is, et saaksid selle uues telefonis taastada.
+Saada Google Drive'i või muusse rakendusse
+Vali jagamismenüüst Drive, e-post või vestlus
+Salvesta sellesse telefoni
+Läheb kausta Allalaadimised
+Viimane varukoopia: {x}
+Tee projektidest varukoopia
+Sinu viimane varukoopia on vanem kui 2 nädalat.
+Hoia koopiat Google Drive'is juhuks, kui telefon kaob või vahetad seda.
+Tee varukoopia
+Tuleta hiljem meelde
+Veerumarker: sees
+Veerumarker: väljas
+Lohista veerumarker silmusele, mida teed
+Veerumarker peidetud
+Filtreeri sildi järgi
+Silmuste juhend
+Kudumise ja heegeldamise alused samm-sammult, videotega
+Vaata videot
+kudumise õpetus
+heegeldamise õpetus
+Pika otsaga loomine
+Parempidine silmus (k)
+Pahempidine silmus (p)
+Kaks parempidi kokku (k2tog)
+Tõsta, tõsta, koo (ssk)
+Õhksilmus (yo)
+Mahakudumine
+Libisev sõlm
+Ahelsilmus (ch)
+Aassilmus (sl st)
+Single crochet (sc)
+Half double crochet (hdc)
+Double crochet (dc)
+Võluring
+Single crochet'i kahandus (sc2tog)
+Tee vardale libisev sõlm, jättes otsa umbes 3 korda töö laiuse pikkuseks.
+Hoia otsa üle pöidla ja töölõnga üle nimetissõrme.
+Mine alt pöidlaaasa, haara lõng sõrmelt ja tõmba läbi.
+Lase pöidlaaas lahti ja pinguta õrnalt. Korda iga silmuse jaoks.
+Lõng töö taga, pista parem varras esimesse silmusesse eest taha.
+Keera lõng ümber parema varda vastupäeva.
+Tõmba uus aas läbi ja libista vana silmus vasakult vardalt maha.
+Lõng töö ees, pista parem varras esimesse silmusesse tagant ette.
+Lükka uus aas tagasi läbi ja libista vana silmus vasakult vardalt maha.
+Pista parem varras parempidi kahte järgmisse silmusesse korraga.
+Koo need kokku nagu ühe silmuse. See kahandus kaldub paremale.
+Tõsta kaks silmust parempidi ükshaaval paremale vardale.
+Pista vasak varras mõlema esiküljesse ja koo need kokku. See kahandus kaldub vasakule.
+Too lõng varraste vahelt ette.
+Koo järgmine silmus. Lõng läheb üle varda ja teeb uue silmuse väikese auguga.
+Koo kaks silmust.
+Tõsta esimene silmus üle teise ja vardalt maha.
+Koo veel üks silmus ja korda. Lõpus lõika lõng ja tõmba see läbi viimase silmuse.
+Tee aas nii, et ots ristuks üle töölõnga.
+Tõmba töölõng nõelaga läbi aasa ja pinguta.
+Aas nõelal, keera lõng ümber nõela.
+Tõmba see läbi nõelal oleva aasa. See on üks ahelsilmus.
+Pista nõel silmusesse.
+Keera lõng ümber ja tõmba ühe liigutusega läbi silmuse ja nõelal oleva aasa.
+Pista nõel silmusesse, keera lõng ümber ja tõmba aas välja (nõelal 2 aasa).
+Keera lõng ümber ja tõmba läbi mõlema aasa.
+Keera lõng ümber, pista nõel silmusesse, keera lõng ümber ja tõmba aas välja (nõelal 3 aasa).
+Keera lõng ümber ja tõmba läbi kõigi 3 aasa.
+Keera lõng ümber ja tõmba läbi 2 aasa.
+Keera lõng ümber ja tõmba läbi viimase 2 aasa.
+Keera lõng kaks korda ümber kahe sõrme, et teha ring.
+Pista nõel ringi alt läbi, tõmba aas välja ja heegelda 1 ahelsilmus.
+Heegelda silmused ringi sisse, seejärel tõmba otsast, et ring sulgeda.
+Pista nõel järgmisse silmusesse ja tõmba aas välja.
+Pista nõel ülejärgmisse silmusesse ja tõmba veel üks aas välja (nõelal 3 aasa).
+Libista jaotiste vahel
+Hele või tume
+Vali hele või tume välimus või järgi telefoni seadet.
+Hoia varukoopiat
+Saada oma projektide koopia ühe puudutusega Google Drive'i.
+Loenda puldiga
+Bluetoothi lehepööraja või kaamerapult saab samuti ridu loendada: edasi lisab rea, tagasi võtab selle tagasi.
+Jaga ja lõpeta
+Selles menüüs märgi projekt lõpetatuks, uuenda varusid ja jaga projektikaarti.
+Kirjalikud mustrid
+Kleebi kirjalik muster ja märgi iga samm tehtuks. Ridade loendur võib kaasa käia.
+Mustrite lingid
+Salvesta veebilehed ja videod, mida jälgid. Linki või PDF-i saad Loopkeeperisse jagada ka igast rakendusest.
+PDF- ja fotomustrid
+Mustrilugejas järgib marker sinu ridu. Skeemide jaoks lülita ⋯ menüüs sisse veerumarker.
+Unustasid, kuidas mingi silmus käib? Samm-sammuline abi koos videoga igaühe kohta.
+Puuduta silti, et näha ainult neid projekte.
+Uut Loopkeeperis
+Siin on, mis on uut sinu viimasest külastusest.
+Loendamine helitugevuse nuppudega
+Helitugevus üles lisab rea, alla võtab tagasi, kui loendad
+Ridade loendur teavitustes
+Lisa ridu teavitusest ja lukustuskuvalt
+Avakuva vidin: hoia sõrme avakuval, vali Vidinad ja lisa Loopkeeper.
+Luba Loopkeeperi teavitused telefoni seadetes
+Ava Loopkeeper, et loendamist alustada
+Ridade loendur
+Vidin ja teavitused
+Lisa Loopkeeperi vidin avakuvale või lülita seadetes sisse ridade loendur teavitustes.
+Vajuta helitugevus üles, et lisada rida, ja alla, et tagasi võtta, ekraanile vaatamata.
+peida otsad
+nõelast
+lõpuni
+parempidi
+pahempidi
+kogu rea ulatuses
+kogu ringi ulatuses
+pööra
+korda
+igasse
+järgmisse
+ühenda
+iga
+ja
+kõik
+ringid
+silmus
+tee
+esimene
+viimane
+sama
+kuni
+ülejäänud
+sisse
+sees
+alates
+koos
+veel
+Kinnita ja lõika
+kuni
+Mustritõlkija
+Loe ingliskeelseid mustreid oma keeles
+Kleebi inglise keeles kirjutatud muster. Lühendid nagu k2tog, yo või sc ning sagedased sõnad muudetakse sinu keelde, rida-realt.
+Järgi seda samm-sammult
+Teistest keeltest mustreid, skeeme ja fotosid ei saa tõlkida. Kontrolli silmuste arvu alati originaalist.
+Näita minu keeles
+Muster on näidatud sinu keeles
+Näidatakse originaalmustrit
+Sinu tempoga lõpetad umbes {x}.
+Et lõpetada {x}: umbes {a} rida päevas.
+Sinu {a}. aasta lõngaga
+Aasta silmuseid, ridu ja hubaseid õhtuid.
+rida sel aastal
+tundi käsitööd
+päeva lõng käes
+Pikim seeria: {a} päeva
+alustatud projekti
+Sinu lemmikprojekt
+{a} rida sel aastal
+Viljakaim kuu
+Kudumine või heegeldamine?
+Jaga minu aastat
+Sel aastal oled veel vähe teinud. Loenda mõni rida ja tule tagasi!
+Sinu aasta ridades, tundides ja projektides, jagamiseks valmis
+Vaata oma aastat ja jaga
+Millal valmis saab?
+Loopkeeper hindab sinu tempo järgi lõpukuupäeva ja ütleb, mitu rida päevas on vaja, et tähtajaks valmis saada.
+Loe ingliskeelseid mustreid oma keeles. Kleebi muster ja iga lühend selgitatakse.
+Sinu aasta lõngaga
+Vaata oma aastat ridades, tundides ja projektides ning jaga seda.
+Muudab ingliskeelsed lühendid sinu keelde. Algne rida jääb alla.
+Peida
+Koputusega loendamine
+Koputa kaks korda lauale või telefonile, et rida lisada
+Kerge koputus
+Tavaline
+Tugev koputus
+Proovi: pane telefon maha ja koputa selle kõrval kaks korda
+Tuvastatud koputusi: {a}
+Selle telefoni liikumisandur ei saada andmeid, seega koputamine siin ei tööta.
+Koputusega loendamine on väljas
+Lülita sisse, pane telefon maha ja koputa kaks korda lauale, et rida lisada. Ilma ekraani puudutamata ja rääkimata.
+Kas lõngast jätkub?
+Kaalu tokk ja saa teada, millisel real see otsa saab
+Kaalu tokk
+Toki kaal ({x})
+Real
+Kaalu uuesti mõne rea pärast
+Sinu projekt
+Ridu kogu projektis
+Varutokid
+Ühe toki kaal ({x})
+Kaalu ainult tokki, mitte kudumit. Pane töö kaalu kõrvale, et see ei tõmbaks. Mida rohkem ridu kaalumiste vahel, seda täpsem tulemus.
+Kaalu tokki kaks korda, mõne rea tagant, et tulemust näha.
+Teine kaalumine peab olema kergem ja hilisemal real.
+Umbes {a} {x} lõnga rea kohta
+Lõngast jätkub
+Üle jääb umbes {a} {x}.
+rida, kus lõng otsa saab
+tokki veel osta
+Sul on vaja veel umbes {a} {x} lõnga.
+Kaalu tokki kaks korda mõne rea tagant. Loopkeeper ütleb, millisel real see otsa saab ja mitu tokki osta.
+Mustri suuruse muutmine
+Kirjuta kogu muster ümber oma koetiheduse järgi
+Sinu koetihedus erineb mustrist? Kleebi muster ja iga silmuste ja ridade arv kirjutatakse ümber sinu koetiheduse järgi.
+Muster: read {a} cm
+Muster: read {a} in
+Sina: read {a} cm
+Sina: read {a} in
+Paaris või paaritu, nagu mustris
+Korduse kordne
+Silmuste kordus
+Pluss lisasilmused
+Muudetakse arve nagu „88 sts“, „CO 88“ ja „20 rows“. Mõõdud, reanumbrid, väikesed arvud ja arvud juhistes (nt k20) jäävad samaks, seega kontrolli kujundamist ja kordusi ise.
+Täida mõlemad koetihedused.
+Muudetud arve: {a}
+Muudetavaid silmuste või ridade arve ei leitud.
+Teistsugune koetihedus kui mustris? Kleebi see ja iga silmuste ja ridade arv kirjutatakse sinu eest ümber.
+Loenda ekraani puudutamata
+Koputa kaks korda lauale, ütle „edasi“ või vajuta helitugevuse nuppu. Käed jäävad lõngale.
+Iga muster — sinu jaoks kohandatud
+Loe ingliskeelseid mustreid oma keeles, kirjuta need oma koetiheduse järgi ümber ja saa teada, kas lõngast jätkub.
+Siin on näide: kaalutud 20. real ja uuesti 60. real. Ülejäänu arvutab Loopkeeper.
+Iga muudetud arv on esile tõstetud, kõrval mustri arv.
+Kleebi ingliskeelne muster ja loe seda oma keeles, rida-realt.
+Kõik valmis!
+Seda tutvustust saad seadetes igal ajal uuesti vaadata. Head kudumist!
+Sinu edenemine ajas
+Vaata ridu ja käsitööaega nädala, kuu või aasta kaupa.
+Käteta loendamine
+Koputa kaks korda lauale, puuduta mikrofoni või kasuta helitugevuse nuppe. Käed jäävad lõngale.
+Siin on kõik, mida Loopkeeper oskab, vähem kui minutiga.
+Read, aeg, fotod ja märkmed iga töö jaoks
+Read, käsitööaeg ja päevade seeria
+Või järgi telefoni seadet
+Vasakule või paremale, ükskõik kus rakenduses
+Pärast iga rida puuduta + Rida. Vaata, ühe teen sinu eest.
+Taastab täpselt loendurid ja meeldetuletused
+„Kahanda iga 6 rea järel“ ja korduste loendurid
+Saa teada, kui kaua iga projekt võtab
+Kogu ekraan muutub üheks suureks nupuks
+Käed jäävad lõngale. Vali, mis sulle sobib:
+Koputa kaks korda lauale
+Ütle „edasi“ või „tagasi“
+Helitugevuse nupud
+Üles lisab rea, alla võtab tagasi
+Bluetoothi pult
+Sobib ka lehepööraja või kaamerapult
+Loenda avakuvalt või lukustuskuvalt
+Märgi lõpetatuks ja uuenda varusid
+Projektikaart
+Jaga ilusat kaarti oma tööst
+Sinu mustrid
+Igat tüüpi mustrid, sinu koht alati märgitud.
+Märgi iga samm töö käigus tehtuks
+Ingliskeelsed lühendid sinu keeles
+Marker järgib sinu ridu
+Salvesta lehti ja videoid või jaga igast rakendusest
+Iga sinu tokk ja kui palju sellest alles on
+Jätka, mõni rida päevas
+33 keelt
+Muuda igal ajal seadetes
+Privaatne
+Kõik jääb sinu telefoni
+Skeem fotost
+Muuda iga pilt silmuste skeemiks
+Amigurumi looja
+Mustrid ringhaaval pallidele, ringidele ja torudele
+Mõõtude märkmik
+Lähedaste mõõdud ja suurustabelid
+Laius silmustes:
+Värvide arv:
+Ristpiste
+{a} silmust
+{a} silmust lai × {b} rida
+Salvesta skeem
+Lisa projekti
+1. rida on all. Kudumisskeemide parempoolseid ridu loe paremalt vasakule. Kõige paremini sobivad lihtsad selgete kujunditega pildid.
+Valmistan skeemi…
+Fotot ei õnnestunud lugeda
+Pall
+Lame ring
+Toru
+Läbimõõt ({x})
+Pikkus ({x})
+Sinu kinnissilmuste koetihedus (parim on väike ringselt heegeldatud proov):
+{a} ringi, kuni {b} silmust
+Täida suurus ja koetihedus.
+sc = kinnissilmus, inc = 2 sc samasse silmusesse, dec = 2 sc kokku. Heegelda spiraalina ühendamata; marker aitab.
+Lisa inimene
+Muuda mõõte
+Mõõdud
+Keegi
+Pea
+Pea ({x})
+Kael
+Kael ({x})
+Rind
+Rind ({x})
+Talje
+Talje ({x})
+Puusad
+Puusad ({x})
+Käe pikkus
+Käe pikkus ({x})
+Käsi
+Käsi ({x})
+Jala pikkus
+Jala pikkus ({x})
+Pikkus ({x})
+Kingasuurus
+Kingasuurus (EU)
+Salvesta nende inimeste pea-, rinna- ja jalamõõdud, kellele kood. Kingituse tegemisel ei pea enam arvama.
+Suurustabelid
+Mütsid
+Kampsunid
+Sokid
+Suurus
+Naised ({x})
+Mehed ({x})
+Enneaegne
+Vastsündinu
+Beebi, 3–6 k
+Beebi, 6–12 k
+Väikelaps
+Laps
+Teismeline
+Naine
+Mees
+Koo mütsid 2,5–5 cm (1–2 in) väiksemad kui pea ümbermõõt, et need hästi istuksid.
+Keha rinnaümbermõõt. Lisa avarust: umbes 5–10 cm (2–4 in) klassikalise lõike jaoks, rohkem vaba jaoks.
+Koo sokid umbes 10 % jalast kitsamad, et need maha ei libiseks.
+Edenemise video
+Muuda fotod lühikeseks videoks või kollaažiks jagamiseks
+Salvesta video
+Salvesta kollaaž
+Salvestan videot…
+Videot ei õnnestunud luua. Proovi kollaaži.
+Salvestatud allalaadimistesse
+Määra päeva eesmärk
+Mõni rida päevas kogub palju. Kogu teel märke.
+Määra eesmärk
+Tänane eesmärk
+Päeva eesmärk saavutatud!
+{a} / {b} rida
+{a} rida täna
+Päeva eesmärk
+Mitu rida soovid iga päev kududa või heegeldada?
+Väljas
+Või sisesta oma
+Päeva meeldetuletus
+Õrn meeldetuletus lõng kätte võtta
+Meeldetuletuse aeg
+Aeg lõnga jaoks? 🧶
+Mõni rida täna hoiab sinu seeria alles.
+Luba teavitused telefoni seadetes, et meeldetuletusi saada
+Uuenda Loopkeeper Google Playst, et meeldetuletusi saada
+Päeva eesmärk ja meeldetuletus
+Read päevas ja õrn meeldetuletus
+Märgid
+Saavutatud verstapostid ja mis edasi
+Saadud {a} / {b}
+Uus märk!
+Esimene rida
+Loenda esimene rida
+Soojendus
+Ridade jooksja
+Ridade legend
+Loenda {a} rida
+Esimene valmis
+Lõpeta projekt
+Looja
+Meister
+Lõpeta {a} projekti
+Hästi kasutatud aeg
+Pühendunud
+Tee {a} t käsitööd
+Hoos
+Peatamatu
+Tee käsitööd {a} päeva järjest
+Eesmärgi saavutaja
+Eesmärgi ületaja
+Saavuta päeva eesmärk
+Saavuta päeva eesmärk {a} korda
+Näita ette
+Lisa projektile foto
+Reeglite järgi
+Lisa projektile muster
+Lõngakoguja
+Lisa varudesse {a} lõnga
+Kasv
+Tõlgi ingliskeelseid mustreid, kohanda neid oma koetihedusele, muuda fotod skeemideks ja loo amigurumi mustreid sekunditega.
+Hoia lõng liikumas
+Määra päeva eesmärk, kogu märke, saa õrn meeldetuletus ja muuda edenemisfotod videoks.
+Tasuta mustrid
+Lihtsad mustrid, alusta juba täna
+Lihtsad mustrid, alusta juba täna. Igaühest saab projekt, mida saad samm-sammult jälgida.
+Sirvi tasuta mustreid
+Algajale
+Lihtne
+Tasuta Loopkeeperi muster. Valmista, kingi, müü, mida teed.
+Projekt loodud. Head meisterdamist!
+Umbes {a} × {b} cm
+Sobib 54–58 cm peale
+Ümbermõõt umbes {a} cm, kõrgus {b} cm
+Läbimõõt umbes {a} cm
+Ripskoes sall
+Ainult parempidised silmused. Suurepärane esimene projekt.
+Riisikoes lapp
+Pehme, teraline tekstuur parem- ja pahempidistest silmustest.
+Soonikmüts
+Kootud ringselt lihtsa pealaega.
+Paks kaelasoojendaja
+Kiire ja soe kaelasoojendaja paksust lõngast.
+Klassikaline vanaema ruut
+Üks klaasialuseks või palju tekiks.
+Kinnissilmustest lapp
+Kinnissilmuste read ja mitte midagi muud.
+Keerdpeapael
+Soonikpeapael keerdega ees.
+Amigurumi pall
+Täidetud pall, heegeldatud spiraalina. Suurepärane mänguasjadeks.
+Skaneeri silt
+Pildista lõnga silti ja me täidame andmed
+Loen silti…
+Täidetud sildi järgi. Kontrolli enne salvestamist andmeid.
+Silti ei õnnestunud lugeda. Proovi teravamat fotot heas valguses.
+Uuenda Loopkeeper Google Playst, et silte skaneerida
+Valmis, järgmine samm
+Loo {a} s pika otsaga meetodil.
+1. rida: koo kogu rida parempidi ({a} s).
+Korda 1. rida, kuni sall on umbes {a} cm.
+Koo kõik silmused lõdvalt parempidi maha.
+Peida otsad. Soovi korral lisa mõlemasse otsa narmad.
+Loo {a} s.
+1. rida: *1 parempidi, 1 pahempidi* korda kuni viimase silmuseni, 1 parempidi.
+Korda 1. rida, kuni lapp on umbes {a} cm kõrge.
+Koo mustri järgi maha ja peida otsad.
+Loo {a} s {b} cm ringvarrastele. Pane marker ja ühenda ringiks keerdu ajamata.
+1. ring: *2 parempidi, 2 pahempidi* kogu ringi ulatuses. Korda seda ringi, kuni äär on {a} cm.
+Koo iga ring parempidi, kuni müts on loomise äärest {a} cm.
+Pealae {a}. ring: *{b} parempidi, k2tog* kogu ringi ulatuses ({c} s). Koo järgmine ring parempidi.
+Pealae {a}. ring: *{b} parempidi, k2tog* kogu ringi ulatuses ({c} s).
+Pealae {a}. ring: k2tog kogu ringi ulatuses ({b} s). Kui silmused jäävad kitsaks, mine üle sukavarrastele.
+Lõika lõng, tõmba see läbi ülejäänud {a} silmuse, tõmba tugevalt kokku ja peida otsad.
+1. ring: *2 parempidi, 2 pahempidi* kogu ringi ulatuses. Korda seda ringi veel {a} korda.
+Koo iga ring parempidi, kuni kaelasoojendaja on {a} cm.
+Järgmine ring: *2 parempidi, 2 pahempidi* kogu ringi ulatuses. Korda seda ringi veel {a} korda.
+Koo mustri järgi lõdvalt maha ja peida otsad.
+Tee võluring.
+1. ring: 3 ahelsilmust (loeb 1 dc-na), 2 dc ringi, *2 ahelsilmust, 3 dc ringi* 3 korda, 2 ahelsilmust, ühenda aassilmusega 3 ahelsilmuse tippu (12 dc).
+2. ring: aassilmustega nurgavaheni, (3 ahelsilmust, 2 dc, 2 ahelsilmust, 3 dc) samasse vahesse, *1 ahelsilmus, (3 dc, 2 ahelsilmust, 3 dc) järgmisse nurka* 3 korda, 1 ahelsilmus, ühenda (24 dc).
+3. ring: aassilmustega nurgavaheni, (3 ahelsilmust, 2 dc, 2 ahelsilmust, 3 dc) samasse vahesse, *1 ahelsilmus, 3 dc järgmisse 1 ahelsilmuse vahesse, 1 ahelsilmus, (3 dc, 2 ahelsilmust, 3 dc) järgmisse nurka* 3 korda, 1 ahelsilmus, 3 dc järgmisse 1 ahelsilmuse vahesse, 1 ahelsilmus, ühenda (36 dc).
+4. ring: heegelda nagu 3. ring, 3 dc igasse 1 ahelsilmuse vahesse külgedel (48 dc).
+{a}. ring: heegelda nagu 4. ring ({b} dc).
+Lõika, kinnita ja peida otsad.
+{a} ahelsilmust.
+1. rida: sc 2. ahelsilmusesse nõelast ja igasse ahelsilmusesse lõpuni ({a} sc).
+2. rida: 1 ahelsilmus, pööra, sc igasse silmusesse lõpuni ({a} sc).
+Korda 2. rida, kuni lapp on umbes {a} cm kõrge.
+Ääris: 1 ahelsilmus, ühtlaselt sc ümber lapi, 3 sc igasse nurka. Ühenda aassilmusega.
+1. rida: hdc 3. ahelsilmusesse nõelast ja igasse ahelsilmusesse lõpuni ({a} hdc).
+2. rida: 2 ahelsilmust, pööra, hdc iga silmuse tagumisse aasa lõpuni ({a} hdc).
+Korda 2. rida, kuni pael on umbes {a} cm või ümbritseb pead tihedalt.
+Murra pael pikuti pooleks, seejärel pista lühikesed otsad teineteisest läbi, et tekiks keerd.
+Õmble otsad läbi kõigi kihtide kokku, pööra paremale poole ja peida otsad.
+{a} p
+võluringi
+et tekiks ring
+võluring
+ring
+Hinda Loopkeeperit
+Kiire hinnang aitab teistel kudujatel meid leida

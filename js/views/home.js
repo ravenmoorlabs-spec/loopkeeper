@@ -110,7 +110,7 @@ export async function renderHome(root) {
     const max = Math.max(1, ...vals);
     $('#bars', root).innerHTML = wk.days.map((d, i) => {
       const [y, m, dd] = d.key.split('-').map(Number);
-      const label = new Date(y, m - 1, dd).toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2);
+      const label = (d0 => /^(ar|he|fa)/.test(locale()) ? d0.toLocaleDateString(locale(), { weekday: 'narrow' }) : d0.toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2))(new Date(y, m - 1, dd));
       const v = vals[i], h = Math.round(v / max * 100);
       const txt = metric === 'r' ? v : (v ? fmtShort(v) : '');
       return `<div class="bar ${i === 6 ? 'today' : ''}" title="${label}: ${metric === 'r' ? v + ' rows' : fmtDuration(v)}">

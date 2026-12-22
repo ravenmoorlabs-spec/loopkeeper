@@ -89,7 +89,7 @@ addEventListener('touchend', () => {
   const v = (x1 - x0) / Math.max(16, t1 - t0);                    // px/ms, son birkaç kareden
   const dir = Math.abs(v) > 0.35 ? Math.sign(v) : Math.sign(dx);
   const go = (Math.abs(dx) > innerWidth * 0.22 || (Math.abs(dx) > 30 && Math.abs(v) > 0.35)) && dir === Math.sign(dx)
-    ? (dx > 0 ? tg.prev : tg.next) : null;
+    ? ((dx > 0) !== (document.documentElement.dir === 'rtl') ? tg.prev : tg.next) : null;
   if (!go) { springBack(tg.el); return; }
   if (reduce.matches) { clear(tg.el); go(); return; }
 

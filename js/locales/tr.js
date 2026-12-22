@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Sayfa ve videoları kaydet ya da her uygulamadan paylaş",
  "Every ball of yarn you own, with what’s left": "Sahip olduğun her yumak ve kalan miktar",
  "Keep it going, a few rows a day": "Günde birkaç sırayla seriyi sürdür",
- "25 languages": "25 dil",
+ "33 languages": "33 dil",
  "Change it any time in Settings": "Ayarlar’dan istediğin zaman değiştir",
  "Private": "Gizli",
  "Everything stays on your phone": "Her şey telefonunda kalır",

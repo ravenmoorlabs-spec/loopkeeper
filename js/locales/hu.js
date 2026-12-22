@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Ments oldalakat és videókat, vagy ossz meg bármelyik alkalmazásból",
  "Every ball of yarn you own, with what’s left": "Minden gombolyagod, azzal, ami még megmaradt",
  "Keep it going, a few rows a day": "Tartsd a lendületet, napi néhány sorral",
- "25 languages": "25 nyelv",
+ "33 languages": "33 nyelv",
  "Change it any time in Settings": "Bármikor módosíthatod a Beállításokban",
  "Private": "Privát",
  "Everything stays on your phone": "Minden a telefonodon marad",

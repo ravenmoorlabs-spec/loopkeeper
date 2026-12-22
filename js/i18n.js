@@ -11,9 +11,11 @@ export const LANGS = [
   ['pl', 'Polski', 'pl-PL'], ['ru', 'Русский', 'ru-RU'], ['uk', 'Українська', 'uk-UA'], ['cs', 'Čeština', 'cs-CZ'],
   ['sv', 'Svenska', 'sv-SE'], ['da', 'Dansk', 'da-DK'], ['nb', 'Norsk', 'nb-NO'], ['fi', 'Suomi', 'fi-FI'],
   ['ja', '日本語', 'ja-JP'], ['ko', '한국어', 'ko-KR'], ['zh', '简体中文', 'zh-CN'], ['id', 'Bahasa Indonesia', 'id-ID'],
-  ['vi', 'Tiếng Việt', 'vi-VN'], ['th', 'ไทย', 'th-TH'], ['ro', 'Română', 'ro-RO'], ['hu', 'Magyar', 'hu-HU'], ['el', 'Ελληνικά', 'el-GR']
+  ['ar', 'العربية', 'ar-SA'], ['vi', 'Tiếng Việt', 'vi-VN'], ['th', 'ไทย', 'th-TH'], ['ro', 'Română', 'ro-RO'], ['hu', 'Magyar', 'hu-HU'], ['el', 'Ελληνικά', 'el-GR'],
+  ['sk', 'Slovenčina', 'sk-SK'], ['hr', 'Hrvatski', 'hr-HR'], ['bg', 'Български', 'bg-BG'], ['sl', 'Slovenščina', 'sl-SI'], ['lt', 'Lietuvių', 'lt-LT'], ['lv', 'Latviešu', 'lv-LV'], ['et', 'Eesti', 'et-EE']
 ];
 
+export const RTL = new Set(['ar', 'he', 'fa']);
 let dict = en, current = 'en';
 
 // Cihaz dilini desteklenenlerle eşleştir
@@ -34,6 +36,7 @@ export async function initI18n() {
     try { dict = (await import(`./locales/${want}.js`)).default; } catch (e) { dict = en; current = 'en'; }
   }
   document.documentElement.lang = current;
+  document.documentElement.dir = RTL.has(current) ? 'rtl' : 'ltr';
   // Sesli komut kelimeleri: İngilizce her zaman çalışır, seçili dilin kelimeleri eklenir
   const words = k => [...new Set(`${en[k]},${dict[k] || ''}`.split(',').map(w => w.trim().toLowerCase()).filter(Boolean))];
   setVoiceWords({ next: words('voice.next'), back: words('voice.back'), undo: words('voice.undo') });
@@ -54,10 +57,11 @@ export function tn(key, n, vars = {}) {
   return t(k, { n: fmtNum(n), ...vars });
 }
 export const lang = (speech = false) => speech ? (LANGS.find(x => x[0] === current)?.[2] || 'en-US') : current;
-export const fmtNum = n => Number(n).toLocaleString(current);
+const NL = () => (RTL.has(current) ? current + '-u-nu-latn' : current);   // RTL dillerde de 0-9 rakamları
+export const fmtNum = n => Number(n).toLocaleString(NL());
 // 38 → "%38" (tr), "38 %" (de), "38%" (en)
-export const fmtPct = (n, sign = false) => { try { return new Intl.NumberFormat(current, { style: 'percent', maximumFractionDigits: 0, signDisplay: sign ? 'always' : 'auto' }).format(n / 100).replace('-', '−'); } catch (e) { return (sign && n > 0 ? '+' : '') + n + '%'; } };
-export const locale = () => (current === 'zh' ? 'zh-CN' : current === 'nb' ? 'nb-NO' : current);
+export const fmtPct = (n, sign = false) => { try { return new Intl.NumberFormat(NL(), { style: 'percent', maximumFractionDigits: 0, signDisplay: sign ? 'always' : 'auto' }).format(n / 100).replace('-', '−'); } catch (e) { return (sign && n > 0 ? '+' : '') + n + '%'; } };
+export const locale = () => (current === 'zh' ? 'zh-CN' : current === 'nb' ? 'nb-NO' : RTL.has(current) ? current + '-u-nu-latn' : current);
 // İngilizce metnin seçili dildeki karşılığı (yoksa kendisi) — arama gibi yerlerde kullanılır
 export const td = s => tr(s) ?? s;
 

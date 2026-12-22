@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "保存网页和视频，或从任意应用分享",
  "Every ball of yarn you own, with what’s left": "你拥有的每团线及剩余量",
  "Keep it going, a few rows a day": "每天几行，保持连续",
- "25 languages": "25 种语言",
+ "33 languages": "33 种语言",
  "Change it any time in Settings": "随时在设置中更改",
  "Private": "私密",
  "Everything stays on your phone": "一切都保存在你的手机上",

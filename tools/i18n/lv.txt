@@ -1,0 +1,1415 @@
+Aizvērt
+Rinda
+Pievienot rindu
+−1 rinda
+Atsaukt
+no {goal}
+Tālāk
+{row}. rinda
+Fokusa režīms
+Pieskarieties jebkur, lai saskaitītu rindu
+Fokuss
+Skaitīšana ar balsi
+Klausos — sakiet “tālāk”, “atpakaļ” vai “atsaukt”
+Atļaujiet piekļuvi mikrofonam, lai skaitītu ar balsi
+Skaitīšanai ar balsi vajag Google Chrome Android ierīcē
+tālāk, nākamā, plus, rinda, pievieno, augšup, skaiti, jā, gatavs, viens
+atpakaļ, mīnus, lejup, iepriekšējā, noņem
+atsaukt, ups, atcelt
+Sākums
+Projekti
+Krājumi
+Rīki
+Statistika
+Iestatījumi
+Atpakaļ
+Atcelt
+Saglabāt
+Saglabāt izmaiņas
+Saglabāts
+Saglabā…
+Saglabājas automātiski
+Dzēst
+Noņemt
+Pārdēvēt
+Rediģēt
+Pievienot
+Gatavs
+Turpināt
+Tālāk
+Izlaist
+Atvērt
+Aizvērt
+Kopēt
+Meklēt
+Vairāk
+Mazāk
+Iestatīt
+Atiestatīt
+Atjaunot
+Notīrīt
+Neobligāti
+Nav
+Visi
+Šodien
+Tikko
+Kopā
+Sāksim
+Sāciet šodien
+Atpakaļ uz lietotni
+Atpakaļ uz projektiem
+Atpakaļ uz krājumiem
+Atpakaļ uz rīkiem
+Citas darbības
+Paslēpt padomu
+Mainīt izkārtojumu
+Katrs projekts — rūpīgi saglabāts
+Sekojiet rindām, laikam, fotoattēliem un piezīmēm visam, kas uz tamboradatas vai adāmadatām.
+Katra rinda saskaitīta
+Viena liela poga skaita rindas un valdziņus. Kļūdījāties? Atsauciet ar vienu pieskārienu.
+Raksti, kas atceras jūsu vietā
+Atkārtojumu skaitītāji un rindu atgādinājumi precīzi pasaka, kad pielikt, noņemt vai mainīt krāsu.
+Fotoattēli, piezīmes, laiks un progress katram darinājumam — privāti saglabāti jūsu tālrunī.
+Bez konta, bez izsekošanas, bez reklāmām
+{a}. slaids no {b}
+Labrīt
+Labdien
+Labvakar
+Ielādē projektus…
+Drīzumā
+Nesen pabeigti
+Rindas šonedēļ
+Laiks šonedēļ
+Dienu sērija
+{a} % salīdzinot ar iepr. ned.
+Aktīvs {a} no pēdējām {b} dienām
+Termiņš {x}
+Termiņš pēc {a} dienām
+Termiņš pēc {a} dienām · {b} % gatavs
+Termiņš šodien
+Termiņš rīt
+Nokavēts
+Pēdējoreiz strādāts
+Sāciet savu pirmo projektu
+Glabājiet katru iesākto darbu, gatavu darinājumu un ideju
+Jauns projekts
+Izveidot projektu
+Rediģēt projektu
+Projekts
+Projekta nosaukums *
+Piešķiriet projektam nosaukumu.
+Projekts nav atrasts
+Iespējams, tas ir izdzēsts.
+Projekts izveidots
+Projekts izdzēsts
+Projekts dublēts
+Izmaiņas saglabātas
+Projekta darbības
+Projekta sadaļas
+Projekta piezīmes
+Projekta fotoattēls
+Dublēt
+Atzīmēt kā pabeigtu
+Atzīmēt kā procesā
+Atzīmēts kā procesā
+Gatavs! Malacis 🎉
+Dzēst projektu
+Dzēst šo projektu?
+“{x}”, tā skaitītājs, fotoattēli un piezīmes tiks neatgriezeniski noņemti.
+To nevar atsaukt.
+Meklēt projektus
+Meklējiet nosaukumu, dziju, birku…
+Kārtot projektus
+Kārtot pēc
+Nesen strādāts
+Nesen pievienots
+Jaunākie vispirms
+Nosaukums (A–Ž)
+Filtrēt pēc statusa
+Statuss
+Plānots
+Procesā
+Apturēts
+Pabeigts
+Nav sākts
+Tehnika
+Adīšana
+Tamborēšana
+Veids
+Plakans (rindas)
+Aplī
+Tamboradata
+Adāmadatas
+Dzija
+Raksts
+Raksta nosaukums vai autors
+Birkas
+Atdaliet birkas ar komatiem.
+dāvana, sega, ziema
+Termiņš
+Sākts
+Vāks
+Pievienot vāka fotoattēlu
+piem. Svētdienas jaka
+Rindu mērķis
+Iestatīt mērķi
+{a}. rinda
+{a}. rinda no {b}
+{x} · {a}. rinda no {b}
+{x} · {a}. rinda
+{a} projekti · {b} procesā
+pirms {a} h
+pirms {a} dienām
+{x} · pirms {a} h
+{x} · Tikko
+Tamboradata {a} mm
+Adāmadatas {a} mm
+Apļa adatas {a} mm
+Skaitītājs
+Piezīmes
+Fotoattēli
+Sīkāk
+Rindas
+Valdziņi
+Laiks
+Taimeris
+Palaist taimeri
+Apturēt taimeri
+Taimeris darbojas
+Sesija saglabāta
+Pievienot vienu valdziņu
+Noņemt vienu valdziņu
+Pievienot rindu
+Noņemt rindu
+Iestatīt rindu skaitu
+Atiestatīt rindas uz {a}?
+Atiestatīt uz {a}
+Saistītie skaitītāji arī tiek atiestatīti. Jūs joprojām varat atsaukt.
+Jūs joprojām varat atsaukt.
+Skaitītājs atiestatīts
+Mērķis sasniegts
+kopējais laiks
+Raksta palīgi
+Padariet sarežģītus rakstus vienkāršus.
+<b>Padariet sarežģītus rakstus vienkāršus.</b> Pievienojiet <b>skaitītāju</b> atkārtojumiem vai daļām (piem., “Ausis gatavas”) vai <b>atgādinājumu</b>, piem., “Pielikt ik pēc 6 rindām” — mēs atzīmēsim pareizo rindu.
+Pieskarieties <b>+ Rinda</b> katru reizi, kad pabeidzat rindu. Kļūdījāties? <b>Atsaukt</b> visu atjauno.
+Pievienot skaitītāju
+Pievienot atgādinājumu
+Jauns skaitītājs
+Rediģēt skaitītāju
+Dzēst skaitītāju
+Šis skaitītājs tiks noņemts.
+Skaitītājs pievienots
+Nosaukums
+piem. Raksta atkārtojums, Ausis gatavas
+Skaitīt augšup
+Atkārtojums
+Daļas
+Atkārtojuma garums (rindas)
+Cik daļu (piem. 2 ausis)
+Mērķis (neobligāti)
+Saistīt ar rindu skaitītāju
+Palielinās, kad pievienojat rindu
+Saistīts
+Piešķiriet skaitītājam nosaukumu.
+Iestatīt vērtību
+Rediģēt {x}
+Plus viens
+Mīnus viens
+Daļa gatava
+Pabeigt daļu
+no {a} · {b} atkārtojums gatavs
+no {a} · {b} atkārtojumi gatavi
+no {a} · gatavs
+no {a}
+rindas · {a}. daļa no {b}
+visas {a} daļas gatavas
+{x}: {a}. daļa no {b}
+Visas {a} {x} gatavas
+Atgādinājums
+Jauns atgādinājums
+Rediģēt atgādinājumu
+Dzēst atgādinājumu
+Atgādinājums izdzēsts
+Ko darīt
+piem. Pielikt 4 valdziņus
+Uzrakstiet, kam paredzēts atgādinājums.
+Ik pēc … rindām
+Sākot no rindas
+Cik reizes (neobligāti)
+Atstājiet tukšu bez ierobežojuma
+Ik pēc {a} rindas no {b}. rindas
+Ik pēc {a} rindām no {b}. rindas
+Ik pēc {a} rindas no {b}. rindas · {c} reizes
+Ik pēc {a} rindām no {b}. rindas · {c} reizes
+{a}. rinda: {x}
+{a}. reize
+{a}. reize
+{a}. reize
+{a}. reize
+Nākamais:
+Nākamais: {x} · {a}. rinda
+(pēc {a})
+Rindas {x} …
+Fokuss
+Balss
+Pievienot fotoattēlu
+Pievienot fotoattēlus
+Fotoattēls
+Fotoattēli pievienoti
+Pievieno {a} fotoattēlu…
+Pievieno {a} fotoattēlus…
+Neizdevās pievienot fotoattēlu
+Neizdevās saglabāt. Mēģiniet mazāku fotoattēlu.
+Dzēst fotoattēlu
+Dzēst šo fotoattēlu?
+Fotoattēls izdzēsts
+Atvērt fotoattēlu
+Noņemt fotoattēlu
+Šis ir vāka fotoattēls
+Vāks atjaunināts
+Nofotografējiet progresu — pirmais fotoattēls kļūst par vāku.
+Piezīme saglabāta
+Valdziņu skaits, izmaiņas, atgādinājumi…
+Pievienojiet savu rakstu
+PDF vai papīra raksta fotoattēls. Pēc tam sekojiet tam ar rindas marķieri, piezīmēm un rindu skaitītāju.
+Pievienot vēl vienu rakstu
+Pievieno rakstu…
+Neizdevās nolasīt failu. Mēģiniet PDF vai fotoattēlu.
+Šo PDF neizdevās atvērt
+PDF · {a} lpp. · {b} piezīme
+PDF · {a} lpp. · {b} piezīme
+PDF · {a} lpp. · {b} piezīmes
+PDF · {a} lpp. · {b} piezīmes
+Fotoattēls · {a} piezīmes
+Fotoattēls · {a} piezīme
+Rakstu lasītājs
+Raksta opcijas
+Aizvērt rakstu
+{a}. lappuse no {b}
+Ielādē lappusi…
+Tuvināt
+Tālināt
+Augšup
+Lejup
+Rindiņa
+Piezīme
+Zīmēt
+Marķieris vienu rindiņu augšup
+Marķieris vienu rindiņu lejup
+Velciet <b>dzelteno līniju</b> uz rindu, kurā esat, vai pieskarieties rakstam, lai to pārvietotu. Tā noslīd ar katru <b>+ Rinda</b>.
+Pieskarieties jebkur rakstā, lai novietotu piezīmi
+Jauna piezīme
+Rediģēt piezīmi
+Piezīme {a}
+Saglabāt piezīmi
+piem. Šeit pārejiet uz B krāsu
+Marķiera izmērs: mazs
+Marķiera izmērs: vidējs
+Marķiera izmērs: liels
+Marķiera izmērs mainīts
+Marķieris seko rindām: iesl.
+Marķieris seko rindām: izsl.
+Marķieris pārvietojas ar katru rindu
+Marķieris paliek vietā
+Pārdēvēt rakstu
+Dzēst rakstu
+Dzēst šo rakstu?
+Fails, marķiera pozīcija un piezīmes tiks noņemtas.
+Raksts izdzēsts
+Raksts noņemts
+Noņemt šo rakstu?
+Zīmēšanas rīki
+Pildspalva
+Marķieris
+Dzēšgumija
+Atsaukt vilcienu
+Notīrīt visus zīmējumus
+Notīrīt visus zīmējumus?
+Visas pildspalvas un marķiera atzīmes šajā rakstā tiks noņemtas.
+Piespraust shēmas leģendu augšā
+Piespraust citu leģendu
+Noņemt piesprausto leģendu
+Shēmas leģenda
+Leģenda piesprausta
+Velciet pāri shēmas leģendai, lai to piespraustu
+Velciet vēl mazliet, lai atlasītu leģendu
+sarkana
+zila
+zaļa
+melna
+dzeltena
+rozā
+tirkīza
+Dzija no jūsu krājumiem
+Vēl nav piesaistītas dzijas
+Atveriet dziju krājumos un pieskarieties “Izmantot projektā”
+Atveriet dziju un pieskarieties <b>Izmantot projektā</b>, lai atliktu kamolus. Jūs vienmēr redzēsiet, kas tiešām ir brīvs.
+Sekojiet katram kamolam un izmantojiet adīšanas kalkulatorus
+Meklēt dziju
+Meklējiet zīmolu, krāsu, šķiedru…
+Kārtot dzijas
+Visvairāk kamolu
+Zīmols (A–Ž)
+Pievienot dziju
+Rediģēt dziju
+Dzēst dziju
+Dzēst šo dziju?
+“{x}” tiks noņemta no jūsu krājumiem.
+Dzija izdzēsta
+Pievienots krājumiem
+Pievienot krājumiem
+Dzijas nosaukums
+piem. Merino DK
+Zīmols
+piem. Hearthside
+Pievienojiet zīmolu vai dzijas nosaukumu.
+Zīmols, biezums, krāsa
+Krāsa
+Krāsas nosaukums
+Krāsa {x}
+Izvēlieties jebkuru krāsu
+piem. Rūsa, 2311
+Biezums
+Šķiedra
+piem. 80 % vilna
+Krāsošanas partija
+Kamoli
+Uz kamolu
+Kamola garums (m)
+Kamola garums (yd)
+Grami kamolā
+No etiķetes, piem. 100
+Glabājas
+piem. Zilā kaste, 2. plaukts
+Pievienot vienu kamolu
+Noņemt pusi kamola
+Izmantot projektā
+Izmantot projektā
+Izmantots
+Atlikt
+Atlikt projektam
+Atbrīvot no projekta
+Atgriezts krājumos
+Vispirms izveidojiet projektu
+Vēl nav izmantots
+kamoli
+kamoli krājumos
+{a} kamols · {b} m
+{a} kamoli · {b} m
+{a} kamols · {b} yd
+{a} kamoli · {b} yd
+{x} · {a} kamoli
+{x} · {a} kamols · {b} yd
+{x} · {a} kamoli · {b} yd
+Izmantoti {a} no {b} kamoliem
+{a} kamoli
+{a} izmantoti
+{a} brīvi
+{a} m brīvi
+{a} yd brīvi
+{a} brīvi kamoli krājumos
+{a} m · {b} g
+{a} yd · {b} g
+m vajag kopā
+yd vajag kopā
+kopā
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Iepirkumu saraksts
+Pievienot iepirkumu sarakstam
+Pievienots iepirkumu sarakstam
+Pievienojiet dziju, adatas, pogas…
+{a} jānopērk
+Nopirkts
+Notīrīt nopirkto
+Pagaidām nav ko pirkt
+Pievienojiet lietas šeit vai atveriet dziju un izvēlieties “Pievienot iepirkumu sarakstam”.
+Kalkulatori un ātrās uzziņas
+Blīvuma kalkulators
+Cik valdziņu un rindu jūsu izmēram
+Vienmērīga pielikšana un noņemšana
+Precīzas norādes izmaiņu sadalīšanai rindā
+Dzijas aizstāšana
+Cik jūsu dzijas kamolu pirkt
+Adatu un tamboradatu izmēri
+Metriskie, ASV un Lielbritānijas izmēri blakus
+Mērvienību pārveidotājs
+Centimetri, collas, jardi, grami un unces
+Tamborēšanas termini US ↔ UK
+Nekad vairs nesajauciet double un treble
+Saīsinājumi un simboli
+Atrodiet jebkuru raksta saīsinājumu vai shēmas simbolu
+Krāsu palete no fotoattēla
+Iegūstiet dzijas krāsas no jebkura attēla
+Nomēriet paraugu {a} cm platumā.
+Nomēriet paraugu {a} in platumā.
+Valdziņi {a} cm
+Valdziņi {a} in
+Rindas {a} cm
+Rindas {a} in
+Vēlamais platums (cm)
+Vēlamais platums (in)
+Vēlamais garums (cm)
+Vēlamais garums (in)
+valdziņi uzmešanai
+rindas adīšanai
+{a} × {b} cm. Pievienojiet malas valdziņus, ja raksts tos prasa.
+{a} × {b} in. Pievienojiet malas valdziņus, ja raksts tos prasa.
+Pielāgot rakstu
+Jūsu blīvums atšķiras no raksta? Pārrēķiniet valdziņu skaitu.
+Raksts: valdziņi {a} cm
+Raksts: valdziņi {a} in
+Jūs: valdziņi {a} cm
+Jūs: valdziņi {a} in
+Valdziņu skaits rakstā
+valdziņi pēc jūsu blīvuma
+Izmantojiet to visur, kur rakstā minēti {a} valdziņi.
+Valdziņi tagad
+Vienmērīgi pielikt {a} valdziņus →
+Vienmērīgi noņemt {a} valdziņus →
+Vienmērīgi pielikt {a} vald.
+valdziņi
+{x} — atkārtojiet {a} reizes
+M1 = pielikt vienu valdziņu. K2tog = divus kopā (noņemšana). Tamborējot “K” lasiet kā “1 valdziņš katrā”, M1 kā “2 valdziņi nākamajā” un K2tog kā “2 valdziņi kopā”.
+No raksta:
+Jūsu dzija:
+Nepieciešamie kamoli
+Rezerve
+kamoli pirkšanai
+Tieši {a} kamoli, noapaļoti uz augšu ar rezervi.
+Aizstājiet ar tāda paša biezuma dziju un pārbaudiet blīvumu ar paraugu. Ja iespējams, pērciet no vienas krāsošanas partijas.
+Adāmadatas
+Tamboradatas
+Izmēri pēc Craft Yarn Council tabulas. Zīmoli var nedaudz atšķirties; metriskais izmērs ir visuzticamākais.
+Garums
+Mērvienības
+Metriskās
+Imperiālās
+Vienam valdziņam var būt dažādi nosaukumi. Pārbaudiet, kādus terminus izmanto raksts — parasti tas norādīts sākumā.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Tamborēšanas shēmu simboli
+Nav rezultātu
+Izvēlieties fotoattēlu
+Saulriets, zieds, istaba, kuru mīlat — atradīsim tās krāsas
+Nokopēts {x}
+Neizdevās nolasīt fotoattēlu
+Jūsu fotoattēls
+Pamīšus
+Aptuveni
+Sākums
+Nošana — malas nobeigšana, lai valdziņi neizirtu
+Kontrastkrāsa
+Gaisa valdziņš
+Gaisa valdziņu arka — sprauga zem gaisa valdziņiem
+Uzmešana
+Turpiniet
+Double crochet (US) · treble britu terminos
+Noņemšana — sašaurina rindu
+Zeķu adatas
+Double treble (US)
+Tikai priekšējā cilpa
+Tikai aizmugurējā cilpa
+Nākamais
+Half double crochet (US) · half treble britu terminos
+Pielikšana — paplašina rindu
+Labiskais valdziņš
+Divi labiski kopā — noņemšana pa labi
+Adīt tā paša valdziņa priekšējā un aizmugurējā cilpā — pielikšana
+Kreisā (adata)
+Marķieris
+Pielikt valdziņu — paceliet diegu starp valdziņiem un noadiet
+Pielikšana pa kreisi
+Pielikšana pa labi
+Pamatkrāsa
+Burvju aplis — regulējams sākums adīšanai aplī
+Kreiliskais valdziņš
+Divi kreiliski kopā — noņemšana
+Uzlieciet marķieri
+Pārvilkt noņemto valdziņu pāri
+Atlikušie
+Aplis
+Labā (adata)
+Labā puse — redzamā puse
+Single crochet (US) · double crochet britu terminos
+Divi single crochet kopā — noņemšana
+Noņemt
+Ievilkts valdziņš
+Pārvietot marķieri
+Sprauga
+Noņemt, noņemt, noadīt — noņemšana pa kreisi
+Valdziņš (valdziņi)
+Gludais adījums — labiski labajā pusē, kreiliski kreisajā
+Caur aizmugurējo cilpu
+Kopā
+Treble (US) · double treble britu terminos
+Kreisā puse — iekšpuse
+Ar dziju aiz darba
+Ar dziju darba priekšā
+Apmetums
+Neredzamā noņemšana — caur priekšējām cilpām, glīti amigurumi
+Reljefais stabiņš no priekšas
+Reljefais stabiņš no aizmugures
+Pufīgais valdziņš — vairākas vaļīgas cilpas izvilktas kopā
+Bumbulītis — vairāki nepabeigti valdziņi noslēgti kopā
+Pikots — maza dekoratīva gaisa valdziņu cilpa
+Pīne — valdziņi sakrustoti ar palīgadatu
+Pīne 4 priekšā — 2 valdziņi priekšā
+Pīne 4 aizmugurē — 2 valdziņi aizmugurē
+Aptīt un apgriezt — saīsinātām rindām
+Blīvums — valdziņi un rindas uz 10 cm / 4 in
+Jūsu rokdarbi skaitļos
+Rokdarbu vēsture, sērijas un rezerves kopija ar vienu pieskārienu
+Pēdējās 7 dienas
+Pēdējās 30 dienas
+Pēdējie 12 mēneši
+Pa mēnešiem
+Viss laiks
+Nedēļa
+Mēnesis
+Gads
+Pavadītais laiks
+Laiks pa projektiem
+saskaitītas rindas
+aktīvas dienas
+pašreizējā sērija
+garākā sērija
+pabeigti projekti
+uz pabeigtu projektu
+Aktivitāte pēdējās {a} nedēļās
+{x}: {a} rindas
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} rindas
+{a} min · {b} rindas
+{a} dienas
+{a} mēneši
+diena
+dienas
+rindas
+dzija
+skaitītājs
+atgādinājums
+rokdarbi
+pabeigts
+Izskats
+Motīvs
+Gaišs
+Tumšs
+Sistēmas
+Valoda
+Automātiski (ierīces valoda)
+Tulkojumi ir jauni — pastāstiet, ja kaut kas izklausās savādi.
+Vibrācija
+Vibrē katrā rindā, stiprāk pie atgādinājumiem
+Ekrāns paliek ieslēgts
+Kamēr atvērts projekts
+Imperiālās (yd, in)
+Metriskās (m, cm)
+Dzijas garumiem un rīkiem
+Jūsu dati
+Viss tiek privāti glabāts šajā ierīcē. Pirms tālruņa maiņas izveidojiet rezerves kopiju.
+Eksportēt rezerves kopiju
+{a} projekti ar fotoattēliem un rakstiem vienā failā
+{a} projekti ar fotoattēliem un rakstiem vienā failā · Pro
+Sagatavo rezerves kopiju…
+Rezerves kopija saglabāta lejupielādēs
+Neizdevās izveidot rezerves kopiju
+Atjaunot no rezerves kopijas
+Pievieno projektus no Loopkeeper rezerves kopijas
+Atjaunot {a} projektu?
+Atjaunot {a} projektus?
+Tie tiks pievienoti blakus jūsu esošajiem projektiem.
+Rezerves kopija atjaunota
+Šis fails nav Loopkeeper rezerves kopija
+Šis fails ir par lielu, lai būtu Loopkeeper rezerves kopija
+Noņemt paraugprojektus
+Noņemt paraugprojektus?
+Tiek noņemti tikai paraugprojekti. Jūsu projekti paliek.
+{a} paraugi noņemšanai
+Paraugi noņemti
+Vēlreiz rādīt sveiciena ekrānus
+Par
+Izveidoja Ravenmoor Labs
+Privātuma politika
+Privātums
+Noteikumi
+Kontakti
+Neizdevās saglabāt
+Loopkeeper Pro
+Jūs lietojat Loopkeeper Pro
+Pāriet uz Loopkeeper Pro
+Izmēģiniet Loopkeeper Pro bez maksas {a} dienas
+Neierobežoti projekti, rakstu lasītājs, krājumi un vēl
+Neierobežoti projekti, rakstu lasītājs, dzijas krājumi un vēl
+Vieta katram projektam
+Neierobežoti projekti
+Neierobežoti skaitītāji un atgādinājumi
+PDF raksti ar rindas marķieri un piezīmēm
+Atkārtojumi, saistīti skaitītāji un rindu brīdinājumi sarežģītiem rakstiem
+Dzijas krājumi un rīki
+Pilna statistika un rezerves kopijas
+Izvēlieties plānu
+Gada
+Mēneša
+Uz mūžu
+Izdevīgākais
+Maksājiet vienreiz, jūsu uz visiem laikiem
+Atceliet jebkurā laikā
+/ mēn.
+/ gadā
+{price} / mēn.
+Sākt {a} dienu bezmaksas izmēģinājumu
+Mēneša abonements
+Bez maksas {a} dienas, pēc tam {price} gadā. Atceliet jebkurā laikā Google Play pirms izmēģinājuma beigām, un jums nebūs jāmaksā.
+{price} mēnesī. Atjaunojas automātiski, līdz atceļat Google Play.
+Atjaunot pirkumus
+Pārvaldīt abonementu
+Pirkumi darbojas Loopkeeper Google Play versijā
+Atveriet Google Play versiju, lai atjaunotu pirkumus
+Pirkums neizdevās. Mēģiniet vēlreiz.
+Laipni lūdzam Loopkeeper Pro!
+Bezmaksas plānā ir {a} projekti. Ar Pro projekti ir neierobežoti.
+Bezmaksas plānā ir {a} papildu skaitītājs projektam.
+Bezmaksas plānā ir {a} atgādinājums projektam.
+Rezerves kopijas ir daļa no Loopkeeper Pro.
+Šī funkcija ir daļa no Loopkeeper Pro.
+Priekšskatījuma režīms (testēšanai)
+Priekšskatījuma režīms ir ieslēgts testēšanai.
+Klausos…
+Mikrofons izslēgts
+Kaut kas nogāja greizi
+Mēģiniet vēlreiz
+Lapa nav atrasta
+Skaitīšana
+Šajā pārlūkā nav krātuves, tāpēc izmaiņas netiks saglabātas.
+{a} projekts ar fotoattēliem un rakstiem vienā failā
+Adīšana {a} %
+Tamborēšana {a} %
+{x} · {y}
+Pabeigts {x}
+No etiķetes, piem. {a}
+piem. {a} % vilna
+piem. Pielikt {a} valdziņus
+piem. Rūsa, {a}
+{x} ✓
+Atlieciet kamolus projektam, lai zinātu, kas tiešām ir brīvs
+Valdziņi izmēram
+Vajadzīgie valdziņi
+Aktīvs
+Galvenais
+Atsaukt
+vienreiz
+{a}. rindā
+brīvi kamoli
+−{a} rinda
+· {a} min
+· {a} h {b} min
++ Rinda
+sega
+jaka
+cepure
+rotaļlieta
+dāvana
+Rinda
+no {a} · atlikušas {b}
+Ar labu nakti
+Jaka ar pīnēm
+Vecmāmiņas kvadrātu sega
+Rievota cepure
+Amigurumi zaķis
+Klasiskais vecmāmiņas kvadrāts
+Plata jaka ar pīnēm
+Paraugprojekts. Pīni krustojiet katrā 8. rindā.\nPiedurknēm pievienoju 2 cm.
+Paraugprojekts. Krāsu mainiet ik pēc 4 rindām.\nKvadrātus savienojiet ar ievilktajiem valdziņiem.
+Paraugprojekts. 2x2 rievojums 12 cm, pēc tam gludais adījums.
+Paraugprojekts. Tamborējiet nepārtrauktos apļos. Atzīmējiet pirmo valdziņu.
+Vilnas maisījums, aran biezums, 9 kamoli
+Bieza akrila dzija, 6 krāsas
+Merino DK, 1 kamols
+Kokvilna 4-ply, balta un rozā
+Krāsu josla
+Kvadrāti savienoti
+Rievojums (2x2)
+Ausis gatavas
+Rokas gatavas
+Mainīt krāsu
+Virsas noņemšanas aplis
+Vienmērīgi pielikt 6 vald.
+Garšvielas
+Džinsa zila
+Gaiši pelēka
+Sniegbalta
+Veca roze
+Vīģe
+100 % akrils
+100 % merino vilna
+100 % kokvilna
+Akrils un vilna
+Grozs pie dīvāna
+2. atvilktne
+Palika pāri no jakas.
+Bieza
+Merino DK
+Kokvilna 4-ply
+Ļoti bieza
+Dzija bez nosaukuma
+Katra rinda, katrs valdziņš, katrs kamols — visi jūsu adīšanas un tamborēšanas projekti vienuviet, bez konta, bez reklāmām.
+Projektu plānotājs
+Ko darināt, cik valdziņu sākumā, cik garš tas sanāks
+Ko jūs darināt?
+Vannas sūklis
+Trauku sūklis
+Paliktnis
+Spilvendrāna
+Šalle
+Lakats
+Bērnu sedziņa
+Sega
+Pielāgots izmērs
+Platums (cm)
+Platums (in)
+Garums (cm)
+Garums (in)
+Valdziņš
+Es zinu savu blīvumu
+Ripsis (labiski katrā rindā)
+Gludais adījums (viena rinda labiski, viena kreiliski)
+Single crochet (gaisa stabiņš bez apmetuma)
+Double crochet (stabiņš ar apmetumu)
+valdziņi sākumā
+dzijas
+Uzmetiet {a} valdziņus.
+Tamborējiet {a} gaisa valdziņus, tad sāciet ar 2. gaisa valdziņu no tamboradatas.
+Turpiniet apmēram {a} rindas.
+Cik garš tas būs?
+Līdz šim padarītās rindas
+{a} rindas ≈ {b} cm
+{a} rindas ≈ {b} in
+Šie ir aptuveni rādītāji vidusmēra adītājai. Noadiet nelielu paraugu un ievadiet savu blīvumu, lai iegūtu precīzus skaitļus.
+Sākt šo projektu
+Salīdz. ar iepr. ned.
+Neizdevās sazināties ar Google Play. Aizveriet Loopkeeper, atveriet to vēlreiz un mēģiniet vēlreiz.
+{price} vienreiz. Bez abonementa — Pro paliek jums.
+Gada plāns · aktīvs
+Mēneša plāns · aktīvs
+Mūža plāns · aktīvs
+Mainiet vai atceliet Google Play
+Sāciet ko jaunu
+Izveidojiet projektu, lai skaitītu rindas, mērītu laiku un turētu fotoattēlus un piezīmes kopā.
+Saskaitiet rindu vai palaidiet taimeri, lai aizpildītu šo grafiku
+Izveidojiet savus dzijas krājumus
+Glabājiet katru kamolu ar tā krāsu, biezumu, krāsošanas partiju un garumu — un redziet, kas brīvs nākamajam projektam.
+{x} salīdz. ar iepr. ned.
+{a} rindas
+Nokavēts {a} dienas
+Nokavēts 1 dienu
+Atvērt {x}
+Termiņš
+Mainīt fotoattēlu
+Šo ekrānu neizdevās ielādēt. Jūsu projekti ir drošībā.
+Atpakaļ uz sākumu
+Ievadiet abus valdziņu skaitus.
+Skaiti ir vienādi — nav ko mainīt.
+Tas ir vairāk nekā divkārši. Sadaliet to divās rindās.
+Vienā rindā varat noņemt ne vairāk kā pusi valdziņu.
+Tas nav attēls
+Pārāk liels
+Projekts bez nosaukuma
+Apstiprināt
+Dialogs
+Iestatīt “{x}”
+Dzēst “{x}”?
+Skaitītājs saglabāts
+Atgādinājums pievienots
+Atgādinājums saglabāts
+Pirkt piekļuvi uz mūžu
+Pro atjaunots
+Šajā Google kontā iepriekšējs pirkums nav atrasts
+Raksta lappuse
+Viss izmantots
+Atlikts — tas ir vairāk, nekā jums ir krājumos
+Dzija saglabāta
+Šajā periodā vēl nav aktivitātes.
+Aizpildiet parauga datus, lai redzētu rezultātus.
+Aizpildiet visus trīs skaitļus.
+Aizpildiet visus trīs garumus.
+Nokopēts
+piem. 2
+{a} šajā tālrunī tiks aizstāti ar rezerves kopijas versiju.
+Dzēst piezīmi
+Rindas {x}
+7 dienu bezmaksas izmēģinājums
+Vakar
+{a} %
+Izmēģiniet paraugprojektu
+Sveiki, es esmu jūsu adīšanas draugs!
+Ļaujiet man parādīt Loopkeeper. Tas aizņems tikai dažas sekundes.
+Sāciet projektu
+Izveidojiet projektu katram darbam. Rindas, laiks, fotoattēli un piezīmes paliek kopā.
+Tikai apskatāties?
+Atveriet gatavu paraugprojektu un izmēģiniet visu, pirms sākat savu.
+Jūsu nedēļa vienā skatā
+Rindas, rokdarbu laiks un dienu sērija atjaunojas, kamēr strādājat.
+Viss vienuviet
+Projekti, dzijas krājumi, ērti kalkulatori un statistika ir te lejā.
+Valoda, motīvs, vibrācija un rezerves kopijas ir šeit. Šo apskatu varat atkārtot arī iestatījumos.
+Saskaitiet rindu
+Pieskarieties <b>+ Rinda</b> katru reizi, kad pabeidzat rindu. Aplis piepildās, tuvojoties mērķim.
+Kļūdījāties?
+<b>Atsaukt</b> atjauno visu tieši tā, kā bija, arī skaitītājus un atgādinājumus.
+Mēriet savu laiku
+Palaidiet taimeri, kamēr strādājat, lai redzētu, cik ilgi tapis katrs projekts.
+Fokusa režīms
+Liels, vienkāršs skaitītājs. Viss ekrāns kļūst par pogu — ideāli, kad rokās ir dzija.
+Skaitiet ar balsi
+Pieskarieties mikrofonam, un Loopkeeper skaitīs rindas pēc jūsu balss, rokas paliek pie dzijas.
+Raksta atgādinājumi
+Pievienojiet atgādinājumus, piem., “noņemt ik pēc 6 rindām”, un papildu skaitītājus atkārtojumiem.
+Rādīt apskatu vēlreiz
+Tamborējiet {a} gaisa valdziņus, tad sāciet ar 3. gaisa valdziņu no tamboradatas.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Jauniem abonentiem 7 dienas bez maksas, pēc tam {price} gadā. Atjaunojas automātiski katru gadu, līdz atceļat Google Play. Atceliet pirms izmēģinājuma beigām, un jums nebūs jāmaksā.
+Bez Pro joprojām varat izmantot līdz 3 projektiem, 1 PDF rakstu un 5 dzijām ar rindu skaitītāju, taimeri un pamata rīkiem.
+Neierobežoti PDF raksti
+Pievienojiet katru savu rakstu un piespraudiet shēmas leģendu, kamēr strādājat
+Pilni krājumi un visi kalkulatori
+Sekojiet katram kamolam, kā arī blīvuma, pielikšanas/noņemšanas, aizstāšanas un paletes rīki
+Varat arī vilkt pa kreisi vai pa labi, lai pārslēgtu sadaļas.
+Aprēķināts no {a} valdziņiem un {b} rindām uz 10 cm, apmēram {c} cm dzijas uz valdziņu, plus 10 % rezerve.
+Aprēķināts no {a} valdziņiem un {b} rindām uz 4 in, apmēram {c} in dzijas uz valdziņu, plus 10 % rezerve.
+Dalīties ar projekta kartīti
+Gatavs! Malacis
+Atjauniniet krājumus ar dziju, ko izmantoja šis projekts:
+Atjaunināt krājumus
+Krājumi atjaunināti: 1 dzija
+Krājumi atjaunināti: {a} dzijas
+Sagatavo kartīti…
+Kartīte saglabāta lejupielādēs
+Izveidots ar Loopkeeper
+rokdarbu laiks
+Pievienot rakstisku rakstu
+Ielīmējiet tekstu un atzīmējiet katru soli, kamēr strādājat.
+Visi soļi izpildīti!
+{a}. solis no {b}
+Rediģēt rakstisko rakstu
+Rakstisks raksts
+Ielīmējiet raksta tekstu. Katra rinda kļūst par soli, ko varat atzīmēt.
+Raksta nosaukums
+Row 1: ch 21, sc in 2nd ch from hook…
+Iegūt tekstu no mana PDF
+Nolasa PDF…
+Šajā PDF teksts netika atrasts. Iespējams, tas ir skenējums; mēģiniet tekstu ierakstīt vai ielīmēt.
+Izvēlieties PDF
+Vispirms ielīmējiet vai ierakstiet rakstu
+Katrs solis arī pievieno rindu skaitītājam
+Iepriekšējais solis
+Solis izpildīts
+Rediģēt tekstu
+Sākt no jauna no 1. soļa
+Sākt no jauna?
+Visi soļi tiks atzīmēti kā neizpildīti. Rindu skaitītājs paliek nemainīgs.
+Sākt no jauna
+Noņemt rakstisko rakstu
+Teksts un jūsu progress tiks noņemti.
+Pievienot raksta saiti
+Saglabājiet raksta tīmekļa lapu vai video, lai to atvērtu no šejienes.
+Nosaukums (neobligāti)
+Saglabāt saiti
+Ievadiet tīmekļa adresi, piem., ravelry.com/patterns/…
+Saite saglabāta
+Raksta saite
+Pievienot Loopkeeper
+Kuram projektam pievienot?
+PDF raksts
+Raksts fotoattēlā
+{a} faili
+Glabājiet kopiju drošā vietā, piem., Google Drive, lai to varētu atjaunot jaunā tālrunī.
+Sūtīt uz Google Drive vai citu lietotni
+Kopīgošanas izvēlnē izvēlieties Drive, e-pastu vai tērzēšanu
+Saglabāt šajā tālrunī
+Tiek saglabāts mapē Lejupielādes
+Pēdējā rezerves kopija: {x}
+Izveidojiet projektu rezerves kopiju
+Jūsu pēdējā rezerves kopija ir vecāka par 2 nedēļām.
+Glabājiet kopiju Google Drive gadījumam, ja pazaudējat vai maināt tālruni.
+Izveidot rezerves kopiju
+Atgādināt vēlāk
+Kolonnas marķieris: iesl.
+Kolonnas marķieris: izsl.
+Velciet kolonnas marķieri uz valdziņu, kuru strādājat
+Kolonnas marķieris paslēpts
+Filtrēt pēc birkas
+Valdziņu ceļvedis
+Adīšanas un tamborēšanas pamati soli pa solim, ar video
+Skatīties video
+adīšanas pamācība
+tamborēšanas pamācība
+Uzmešana ar garo galu
+Labiskais valdziņš (k)
+Kreiliskais valdziņš (p)
+Divi labiski kopā (k2tog)
+Noņemt, noņemt, noadīt (ssk)
+Apmetums (yo)
+Nošana
+Slīdošais mezgls
+Gaisa valdziņš (ch)
+Ievilktais valdziņš (sl st)
+Single crochet (sc)
+Half double crochet (hdc)
+Double crochet (dc)
+Burvju aplis
+Single crochet noņemšana (sc2tog)
+Uzlieciet uz adatas slīdošo mezglu, atstājot galu apmēram 3 reizes garāku par darba platumu.
+Turiet galu pār īkšķi un darba diegu pār rādītājpirkstu.
+Ieduriet no apakšas īkšķa cilpā, paķeriet diegu no pirksta un izvelciet cauri.
+Atlaidiet īkšķa cilpu un viegli pievelciet. Atkārtojiet katram valdziņam.
+Ar diegu aiz darba ieduriet labo adatu pirmajā valdziņā no priekšas uz aizmuguri.
+Aptiniet diegu ap labo adatu pretēji pulksteņrādītāja virzienam.
+Izvelciet jauno cilpu cauri un noslidiniet veco valdziņu no kreisās adatas.
+Ar diegu darba priekšā ieduriet labo adatu pirmajā valdziņā no aizmugures uz priekšu.
+Izspiediet jauno cilpu atpakaļ cauri un noslidiniet veco valdziņu no kreisās adatas.
+Ieduriet labo adatu labiski nākamajos divos valdziņos vienlaikus.
+Noadiet tos kopā kā vienu valdziņu. Šī noņemšana sliecas pa labi.
+Noņemiet divus valdziņus labiski, pa vienam, uz labo adatu.
+Ieduriet kreiso adatu abu valdziņu priekšpusē un noadiet tos kopā. Šī noņemšana sliecas pa kreisi.
+Pārvietojiet diegu uz priekšu starp adatām.
+Noadiet nākamo valdziņu. Diegs iet pāri adatai un veido jaunu valdziņu ar nelielu caurumiņu.
+Noadiet divus valdziņus.
+Pārceliet pirmo valdziņu pāri otrajam un nost no adatas.
+Noadiet vēl vienu valdziņu un atkārtojiet. Beigās nogrieziet diegu un izvelciet to caur pēdējo valdziņu.
+Izveidojiet cilpu tā, lai gals krustotos pāri darba diegam.
+Ar tamboradatu izvelciet darba diegu caur cilpu un pievelciet.
+Ar cilpu uz tamboradatas aptiniet diegu ap tamboradatu.
+Izvelciet to caur cilpu uz tamboradatas. Tas ir viens gaisa valdziņš.
+Ieduriet tamboradatu valdziņā.
+Apmetiet diegu un vienā kustībā izvelciet to caur valdziņu un cilpu uz tamboradatas.
+Ieduriet tamboradatu valdziņā, apmetiet diegu un izvelciet cilpu (uz tamboradatas 2 cilpas).
+Apmetiet diegu un izvelciet caur abām cilpām.
+Apmetiet diegu, ieduriet tamboradatu valdziņā, apmetiet un izvelciet cilpu (uz tamboradatas 3 cilpas).
+Apmetiet diegu un izvelciet caur visām 3 cilpām.
+Apmetiet diegu un izvelciet caur 2 cilpām.
+Apmetiet diegu un izvelciet caur pēdējām 2 cilpām.
+Aptiniet diegu divreiz ap diviem pirkstiem, lai izveidotu apli.
+Ieduriet tamboradatu zem apļa, izvelciet cilpu un notamborējiet 1 gaisa valdziņu.
+Tamborējiet valdziņus aplī, tad pavelciet galu, lai to aizvērtu.
+Ieduriet tamboradatu nākamajā valdziņā un izvelciet cilpu.
+Ieduriet tamboradatu sekojošajā valdziņā un izvelciet vēl vienu cilpu (uz tamboradatas 3 cilpas).
+Velciet starp sadaļām
+Gaišs vai tumšs
+Izvēlieties gaišu vai tumšu izskatu vai sekojiet tālruņa iestatījumam.
+Glabājiet rezerves kopiju
+Nosūtiet projektu kopiju uz Google Drive ar vienu pieskārienu.
+Skaitiet ar tālvadības pulti
+Bluetooth lapu šķirotājs vai kameras pults arī var skaitīt rindas: uz priekšu pievieno rindu, atpakaļ to atsauc.
+Dalieties un pabeidziet
+Šajā izvēlnē atzīmējiet projektu kā pabeigtu, atjauniniet krājumus un dalieties ar projekta kartīti.
+Rakstiski raksti
+Ielīmējiet rakstisku rakstu un atzīmējiet katru soli. Rindu skaitītājs var sekot līdzi.
+Rakstu saites
+Saglabājiet tīmekļa lapas un video, kam sekojat. Saiti vai PDF varat kopīgot uz Loopkeeper arī no jebkuras lietotnes.
+PDF un fotoattēlu raksti
+Rakstu lasītājā marķieris seko jūsu rindām. Shēmām ieslēdziet kolonnas marķieri ⋯ izvēlnē.
+Aizmirsāt, kā tiek darīts kāds valdziņš? Palīdzība soli pa solim ar video katram.
+Pieskarieties birkai, lai redzētu tikai tos projektus.
+Jaunumi Loopkeeper
+Lūk, kas jauns kopš jūsu pēdējā apmeklējuma.
+Skaitīšana ar skaļuma pogām
+Skaļāk pievieno rindu, klusāk atsauc, kamēr skaitāt
+Rindu skaitītājs paziņojumos
+Pievienojiet rindas no paziņojuma un bloķēšanas ekrāna
+Sākuma ekrāna logrīks: pieskarieties sākuma ekrānam un turiet, izvēlieties Logrīki un pievienojiet Loopkeeper.
+Atļaujiet Loopkeeper paziņojumus tālruņa iestatījumos
+Atveriet Loopkeeper, lai sāktu skaitīt
+Rindu skaitītājs
+Logrīks un paziņojumi
+Pievienojiet Loopkeeper logrīku sākuma ekrānam vai iestatījumos ieslēdziet rindu skaitītāju paziņojumos.
+Nospiediet skaļāk, lai pievienotu rindu, un klusāk, lai atsauktu, neskatoties ekrānā.
+noslēpiet galus
+no tamboradatas
+līdz beigām
+labiski
+kreiliski
+visā rindā
+visā aplī
+apgrieziet
+reizes
+katrā
+nākamajā
+savienojiet
+ik pēc
+un
+visus
+apļi
+valdziņš
+strādājiet
+pirmo
+pēdējo
+to pašu
+līdz
+atlikušos
+uz
+iekš
+no
+ar
+vairāk
+Nostipriniet un nogrieziet
+līdz
+Rakstu tulkotājs
+Lasiet angļu rakstus savā valodā
+Ielīmējiet angļu valodā rakstītu rakstu. Saīsinājumi, piem., k2tog, yo vai sc, un biežākie vārdi tiek pārvērsti jūsu valodā, rindiņu pa rindiņai.
+Sekojiet tam soli pa solim
+Rakstus no citām valodām, shēmas un fotoattēlus nevar iztulkot. Vienmēr pārbaudiet valdziņu skaitu oriģinālā.
+Rādīt manā valodā
+Raksts tiek rādīts jūsu valodā
+Tiek rādīts oriģinālais raksts
+Ar jūsu tempu pabeigsiet ap {x}.
+Lai pabeigtu līdz {x}: apmēram {a} rindas dienā.
+Jūsu {a}. gads ar dziju
+Gads cilpās, rindās un mājīgos vakaros.
+rindas šogad
+rokdarbu stundas
+dienas ar dziju rokās
+Garākā sērija: {a} dienas
+iesākti projekti
+Jūsu mīļākais projekts
+{a} rindas šogad
+Ražīgākais mēnesis
+Adīšana vai tamborēšana?
+Dalīties ar manu gadu
+Šogad vēl esat maz strādājusi. Saskaitiet dažas rindas un atgriezieties!
+Jūsu gads rindās, stundās un projektos, gatavs dalīšanai
+Apskatiet savu gadu un dalieties
+Kad būs gatavs?
+Loopkeeper pēc jūsu tempa novērtē beigu datumu un pasaka, cik rindu dienā vajag, lai paspētu līdz termiņam.
+Lasiet angļu rakstus savā valodā. Ielīmējiet rakstu, un katrs saīsinājums tiks paskaidrots.
+Jūsu gads ar dziju
+Apskatiet savu gadu rindās, stundās un projektos un dalieties.
+Pārvērš angļu saīsinājumus jūsu valodā. Oriģinālā rindiņa paliek apakšā.
+Paslēpt
+Skaitīšana ar klauvējienu
+Divreiz pieklauvējiet pie galda vai tālruņa, lai pievienotu rindu
+Viegls klauvējiens
+Parasts
+Stiprs klauvējiens
+Izmēģiniet: nolieciet tālruni un divreiz pieklauvējiet blakus tam
+Uztverti klauvējieni: {a}
+Šī tālruņa kustības sensors nesūta datus, tāpēc klauvēšana te nedarbojas.
+Skaitīšana ar klauvējienu izslēgta
+Ieslēdziet, nolieciet tālruni un divreiz pieklauvējiet pie galda, lai pievienotu rindu. Bez ekrāna pieskārieniem un bez runāšanas.
+Vai dzijas pietiks?
+Nosveriet kamolu un uzziniet, kurā rindā tas beigsies
+Nosveriet kamolu
+Kamola svars ({x})
+Rindā
+Nosveriet vēlreiz pēc dažām rindām
+Jūsu projekts
+Rindas visā projektā
+Rezerves kamoli
+Viena kamola svars ({x})
+Sveriet tikai kamolu, ne adījumu. Novietojiet darbu blakus svariem, lai tas nevilktu. Jo vairāk rindu starp svēršanām, jo precīzāks rezultāts.
+Nosveriet kamolu divreiz, ik pēc dažām rindām, lai redzētu rezultātu.
+Otrajai svēršanai jābūt vieglākai un vēlākā rindā.
+Apmēram {a} {x} dzijas rindai
+Dzijas pietiks
+Paliks apmēram {a} {x}.
+rinda, kurā beigsies dzija
+kamoli, kas vēl jānopērk
+Jums vajag vēl apmēram {a} {x} dzijas.
+Nosveriet kamolu divreiz ik pēc dažām rindām. Loopkeeper pateiks, kurā rindā tas beigsies un cik kamolu pirkt.
+Raksta izmēra maiņa
+Pārrakstiet visu rakstu pēc sava blīvuma
+Jūsu blīvums atšķiras no raksta? Ielīmējiet rakstu, un katrs valdziņu un rindu skaits tiks pārrakstīts pēc jūsu blīvuma.
+Raksts: rindas {a} cm
+Raksts: rindas {a} in
+Jūs: rindas {a} cm
+Jūs: rindas {a} in
+Pāra vai nepāra, kā rakstā
+Atkārtojuma daudzkārtnis
+Valdziņu atkārtojums
+Plus papildu valdziņi
+Tiek mainīti skaitļi, piem., “88 sts”, “CO 88” un “20 rows”. Izmēri, rindu numuri, mazi skaitļi un skaitļi norādēs (piem., k20) paliek nemainīgi, tāpēc formas veidošanu un atkārtojumus pārbaudiet paši.
+Aizpildiet abus blīvumus.
+Mainīti skaitļi: {a}
+Netika atrasti valdziņu vai rindu skaiti, ko mainīt.
+Cits blīvums nekā rakstā? Ielīmējiet to, un katrs valdziņu un rindu skaits tiks pārrakstīts jūsu vietā.
+Skaitiet, nepieskaroties ekrānam
+Divreiz pieklauvējiet pie galda, sakiet “tālāk” vai nospiediet skaļuma pogu. Rokas paliek pie dzijas.
+Katrs raksts — pielāgots jums
+Lasiet angļu rakstus savā valodā, pārrakstiet tos pēc sava blīvuma un uzziniet, vai dzijas pietiks.
+Lūk, piemērs: nosvērts 20. rindā un vēlreiz 60. rindā. Pārējo aprēķina Loopkeeper.
+Katrs mainītais skaitlis ir iezīmēts, blakus — raksta skaitlis.
+Ielīmējiet angļu rakstu un lasiet to savā valodā, rindiņu pa rindiņai.
+Viss gatavs!
+Šo apskatu jebkurā laikā varat atkārtot iestatījumos. Priecīgu adīšanu!
+Jūsu progress laikā
+Apskatiet rindas un rokdarbu laiku pa nedēļām, mēnešiem vai gadiem.
+Skaitīšana bez rokām
+Divreiz pieklauvējiet pie galda, pieskarieties mikrofonam vai izmantojiet skaļuma pogas. Rokas paliek pie dzijas.
+Lūk, viss, ko prot Loopkeeper, mazāk nekā minūtē.
+Rindas, laiks, fotoattēli un piezīmes katram darinājumam
+Rindas, rokdarbu laiks un dienu sērija
+Vai sekojiet tālruņa iestatījumam
+Pa kreisi vai pa labi, jebkur lietotnē
+Pēc katras rindas pieskarieties + Rinda. Skatieties, vienu izdarīšu jūsu vietā.
+Precīzi atjauno skaitītājus un atgādinājumus
+“Noņemt ik pēc 6 rindām” un atkārtojumu skaitītāji
+Uzziniet, cik ilgi tapis katrs projekts
+Viss ekrāns kļūst par vienu lielu pogu
+Rokas paliek pie dzijas. Izvēlieties, kas jums der:
+Divreiz pieklauvējiet pie galda
+Sakiet “tālāk” vai “atpakaļ”
+Skaļuma pogas
+Skaļāk pievieno rindu, klusāk atsauc
+Bluetooth pults
+Der arī lapu šķirotājs vai kameras pults
+Skaitiet no sākuma vai bloķēšanas ekrāna
+Atzīmējiet kā pabeigtu un atjauniniet krājumus
+Projekta kartīte
+Dalieties ar skaistu sava darba kartīti
+Jūsu raksti
+Visu veidu raksti, jūsu vieta vienmēr atzīmēta.
+Atzīmējiet katru soli, kamēr strādājat
+Angļu saīsinājumi jūsu valodā
+Marķieris seko jūsu rindām
+Saglabājiet lapas un video vai kopīgojiet no jebkuras lietotnes
+Katrs jūsu kamols un cik no tā palicis
+Turpiniet, pa dažām rindām dienā
+33 valodas
+Mainiet jebkurā laikā iestatījumos
+Privāti
+Viss paliek jūsu tālrunī
+Shēma no fotoattēla
+Pārvērtiet jebkuru attēlu valdziņu shēmā
+Amigurumi veidotājs
+Raksti pa apļiem bumbiņām, apļiem un caurulēm
+Mēru piezīmju grāmatiņa
+Tuvinieku mēri un izmēru tabulas
+Platums valdziņos:
+Krāsu skaits:
+Krustdūriens
+{a} valdziņi
+{a} valdziņi plats × {b} rindas
+Saglabāt shēmu
+Pievienot projektam
+1. rinda ir apakšā. Adīšanas shēmas labajās rindās lasiet no labās uz kreiso. Vislabāk der vienkārši attēli ar skaidrām formām.
+Sagatavo shēmu…
+Neizdevās nolasīt fotoattēlu
+Bumbiņa
+Plakans aplis
+Caurule
+Diametrs ({x})
+Garums ({x})
+Jūsu single crochet blīvums (vislabāk mazs paraugs, tamborēts aplī):
+{a} apļi, līdz {b} valdziņiem
+Aizpildiet izmēru un blīvumu.
+sc = gaisa stabiņš bez apmetuma, inc = 2 sc tajā pašā valdziņā, dec = 2 sc kopā. Tamborējiet spirālē bez savienošanas; palīdz marķieris.
+Pievienot personu
+Rediģēt mērus
+Mēri
+Kāds
+Galva
+Galva ({x})
+Kakls
+Kakls ({x})
+Krūtis
+Krūtis ({x})
+Viduklis
+Viduklis ({x})
+Gurni
+Gurni ({x})
+Rokas garums
+Rokas garums ({x})
+Plauksta
+Plauksta ({x})
+Pēdas garums
+Pēdas garums ({x})
+Augums ({x})
+Apavu izmērs
+Apavu izmērs (EU)
+Saglabājiet to cilvēku galvas, krūšu un pēdu mērus, kuriem adāt. Vairs nekādu minējumu, gatavojot dāvanu.
+Izmēru tabulas
+Cepures
+Džemperi
+Zeķes
+Izmērs
+Sievietes ({x})
+Vīrieši ({x})
+Priekšlaicīgi dzimis
+Jaundzimušais
+Mazulis, 3–6 mēn.
+Mazulis, 6–12 mēn.
+Mazbērns
+Bērns
+Pusaudzis
+Sieviete
+Vīrietis
+Cepures adiet par 2,5–5 cm (1–2 in) mazākas par galvas apkārtmēru, lai tās labi pieguļ.
+Ķermeņa krūšu apkārtmērs. Pievienojiet brīvumu: apmēram 5–10 cm (2–4 in) klasiskam piegriezumam, vairāk brīvam.
+Zeķes adiet apmēram par 10 % šaurākas par pēdu, lai tās nenoslīdētu.
+Progresa video
+Pārvērtiet fotoattēlus īsā video vai kolāžā dalīšanai
+Saglabāt video
+Saglabāt kolāžu
+Ieraksta video…
+Neizdevās izveidot video. Mēģiniet kolāžu.
+Saglabāts lejupielādēs
+Iestatiet dienas mērķi
+Pa dažām rindām dienā sakrājas daudz. Pa ceļam krājiet nozīmītes.
+Iestatīt mērķi
+Šodienas mērķis
+Dienas mērķis sasniegts!
+{a} no {b} rindām
+{a} rindas šodien
+Dienas mērķis
+Cik rindu vēlaties noadīt vai notamborēt katru dienu?
+Izsl.
+Vai ievadiet savu
+Dienas atgādinājums
+Maigs mudinājums paņemt dziju
+Atgādinājuma laiks
+Laiks dzijai? 🧶
+Dažas rindas šodien saglabās jūsu sēriju.
+Atļaujiet paziņojumus tālruņa iestatījumos, lai saņemtu atgādinājumus
+Atjauniniet Loopkeeper no Google Play, lai saņemtu atgādinājumus
+Dienas mērķis un atgādinājums
+Rindas dienā un maigs mudinājums
+Nozīmītes
+Sasniegtie posmi un kas tālāk
+Iegūtas {a} no {b}
+Jauna nozīmīte!
+Pirmā rinda
+Saskaitiet pirmo rindu
+Iesildīšanās
+Rindu skrējēja
+Rindu leģenda
+Saskaitiet {a} rindas
+Pirmais pabeigtais
+Pabeidziet projektu
+Radītāja
+Meistare
+Pabeidziet {a} projektus
+Labi pavadīts laiks
+Uzticīga
+Strādājiet {a} h
+Ieskrējusies
+Neapturama
+Strādājiet {a} dienas pēc kārtas
+Mērķu sasniedzēja
+Mērķu pārspētāja
+Sasniedziet dienas mērķi
+Sasniedziet dienas mērķi {a} reizes
+Parādi
+Pievienojiet projektam fotoattēlu
+Pēc noteikumiem
+Pievienojiet projektam rakstu
+Dzijas kolekcionāre
+Pievienojiet krājumiem {a} dzijas
+Izaugsme
+Tulkojiet angļu rakstus, pielāgojiet tos savam blīvumam, pārvērtiet fotoattēlus shēmās un dažās sekundēs veidojiet amigurumi rakstus.
+Lai dzija kustas
+Iestatiet dienas mērķi, krājiet nozīmītes, saņemiet maigu atgādinājumu un pārvērtiet progresa fotoattēlus video.
+Bezmaksas raksti
+Viegli raksti, sāciet jau šodien
+Viegli raksti, sāciet jau šodien. Katrs kļūst par projektu, kam varat sekot soli pa solim.
+Pārlūkot bezmaksas rakstus
+Iesācējiem
+Viegli
+Bezmaksas Loopkeeper raksts. Darināt, dāvināt, pārdot to, ko izgatavojat — drīkst.
+Projekts izveidots. Priecīgu darināšanu!
+Apmēram {a} × {b} cm
+Der 54–58 cm galvai
+Apkārtmērs apmēram {a} cm, augstums {b} cm
+Diametrs apmēram {a} cm
+Ripša šalle
+Tikai labiskie valdziņi. Lielisks pirmais projekts.
+Rīsu raksta lupatiņa
+Mīksta, graudaina tekstūra no labiskajiem un kreiliskajiem valdziņiem.
+Rievota cepure
+Adīta aplī ar vienkāršu virsu.
+Biezs kakla sildītājs
+Ātrs un silts kakla sildītājs no biezas dzijas.
+Klasiskais vecmāmiņas kvadrāts
+Viens paliktnim vai daudzi segai.
+Lupatiņa no single crochet
+Single crochet rindas, un nekas vairāk.
+Pīta matu lente
+Rievota lente ar savērpumu priekšā.
+Amigurumi bumbiņa
+Pildīta bumbiņa, tamborēta spirālē. Lieliski rotaļlietām.
+Skenēt etiķeti
+Nofotografējiet dzijas etiķeti, un mēs aizpildīsim datus
+Nolasa etiķeti…
+Aizpildīts pēc etiķetes. Pirms saglabāšanas pārbaudiet datus.
+Neizdevās nolasīt etiķeti. Mēģiniet asāku fotoattēlu labā apgaismojumā.
+Atjauniniet Loopkeeper no Google Play, lai skenētu etiķetes
+Gatavs, nākamais solis
+Uzmetiet {a} vald. ar garo galu.
+1. rinda: visu rindu labiski ({a} vald.).
+Atkārtojiet 1. rindu, līdz šalle ir apmēram {a} cm.
+Brīvi noadiet visus valdziņus labiski.
+Noslēpiet galus. Ja vēlaties, abos galos pievienojiet bārkstis.
+Uzmetiet {a} vald.
+1. rinda: *1 labiski, 1 kreiliski* atkārtojiet līdz pēdējam valdziņam, 1 labiski.
+Atkārtojiet 1. rindu, līdz lupatiņa ir apmēram {a} cm augsta.
+Noadiet pēc raksta un noslēpiet galus.
+Uzmetiet {a} vald. uz {b} cm apļa adatām. Uzlieciet marķieri un savienojiet aplī, nesagriežot.
+1. aplis: *2 labiski, 2 kreiliski* visā aplī. Atkārtojiet šo apli, līdz mala ir {a} cm.
+Katru apli adiet labiski, līdz cepure ir {a} cm no uzmešanas malas.
+Virsas {a}. aplis: *{b} labiski, k2tog* visā aplī ({c} vald.). Nākamo apli noadiet labiski.
+Virsas {a}. aplis: *{b} labiski, k2tog* visā aplī ({c} vald.).
+Virsas {a}. aplis: k2tog visā aplī ({b} vald.). Kad valdziņi kļūst saspiesti, pārejiet uz zeķu adatām.
+Nogrieziet diegu, izvelciet to caur atlikušajiem {a} valdziņiem, cieši savelciet un noslēpiet galus.
+1. aplis: *2 labiski, 2 kreiliski* visā aplī. Atkārtojiet šo apli vēl {a} reizes.
+Katru apli adiet labiski, līdz kakla sildītājs ir {a} cm.
+Nākamais aplis: *2 labiski, 2 kreiliski* visā aplī. Atkārtojiet šo apli vēl {a} reizes.
+Brīvi noadiet pēc raksta un noslēpiet galus.
+Izveidojiet burvju apli.
+1. aplis: 3 gaisa valdziņi (skaitās kā 1 dc), 2 dc aplī, *2 gaisa valdziņi, 3 dc aplī* 3 reizes, 2 gaisa valdziņi, savienojiet ar ievilkto valdziņu 3 gaisa valdziņu augšā (12 dc).
+2. aplis: ar ievilktajiem valdziņiem līdz stūra spraugai, (3 gaisa valdziņi, 2 dc, 2 gaisa valdziņi, 3 dc) tajā pašā spraugā, *1 gaisa valdziņš, (3 dc, 2 gaisa valdziņi, 3 dc) nākamajā stūrī* 3 reizes, 1 gaisa valdziņš, savienojiet (24 dc).
+3. aplis: ar ievilktajiem valdziņiem līdz stūra spraugai, (3 gaisa valdziņi, 2 dc, 2 gaisa valdziņi, 3 dc) tajā pašā spraugā, *1 gaisa valdziņš, 3 dc nākamajā 1 gaisa valdziņa spraugā, 1 gaisa valdziņš, (3 dc, 2 gaisa valdziņi, 3 dc) nākamajā stūrī* 3 reizes, 1 gaisa valdziņš, 3 dc nākamajā 1 gaisa valdziņa spraugā, 1 gaisa valdziņš, savienojiet (36 dc).
+4. aplis: tamborējiet kā 3. apli, ar 3 dc katrā 1 gaisa valdziņa spraugā malās (48 dc).
+{a}. aplis: tamborējiet kā 4. apli ({b} dc).
+Nogrieziet, nostipriniet un noslēpiet galus.
+{a} gaisa valdziņi.
+1. rinda: sc 2. gaisa valdziņā no tamboradatas un katrā gaisa valdziņā līdz beigām ({a} sc).
+2. rinda: 1 gaisa valdziņš, apgrieziet, sc katrā valdziņā līdz beigām ({a} sc).
+Atkārtojiet 2. rindu, līdz lupatiņa ir apmēram {a} cm augsta.
+Apmale: 1 gaisa valdziņš, vienmērīgi sc ap lupatiņu, pa 3 sc katrā stūrī. Savienojiet ar ievilkto valdziņu.
+1. rinda: hdc 3. gaisa valdziņā no tamboradatas un katrā gaisa valdziņā līdz beigām ({a} hdc).
+2. rinda: 2 gaisa valdziņi, apgrieziet, hdc katra valdziņa aizmugurējā cilpā līdz beigām ({a} hdc).
+Atkārtojiet 2. rindu, līdz lente ir apmēram {a} cm vai cieši apņem galvu.
+Pārlokiet lenti uz pusēm garenvirzienā, tad īsos galus izveriet vienu caur otru, lai izveidotos savērpums.
+Sašujiet galus caur visām kārtām, izgrieziet uz labo pusi un noslēpiet galus.
+{a} d.
+burvju aplī
+lai izveidotu apli
+burvju aplis
+aplis
+Novērtējiet Loopkeeper
+Ātrs novērtējums palīdz citām adītājām mūs atrast

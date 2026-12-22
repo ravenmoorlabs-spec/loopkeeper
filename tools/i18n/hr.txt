@@ -1,0 +1,1415 @@
+Zatvori
+Red
+Dodaj jedan red
+−1 red
+Poništi
+od {goal}
+Dalje
+red {row}
+Način fokusa
+Dodirnite bilo gdje za brojanje reda
+Fokus
+Brojanje glasom
+Slušam — recite „dalje”, „natrag” ili „poništi”
+Dopustite pristup mikrofonu za brojanje glasom
+Brojanje glasom zahtijeva Google Chrome na Androidu
+dalje, sljedeći, plus, red, dodaj, gore, broji, da, gotovo, jedan
+natrag, minus, dolje, prethodni, ukloni
+poništi, ups, odustani
+Početna
+Projekti
+Zaliha
+Alati
+Statistika
+Postavke
+Natrag
+Odustani
+Spremi
+Spremi promjene
+Spremljeno
+Spremanje…
+Sprema se automatski
+Izbriši
+Ukloni
+Preimenuj
+Uredi
+Dodaj
+Gotovo
+Nastavi
+Dalje
+Preskoči
+Otvori
+Zatvori
+Kopiraj
+Traži
+Više
+Manje
+Postavi
+Vrati na početno
+Vrati
+Očisti
+Neobavezno
+Ništa
+Sve
+Danas
+Upravo sada
+Ukupno
+Krenimo
+Počnite danas
+Natrag u aplikaciju
+Natrag na projekte
+Natrag na zalihu
+Natrag na alate
+Više radnji
+Sakrij savjet
+Promijeni raspored
+Svaki projekt, lijepo sačuvan
+Pratite redove, vrijeme, fotografije i bilješke za sve na kukici ili iglama.
+Svaki red je zabilježen
+Jedan veliki gumb broji redove i očice. Pogriješili ste? Poništite jednim dodirom.
+Uzorci koji pamte za vas
+Brojači ponavljanja i podsjetnici za redove točno vam kažu kada dodati, oduzeti ili promijeniti boju.
+Fotografije, bilješke, vrijeme i napredak za svaki komad — privatno spremljeni na vašem mobitelu.
+Bez računa, bez praćenja, bez oglasa
+Slajd {a} od {b}
+Dobro jutro
+Dobar dan
+Dobra večer
+Učitavanje projekata…
+Uskoro
+Nedavno dovršeno
+Redovi ovaj tjedan
+Vrijeme ovaj tjedan
+Niz dana
+{a} % u odnosu na prošli tj.
+Aktivno {a} od zadnjih {b} dana
+Rok {x}
+Rok za {a} dana
+Rok za {a} dana · {b} % gotovo
+Rok danas
+Rok sutra
+Kasni
+Zadnji rad
+Započnite svoj prvi projekt
+Čuvajte svaki rad u tijeku, gotov komad i ideju
+Novi projekt
+Izradi projekt
+Uredi projekt
+Projekt
+Naziv projekta *
+Dajte projektu ime.
+Projekt nije pronađen
+Možda je izbrisan.
+Projekt izrađen
+Projekt izbrisan
+Projekt dupliciran
+Promjene spremljene
+Radnje projekta
+Dijelovi projekta
+Bilješke projekta
+Fotografija projekta
+Dupliciraj
+Označi kao dovršeno
+Označi kao u tijeku
+Označeno kao u tijeku
+Gotovo! Bravo 🎉
+Izbriši projekt
+Izbrisati ovaj projekt?
+„{x}”, njegov brojač, fotografije i bilješke bit će trajno uklonjeni.
+Ovo se ne može poništiti.
+Traži projekte
+Traži naziv, pređu, oznaku…
+Poredaj projekte
+Poredaj po
+Nedavno rađeno
+Nedavno dodano
+Najnovije prvo
+Naziv (A–Ž)
+Filtriraj po statusu
+Status
+Planirano
+U tijeku
+Pauzirano
+Dovršeno
+Nije započeto
+Tehnika
+Pletenje
+Kukičanje
+Vrsta
+Ravno (redovi)
+U krug
+Kukica
+Igle
+Pređa
+Uzorak
+Naziv uzorka ili dizajner
+Oznake
+Oznake odvojite zarezima.
+poklon, deka, zima
+Rok
+Započeto
+Naslovnica
+Dodaj naslovnu fotografiju
+npr. Nedjeljni kardigan
+Cilj redova
+Postavi cilj
+Red {a}
+Red {a} od {b}
+{x} · Red {a} od {b}
+{x} · Red {a}
+{a} projekata · {b} u tijeku
+prije {a} h
+prije {a} dana
+{x} · prije {a} h
+{x} · Upravo sada
+Kukica {a} mm
+Igle {a} mm
+Kružne igle {a} mm
+Brojač
+Bilješke
+Fotografije
+Detalji
+Redovi
+Očice
+Vrijeme
+Mjerač vremena
+Pokreni mjerač
+Pauziraj mjerač
+Mjerač radi
+Sesija spremljena
+Dodaj jednu očicu
+Ukloni jednu očicu
+Dodaj jedan red
+Ukloni jedan red
+Postavi broj redova
+Vratiti redove na {a}?
+Vrati na {a}
+Povezani brojači također se vraćaju. To još uvijek možete poništiti.
+To još uvijek možete poništiti.
+Brojač vraćen
+Cilj postignut
+ukupno vrijeme
+Pomoćnici za uzorak
+Olakšajte složene uzorke.
+<b>Olakšajte složene uzorke.</b> Dodajte <b>brojač</b> za ponavljanja ili dijelove (npr. „Gotove uši”) ili <b>podsjetnik</b> poput „Dodaj svaki 6. red” — označit ćemo pravi red.
+Dodirnite <b>+ Red</b> svaki put kad završite red. Pogriješili ste? <b>Poništi</b> sve vraća.
+Dodaj brojač
+Dodaj podsjetnik
+Novi brojač
+Uredi brojač
+Izbriši brojač
+Ovaj brojač bit će uklonjen.
+Brojač dodan
+Naziv
+npr. Ponavljanje uzorka, Gotove uši
+Broji prema gore
+Ponavljanje
+Dijelovi
+Duljina ponavljanja (redovi)
+Koliko dijelova (npr. 2 uha)
+Cilj (neobavezno)
+Poveži s brojačem redova
+Raste kad dodate red
+Povezano
+Dajte brojaču ime.
+Postavi vrijednost
+Uredi {x}
+Plus jedan
+Minus jedan
+Dio gotov
+Dovrši dio
+od {a} · {b} ponavljanje gotovo
+od {a} · {b} ponavljanja gotova
+od {a} · gotovo
+od {a}
+redova · dio {a} od {b}
+svih {a} dijelova gotovo
+{x}: dio {a} od {b}
+Sve {a} {x} gotovo
+Podsjetnik
+Novi podsjetnik
+Uredi podsjetnik
+Izbriši podsjetnik
+Podsjetnik izbrisan
+Što učiniti
+npr. Dodaj 4 očice
+Napišite čemu podsjetnik služi.
+Svakih … redova
+Počevši od reda
+Koliko puta (neobavezno)
+Ostavite prazno za bez ograničenja
+Svaki {a}. red od reda {b}
+Svakih {a} redova od reda {b}
+Svaki {a}. red od reda {b} · {c} puta
+Svakih {a} redova od reda {b} · {c} puta
+Red {a}: {x}
+{a}. put
+{a}. put
+{a}. put
+{a}. put
+Sljedeće:
+Sljedeće: {x} · red {a}
+(za {a})
+Redovi {x} …
+Fokus
+Glas
+Dodaj fotografiju
+Dodaj fotografije
+Fotografija
+Fotografije dodane
+Dodavanje {a} fotografije…
+Dodavanje {a} fotografija…
+Fotografiju nije moguće dodati
+Spremanje nije uspjelo. Pokušajte s manjom fotografijom.
+Izbriši fotografiju
+Izbrisati ovu fotografiju?
+Fotografija izbrisana
+Otvori fotografiju
+Ukloni fotografiju
+Ovo je naslovna fotografija
+Naslovnica ažurirana
+Fotografirajte napredak — prva fotografija postaje naslovnica.
+Bilješka spremljena
+Broj očica, promjene, podsjetnici…
+Dodajte svoj uzorak
+PDF ili fotografija papirnatog uzorka. Zatim ga pratite uz označivač retka, bilješke i brojač redova.
+Dodaj još jedan uzorak
+Dodavanje uzorka…
+Datoteku nije moguće pročitati. Pokušajte s PDF-om ili fotografijom.
+Ovaj PDF nije moguće otvoriti
+PDF · {a} stranica · {b} bilješka
+PDF · {a} stranice · {b} bilješka
+PDF · {a} stranica · {b} bilješke
+PDF · {a} stranice · {b} bilješke
+Fotografija · {a} bilješke
+Fotografija · {a} bilješka
+Čitač uzoraka
+Mogućnosti uzorka
+Zatvori uzorak
+Stranica {a} od {b}
+Učitavanje stranice…
+Povećaj
+Smanji
+Gore
+Dolje
+Redak
+Bilješka
+Crtaj
+Označivač jedan redak gore
+Označivač jedan redak dolje
+Povucite <b>žutu crtu</b> na red na kojem ste ili dodirnite uzorak da je pomaknete. Spušta se sa svakim <b>+ Red</b>.
+Dodirnite bilo gdje na uzorku da postavite bilješku
+Nova bilješka
+Uredi bilješku
+Bilješka {a}
+Spremi bilješku
+npr. Ovdje prijeđite na boju B
+Veličina označivača: mala
+Veličina označivača: srednja
+Veličina označivača: velika
+Veličina označivača promijenjena
+Označivač prati redove: uklj.
+Označivač prati redove: isklj.
+Označivač se pomiče sa svakim redom
+Označivač ostaje na mjestu
+Preimenuj uzorak
+Izbriši uzorak
+Izbrisati ovaj uzorak?
+Datoteka, položaj označivača i bilješke bit će uklonjeni.
+Uzorak izbrisan
+Uzorak uklonjen
+Ukloniti ovaj uzorak?
+Alati za crtanje
+Olovka
+Označivač
+Gumica
+Poništi potez
+Očisti sve crteže
+Očistiti sve crteže?
+Svi tragovi olovke i označivača na ovom uzorku bit će uklonjeni.
+Prikvači legendu sheme na vrh
+Prikvači drugu legendu
+Ukloni prikvačenu legendu
+Legenda sheme
+Legenda prikvačena
+Povucite preko legende sheme da je prikvačite
+Povucite još malo da odaberete legendu
+crvena
+plava
+zelena
+crna
+žuta
+ružičasta
+tirkizna
+Pređa iz vaše zalihe
+Još nije povezana pređa
+Otvorite pređu u zalihi i dodirnite „Koristi u projektu”
+Otvorite pređu i dodirnite <b>Koristi u projektu</b> da odvojite klupka. Uvijek ćete vidjeti što je stvarno slobodno.
+Pratite svako klupko i koristite kalkulatore za pletenje
+Traži pređu
+Traži marku, boju, vlakno…
+Poredaj pređe
+Najviše klupka
+Marka (A–Ž)
+Dodaj pređu
+Uredi pređu
+Izbriši pređu
+Izbrisati ovu pređu?
+„{x}” bit će uklonjena iz vaše zalihe.
+Pređa izbrisana
+Dodano u zalihu
+Dodaj u zalihu
+Naziv pređe
+npr. Merino DK
+Marka
+npr. Hearthside
+Dodajte marku ili naziv pređe.
+Marka, debljina, boja
+Boja
+Naziv boje
+Boja {x}
+Odaberite bilo koju boju
+npr. Hrđa, 2311
+Debljina
+Vlakno
+npr. 80 % vuna
+Serija bojenja
+Klupka
+Po klupku
+Duljina po klupku (m)
+Duljina po klupku (yd)
+Grama po klupku
+S etikete, npr. 100
+Spremljeno u
+npr. Plava kutija, polica 2
+Dodaj jedno klupko
+Ukloni pola klupka
+Koristi u projektu
+Koristi u projektu
+Korišteno u
+Odvoji
+Odvoji za projekt
+Oslobodi iz projekta
+Vraćeno u zalihu
+Najprije izradite projekt
+Još nije korišteno
+klupka
+klupka u zalihi
+{a} klupko · {b} m
+{a} klupka · {b} m
+{a} klupko · {b} yd
+{a} klupka · {b} yd
+{x} · {a} klupka
+{x} · {a} klupko · {b} yd
+{x} · {a} klupka · {b} yd
+{a} od {b} klupka u upotrebi
+{a} klupka
+{a} u upotrebi
+{a} slobodno
+{a} m slobodno
+{a} yd slobodno
+{a} slobodnih klupka u zalihi
+{a} m · {b} g
+{a} yd · {b} g
+m potrebno ukupno
+yd potrebno ukupno
+ukupno
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Popis za kupnju
+Dodaj na popis za kupnju
+Dodano na popis za kupnju
+Dodajte pređu, igle, gumbe…
+{a} za kupnju
+Kupljeno
+Očisti kupljeno
+Još nema ničega za kupnju
+Dodajte stavke ovdje ili otvorite pređu i odaberite „Dodaj na popis za kupnju”.
+Kalkulatori i brzi pregledi
+Kalkulator gustoće
+Koliko očica i redova za vašu veličinu
+Ravnomjerno dodavanje i oduzimanje
+Točne upute za raspoređivanje promjena u redu
+Zamjena pređe
+Koliko klupka vaše pređe kupiti
+Veličine igala i kukica
+Metričke, američke i britanske veličine jedna uz drugu
+Pretvarač jedinica
+Centimetri, inči, jardi, grami i unce
+Pojmovi kukičanja US ↔ UK
+Nikad više ne pomiješajte double i treble
+Kratice i simboli
+Potražite bilo koju kraticu ili simbol iz sheme
+Paleta boja iz fotografije
+Izvucite boje pređe iz bilo koje slike
+Izmjerite uzorak na {a} cm.
+Izmjerite uzorak na {a} in.
+Očice na {a} cm
+Očice na {a} in
+Redovi na {a} cm
+Redovi na {a} in
+Željena širina (cm)
+Željena širina (in)
+Željena duljina (cm)
+Željena duljina (in)
+očica za nabacivanje
+redova za izradu
+Za {a} × {b} cm. Dodajte rubne očice ako ih uzorak zahtijeva.
+Za {a} × {b} in. Dodajte rubne očice ako ih uzorak zahtijeva.
+Prilagodi uzorak
+Gustoća vam se razlikuje od uzorka? Preračunajte broj očica.
+Uzorak: očice na {a} cm
+Uzorak: očice na {a} in
+Vi: očice na {a} cm
+Vi: očice na {a} in
+Broj očica u uzorku
+očica uz vašu gustoću
+Koristite ovo gdje god uzorak kaže {a} očica.
+Očica sada
+Ravnomjerno dodaj {a} očica →
+Ravnomjerno oduzmi {a} očica →
+Ravnomjerno dodaj {a} oč.
+očice
+{x} — ponovite {a} puta
+M1 = dodaj jednu očicu. K2tog = splesti dvije zajedno (oduzimanje). Kod kukičanja čitajte „K” kao „1 očica u svaku”, M1 kao „2 očice u sljedeću” i K2tog kao „2 očice zajedno”.
+Iz uzorka:
+Vaša pređa:
+Potrebna klupka
+Sigurnosna rezerva
+klupka za kupnju
+Točno {a} klupka, zaokruženo naviše s rezervom.
+Zamijenite pređom iste debljine i provjerite gustoću probnim uzorkom. Ako možete, kupujte iz iste serije bojenja.
+Igle za pletenje
+Kukice
+Veličine prema tablici Craft Yarn Council. Marke se mogu malo razlikovati; metrička veličina je najpouzdanija.
+Duljina
+Jedinice
+Metričke
+Imperijalne
+Ista očica može imati različita imena. Provjerite koje pojmove uzorak koristi — obično piše na početku.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Simboli shema za kukičanje
+Nema rezultata
+Odaberite fotografiju
+Zalazak sunca, cvijet, soba koju volite — pronaći ćemo njezine boje
+Kopirano {x}
+Fotografiju nije moguće pročitati
+Vaša fotografija
+Naizmjence
+Otprilike
+Početak
+Zatvaranje — dovršavanje ruba da se očice ne paraju
+Kontrastna boja
+Lančić
+Luk od lančića — razmak ispod lančića
+Nabacivanje
+Nastavite
+Double crochet (US) · treble u britanskim pojmovima
+Oduzimanje — sužava red
+Igle s dva vrha
+Double treble (US)
+Samo prednja petlja
+Samo stražnja petlja
+Sljedeći
+Half double crochet (US) · half treble u britanskim pojmovima
+Dodavanje — proširuje red
+Prava očica
+Dvije prave zajedno — oduzimanje nagnuto udesno
+Plesti u prednju i stražnju petlju iste očice — dodavanje
+Lijeva (igla)
+Oznaka
+Dodaj očicu — podignite nit između očica i spletite je
+Dodavanje nagnuto ulijevo
+Dodavanje nagnuto udesno
+Glavna boja
+Čarobni krug — prilagodljiv početak za rad u krug
+Kriva očica
+Dvije krive zajedno — oduzimanje
+Stavite oznaku
+Prebaciti skinutu očicu preko
+Preostalo
+Krug
+Desna (igla)
+Lice — strana koja se vidi
+Single crochet (US) · double crochet u britanskim pojmovima
+Dva single crochet zajedno — oduzimanje
+Skini
+Klizna očica
+Premjesti oznaku
+Razmak
+Skini, skini, splesti — oduzimanje nagnuto ulijevo
+Očica (očice)
+Glatki vez — prave na licu, krive na naličju
+Kroz stražnju petlju
+Zajedno
+Treble (US) · double treble u britanskim pojmovima
+Naličje — unutarnja strana
+S pređom iza
+S pređom ispred
+Omotaj
+Nevidljivo oduzimanje — kroz prednje petlje, uredno kod amigurumija
+Reljefni stupić sprijeda
+Reljefni stupić straga
+Puff očica — nekoliko labavih petlji provučenih zajedno
+Bobica — nekoliko nedovršenih očica zatvorenih zajedno
+Pikot — mala ukrasna petlja od lančića
+Pletenica — očice prekrižene pomoćnom iglom
+Pletenica 4 naprijed — 2 očice ispred
+Pletenica 4 natrag — 2 očice iza
+Omotaj i okreni — za skraćene redove
+Gustoća — očice i redovi na 10 cm / 4 in
+Vaše ručne radinosti u brojkama
+Povijest rada, nizovi i sigurnosna kopija jednim dodirom
+Zadnjih 7 dana
+Zadnjih 30 dana
+Zadnjih 12 mjeseci
+Po mjesecu
+Ukupno
+Tjedan
+Mjesec
+Godina
+Utrošeno vrijeme
+Vrijeme po projektu
+izbrojanih redova
+aktivnih dana
+trenutačni niz
+najdulji niz
+dovršenih projekata
+po dovršenom projektu
+Aktivnost u zadnjih {a} tjedana
+{x}: {a} redova
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} redova
+{a} min · {b} redova
+{a} dana
+{a} mjeseci
+dan
+dana
+redova
+pređa
+brojač
+podsjetnik
+ručni rad
+dovršeno
+Izgled
+Tema
+Svijetla
+Tamna
+Sustav
+Jezik
+Automatski (jezik uređaja)
+Prijevodi su novi — javite nam ako nešto zvuči čudno.
+Vibracija
+Vibrira na svaki red, jače kod podsjetnika
+Zaslon ostaje uključen
+Dok je projekt otvoren
+Imperijalne (yd, in)
+Metričke (m, cm)
+Za duljine pređe i alate
+Vaši podaci
+Sve se privatno sprema na ovom uređaju. Prije promjene mobitela napravite sigurnosnu kopiju.
+Izvezi sigurnosnu kopiju
+{a} projekata, s fotografijama i uzorcima, u jednoj datoteci
+{a} projekata, s fotografijama i uzorcima, u jednoj datoteci · Pro
+Priprema sigurnosne kopije…
+Sigurnosna kopija spremljena u preuzimanja
+Sigurnosnu kopiju nije moguće izraditi
+Vrati iz sigurnosne kopije
+Dodaje projekte iz sigurnosne kopije Loopkeepera
+Vratiti {a} projekt?
+Vratiti {a} projekata?
+Bit će dodani uz vaše trenutačne projekte.
+Sigurnosna kopija vraćena
+Ta datoteka nije sigurnosna kopija Loopkeepera
+Ta je datoteka prevelika za sigurnosnu kopiju Loopkeepera
+Ukloni primjere projekata
+Ukloniti primjere projekata?
+Uklanjaju se samo primjeri. Vaši projekti ostaju.
+{a} primjera za uklanjanje
+Primjeri uklonjeni
+Ponovno prikaži zaslone dobrodošlice
+O aplikaciji
+Izradio Ravenmoor Labs
+Pravila privatnosti
+Privatnost
+Uvjeti
+Kontakt
+Spremanje nije uspjelo
+Loopkeeper Pro
+Koristite Loopkeeper Pro
+Nadogradite na Loopkeeper Pro
+Isprobajte Loopkeeper Pro besplatno {a} dana
+Neograničeni projekti, čitač uzoraka, zaliha i više
+Neograničeni projekti, čitač uzoraka, zaliha pređe i više
+Mjesto za svaki projekt
+Neograničeni projekti
+Neograničeni brojači i podsjetnici
+PDF uzorci s označivačem redova i bilješkama
+Ponavljanja, povezani brojači i upozorenja za redove za složene uzorke
+Zaliha pređe i alati
+Potpuna statistika i sigurnosne kopije
+Odaberite plan
+Godišnje
+Mjesečno
+Doživotno
+Najisplativije
+Platite jednom, vaše zauvijek
+Otkažite bilo kada
+/ mjesec
+/ godina
+{price} / mjesec
+Pokreni {a}-dnevnu besplatnu probu
+Mjesečna pretplata
+Besplatno {a} dana, zatim {price} godišnje. Otkažite bilo kada u Google Playu prije kraja probe i ništa nećete platiti.
+{price} mjesečno. Automatski se obnavlja dok ne otkažete u Google Playu.
+Vrati kupnje
+Upravljaj pretplatom
+Kupnje rade u Google Play verziji Loopkeepera
+Otvorite Google Play verziju za vraćanje kupnji
+Kupnja nije uspjela. Pokušajte ponovno.
+Dobro došli u Loopkeeper Pro!
+Besplatni plan uključuje {a} projekta. Uz Pro projekti su neograničeni.
+Besplatni plan uključuje {a} dodatni brojač po projektu.
+Besplatni plan uključuje {a} podsjetnik po projektu.
+Sigurnosne kopije dio su Loopkeeper Pro.
+Ova je značajka dio Loopkeeper Pro.
+Način pregleda (za testiranje)
+Način pregleda uključen je za testiranje.
+Slušam…
+Mikrofon isključen
+Nešto je pošlo po zlu
+Pokušajte ponovno
+Stranica nije pronađena
+Brojanje
+Pohrana nije dostupna u ovom pregledniku pa se promjene neće sačuvati.
+{a} projekt, s fotografijama i uzorcima, u jednoj datoteci
+Pletenje {a} %
+Kukičanje {a} %
+{x} · {y}
+Dovršeno {x}
+S etikete, npr. {a}
+npr. {a} % vuna
+npr. Dodaj {a} očica
+npr. Hrđa, {a}
+{x} ✓
+Odvojite klupka za projekt da znate što je stvarno slobodno
+Očice za veličinu
+Potrebne očice
+Aktivno
+Glavno
+Poništi
+jednom
+u redu {a}
+slobodnih klupka
+−{a} red
+· {a} min
+· {a} h {b} min
++ Red
+deka
+kardigan
+kapa
+igračka
+poklon
+Red
+od {a} · još {b}
+Laku noć
+Kardigan s pletenicama
+Deka od granny kvadrata
+Kapa s rebrastim vezom
+Amigurumi zeko
+Klasični granny kvadrat
+Široki kardigan s pletenicama
+Primjer projekta. Pletenica svaki 8. red.\nRukavi produženi za 2 cm.
+Primjer projekta. Mijenjajte boju svaka 4 reda.\nKvadrate spojite kliznim očicama.
+Primjer projekta. 12 cm rebrastog veza 2x2, zatim glatki vez.
+Primjer projekta. Radite u neprekinutim krugovima. Označite prvu očicu.
+Mješavina vune, debljina aran, 9 klupka
+Debeli akril, 6 boja
+Merino DK, 1 klupko
+Pamuk 4 niti, bijeli i ružičasti
+Pruga u boji
+Spojeni kvadrati
+Rebrasti vez (2x2)
+Gotove uši
+Gotove ruke
+Promjena boje
+Krug oduzimanja tjemena
+Ravnomjerno dodaj 6 oč.
+Začin
+Traper
+Svijetlosiva
+Snježnobijela
+Stara ruža
+Smokva
+100 % akril
+100 % merino vuna
+100 % pamuk
+Akril i vuna
+Košara kraj kauča
+Ladica 2
+Ostatak od kardigana.
+Chunky
+Merino DK
+Pamuk 4 niti
+Super Bulky
+Pređa bez naziva
+Svaki red, svaka očica, svako klupko — svi vaši projekti pletenja i kukičanja na jednom mjestu, bez računa i bez oglasa.
+Planer projekta
+Što izraditi, koliko očica nabaciti, koliko će biti dugo
+Što izrađujete?
+Spužva za kupanje
+Spužva za suđe
+Podmetač za čaše
+Jastučnica
+Šal
+Marama
+Dječja deka
+Deka
+Prilagođena veličina
+Širina (cm)
+Širina (in)
+Duljina (cm)
+Duljina (in)
+Vez
+Znam svoju gustoću
+Platneni vez (svaki red pravo)
+Glatki vez (red pravo, red krivo)
+Čvrsta očica
+Stupić
+očica za početak
+pređe
+Nabacite {a} očica.
+Uhvatite {a} lančića, zatim radite u 2. lančić od kukice.
+Nastavite oko {a} redova.
+Koliko će biti dugo?
+Dosad gotovi redovi
+{a} redova ≈ {b} cm
+{a} redova ≈ {b} in
+Ovo su procjene za prosječno pletenje. Ispletite mali probni uzorak i unesite svoju gustoću za točne brojke.
+Započni ovaj projekt
+Novo u odnosu na prošli tj.
+Google Play nije dostupan. Zatvorite Loopkeeper, ponovno ga otvorite i pokušajte još jednom.
+{price} jednokratno. Bez pretplate — Pro je vaš zauvijek.
+Godišnji plan · aktivan
+Mjesečni plan · aktivan
+Doživotni plan · aktivan
+Promijenite ili otkažite u Google Playu
+Započnite nešto novo
+Izradite projekt da brojite redove, mjerite vrijeme i držite fotografije i bilješke zajedno.
+Izbrojite red ili pokrenite mjerač vremena da se grafikon ispuni
+Napravite svoju zalihu pređe
+Spremite svako klupko s bojom, debljinom, serijom bojenja i duljinom — i vidite što je slobodno za sljedeći projekt.
+{x} u odnosu na prošli tj.
+{a} redova
+{a} dana kašnjenja
+1 dan kašnjenja
+Otvori {x}
+Rok
+Promijeni fotografiju
+Ovaj zaslon nije se mogao učitati. Vaši su projekti sigurni.
+Natrag na početnu
+Unesite oba broja očica.
+Brojevi su jednaki — nema što mijenjati.
+To je više nego dvostruko. Rasporedite na dva reda.
+U jednom redu možete oduzeti najviše pola očica.
+Nije slika
+Prevelika
+Projekt bez naziva
+Potvrdi
+Dijalog
+Postavi „{x}”
+Izbrisati „{x}”?
+Brojač spremljen
+Podsjetnik dodan
+Podsjetnik spremljen
+Kupi doživotni pristup
+Pro vraćen
+Na ovom Google računu nije pronađena prethodna kupnja
+Stranica uzorka
+Sve u upotrebi
+Odvojeno — više nego što imate u zalihi
+Pređa spremljena
+U ovom razdoblju još nema aktivnosti.
+Ispunite probni uzorak da vidite rezultate.
+Ispunite sva tri broja.
+Ispunite sve tri duljine.
+Kopirano
+npr. 2
+{a} već na ovom mobitelu bit će zamijenjeno verzijom iz sigurnosne kopije.
+Izbriši bilješku
+Redovi {x}
+7 dana besplatne probe
+Jučer
+{a} %
+Isprobajte primjer projekta
+Bok, ja sam tvoj prijatelj za pletenje!
+Pokazat ću ti Loopkeeper. Traje samo nekoliko sekundi.
+Započnite projekt
+Izradite projekt za svaki komad na kojem radite. Redovi, vrijeme, fotografije i bilješke ostaju zajedno.
+Samo razgledavate?
+Otvorite gotov primjer projekta i isprobajte sve prije nego što započnete svoj.
+Vaš tjedan na prvi pogled
+Redovi, vrijeme ručnog rada i niz dana ažuriraju se dok radite.
+Sve na jednom mjestu
+Projekti, zaliha pređe, praktični kalkulatori i statistika su ovdje dolje.
+Jezik, tema, vibracija i sigurnosne kopije su ovdje. Ovaj obilazak možete ponoviti i iz Postavki.
+Izbrojite red
+Dodirnite <b>+ Red</b> svaki put kad završite red. Krug se puni kako se približavate cilju.
+Pogriješili ste?
+<b>Poništi</b> vraća sve točno kako je bilo, uključujući brojače i podsjetnike.
+Mjerite vrijeme rada
+Pokrenite mjerač dok radite i vidite koliko traje svaki projekt.
+Način fokusa
+Velik, jednostavan brojač. Cijeli zaslon postaje gumb, savršeno s pređom u rukama.
+Brojite glasom
+Dodirnite mikrofon i Loopkeeper broji redove po vašem glasu, a ruke ostaju na pređi.
+Podsjetnici u uzorku
+Dodajte podsjetnike poput „oduzmi svaki 6. red” i dodatne brojače za ponavljanja.
+Ponovno prikaži obilazak
+Uhvatite {a} lančića, zatim radite u 3. lančić od kukice.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Za nove pretplatnike 7 dana besplatno, zatim {price} godišnje. Automatski se obnavlja svake godine dok ne otkažete u Google Playu. Otkažite prije kraja probe i ništa nećete platiti.
+Bez Pro i dalje možete koristiti do 3 projekta, 1 PDF uzorak i 5 pređa, uz brojač redova, mjerač vremena i osnovne alate.
+Neograničeni PDF uzorci
+Dodajte sve svoje uzorke i prikvačite legendu dok radite
+Potpuna zaliha i svi kalkulatori
+Pratite svako klupko, plus alati za gustoću, dodavanje/oduzimanje, zamjenu i paletu
+Između dijelova možete prelaziti i povlačenjem ulijevo ili udesno.
+Procjena iz {a} očica i {b} redova na 10 cm, oko {c} cm pređe po očici, plus 10 % više.
+Procjena iz {a} očica i {b} redova na 4 in, oko {c} in pređe po očici, plus 10 % više.
+Podijeli karticu projekta
+Gotovo! Bravo
+Ažurirajte zalihu pređom koju je ovaj projekt potrošio:
+Ažuriraj zalihu
+Zaliha ažurirana: 1 pređa
+Zaliha ažurirana: {a} pređa
+Priprema kartice…
+Kartica spremljena u preuzimanja
+Izrađeno s Loopkeeperom
+vrijeme ručnog rada
+Dodaj pisani uzorak
+Zalijepite tekst i označavajte svaki korak dok radite.
+Svi koraci gotovi!
+Korak {a} od {b}
+Uredi pisani uzorak
+Pisani uzorak
+Zalijepite tekst uzorka. Svaki redak postaje korak koji možete označiti.
+Naziv uzorka
+Row 1: ch 21, sc in 2nd ch from hook…
+Uzmi tekst iz mog PDF-a
+Čitanje PDF-a…
+U ovom PDF-u nema teksta. Možda je skeniran; pokušajte upisati ili zalijepiti tekst.
+Odaberi PDF
+Najprije zalijepite ili upišite uzorak
+Svaki korak dodaje i red u brojač
+Prethodni korak
+Korak gotov
+Uredi tekst
+Kreni ispočetka od 1. koraka
+Krenuti ispočetka?
+Sve oznake koraka bit će uklonjene. Brojač redova ostaje isti.
+Kreni ispočetka
+Ukloni pisani uzorak
+Tekst i vaš napredak bit će uklonjeni.
+Dodaj poveznicu na uzorak
+Spremite web-stranicu ili videozapis s uzorkom da ga otvarate odavde.
+Naziv (neobavezno)
+Spremi poveznicu
+Unesite web-adresu, npr. ravelry.com/patterns/…
+Poveznica spremljena
+Poveznica na uzorak
+Dodaj u Loopkeeper
+U koji projekt dodati?
+PDF uzorak
+Uzorak s fotografije
+{a} datoteka
+Čuvajte kopiju na sigurnom mjestu, npr. na Google disku, da je vratite na novom mobitelu.
+Pošalji na Google disk ili u drugu aplikaciju
+U izborniku za dijeljenje odaberite Disk, e-poštu ili razgovor
+Spremi na ovaj mobitel
+Sprema se u mapu Preuzimanja
+Zadnja sigurnosna kopija: {x}
+Napravite sigurnosnu kopiju projekata
+Vaša zadnja sigurnosna kopija starija je od 2 tjedna.
+Čuvajte kopiju na Google disku za slučaj gubitka ili promjene mobitela.
+Sigurnosna kopija
+Podsjeti me kasnije
+Oznaka stupca: uklj.
+Oznaka stupca: isklj.
+Povucite oznaku stupca na očicu koju radite
+Oznaka stupca skrivena
+Filtriraj po oznaci
+Vodič kroz očice
+Osnove pletenja i kukičanja korak po korak, s videozapisima
+Pogledaj videozapis
+pletenje za početnike
+kukičanje za početnike
+Nabacivanje s dugim krajem
+Prava očica (k)
+Kriva očica (p)
+Dvije prave zajedno (k2tog)
+Skini, skini, splesti (ssk)
+Omotaj (yo)
+Zatvaranje
+Klizni čvor
+Lančić (ch)
+Klizna očica (sl st)
+Čvrsta očica (sc)
+Polustupić (hdc)
+Stupić (dc)
+Čarobni krug
+Oduzimanje čvrstih očica (sc2tog)
+Napravite klizni čvor na igli i ostavite kraj oko 3 puta dulji od širine rada.
+Držite kraj preko palca, a radnu nit preko kažiprsta.
+Uđite odozdo kroz petlju na palcu, uhvatite nit s kažiprsta i provucite je.
+Otpustite petlju s palca i lagano zategnite. Ponovite za svaku očicu.
+S pređom iza, uvucite desnu iglu sprijeda prema natrag u prvu očicu.
+Omotajte pređu oko desne igle suprotno od kazaljke na satu.
+Provucite novu petlju i skinite staru očicu s lijeve igle.
+S pređom ispred, uvucite desnu iglu straga prema naprijed u prvu očicu.
+Gurnite novu petlju natrag i skinite staru očicu s lijeve igle.
+Uvucite desnu iglu kao za pravu u sljedeće dvije očice odjednom.
+Spletite ih zajedno kao jednu očicu. Ovo oduzimanje naginje se udesno.
+Skinite dvije očice kao za pravu, jednu po jednu, na desnu iglu.
+Uvucite lijevu iglu kroz prednji dio obje i spletite ih zajedno. Ovo oduzimanje naginje se ulijevo.
+Prebacite pređu naprijed između igala.
+Spletite sljedeću očicu. Pređa prelazi preko igle i stvara novu očicu s malom rupicom.
+Spletite dvije očice.
+Prebacite prvu očicu preko druge i s igle.
+Spletite još jednu očicu i ponovite. Na kraju odrežite pređu i provucite je kroz zadnju očicu.
+Napravite petlju tako da kraj prijeđe preko radne niti.
+Kukicom provucite radnu nit kroz petlju i zategnite.
+S petljom na kukici omotajte pređu oko kukice.
+Provucite je kroz petlju na kukici. To je jedan lančić.
+Uvucite kukicu u očicu.
+Omotajte pređu i provucite je kroz očicu i petlju na kukici odjednom.
+Uvucite kukicu u očicu, omotajte pređu i izvucite petlju (2 petlje na kukici).
+Omotajte pređu i provucite kroz obje petlje.
+Omotajte pređu, uvucite kukicu u očicu, omotajte i izvucite petlju (3 petlje na kukici).
+Omotajte pređu i provucite kroz sve 3 petlje.
+Omotajte pređu i provucite kroz 2 petlje.
+Omotajte pređu i provucite kroz zadnje 2 petlje.
+Dvaput omotajte pređu oko dva prsta da napravite krug.
+Uvucite kukicu ispod kruga, izvucite petlju i uhvatite 1 lančić.
+Radite očice u krug, zatim povucite kraj da ga zatvorite.
+Uvucite kukicu u sljedeću očicu i izvucite petlju.
+Uvucite kukicu u očicu nakon nje i izvucite još jednu petlju (3 petlje na kukici).
+Povlačenje između dijelova
+Svijetlo ili tamno
+Odaberite svijetli ili tamni izgled ili pratite postavku mobitela.
+Imajte sigurnosnu kopiju
+Pošaljite kopiju projekata na Google disk jednim dodirom.
+Brojanje daljinskim upravljačem
+I Bluetooth listač stranica ili okidač kamere može brojati redove: naprijed dodaje red, natrag ga poništava.
+Podijelite i dovršite
+U ovom izborniku označite projekt dovršenim, ažurirajte zalihu i podijelite karticu projekta.
+Pisani uzorci
+Zalijepite pisani uzorak i označavajte svaki korak. Brojač redova može vas pratiti.
+Poveznice na uzorke
+Spremajte web-stranice i videozapise koje pratite. Poveznicu ili PDF možete u Loopkeeper podijeliti i iz bilo koje aplikacije.
+PDF uzorci i uzorci s fotografija
+U čitaču uzoraka označivač prati vaše redove. Za sheme uključite oznaku stupca u izborniku ⋯.
+Zaboravili ste kako se radi neka očica? Pomoć korak po korak uz videozapis za svaku.
+Dodirnite oznaku da vidite samo te projekte.
+Novo u Loopkeeperu
+Evo što je novo od vašeg zadnjeg posjeta.
+Brojanje tipkama za glasnoću
+Pojačavanje dodaje red, stišavanje ga poništava, dok brojite
+Brojač redova u obavijestima
+Dodajte redove iz obavijesti i sa zaključanog zaslona
+Widget na početnom zaslonu: zadržite prst na početnom zaslonu, odaberite Widgete i dodajte Loopkeeper.
+Dopustite obavijesti za Loopkeeper u postavkama mobitela
+Otvorite Loopkeeper za početak brojanja
+Brojač redova
+Widget i obavijesti
+Dodajte Loopkeeper widget na početni zaslon ili u Postavkama uključite brojač redova u obavijestima.
+Pritisnite pojačavanje za dodavanje reda i stišavanje za poništavanje, bez gledanja u zaslon.
+ušijte krajeve
+od kukice
+do kraja
+kao pravu
+kao krivu
+cijeli red
+cijeli krug
+okrenite
+puta
+svaku
+sljedeću
+spojite
+svaki
+i
+sve
+krugovi
+očica
+radite
+prvu
+zadnju
+istu
+dok
+preostale
+u
+u
+od
+s
+još
+Odrežite i učvrstite
+do
+Prevoditelj uzoraka
+Čitajte engleske uzorke na svom jeziku
+Zalijepite uzorak napisan na engleskom. Kratice poput k2tog, yo ili sc i uobičajene riječi pretvaraju se u vaš jezik, redak po redak.
+Pratite ga korak po korak
+Uzorci s drugih jezika, sheme i fotografije ne mogu se prevesti. Uvijek provjerite broj očica s originalom.
+Prikaži na mom jeziku
+Uzorak se prikazuje na vašem jeziku
+Prikazuje se izvorni uzorak
+Vašim tempom završit ćete oko {x}.
+Da završite do {x}: oko {a} redova dnevno.
+Vaša {a}. godina u pređi
+Godina petlji, redova i ugodnih večeri.
+redova ove godine
+sati ručnog rada
+dana s pređom u rukama
+Najdulji niz: {a} dana
+započetih projekata
+Vaš omiljeni projekt
+{a} redova ove godine
+Najaktivniji mjesec
+Pletenje ili kukičanje?
+Podijeli moju godinu
+Ove godine još niste dovoljno radili. Izbrojite nekoliko redova i vratite se!
+Vaša godina u redovima, satima i projektima, spremna za dijeljenje
+Pogledajte svoju godinu i podijelite je
+Kada će biti gotovo?
+Loopkeeper prema vašem tempu procjenjuje datum završetka i kaže vam koliko redova dnevno trebate da stignete do roka.
+Čitajte engleske uzorke na svom jeziku. Zalijepite uzorak i svaka kratica bit će objašnjena.
+Vaša godina u pređi
+Pogledajte svoju godinu u redovima, satima i projektima i podijelite je.
+Pretvara engleske kratice u vaš jezik. Izvorni redak ostaje ispod.
+Sakrij
+Brojanje kucanjem
+Kucnite dvaput po stolu ili mobitelu da dodate red
+Lagano kucanje
+Normalno
+Snažno kucanje
+Isprobajte: spustite mobitel i kucnite dvaput pokraj njega
+Prepoznata kucanja: {a}
+Senzor pokreta ovog mobitela ne šalje podatke pa kucanje ovdje ne radi.
+Brojanje kucanjem je isključeno
+Uključite ga, spustite mobitel i kucnite dvaput po stolu da dodate red. Bez dodirivanja zaslona, bez govora.
+Hoće li mi pređe biti dovoljno?
+Izvažite klupko i vidite u kojem redu nestaje
+Izvažite klupko
+Težina klupka ({x})
+U redu
+Izvažite ga ponovno nekoliko redova kasnije
+Vaš projekt
+Redovi u cijelom projektu
+Rezervna klupka
+Težina jednog klupka ({x})
+Važite samo klupko, ne pletivo. Neka rad leži pokraj vage da ne vuče. Što je više redova između vaganja, rezultat je točniji.
+Izvažite klupko dvaput, s razmakom od nekoliko redova, da vidite rezultat.
+Drugo vaganje mora biti lakše i u kasnijem redu.
+Oko {a} {x} pređe po redu
+Imate dovoljno pređe
+Ostat će oko {a} {x}.
+red u kojem pređa nestaje
+klupka za dokupiti
+Trebate još oko {a} {x} pređe.
+Izvažite klupko dvaput, s razmakom od nekoliko redova. Loopkeeper kaže u kojem redu nestaje i koliko klupka kupiti.
+Promjena veličine uzorka
+Prepišite cijeli uzorak za svoju gustoću
+Gustoća vam se razlikuje od uzorka? Zalijepite uzorak i svaki broj očica i redova bit će prepisan za vašu gustoću.
+Uzorak: redovi na {a} cm
+Uzorak: redovi na {a} in
+Vi: redovi na {a} cm
+Vi: redovi na {a} in
+Parno ili neparno, kao u uzorku
+Višekratnik ponavljanja
+Ponavljanje očica
+Plus dodatne očice
+Mijenjaju se brojevi poput „88 sts”, „CO 88” i „20 rows”. Mjere, brojevi redova, mali brojevi i brojevi unutar uputa (npr. k20) ostaju isti, pa oblikovanje i ponavljanja provjerite sami.
+Ispunite obje gustoće.
+Promijenjeno brojeva: {a}
+Nisu pronađeni brojevi očica ili redova za promjenu.
+Druga gustoća od uzorka? Zalijepite ga i svaki broj očica i redova bit će prepisan za vas.
+Brojite bez dodirivanja zaslona
+Kucnite dvaput po stolu, recite „dalje” ili pritisnite tipku za glasnoću. Ruke ostaju na pređi.
+Svaki uzorak, po vašoj mjeri
+Čitajte engleske uzorke na svom jeziku, prepišite ih za svoju gustoću i saznajte hoće li vam pređe biti dovoljno.
+Evo primjera: vaganje u 20. redu i ponovno u 60. redu. Ostatak izračuna Loopkeeper.
+Svaki promijenjeni broj je označen, a pokraj njega je broj iz uzorka.
+Zalijepite engleski uzorak i čitajte ga na svom jeziku, redak po redak.
+Sve je spremno!
+Ovaj obilazak možete ponovno pogledati bilo kada u Postavkama. Ugodno pletenje!
+Vaš napredak kroz vrijeme
+Pogledajte redove i vrijeme ručnog rada po tjednu, mjesecu ili godini.
+Brojanje bez ruku
+Kucnite dvaput po stolu, dodirnite mikrofon ili koristite tipke za glasnoću. Ruke ostaju na pređi.
+Evo svega što Loopkeeper može, u manje od minute.
+Redovi, vrijeme, fotografije i bilješke za svaki komad
+Redovi, vrijeme ručnog rada i niz dana
+Ili pratite postavku mobitela
+Ulijevo ili udesno, bilo gdje u aplikaciji
+Dodirnite + Red nakon svakog reda. Pogledajte, jedan ću napraviti umjesto vas.
+Točno vraća brojače i podsjetnike
+„Oduzmi svaki 6. red” i brojači ponavljanja
+Vidite koliko traje svaki projekt
+Cijeli zaslon postaje jedan veliki gumb
+Ruke ostaju na pređi. Odaberite što vam odgovara:
+Kucnite dvaput po stolu
+Recite „dalje” ili „natrag”
+Tipke za glasnoću
+Gore dodaje red, dolje ga poništava
+Bluetooth upravljač
+Radi i listač stranica ili okidač kamere
+Brojite s početnog ili zaključanog zaslona
+Označite ga dovršenim i ažurirajte zalihu
+Kartica projekta
+Podijelite lijepu karticu svog rada
+Vaši uzorci
+Svaka vrsta uzorka, s vašim mjestom uvijek označenim.
+Označavajte svaki korak dok radite
+Engleske kratice na vašem jeziku
+Označivač prati vaše redove
+Spremajte stranice i videozapise ili dijelite iz bilo koje aplikacije
+Svako klupko koje imate, s onim što je preostalo
+Nastavite, nekoliko redova dnevno
+33 jezika
+Promijenite bilo kada u Postavkama
+Privatno
+Sve ostaje na vašem mobitelu
+Shema iz fotografije
+Pretvorite bilo koju sliku u shemu očica
+Izrada amigurumija
+Uzorci krug po krug za loptice, krugove i cijevi
+Bilježnica mjera
+Mjere vaših najdražih, plus tablice veličina
+Širina u očicama:
+Broj boja:
+Križić vez
+{a} očica
+{a} očica širine × {b} redova
+Spremi shemu
+Dodaj u projekt
+1. red je dolje. Sheme za pletenje čitajte na licu zdesna nalijevo. Najbolje rade jednostavne slike jasnih oblika.
+Priprema sheme…
+Fotografiju nije moguće pročitati
+Loptica
+Ravni krug
+Cijev
+Promjer ({x})
+Duljina ({x})
+Vaša gustoća čvrstih očica (najbolje mali probni uzorak rađen u krug):
+{a} krugova, do {b} očica
+Ispunite veličinu i gustoću.
+sc = čvrsta očica, inc = 2 sc u istu očicu, dec = 2 sc zajedno. Radite spiralno bez spajanja; pomaže oznaka.
+Dodaj osobu
+Uredi mjere
+Mjere
+Netko
+Glava
+Glava ({x})
+Vrat
+Vrat ({x})
+Prsa
+Prsa ({x})
+Struk
+Struk ({x})
+Bokovi
+Bokovi ({x})
+Duljina ruke
+Duljina ruke ({x})
+Šaka
+Šaka ({x})
+Duljina stopala
+Duljina stopala ({x})
+Visina ({x})
+Veličina cipela
+Veličina cipela (EU)
+Spremite mjere glave, prsa i stopala ljudi za koje pletete. Nema više nagađanja kad radite poklon.
+Tablice veličina
+Kape
+Džemperi
+Čarape
+Veličina
+Žene ({x})
+Muškarci ({x})
+Nedonošče
+Novorođenče
+Beba, 3–6 mjeseci
+Beba, 6–12 mjeseci
+Malo dijete
+Dijete
+Tinejdžer
+Žena
+Muškarac
+Kape pletite 2,5–5 cm (1–2 in) manje od opsega glave da lijepo pristaju.
+Opseg prsa tijela. Dodajte prostor: oko 5–10 cm (2–4 in) za klasičan kroj, više za oversize.
+Čarape pletite oko 10 % uže od stopala da ne spadaju.
+Video napretka
+Pretvorite fotografije u kratki video ili kolaž za dijeljenje
+Spremi video
+Spremi kolaž
+Snimanje videozapisa…
+Videozapis nije moguće izraditi. Pokušajte s kolažom.
+Spremljeno u preuzimanja
+Postavite dnevni cilj
+Nekoliko redova dnevno brzo se zbroji. Usput osvajajte značke.
+Postavi cilj
+Današnji cilj
+Dnevni cilj postignut!
+{a} od {b} redova
+{a} redova danas
+Dnevni cilj
+Koliko redova želite isplesti ili iskukičati svaki dan?
+Isklj.
+Ili upišite svoj
+Dnevni podsjetnik
+Nježan poticaj da uzmete pređu
+Vrijeme podsjetnika
+Vrijeme za malo pređe? 🧶
+Nekoliko redova danas čuva vaš niz.
+Dopustite obavijesti u postavkama mobitela za podsjetnike
+Ažurirajte Loopkeeper s Google Playa za podsjetnike
+Dnevni cilj i podsjetnik
+Redovi dnevno i nježan poticaj
+Značke
+Postignuti ciljevi i što slijedi
+Osvojeno {a} od {b}
+Nova značka!
+Prvi red
+Izbrojite svoj prvi red
+Zagrijavanje
+Trkačica redova
+Legenda redova
+Izbrojite {a} redova
+Prvi završetak
+Dovršite projekt
+Kreatorica
+Majstorica
+Dovršite {a} projekata
+Dobro utrošeno vrijeme
+Predana
+Radite {a} sati
+U zamahu
+Nezaustavljiva
+Radite {a} dana zaredom
+Ostvarivačica ciljeva
+Rušiteljica ciljeva
+Postignite dnevni cilj
+Postignite dnevni cilj {a} puta
+Pokaži i ispričaj
+Dodajte fotografiju projektu
+Po pravilima
+Dodajte uzorak projektu
+Kolekcionarka pređe
+Dodajte {a} pređa u zalihu
+Visina
+Prevodite engleske uzorke, prilagodite ih svojoj gustoći, pretvarajte fotografije u sheme i izrađujte amigurumi uzorke u sekundi.
+Neka pređa ide
+Postavite dnevni cilj, osvajajte značke, dobijte nježan podsjetnik i pretvorite fotografije napretka u video.
+Besplatni uzorci
+Jednostavni uzorci, počnite već danas
+Jednostavni uzorci, počnite već danas. Svaki postaje projekt koji pratite korak po korak.
+Pregledaj besplatne uzorke
+Početnik
+Lako
+Besplatan uzorak od Loopkeepera. Izradite ga, poklonite ga, prodajte ono što napravite.
+Projekt izrađen. Uživajte u izradi!
+Oko {a} × {b} cm
+Za opseg glave 54–58 cm
+Opseg oko {a} cm, visina {b} cm
+Promjer oko {a} cm
+Šal u platnenom vezu
+Samo prave očice. Savršen prvi projekt.
+Krpica u rižinom vezu
+Mekana, kvrgava tekstura od pravih i krivih očica.
+Kapa s rebrastim vezom
+Pletena u krug s jednostavnim tjemenom.
+Debeli okovratnik
+Brz i topao okovratnik od debele pređe.
+Klasični granny kvadrat
+Jedan za podmetač ili mnogo njih za deku.
+Krpica od čvrstih očica
+Redovi čvrstih očica, ništa više.
+Uvrnuta traka za uši
+Rebrasta traka za kosu s uvrtanjem sprijeda.
+Amigurumi loptica
+Punjena loptica kukičana spiralno. Odlična za igračke.
+Skeniraj etiketu
+Fotografirajte etiketu pređe i ispunit ćemo podatke
+Čitanje etikete…
+Ispunjeno s etikete. Provjerite podatke prije spremanja.
+Etiketu nije moguće pročitati. Pokušajte s oštrijom fotografijom pri dobrom svjetlu.
+Ažurirajte Loopkeeper s Google Playa za skeniranje etiketa
+Gotovo, sljedeći korak
+Nabacite {a} oč. nabacivanjem s dugim krajem.
+1. red: pravo cijeli red ({a} oč.).
+Ponavljajte 1. red dok šal ne bude dug oko {a} cm.
+Zatvorite sve očice pravo, labavo.
+Ušijte krajeve. Ako želite, dodajte rese na oba kraja.
+Nabacite {a} oč.
+1. red: *1 pravo, 1 krivo* ponavljajte do zadnje očice, 1 pravo.
+Ponavljajte 1. red dok krpica ne bude visoka oko {a} cm.
+Zatvorite prema vezu i ušijte krajeve.
+Nabacite {a} oč. na kružne igle od {b} cm. Stavite oznaku i spojite u krug bez uvrtanja.
+1. krug: *2 pravo, 2 krivo* ukrug. Ponavljajte ovaj krug dok obrub ne bude {a} cm.
+Pletite svaki krug pravo dok kapa ne bude {a} cm od ruba nabacivanja.
+{a}. krug tjemena: *{b} pravo, k2tog* ukrug ({c} oč.). Sljedeći krug pletite pravo.
+{a}. krug tjemena: *{b} pravo, k2tog* ukrug ({c} oč.).
+{a}. krug tjemena: k2tog ukrug ({b} oč.). Kad očice postanu tijesne, prijeđite na igle s dva vrha.
+Odrežite pređu, provucite je kroz preostalih {a} očica, čvrsto zategnite i ušijte krajeve.
+1. krug: *2 pravo, 2 krivo* ukrug. Ponovite ovaj krug još {a} puta.
+Pletite svaki krug pravo dok okovratnik ne bude {a} cm.
+Sljedeći krug: *2 pravo, 2 krivo* ukrug. Ponovite ovaj krug još {a} puta.
+Labavo zatvorite prema vezu i ušijte krajeve.
+Napravite čarobni krug.
+1. krug: 3 lančića (računaju se kao 1 dc), 2 dc u krug, *2 lančića, 3 dc u krug* 3 puta, 2 lančića, spojite kliznom očicom u vrh 3 lančića (12 dc).
+2. krug: kliznim očicama do kutnog luka, (3 lančića, 2 dc, 2 lančića, 3 dc) u isti luk, *1 lančić, (3 dc, 2 lančića, 3 dc) u sljedeći kut* 3 puta, 1 lančić, spojite (24 dc).
+3. krug: kliznim očicama do kutnog luka, (3 lančića, 2 dc, 2 lančića, 3 dc) u isti luk, *1 lančić, 3 dc u sljedeći luk od 1 lančića, 1 lančić, (3 dc, 2 lančića, 3 dc) u sljedeći kut* 3 puta, 1 lančić, 3 dc u sljedeći luk od 1 lančića, 1 lančić, spojite (36 dc).
+4. krug: radite kao 3. krug, s 3 dc u svaki luk od 1 lančića duž stranica (48 dc).
+{a}. krug: radite kao 4. krug ({b} dc).
+Odrežite, učvrstite i ušijte krajeve.
+{a} lančića.
+1. red: sc u 2. lančić od kukice i u svaki lančić do kraja ({a} sc).
+2. red: 1 lančić, okrenite, sc u svaku očicu do kraja ({a} sc).
+Ponavljajte 2. red dok krpica ne bude visoka oko {a} cm.
+Obrub: 1 lančić, ravnomjerno sc oko krpice s 3 sc u svakom kutu. Spojite kliznom očicom.
+1. red: hdc u 3. lančić od kukice i u svaki lančić do kraja ({a} hdc).
+2. red: 2 lančića, okrenite, hdc u stražnju petlju svake očice do kraja ({a} hdc).
+Ponavljajte 2. red dok traka ne bude duga oko {a} cm ili čvrsto ne obuhvati glavu.
+Presavijte traku po dužini na pola, zatim provucite dva kratka kraja jedan kroz drugi da nastane uvrtanje.
+Sašijte krajeve kroz sve slojeve, okrenite na lice i ušijte krajeve pređe.
+{a} dan
+u čarobni krug
+da nastane krug
+čarobni krug
+krug
+Ocijenite Loopkeeper
+Brza recenzija pomaže drugim pleteljama da nas pronađu

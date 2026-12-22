@@ -454,7 +454,7 @@ async def languages(b):
     async with Ctx(b) as c:
         await c.boot(); await c.go('#/settings', 700)
         await c.pg.click('#langBtn'); await c.pg.wait_for_timeout(300)
-        check(await c.count('.lang-opt') == 21, 'language list has auto + 20')
+        check(await c.count('.lang-opt') == 34, 'language list has auto + 33')
         await c.pg.click('.lang-opt[data-l=tr]'); await c.pg.wait_for_timeout(3000)
         check(await c.pg.evaluate("document.documentElement.lang") == 'tr', 'html lang tr')
         check('Projeler' in await c.text('nav'), 'nav translated to Turkish')

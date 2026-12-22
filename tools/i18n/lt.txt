@@ -1,0 +1,1415 @@
+Uždaryti
+Eilė
+Pridėti eilę
+−1 eilė
+Atšaukti
+iš {goal}
+Toliau
+{row} eilė
+Susikaupimo režimas
+Palieskite bet kur, kad suskaičiuotumėte eilę
+Susikaupimas
+Skaičiavimas balsu
+Klausausi — sakykite „toliau“, „atgal“ arba „atšaukti“
+Leiskite naudoti mikrofoną skaičiavimui balsu
+Skaičiavimui balsu reikia „Google Chrome“ sistemoje „Android“
+toliau, kitas, plius, eilė, pridėk, aukštyn, skaičiuok, taip, baigta, vienas
+atgal, minus, žemyn, ankstesnis, pašalink
+atšaukti, oi, atšauk
+Pradžia
+Projektai
+Atsargos
+Įrankiai
+Statistika
+Nustatymai
+Atgal
+Atšaukti
+Išsaugoti
+Išsaugoti pakeitimus
+Išsaugota
+Išsaugoma…
+Išsaugoma automatiškai
+Ištrinti
+Pašalinti
+Pervadinti
+Redaguoti
+Pridėti
+Baigta
+Tęsti
+Toliau
+Praleisti
+Atidaryti
+Uždaryti
+Kopijuoti
+Ieškoti
+Daugiau
+Mažiau
+Nustatyti
+Atstatyti
+Atkurti
+Išvalyti
+Nebūtina
+Nėra
+Visi
+Šiandien
+Ką tik
+Iš viso
+Pradėkime
+Pradėkite šiandien
+Atgal į programėlę
+Atgal į projektus
+Atgal į atsargas
+Atgal į įrankius
+Daugiau veiksmų
+Slėpti patarimą
+Keisti išdėstymą
+Kiekvienas projektas — gražiai išsaugotas
+Sekite eiles, laiką, nuotraukas ir pastabas viskam, kas ant vąšelio ar virbalų.
+Kiekviena eilė suskaičiuota
+Vienas didelis mygtukas skaičiuoja eiles ir akis. Suklydote? Atšaukite vienu palietimu.
+Raštai, kurie prisimena už jus
+Pakartojimų skaitikliai ir eilių priminimai tiksliai pasako, kada pridėti, nuimti ar keisti spalvą.
+Nuotraukos, pastabos, laikas ir pažanga kiekvienam dirbiniui — privačiai saugoma jūsų telefone.
+Jokių paskyrų, sekimo ar reklamų
+{a} skaidrė iš {b}
+Labas rytas
+Laba diena
+Labas vakaras
+Įkeliami projektai…
+Artėja
+Neseniai baigti
+Eilės šią savaitę
+Laikas šią savaitę
+Dienų serija
+{a} % palyginti su praėjusia sav.
+Aktyvi {a} iš paskutinių {b} dienų
+Terminas {x}
+Terminas po {a} d.
+Terminas po {a} d. · atlikta {b} %
+Terminas šiandien
+Terminas rytoj
+Vėluoja
+Paskutinį kartą dirbta
+Pradėkite pirmąjį projektą
+Saugokite kiekvieną pradėtą darbą, baigtą dirbinį ir idėją
+Naujas projektas
+Sukurti projektą
+Redaguoti projektą
+Projektas
+Projekto pavadinimas *
+Suteikite projektui pavadinimą.
+Projektas nerastas
+Galbūt jis ištrintas.
+Projektas sukurtas
+Projektas ištrintas
+Projektas nukopijuotas
+Pakeitimai išsaugoti
+Projekto veiksmai
+Projekto skiltys
+Projekto pastabos
+Projekto nuotrauka
+Kopijuoti
+Pažymėti kaip baigtą
+Pažymėti kaip vykdomą
+Pažymėta kaip vykdoma
+Baigta! Šaunu 🎉
+Ištrinti projektą
+Ištrinti šį projektą?
+„{x}“, jo skaitiklis, nuotraukos ir pastabos bus visam laikui pašalinti.
+To atšaukti negalima.
+Ieškoti projektų
+Ieškokite pavadinimo, siūlų, žymos…
+Rūšiuoti projektus
+Rūšiuoti pagal
+Neseniai dirbta
+Neseniai pridėta
+Naujausi pirmiau
+Pavadinimas (A–Ž)
+Filtruoti pagal būseną
+Būsena
+Suplanuota
+Vykdoma
+Pristabdyta
+Baigta
+Nepradėta
+Technika
+Mezgimas
+Nėrimas vąšeliu
+Tipas
+Plokščias (eilės)
+Ratu
+Vąšelis
+Virbalai
+Siūlai
+Raštas
+Rašto pavadinimas arba autorius
+Žymos
+Žymas atskirkite kableliais.
+dovana, pledas, žiema
+Terminas
+Pradėta
+Viršelis
+Pridėti viršelio nuotrauką
+pvz. Sekmadienio megztinis
+Eilių tikslas
+Nustatyti tikslą
+{a} eilė
+{a} eilė iš {b}
+{x} · {a} eilė iš {b}
+{x} · {a} eilė
+{a} projektai · {b} vykdomi
+prieš {a} val.
+prieš {a} d.
+{x} · prieš {a} val.
+{x} · Ką tik
+Vąšelis {a} mm
+Virbalai {a} mm
+Apskritieji virbalai {a} mm
+Skaitiklis
+Pastabos
+Nuotraukos
+Išsamiau
+Eilės
+Akys
+Laikas
+Laikmatis
+Paleisti laikmatį
+Pristabdyti laikmatį
+Laikmatis veikia
+Seansas išsaugotas
+Pridėti vieną akį
+Atimti vieną akį
+Pridėti eilę
+Atimti eilę
+Nustatyti eilių skaičių
+Atstatyti eiles į {a}?
+Atstatyti į {a}
+Susieti skaitikliai taip pat bus atstatyti. Vis dar galite atšaukti.
+Vis dar galite atšaukti.
+Skaitiklis atstatytas
+Tikslas pasiektas
+bendras laikas
+Rašto pagalbininkai
+Supaprastinkite sudėtingus raštus.
+<b>Supaprastinkite sudėtingus raštus.</b> Pridėkite <b>skaitiklį</b> pakartojimams ar dalims (pvz., „Numegztos ausys“) arba <b>priminimą</b>, pvz., „Pridėti kas 6 eiles“ — pažymėsime tinkamą eilę.
+Palieskite <b>+ Eilė</b> kaskart, kai baigiate eilę. Suklydote? <b>Atšaukti</b> viską grąžina.
+Pridėti skaitiklį
+Pridėti priminimą
+Naujas skaitiklis
+Redaguoti skaitiklį
+Ištrinti skaitiklį
+Šis skaitiklis bus pašalintas.
+Skaitiklis pridėtas
+Pavadinimas
+pvz. Rašto pakartojimas, Numegztos ausys
+Skaičiuoti didėjančiai
+Pakartojimas
+Dalys
+Pakartojimo ilgis (eilės)
+Kiek dalių (pvz. 2 ausys)
+Tikslas (nebūtina)
+Susieti su eilių skaitikliu
+Didėja, kai pridedate eilę
+Susieta
+Suteikite skaitikliui pavadinimą.
+Nustatyti reikšmę
+Redaguoti {x}
+Plius vienas
+Minus vienas
+Dalis baigta
+Baigti dalį
+iš {a} · {b} pakartojimas baigtas
+iš {a} · {b} pakartojimai baigti
+iš {a} · baigta
+iš {a}
+eilių · {a} dalis iš {b}
+visos {a} dalys baigtos
+{x}: {a} dalis iš {b}
+Visos {a} {x} baigtos
+Priminimas
+Naujas priminimas
+Redaguoti priminimą
+Ištrinti priminimą
+Priminimas ištrintas
+Ką daryti
+pvz. Pridėti 4 akis
+Parašykite, kam skirtas priminimas.
+Kas … eilių
+Nuo eilės
+Kiek kartų (nebūtina)
+Palikite tuščią, jei be apribojimo
+Kas {a} eilę nuo {b} eilės
+Kas {a} eiles nuo {b} eilės
+Kas {a} eilę nuo {b} eilės · {c} k.
+Kas {a} eiles nuo {b} eilės · {c} k.
+{a} eilė: {x}
+{a}-ą kartą
+{a}-ą kartą
+{a}-ą kartą
+{a}-ą kartą
+Toliau:
+Toliau: {x} · {a} eilė
+(po {a})
+Eilės {x} …
+Susikaupimas
+Balsas
+Pridėti nuotrauką
+Pridėti nuotraukų
+Nuotrauka
+Nuotraukos pridėtos
+Pridedama {a} nuotrauka…
+Pridedamos {a} nuotraukos…
+Nepavyko pridėti nuotraukos
+Nepavyko išsaugoti. Bandykite mažesnę nuotrauką.
+Ištrinti nuotrauką
+Ištrinti šią nuotrauką?
+Nuotrauka ištrinta
+Atidaryti nuotrauką
+Pašalinti nuotrauką
+Tai viršelio nuotrauka
+Viršelis atnaujintas
+Fotografuokite pažangą — pirmoji nuotrauka tampa viršeliu.
+Pastaba išsaugota
+Akių skaičiai, pakeitimai, priminimai…
+Pridėkite savo raštą
+PDF arba popierinio rašto nuotrauka. Tada sekite jį su eilutės žymekliu, pastabomis ir eilių skaitikliu.
+Pridėti kitą raštą
+Pridedamas raštas…
+Nepavyko perskaityti failo. Bandykite PDF arba nuotrauką.
+Nepavyko atidaryti šio PDF
+PDF · {a} psl. · {b} pastaba
+PDF · {a} psl. · {b} pastaba
+PDF · {a} psl. · {b} pastabos
+PDF · {a} psl. · {b} pastabos
+Nuotrauka · {a} pastabos
+Nuotrauka · {a} pastaba
+Raštų skaityklė
+Rašto parinktys
+Uždaryti raštą
+{a} puslapis iš {b}
+Įkeliamas puslapis…
+Priartinti
+Nutolinti
+Aukštyn
+Žemyn
+Eilutė
+Pastaba
+Piešti
+Žymeklis viena eilute aukštyn
+Žymeklis viena eilute žemyn
+Nuvilkite <b>geltoną liniją</b> į eilę, kurioje esate, arba palieskite raštą, kad ją perkeltumėte. Ji nusileidžia su kiekvienu <b>+ Eilė</b>.
+Palieskite bet kur rašte, kad padėtumėte pastabą
+Nauja pastaba
+Redaguoti pastabą
+Pastaba {a}
+Išsaugoti pastabą
+pvz. Čia pereikite prie B spalvos
+Žymeklio dydis: mažas
+Žymeklio dydis: vidutinis
+Žymeklio dydis: didelis
+Žymeklio dydis pakeistas
+Žymeklis seka eiles: įj.
+Žymeklis seka eiles: išj.
+Žymeklis juda su kiekviena eile
+Žymeklis lieka vietoje
+Pervadinti raštą
+Ištrinti raštą
+Ištrinti šį raštą?
+Failas, žymeklio vieta ir pastabos bus pašalinti.
+Raštas ištrintas
+Raštas pašalintas
+Pašalinti šį raštą?
+Piešimo įrankiai
+Rašiklis
+Žymeklis
+Trintukas
+Atšaukti brūkšnį
+Išvalyti visus piešinius
+Išvalyti visus piešinius?
+Visi rašiklio ir žymeklio ženklai šiame rašte bus pašalinti.
+Prisegti schemos legendą viršuje
+Prisegti kitą legendą
+Pašalinti prisegtą legendą
+Schemos legenda
+Legenda prisegta
+Perbraukite per schemos legendą, kad ją prisegtumėte
+Patraukite dar šiek tiek, kad pasirinktumėte legendą
+raudona
+mėlyna
+žalia
+juoda
+geltona
+rožinė
+žydra
+Siūlai iš jūsų atsargų
+Siūlų dar nesusieta
+Atsargose atidarykite siūlus ir palieskite „Naudoti projekte“
+Atidarykite siūlus ir palieskite <b>Naudoti projekte</b>, kad atidėtumėte kamuolius. Visada matysite, kas tikrai laisva.
+Sekite kiekvieną kamuolį ir naudokite mezgimo skaičiuokles
+Ieškoti siūlų
+Ieškokite gamintojo, spalvos, pluošto…
+Rūšiuoti siūlus
+Daugiausia kamuolių
+Gamintojas (A–Ž)
+Pridėti siūlų
+Redaguoti siūlus
+Ištrinti siūlus
+Ištrinti šiuos siūlus?
+„{x}“ bus pašalinti iš jūsų atsargų.
+Siūlai ištrinti
+Pridėta į atsargas
+Pridėti į atsargas
+Siūlų pavadinimas
+pvz. Merino DK
+Gamintojas
+pvz. Hearthside
+Pridėkite gamintoją arba siūlų pavadinimą.
+Gamintojas, storis, spalva
+Spalva
+Spalvos pavadinimas
+Spalva {x}
+Pasirinkite bet kokią spalvą
+pvz. Rūdžių, 2311
+Storis
+Pluoštas
+pvz. 80 % vilna
+Dažymo partija
+Kamuoliai
+Kamuoliui
+Kamuolio ilgis (m)
+Kamuolio ilgis (yd)
+Gramai kamuoliui
+Nuo etiketės, pvz. 100
+Laikoma
+pvz. Mėlyna dėžė, 2 lentyna
+Pridėti vieną kamuolį
+Atimti pusę kamuolio
+Naudoti projekte
+Naudoti projekte
+Naudojama
+Atidėti
+Atidėti projektui
+Atlaisvinti iš projekto
+Grąžinta į atsargas
+Pirmiausia sukurkite projektą
+Dar nenaudota
+kamuoliai
+kamuolių atsargose
+{a} kamuolys · {b} m
+{a} kamuoliai · {b} m
+{a} kamuolys · {b} yd
+{a} kamuoliai · {b} yd
+{x} · {a} kamuoliai
+{x} · {a} kamuolys · {b} yd
+{x} · {a} kamuoliai · {b} yd
+Naudojama {a} iš {b} kamuolių
+{a} kamuoliai
+{a} naudojama
+{a} laisva
+{a} m laisva
+{a} yd laisva
+{a} laisvi kamuoliai atsargose
+{a} m · {b} g
+{a} yd · {b} g
+m reikia iš viso
+yd reikia iš viso
+iš viso
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Pirkinių sąrašas
+Įtraukti į pirkinių sąrašą
+Įtraukta į pirkinių sąrašą
+Pridėkite siūlų, virbalų, sagų…
+{a} nupirkti
+Nupirkta
+Išvalyti nupirktus
+Kol kas nieko nereikia pirkti
+Pridėkite daiktų čia arba atidarykite siūlus ir pasirinkite „Įtraukti į pirkinių sąrašą“.
+Skaičiuoklės ir greitos nuorodos
+Tankio skaičiuoklė
+Kiek akių ir eilių jūsų dydžiui
+Tolygus pridėjimas ir nuėmimas
+Tikslūs nurodymai, kaip paskirstyti pakeitimus eilėje
+Siūlų pakeitimas
+Kiek jūsų siūlų kamuolių pirkti
+Virbalų ir vąšelių dydžiai
+Metriniai, JAV ir JK dydžiai šalia vienas kito
+Vienetų keitiklis
+Centimetrai, coliai, jardai, gramai ir uncijos
+Nėrimo terminai US ↔ UK
+Daugiau niekada nesupainiosite double ir treble
+Santrumpos ir simboliai
+Raskite bet kokią rašto santrumpą ar schemos simbolį
+Spalvų paletė iš nuotraukos
+Ištraukite siūlų spalvas iš bet kokio paveikslėlio
+Išmatuokite pavyzdį {a} cm ruože.
+Išmatuokite pavyzdį {a} in ruože.
+Akys {a} cm
+Akys {a} in
+Eilės {a} cm
+Eilės {a} in
+Norimas plotis (cm)
+Norimas plotis (in)
+Norimas ilgis (cm)
+Norimas ilgis (in)
+akių užmesti
+eilių numegzti
+{a} × {b} cm. Pridėkite kraštines akis, jei raštas jų reikalauja.
+{a} × {b} in. Pridėkite kraštines akis, jei raštas jų reikalauja.
+Pritaikyti raštą
+Jūsų tankis skiriasi nuo rašto? Perskaičiuokite akių skaičių.
+Raštas: akys {a} cm
+Raštas: akys {a} in
+Jūs: akys {a} cm
+Jūs: akys {a} in
+Akių skaičius rašte
+akių pagal jūsų tankį
+Naudokite tai visur, kur rašte nurodyta {a} akių.
+Akys dabar
+Tolygiai pridėti {a} akis →
+Tolygiai nuimti {a} akis →
+Tolygiai pridėti {a} ak.
+akys
+{x} — kartokite {a} k.
+M1 = pridėti vieną akį. K2tog = dvi akis kartu (nuėmimas). Neriant vąšeliu „K“ skaitykite kaip „po 1 akį į kiekvieną“, M1 kaip „2 akys į kitą“, o K2tog kaip „2 akys kartu“.
+Pagal raštą:
+Jūsų siūlai:
+Reikiami kamuoliai
+Atsarga
+kamuolių pirkti
+Tiksliai {a} kamuoliai, suapvalinta į viršų su atsarga.
+Keiskite tokio paties storio siūlais ir patikrinkite tankį pavyzdžiu. Jei galite, pirkite iš vienos dažymo partijos.
+Mezgimo virbalai
+Vąšeliai
+Dydžiai pagal Craft Yarn Council lentelę. Gamintojai gali šiek tiek skirtis; metrinis dydis patikimiausias.
+Ilgis
+Vienetai
+Metriniai
+Imperiniai
+Ta pati akis gali turėti skirtingus pavadinimus. Patikrinkite, kokius terminus naudoja raštas — paprastai nurodyta pradžioje.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Nėrimo schemų simboliai
+Nieko nerasta
+Pasirinkite nuotrauką
+Saulėlydis, gėlė, mėgstamas kambarys — rasime jų spalvas
+Nukopijuota {x}
+Nepavyko perskaityti nuotraukos
+Jūsų nuotrauka
+Pakaitomis
+Apytiksliai
+Pradžia
+Akių uždarymas — krašto užbaigimas, kad akys neišsileistų
+Kontrastinė spalva
+Grandinėlė
+Grandinėlės tarpas — tarpas po grandinėle
+Akių užmetimas
+Tęskite
+Double crochet (US) · treble britų terminais
+Nuėmimas — susiaurina eilę
+Dvigaliai virbalai
+Double treble (US)
+Tik priekinė kilpa
+Tik galinė kilpa
+Kitas
+Half double crochet (US) · half treble britų terminais
+Pridėjimas — paplatina eilę
+Akis į priekį
+Dvi į priekį kartu — nuėmimas, pasviręs į dešinę
+Megzti į tos pačios akies priekinę ir galinę kilpą — pridėjimas
+Kairysis (virbalas)
+Žymeklis
+Pridėti akį — pakelkite siūlą tarp akių ir numegzkite
+Pridėjimas, pasviręs į kairę
+Pridėjimas, pasviręs į dešinę
+Pagrindinė spalva
+Magiškas žiedas — reguliuojama pradžia nerti ratu
+Akis į išvirkščią
+Dvi į išvirkščią kartu — nuėmimas
+Uždėkite žymeklį
+Permesti nuimtą akį per viršų
+Likusios
+Ratas
+Dešinysis (virbalas)
+Geroji pusė — matoma pusė
+Single crochet (US) · double crochet britų terminais
+Du single crochet kartu — nuėmimas
+Nukelti
+Slankioji akis
+Perkelti žymeklį
+Tarpas
+Nukelti, nukelti, numegzti — nuėmimas, pasviręs į kairę
+Akis (akys)
+Lygusis raštas — geroji pusė į priekį, išvirkščioji į išvirkščią
+Per galinę kilpą
+Kartu
+Treble (US) · double treble britų terminais
+Išvirkščioji pusė — vidinė
+Siūlas už darbo
+Siūlas prieš darbą
+Užmetimas
+Nematomas nuėmimas — per priekines kilpas, tvarkingas amigurumi
+Reljefinis stulpelis iš priekio
+Reljefinis stulpelis iš galo
+Pūstinė akis — kelios laisvos kilpos ištrauktos kartu
+Gumbelis — kelios nebaigtos akys užbaigtos kartu
+Pikotas — maža dekoratyvi grandinėlės kilpa
+Pynė — akys sukryžiuotos pagalbiniu virbalu
+Pynė 4 priekyje — 2 akys laikomos priekyje
+Pynė 4 gale — 2 akys laikomos gale
+Apvyniok ir apsuk — sutrumpintoms eilėms
+Tankis — akys ir eilės 10 cm / 4 in
+Jūsų rankdarbiai skaičiais
+Rankdarbių istorija, serijos ir atsarginė kopija vienu palietimu
+Paskutinės 7 dienos
+Paskutinės 30 dienų
+Paskutiniai 12 mėnesių
+Pagal mėnesį
+Visą laiką
+Savaitė
+Mėnuo
+Metai
+Praleistas laikas
+Laikas pagal projektą
+suskaičiuotos eilės
+aktyvios dienos
+dabartinė serija
+ilgiausia serija
+baigti projektai
+vienam baigtam projektui
+Veikla per paskutines {a} sav.
+{x}: {a} eilės
+{x}: {a} min.
+{x}: {a} val. {b} min.
+{a} val. {b} min.
+{a} min.
+{a} val. {b} min. · {c} eilės
+{a} min. · {b} eilės
+{a} d.
+{a} mėn.
+diena
+dienos
+eilės
+siūlai
+skaitiklis
+priminimas
+rankdarbiai
+baigta
+Išvaizda
+Tema
+Šviesi
+Tamsi
+Sistemos
+Kalba
+Automatiškai (įrenginio kalba)
+Vertimai nauji — praneškite, jei kas nors skamba keistai.
+Vibracija
+Vibruoja kiekvienoje eilėje, stipriau per priminimus
+Ekranas neužgęsta
+Kol atidarytas projektas
+Imperiniai (yd, in)
+Metriniai (m, cm)
+Siūlų ilgiams ir įrankiams
+Jūsų duomenys
+Viskas privačiai saugoma šiame įrenginyje. Prieš keisdami telefoną pasidarykite atsarginę kopiją.
+Eksportuoti atsarginę kopiją
+{a} projektai su nuotraukomis ir raštais viename faile
+{a} projektai su nuotraukomis ir raštais viename faile · Pro
+Ruošiama atsarginė kopija…
+Atsarginė kopija išsaugota atsisiuntimuose
+Nepavyko sukurti atsarginės kopijos
+Atkurti iš atsarginės kopijos
+Prideda projektus iš „Loopkeeper“ atsarginės kopijos
+Atkurti {a} projektą?
+Atkurti {a} projektus?
+Jie bus pridėti šalia dabartinių projektų.
+Atsarginė kopija atkurta
+Šis failas nėra „Loopkeeper“ atsarginė kopija
+Šis failas per didelis, kad būtų „Loopkeeper“ atsarginė kopija
+Pašalinti pavyzdinius projektus
+Pašalinti pavyzdinius projektus?
+Pašalinami tik pavyzdiniai projektai. Jūsų projektai lieka.
+{a} pavyzdžiai pašalinti
+Pavyzdžiai pašalinti
+Vėl rodyti pasveikinimo ekranus
+Apie
+Sukūrė Ravenmoor Labs
+Privatumo politika
+Privatumas
+Sąlygos
+Kontaktai
+Nepavyko išsaugoti
+Loopkeeper Pro
+Naudojate Loopkeeper Pro
+Pereiti į Loopkeeper Pro
+Išbandykite Loopkeeper Pro nemokamai {a} d.
+Neriboti projektai, raštų skaityklė, atsargos ir dar daugiau
+Neriboti projektai, raštų skaityklė, siūlų atsargos ir dar daugiau
+Vieta kiekvienam projektui
+Neriboti projektai
+Neriboti skaitikliai ir priminimai
+PDF raštai su eilės žymekliu ir pastabomis
+Pakartojimai, susieti skaitikliai ir eilių įspėjimai sudėtingiems raštams
+Siūlų atsargos ir įrankiai
+Visa statistika ir atsarginės kopijos
+Pasirinkite planą
+Metinis
+Mėnesinis
+Visam laikui
+Naudingiausias
+Mokate kartą, jūsų visam laikui
+Atšaukite bet kada
+/ mėn.
+/ metus
+{price} / mėn.
+Pradėti {a} d. nemokamą bandymą
+Mėnesinė prenumerata
+Nemokamai {a} d., vėliau {price} per metus. Atšaukite bet kada „Google Play“ iki bandymo pabaigos ir nieko nemokėsite.
+{price} per mėnesį. Atnaujinama automatiškai, kol atšauksite „Google Play“.
+Atkurti pirkinius
+Tvarkyti prenumeratą
+Pirkiniai veikia „Google Play“ Loopkeeper versijoje
+Atidarykite „Google Play“ versiją, kad atkurtumėte pirkinius
+Pirkimas nepavyko. Bandykite dar kartą.
+Sveiki atvykę į Loopkeeper Pro!
+Nemokamas planas apima {a} projektus. Su Pro projektai neriboti.
+Nemokamas planas apima {a} papildomą skaitiklį projektui.
+Nemokamas planas apima {a} priminimą projektui.
+Atsarginės kopijos yra Loopkeeper Pro dalis.
+Ši funkcija yra Loopkeeper Pro dalis.
+Peržiūros režimas (testavimui)
+Peržiūros režimas įjungtas testavimui.
+Klausausi…
+Mikrofonas išjungtas
+Kažkas nepavyko
+Bandykite dar kartą
+Puslapis nerastas
+Skaičiuojama
+Šioje naršyklėje nėra saugyklos, todėl pakeitimai nebus išsaugoti.
+{a} projektas su nuotraukomis ir raštais viename faile
+Mezgimas {a} %
+Nėrimas {a} %
+{x} · {y}
+Baigta {x}
+Nuo etiketės, pvz. {a}
+pvz. {a} % vilna
+pvz. Pridėti {a} akis
+pvz. Rūdžių, {a}
+{x} ✓
+Atidėkite kamuolius projektui, kad žinotumėte, kas tikrai laisva
+Akys dydžiui
+Reikalingos akys
+Vykdoma
+Pagrindinis
+Atšaukti
+kartą
+{a} eilėje
+laisvi kamuoliai
+−{a} eilė
+· {a} min.
+· {a} val. {b} min.
++ Eilė
+pledas
+megztinis
+kepurė
+žaislas
+dovana
+Eilė
+iš {a} · liko {b}
+Labanakt
+Megztinis su pynėmis
+Pledas iš granny kvadratų
+Kepurė su rėmeliu
+Amigurumi zuikutis
+Klasikinis granny kvadratas
+Platus megztinis su pynėmis
+Pavyzdinis projektas. Pynę sukryžiuokite kas 8 eiles.\nRankoves pailginau 2 cm.
+Pavyzdinis projektas. Spalvą keiskite kas 4 eiles.\nKvadratus sujunkite slankiosiomis akimis.
+Pavyzdinis projektas. 12 cm rėmelio 2x2, tada lygusis raštas.
+Pavyzdinis projektas. Nerkite nenutrūkstamais ratais. Pažymėkite pirmąją akį.
+Vilnos mišinys, aran storio, 9 kamuoliai
+Storas akrilas, 6 spalvos
+Merino DK, 1 kamuolys
+Medvilnė 4 gijų, balta ir rožinė
+Spalvota juosta
+Sujungti kvadratai
+Rėmelis (2x2)
+Numegztos ausys
+Numegztos rankos
+Keisti spalvą
+Viršugalvio nuėmimo ratas
+Tolygiai pridėti 6 ak.
+Prieskoniai
+Džinsinė
+Šviesiai pilka
+Sniego baltumo
+Senoji rožė
+Figa
+100 % akrilas
+100 % merino vilna
+100 % medvilnė
+Akrilas ir vilna
+Krepšys prie sofos
+2 stalčius
+Likutis nuo megztinio.
+Chunky
+Merino DK
+Medvilnė 4 gijų
+Super Bulky
+Siūlai be pavadinimo
+Kiekviena eilė, kiekviena akis, kiekvienas kamuolys — visi jūsų mezgimo ir nėrimo projektai vienoje vietoje, be paskyros ir be reklamų.
+Projekto planuoklė
+Ką gaminti, kiek akių užmesti, koks bus ilgis
+Ką gaminate?
+Vonios kempinė
+Indų kempinė
+Padėkliukas
+Pagalvėlės užvalkalas
+Šalikas
+Skara
+Kūdikio pledukas
+Pledas
+Savas dydis
+Plotis (cm)
+Plotis (in)
+Ilgis (cm)
+Ilgis (in)
+Raštas
+Žinau savo tankį
+Keliaraištinis raštas (visos eilės į priekį)
+Lygusis raštas (eilė į priekį, eilė į išvirkščią)
+Vienas stulpelis be nakidų
+Stulpelis su nakidu
+akių pradžiai
+siūlų
+Užmeskite {a} akis.
+Nunerkite {a} grandinėlės akis, tada nerkite į 2-ą akį nuo vąšelio.
+Tęskite apie {a} eilių.
+Koks bus ilgis?
+Iki šiol padarytos eilės
+{a} eilės ≈ {b} cm
+{a} eilės ≈ {b} in
+Tai apytikslės vertės vidutiniam mezgimui. Numegzkite nedidelį pavyzdį ir įveskite savo tankį, kad gautumėte tikslius skaičius.
+Pradėti šį projektą
+Nauja palyginti su praėjusia sav.
+Nepavyko pasiekti „Google Play“. Uždarykite Loopkeeper, vėl atidarykite ir pabandykite dar kartą.
+{price} vieną kartą. Jokios prenumeratos — Pro jūsų visam laikui.
+Metinis planas · aktyvus
+Mėnesinis planas · aktyvus
+Visam laikui · aktyvus
+Keiskite arba atšaukite „Google Play“
+Pradėkite kažką naujo
+Sukurkite projektą, kad skaičiuotumėte eiles, matuotumėte laiką ir laikytumėte nuotraukas bei pastabas kartu.
+Suskaičiuokite eilę arba paleiskite laikmatį, kad užpildytumėte diagramą
+Susikurkite siūlų atsargas
+Saugokite kiekvieną kamuolį su spalva, storiu, partija ir ilgiu — ir matykite, kas laisva kitam projektui.
+{x} palyginti su praėjusia sav.
+{a} eilės
+Vėluoja {a} d.
+Vėluoja 1 d.
+Atidaryti {x}
+Terminas
+Keisti nuotrauką
+Šio ekrano nepavyko įkelti. Jūsų projektai saugūs.
+Atgal į pradžią
+Įveskite abu akių skaičius.
+Skaičiai vienodi — nėra ką keisti.
+Tai daugiau nei dvigubai. Paskirstykite per dvi eiles.
+Vienoje eilėje galite nuimti daugiausia pusę akių.
+Tai ne paveikslėlis
+Per didelis
+Projektas be pavadinimo
+Patvirtinti
+Dialogas
+Nustatyti „{x}“
+Ištrinti „{x}“?
+Skaitiklis išsaugotas
+Priminimas pridėtas
+Priminimas išsaugotas
+Pirkti prieigą visam laikui
+Pro atkurtas
+Šioje „Google“ paskyroje ankstesnių pirkinių nerasta
+Rašto puslapis
+Viskas naudojama
+Atidėta — daugiau, nei turite atsargose
+Siūlai išsaugoti
+Šiuo laikotarpiu veiklos dar nėra.
+Užpildykite pavyzdį, kad pamatytumėte rezultatus.
+Užpildykite visus tris skaičius.
+Užpildykite visus tris ilgius.
+Nukopijuota
+pvz. 2
+{a}, jau esantys šiame telefone, bus pakeisti atsarginės kopijos versija.
+Ištrinti pastabą
+Eilės {x}
+7 d. nemokamas bandymas
+Vakar
+{a} %
+Išbandykite pavyzdinį projektą
+Labas, aš tavo mezgimo bičiulis!
+Leisk parodyti Loopkeeper. Tai užtruks vos kelias sekundes.
+Pradėkite projektą
+Sukurkite projektą kiekvienam dirbiniui. Eilės, laikas, nuotraukos ir pastabos lieka kartu.
+Tik žvalgotės?
+Atidarykite paruoštą pavyzdinį projektą ir išbandykite viską prieš pradėdami savo.
+Jūsų savaitė iš pirmo žvilgsnio
+Eilės, rankdarbių laikas ir dienų serija atsinaujina, kol dirbate.
+Viskas vienoje vietoje
+Projektai, siūlų atsargos, patogios skaičiuoklės ir statistika yra čia apačioje.
+Kalba, tema, vibracija ir atsarginės kopijos yra čia. Šią apžvalgą galite pakartoti ir nustatymuose.
+Suskaičiuokite eilę
+Palieskite <b>+ Eilė</b> kaskart, kai baigiate eilę. Žiedas pildosi, kai artėjate prie tikslo.
+Suklydote?
+<b>Atšaukti</b> grąžina viską tiksliai taip, kaip buvo, įskaitant skaitiklius ir priminimus.
+Matuokite laiką
+Dirbdami paleiskite laikmatį ir sužinosite, kiek trunka kiekvienas projektas.
+Susikaupimo režimas
+Didelis, paprastas skaitiklis. Visas ekranas tampa mygtuku — puiku, kai rankose siūlai.
+Skaičiuokite balsu
+Palieskite mikrofoną ir Loopkeeper skaičiuos eiles pagal jūsų balsą, o rankos liks ant siūlų.
+Rašto priminimai
+Pridėkite priminimus, pvz., „nuimti kas 6 eiles“, ir papildomus pakartojimų skaitiklius.
+Rodyti apžvalgą dar kartą
+Nunerkite {a} grandinėlės akis, tada nerkite į 3-ią akį nuo vąšelio.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Naujiems prenumeratoriams 7 d. nemokamai, vėliau {price} per metus. Kasmet atnaujinama automatiškai, kol atšauksite „Google Play“. Atšaukite iki bandymo pabaigos ir nieko nemokėsite.
+Be Pro vis tiek galite naudoti iki 3 projektų, 1 PDF raštą ir 5 siūlus su eilių skaitikliu, laikmačiu ir pagrindiniais įrankiais.
+Neriboti PDF raštai
+Pridėkite visus savo raštus ir prisekite legendą, kol dirbate
+Visos atsargos ir visos skaičiuoklės
+Sekite kiekvieną kamuolį, taip pat tankio, pridėjimo/nuėmimo, pakeitimo ir paletės įrankiai
+Tarp skilčių galite pereiti ir braukdami kairėn ar dešinėn.
+Apskaičiuota pagal {a} akis ir {b} eiles 10 cm, apie {c} cm siūlų vienai akiai, plius 10 % atsargos.
+Apskaičiuota pagal {a} akis ir {b} eiles 4 in, apie {c} in siūlų vienai akiai, plius 10 % atsargos.
+Dalintis projekto kortele
+Baigta! Šaunu
+Atnaujinkite atsargas pagal siūlus, sunaudotus šiame projekte:
+Atnaujinti atsargas
+Atsargos atnaujintos: 1 siūlai
+Atsargos atnaujintos: {a} siūlai
+Ruošiama kortelė…
+Kortelė išsaugota atsisiuntimuose
+Sukurta su Loopkeeper
+rankdarbių laikas
+Pridėti rašytinį raštą
+Įklijuokite tekstą ir dirbdami pažymėkite kiekvieną žingsnį.
+Visi žingsniai atlikti!
+{a} žingsnis iš {b}
+Redaguoti rašytinį raštą
+Rašytinis raštas
+Įklijuokite rašto tekstą. Kiekviena eilutė tampa žingsniu, kurį galite pažymėti.
+Rašto pavadinimas
+Row 1: ch 21, sc in 2nd ch from hook…
+Gauti tekstą iš mano PDF
+Skaitomas PDF…
+Šiame PDF nerasta teksto. Galbūt tai skenuotas failas; bandykite įvesti arba įklijuoti tekstą.
+Pasirinkite PDF
+Pirmiausia įklijuokite arba įveskite raštą
+Kiekvienas žingsnis taip pat prideda eilę prie skaitiklio
+Ankstesnis žingsnis
+Žingsnis atliktas
+Redaguoti tekstą
+Pradėti iš naujo nuo 1 žingsnio
+Pradėti iš naujo?
+Visi žingsniai bus atžymėti. Eilių skaitiklis liks toks pat.
+Pradėti iš naujo
+Pašalinti rašytinį raštą
+Tekstas ir jūsų pažanga bus pašalinti.
+Pridėti rašto nuorodą
+Išsaugokite tinklalapį ar vaizdo įrašą su raštu ir atidarykite jį iš čia.
+Pavadinimas (nebūtina)
+Išsaugoti nuorodą
+Įveskite žiniatinklio adresą, pvz. ravelry.com/patterns/…
+Nuoroda išsaugota
+Rašto nuoroda
+Pridėti į Loopkeeper
+Į kurį projektą pridėti?
+PDF raštas
+Nuotraukos raštas
+{a} failai
+Laikykite kopiją saugioje vietoje, pvz., „Google“ diske, kad galėtumėte ją atkurti naujame telefone.
+Siųsti į „Google“ diską ar kitą programėlę
+Bendrinimo meniu pasirinkite Diską, el. paštą ar pokalbį
+Išsaugoti šiame telefone
+Įrašoma į aplanką „Atsisiuntimai“
+Paskutinė atsarginė kopija: {x}
+Pasidarykite projektų atsarginę kopiją
+Jūsų paskutinė atsarginė kopija senesnė nei 2 savaitės.
+Laikykite kopiją „Google“ diske, jei pamestumėte ar pakeistumėte telefoną.
+Kurti atsarginę kopiją
+Priminti vėliau
+Stulpelio žymeklis: įj.
+Stulpelio žymeklis: išj.
+Nuvilkite stulpelio žymeklį ant akies, kurią mezgate
+Stulpelio žymeklis paslėptas
+Filtruoti pagal žymą
+Akių vadovas
+Mezgimo ir nėrimo pagrindai žingsnis po žingsnio, su vaizdo įrašais
+Žiūrėti vaizdo įrašą
+mezgimo pamoka
+nėrimo vąšeliu pamoka
+Akių užmetimas ilgu galu
+Akis į priekį (k)
+Akis į išvirkščią (p)
+Dvi į priekį kartu (k2tog)
+Nukelti, nukelti, numegzti (ssk)
+Užmetimas (yo)
+Akių uždarymas
+Slankusis mazgas
+Grandinėlė (ch)
+Slankioji akis (sl st)
+Stulpelis be nakido (sc)
+Pusė stulpelio su nakidu (hdc)
+Stulpelis su nakidu (dc)
+Magiškas žiedas
+Stulpelių be nakido nuėmimas (sc2tog)
+Ant virbalo padarykite slankųjį mazgą, palikdami galą, apie 3 kartus ilgesnį už dirbinio plotį.
+Galą laikykite per nykštį, o darbinį siūlą per smilių.
+Pereikite iš apačios per kilpą ant nykščio, užkabinkite siūlą nuo smiliaus ir ištraukite.
+Paleiskite nykščio kilpą ir lengvai priveržkite. Kartokite kiekvienai akiai.
+Siūlas už darbo — įkiškite dešinįjį virbalą iš priekio atgal į pirmąją akį.
+Apvyniokite siūlą aplink dešinįjį virbalą prieš laikrodžio rodyklę.
+Ištraukite naują kilpą ir numeskite senąją akį nuo kairiojo virbalo.
+Siūlas prieš darbą — įkiškite dešinįjį virbalą iš galo į priekį į pirmąją akį.
+Pastumkite naują kilpą atgal ir numeskite senąją akį nuo kairiojo virbalo.
+Įkiškite dešinįjį virbalą kaip į priekinę akį į dvi kitas akis iš karto.
+Numegzkite jas kartu kaip vieną akį. Šis nuėmimas pasviręs į dešinę.
+Nukelkite dvi akis kaip į priekinę, po vieną, ant dešiniojo virbalo.
+Įkiškite kairįjį virbalą į abiejų akių priekį ir numegzkite jas kartu. Šis nuėmimas pasviręs į kairę.
+Perkelkite siūlą į priekį tarp virbalų.
+Numegzkite kitą akį. Siūlas eina per virbalą ir sukuria naują akį su maža skylute.
+Numegzkite dvi akis.
+Pirmąją akį permeskite per antrąją ir nuo virbalo.
+Numegzkite dar vieną akį ir kartokite. Pabaigoje nukirpkite siūlą ir ištraukite per paskutinę akį.
+Padarykite kilpą taip, kad galas kirstų darbinį siūlą.
+Vąšeliu ištraukite darbinį siūlą per kilpą ir priveržkite.
+Su kilpa ant vąšelio užmeskite siūlą ant vąšelio.
+Ištraukite jį per kilpą ant vąšelio. Tai viena grandinėlės akis.
+Įkiškite vąšelį į akį.
+Užmeskite siūlą ir iš karto ištraukite per akį ir kilpą ant vąšelio.
+Įkiškite vąšelį į akį, užmeskite siūlą ir ištraukite kilpą (2 kilpos ant vąšelio).
+Užmeskite siūlą ir ištraukite per abi kilpas.
+Užmeskite siūlą, įkiškite vąšelį į akį, užmeskite ir ištraukite kilpą (3 kilpos ant vąšelio).
+Užmeskite siūlą ir ištraukite per visas 3 kilpas.
+Užmeskite siūlą ir ištraukite per 2 kilpas.
+Užmeskite siūlą ir ištraukite per paskutines 2 kilpas.
+Dukart apvyniokite siūlą aplink du pirštus, kad susidarytų žiedas.
+Įkiškite vąšelį po žiedu, ištraukite kilpą ir nunerkite 1 grandinėlės akį.
+Nerkite akis į žiedą, tada patraukite galą, kad jį uždarytumėte.
+Įkiškite vąšelį į kitą akį ir ištraukite kilpą.
+Įkiškite vąšelį į paskesnę akį ir ištraukite dar vieną kilpą (3 kilpos ant vąšelio).
+Braukite tarp skilčių
+Šviesi ar tamsi
+Pasirinkite šviesią ar tamsią išvaizdą arba sekite telefono nustatymą.
+Turėkite atsarginę kopiją
+Vienu palietimu nusiųskite projektų kopiją į „Google“ diską.
+Skaičiavimas pulteliu
+„Bluetooth“ puslapių vartyklė ar fotoaparato pultelis irgi gali skaičiuoti eiles: pirmyn prideda eilę, atgal atšaukia.
+Dalinkitės ir užbaikite
+Šiame meniu pažymėkite projektą kaip baigtą, atnaujinkite atsargas ir pasidalinkite projekto kortele.
+Rašytiniai raštai
+Įklijuokite rašytinį raštą ir pažymėkite kiekvieną žingsnį. Eilių skaitiklis gali sekti kartu.
+Raštų nuorodos
+Išsaugokite tinklalapius ir vaizdo įrašus, kuriais sekate. Nuorodą ar PDF į Loopkeeper galite pasidalinti ir iš bet kurios programėlės.
+PDF ir nuotraukų raštai
+Raštų skaityklėje žymeklis seka jūsų eiles. Schemoms įjunkite stulpelio žymeklį meniu ⋯.
+Pamiršote, kaip daroma akis? Pagalba žingsnis po žingsnio su vaizdo įrašu kiekvienai.
+Palieskite žymą ir matysite tik tuos projektus.
+Kas naujo Loopkeeper
+Štai kas nauja nuo jūsų paskutinio apsilankymo.
+Skaičiavimas garsumo mygtukais
+Garsiau prideda eilę, tyliau atšaukia, kol skaičiuojate
+Eilių skaitiklis pranešimuose
+Pridėkite eilių iš pranešimo ir užrakinimo ekrano
+Pradžios ekrano valdiklis: palaikykite pradžios ekraną, pasirinkite Valdikliai ir pridėkite Loopkeeper.
+Leiskite Loopkeeper pranešimus telefono nustatymuose
+Atidarykite Loopkeeper ir pradėkite skaičiuoti
+Eilių skaitiklis
+Valdiklis ir pranešimai
+Pridėkite Loopkeeper valdiklį į pradžios ekraną arba nustatymuose įjunkite eilių skaitiklį pranešimuose.
+Spauskite garsiau, kad pridėtumėte eilę, ir tyliau, kad atšauktumėte, nežiūrėdami į ekraną.
+paslėpkite galus
+nuo vąšelio
+iki galo
+kaip į priekį
+kaip į išvirkščią
+per visą eilę
+per visą ratą
+apsukite
+kartus
+kiekvieną
+kitą
+sujunkite
+kas
+ir
+visas
+ratai
+akis
+nerkite
+pirmąją
+paskutinę
+tą pačią
+kol
+likusias
+į
+į
+nuo
+su
+dar
+Nukirpkite ir užtvirtinkite
+iki
+Raštų vertėjas
+Skaitykite angliškus raštus savo kalba
+Įklijuokite angliškai parašytą raštą. Santrumpos, tokios kaip k2tog, yo ar sc, ir dažni žodžiai verčiami į jūsų kalbą eilutė po eilutės.
+Sekite jį žingsnis po žingsnio
+Kitų kalbų raštų, schemų ir nuotraukų išversti negalima. Akių skaičius visada patikrinkite su originalu.
+Rodyti mano kalba
+Raštas rodomas jūsų kalba
+Rodomas originalus raštas
+Jūsų tempu baigsite apie {x}.
+Kad baigtumėte iki {x}: apie {a} eilių per dieną.
+Jūsų {a} metai su siūlais
+Metai kilpų, eilių ir jaukių vakarų.
+eilių šiais metais
+rankdarbių valandų
+dienų su siūlais rankose
+Ilgiausia serija: {a} d.
+pradėtų projektų
+Jūsų mėgstamiausias projektas
+{a} eilių šiais metais
+Darbingiausias mėnuo
+Mezgimas ar nėrimas?
+Dalintis mano metais
+Šiais metais dar mažai dirbote. Suskaičiuokite kelias eiles ir sugrįžkite!
+Jūsų metai eilėmis, valandomis ir projektais, paruošti dalintis
+Pažiūrėkite savo metus ir pasidalinkite
+Kada bus baigta?
+Loopkeeper pagal jūsų tempą įvertina pabaigos datą ir pasako, kiek eilių per dieną reikia, kad suspėtumėte iki termino.
+Skaitykite angliškus raštus savo kalba. Įklijuokite raštą ir kiekviena santrumpa bus paaiškinta.
+Jūsų metai su siūlais
+Pažiūrėkite savo metus eilėmis, valandomis ir projektais ir pasidalinkite.
+Paverčia angliškas santrumpas jūsų kalba. Originali eilutė lieka apačioje.
+Slėpti
+Skaičiavimas beldžiant
+Pabelskite dukart į stalą ar telefoną, kad pridėtumėte eilę
+Lengvas beldimas
+Įprastas
+Stiprus beldimas
+Išbandykite: padėkite telefoną ir pabelskite dukart šalia jo
+Užfiksuoti beldimai: {a}
+Šio telefono judesio jutiklis nesiunčia duomenų, todėl beldimas čia neveikia.
+Skaičiavimas beldžiant išjungtas
+Įjunkite, padėkite telefoną ir pabelskite dukart į stalą, kad pridėtumėte eilę. Be ekrano lietimo ir be kalbėjimo.
+Ar užteks siūlų?
+Pasverkite kamuolį ir sužinokite, kurioje eilėje jis baigsis
+Pasverkite kamuolį
+Kamuolio svoris ({x})
+Eilėje
+Pasverkite dar kartą po kelių eilių
+Jūsų projektas
+Eilės visame projekte
+Atsarginiai kamuoliai
+Vieno kamuolio svoris ({x})
+Sverkite tik kamuolį, ne mezginį. Darbą padėkite šalia svarstyklių, kad netrauktų. Kuo daugiau eilių tarp svėrimų, tuo tikslesnis rezultatas.
+Pasverkite kamuolį dukart, kas kelias eiles, kad pamatytumėte rezultatą.
+Antras svėrimas turi būti lengvesnis ir vėlesnėje eilėje.
+Apie {a} {x} siūlų eilei
+Siūlų užteks
+Liks apie {a} {x}.
+eilė, kurioje baigsis siūlai
+kamuolių dar nupirkti
+Jums reikia dar apie {a} {x} siūlų.
+Pasverkite kamuolį dukart kas kelias eiles. Loopkeeper pasakys, kurioje eilėje jis baigsis ir kiek kamuolių pirkti.
+Rašto dydžio keitimas
+Perrašykite visą raštą pagal savo tankį
+Jūsų tankis skiriasi nuo rašto? Įklijuokite raštą ir kiekvienas akių ir eilių skaičius bus perrašytas pagal jūsų tankį.
+Raštas: eilės {a} cm
+Raštas: eilės {a} in
+Jūs: eilės {a} cm
+Jūs: eilės {a} in
+Lyginis ar nelyginis, kaip rašte
+Pakartojimo kartotinis
+Akių pakartojimas
+Plius papildomos akys
+Keičiami skaičiai, tokie kaip „88 sts“, „CO 88“ ir „20 rows“. Matmenys, eilių numeriai, maži skaičiai ir skaičiai nurodymuose (pvz., k20) lieka tokie patys, todėl formavimą ir pakartojimus patikrinkite patys.
+Užpildykite abu tankius.
+Pakeista skaičių: {a}
+Nerasta akių ar eilių skaičių, kuriuos būtų galima pakeisti.
+Kitoks tankis nei rašte? Įklijuokite jį ir kiekvienas akių ir eilių skaičius bus perrašytas už jus.
+Skaičiuokite neliesdami ekrano
+Pabelskite dukart į stalą, pasakykite „toliau“ arba paspauskite garsumo mygtuką. Rankos lieka ant siūlų.
+Kiekvienas raštas — pritaikytas jums
+Skaitykite angliškus raštus savo kalba, perrašykite juos pagal savo tankį ir sužinokite, ar užteks siūlų.
+Štai pavyzdys: pasverta 20-oje eilėje ir vėl 60-oje. Likusius apskaičiuoja Loopkeeper.
+Kiekvienas pakeistas skaičius pažymėtas, šalia — rašto skaičius.
+Įklijuokite anglišką raštą ir skaitykite jį savo kalba, eilutė po eilutės.
+Viskas paruošta!
+Šią apžvalgą bet kada galite peržiūrėti nustatymuose. Malonaus mezgimo!
+Jūsų pažanga laike
+Pažiūrėkite eiles ir rankdarbių laiką pagal savaitę, mėnesį ar metus.
+Skaičiavimas be rankų
+Pabelskite dukart į stalą, palieskite mikrofoną arba naudokite garsumo mygtukus. Rankos lieka ant siūlų.
+Štai viskas, ką moka Loopkeeper, per mažiau nei minutę.
+Eilės, laikas, nuotraukos ir pastabos kiekvienam dirbiniui
+Eilės, rankdarbių laikas ir dienų serija
+Arba sekite telefono nustatymą
+Kairėn ar dešinėn, bet kur programėlėje
+Po kiekvienos eilės palieskite + Eilė. Žiūrėkite, vieną padarysiu už jus.
+Tiksliai grąžina skaitiklius ir priminimus
+„Nuimti kas 6 eiles“ ir pakartojimų skaitikliai
+Sužinokite, kiek trunka kiekvienas projektas
+Visas ekranas tampa vienu dideliu mygtuku
+Rankos lieka ant siūlų. Pasirinkite, kas jums tinka:
+Pabelskite dukart į stalą
+Pasakykite „toliau“ arba „atgal“
+Garsumo mygtukai
+Aukštyn prideda eilę, žemyn atšaukia
+„Bluetooth“ pultelis
+Tinka ir puslapių vartyklė ar fotoaparato pultelis
+Skaičiuokite pradžios ar užrakinimo ekrane
+Pažymėkite kaip baigtą ir atnaujinkite atsargas
+Projekto kortelė
+Pasidalinkite gražia savo darbo kortele
+Jūsų raštai
+Visų rūšių raštai, jūsų vieta visada pažymėta.
+Dirbdami pažymėkite kiekvieną žingsnį
+Angliškos santrumpos jūsų kalba
+Žymeklis seka jūsų eiles
+Išsaugokite puslapius ir vaizdo įrašus arba dalinkitės iš bet kurios programėlės
+Kiekvienas jūsų kamuolys ir kiek jo liko
+Tęskite, po kelias eiles per dieną
+33 kalbos
+Keiskite bet kada nustatymuose
+Privatu
+Viskas lieka jūsų telefone
+Schema iš nuotraukos
+Paverskite bet kokį paveikslėlį akių schema
+Amigurumi kūrėjas
+Raštai ratas po rato kamuoliukams, apskritimams ir vamzdeliams
+Matmenų užrašinė
+Artimųjų matmenys ir dydžių lentelės
+Plotis akimis:
+Spalvų skaičius:
+Siuvinėjimas kryželiu
+{a} akys
+{a} akių pločio × {b} eilių
+Išsaugoti schemą
+Pridėti į projektą
+1 eilė yra apačioje. Mezgimo schemas gerosiose eilėse skaitykite iš dešinės į kairę. Geriausiai tinka paprasti paveikslėliai aiškiomis formomis.
+Ruošiama schema…
+Nepavyko perskaityti nuotraukos
+Kamuoliukas
+Plokščias apskritimas
+Vamzdelis
+Skersmuo ({x})
+Ilgis ({x})
+Jūsų stulpelių be nakido tankis (geriausia mažas pavyzdys, nertas ratu):
+{a} ratai, iki {b} akių
+Užpildykite dydį ir tankį.
+sc = stulpelis be nakido, inc = 2 sc į tą pačią akį, dec = 2 sc kartu. Nerkite spirale nesujungdami; padeda žymeklis.
+Pridėti asmenį
+Redaguoti matmenis
+Matmenys
+Kažkas
+Galva
+Galva ({x})
+Kaklas
+Kaklas ({x})
+Krūtinė
+Krūtinė ({x})
+Juosmuo
+Juosmuo ({x})
+Klubai
+Klubai ({x})
+Rankos ilgis
+Rankos ilgis ({x})
+Plaštaka
+Plaštaka ({x})
+Pėdos ilgis
+Pėdos ilgis ({x})
+Ūgis ({x})
+Batų dydis
+Batų dydis (EU)
+Išsaugokite žmonių, kuriems mezgate, galvos, krūtinės ir pėdos matmenis. Daugiau jokio spėliojimo darant dovaną.
+Dydžių lentelės
+Kepurės
+Megztiniai
+Kojinės
+Dydis
+Moterys ({x})
+Vyrai ({x})
+Neišnešiotas kūdikis
+Naujagimis
+Kūdikis, 3–6 mėn.
+Kūdikis, 6–12 mėn.
+Mažylis
+Vaikas
+Paauglys
+Moteris
+Vyras
+Kepures mekite 2,5–5 cm (1–2 in) mažesnes už galvos apimtį, kad gerai priglustų.
+Kūno krūtinės apimtis. Pridėkite laisvumo: apie 5–10 cm (2–4 in) klasikiniam kirpimui, daugiau laisvam.
+Kojines mekite apie 10 % siauresnes už pėdą, kad nenusmuktų.
+Pažangos vaizdo įrašas
+Paverskite nuotraukas trumpu vaizdo įrašu ar koliažu dalintis
+Išsaugoti vaizdo įrašą
+Išsaugoti koliažą
+Įrašomas vaizdo įrašas…
+Nepavyko sukurti vaizdo įrašo. Bandykite koliažą.
+Išsaugota atsisiuntimuose
+Nustatykite dienos tikslą
+Po kelias eiles per dieną susidaro daug. Pakeliui rinkite ženklelius.
+Nustatyti tikslą
+Šiandienos tikslas
+Dienos tikslas pasiektas!
+{a} iš {b} eilių
+{a} eilės šiandien
+Dienos tikslas
+Kiek eilių norite numegzti ar nunerti kasdien?
+Išj.
+Arba įveskite savo
+Dienos priminimas
+Švelnus paraginimas paimti siūlus
+Priminimo laikas
+Laikas siūlams? 🧶
+Kelios eilės šiandien išsaugos jūsų seriją.
+Leiskite pranešimus telefono nustatymuose, kad gautumėte priminimus
+Atnaujinkite Loopkeeper iš „Google Play“, kad gautumėte priminimus
+Dienos tikslas ir priminimas
+Eilės per dieną ir švelnus paraginimas
+Ženkleliai
+Pasiekti etapai ir kas toliau
+Gauta {a} iš {b}
+Naujas ženklelis!
+Pirmoji eilė
+Suskaičiuokite pirmąją eilę
+Apšilimas
+Eilių bėgikė
+Eilių legenda
+Suskaičiuokite {a} eilių
+Pirmoji pabaiga
+Užbaikite projektą
+Kūrėja
+Meistrė
+Užbaikite {a} projektų
+Gerai praleistas laikas
+Atsidavusi
+Dirbkite {a} val.
+Įsibėgėjus
+Nesustabdoma
+Dirbkite {a} dienas iš eilės
+Tikslų siekėja
+Tikslų griovėja
+Pasiekite dienos tikslą
+Pasiekite dienos tikslą {a} kartų
+Parodyk
+Pridėkite nuotrauką prie projekto
+Pagal taisykles
+Pridėkite raštą prie projekto
+Siūlų kolekcininkė
+Pridėkite {a} siūlų į atsargas
+Ūgis
+Verskite angliškus raštus, pritaikykite juos savo tankiui, paverskite nuotraukas schemomis ir per kelias sekundes sukurkite amigurumi raštus.
+Tegul siūlai juda
+Nustatykite dienos tikslą, rinkite ženklelius, gaukite švelnų priminimą ir paverskite pažangos nuotraukas vaizdo įrašu.
+Nemokami raštai
+Lengvi raštai, pradėkite jau šiandien
+Lengvi raštai, pradėkite jau šiandien. Kiekvienas tampa projektu, kurį galite sekti žingsnis po žingsnio.
+Naršyti nemokamus raštus
+Pradedančiajam
+Lengva
+Nemokamas Loopkeeper raštas. Padarykite, padovanokite, parduokite, ką pagaminsite.
+Projektas sukurtas. Malonaus kūrimo!
+Apie {a} × {b} cm
+Tinka 54–58 cm galvai
+Apimtis apie {a} cm, aukštis {b} cm
+Skersmuo apie {a} cm
+Keliaraištinio rašto šalikas
+Tik akys į priekį. Puikus pirmasis projektas.
+Ryžiukų rašto šluostė
+Minkšta, gumbuota tekstūra iš priekinių ir išvirkščių akių.
+Kepurė su rėmeliu
+Megzta ratu su paprastu viršugalviu.
+Storas kaklaskaris
+Greitas ir šiltas kaklaskaris iš storų siūlų.
+Klasikinis granny kvadratas
+Vieną padėkliukui arba daug pledui.
+Šluostė iš stulpelių be nakido
+Stulpelių be nakido eilės, ir nieko daugiau.
+Persuktas raištis ausims
+Rėmelio raištis su persukimu priekyje.
+Amigurumi kamuoliukas
+Kimštas kamuoliukas, nertas spirale. Puikus žaislams.
+Nuskenuoti etiketę
+Nufotografuokite siūlų etiketę ir mes užpildysime duomenis
+Skaitoma etiketė…
+Užpildyta pagal etiketę. Prieš išsaugodami patikrinkite duomenis.
+Nepavyko perskaityti etiketės. Bandykite ryškesnę nuotrauką geroje šviesoje.
+Atnaujinkite Loopkeeper iš „Google Play“, kad galėtumėte skenuoti etiketes
+Baigta, kitas žingsnis
+Užmeskite {a} ak. ilgo galo būdu.
+1 eilė: visa eilė į priekį ({a} ak.).
+Kartokite 1 eilę, kol šalikas bus apie {a} cm.
+Laisvai uždarykite visas akis į priekį.
+Paslėpkite galus. Jei norite, abiejuose galuose pridėkite kutų.
+Užmeskite {a} ak.
+1 eilė: *1 į priekį, 1 į išvirkščią* kartokite iki paskutinės akies, 1 į priekį.
+Kartokite 1 eilę, kol šluostė bus apie {a} cm aukščio.
+Uždarykite pagal raštą ir paslėpkite galus.
+Užmeskite {a} ak. ant {b} cm apskritųjų virbalų. Uždėkite žymeklį ir sujunkite ratu nepersukdami.
+1 ratas: *2 į priekį, 2 į išvirkščią* visu ratu. Kartokite šį ratą, kol kraštas bus {a} cm.
+Kiekvieną ratą mekite į priekį, kol kepurė bus {a} cm nuo užmetimo krašto.
+Viršugalvio {a} ratas: *{b} į priekį, k2tog* visu ratu ({c} ak.). Kitą ratą numegzkite į priekį.
+Viršugalvio {a} ratas: *{b} į priekį, k2tog* visu ratu ({c} ak.).
+Viršugalvio {a} ratas: k2tog visu ratu ({b} ak.). Kai akys taps ankštos, pereikite prie dvigalių virbalų.
+Nukirpkite siūlą, perverkite per likusias {a} akis, stipriai sutraukite ir paslėpkite galus.
+1 ratas: *2 į priekį, 2 į išvirkščią* visu ratu. Šį ratą pakartokite dar {a} kartų.
+Kiekvieną ratą mekite į priekį, kol kaklaskaris bus {a} cm.
+Kitas ratas: *2 į priekį, 2 į išvirkščią* visu ratu. Šį ratą pakartokite dar {a} kartų.
+Laisvai uždarykite pagal raštą ir paslėpkite galus.
+Padarykite magišką žiedą.
+1 ratas: 3 grandinėlės akys (skaičiuojamos kaip 1 dc), 2 dc į žiedą, *2 grandinėlės akys, 3 dc į žiedą* 3 kartus, 2 grandinėlės akys, sujunkite slankiąja akimi į 3 grandinėlės akių viršų (12 dc).
+2 ratas: slankiosiomis akimis iki kampo tarpo, (3 grandinėlės akys, 2 dc, 2 grandinėlės akys, 3 dc) į tą patį tarpą, *1 grandinėlės akis, (3 dc, 2 grandinėlės akys, 3 dc) į kitą kampą* 3 kartus, 1 grandinėlės akis, sujunkite (24 dc).
+3 ratas: slankiosiomis akimis iki kampo tarpo, (3 grandinėlės akys, 2 dc, 2 grandinėlės akys, 3 dc) į tą patį tarpą, *1 grandinėlės akis, 3 dc į kitą 1 grandinėlės tarpą, 1 grandinėlės akis, (3 dc, 2 grandinėlės akys, 3 dc) į kitą kampą* 3 kartus, 1 grandinėlės akis, 3 dc į kitą 1 grandinėlės tarpą, 1 grandinėlės akis, sujunkite (36 dc).
+4 ratas: nerkite kaip 3 ratą, su 3 dc į kiekvieną 1 grandinėlės tarpą šonuose (48 dc).
+{a} ratas: nerkite kaip 4 ratą ({b} dc).
+Nukirpkite, užtvirtinkite ir paslėpkite galus.
+{a} grandinėlės akys.
+1 eilė: sc į 2-ą grandinėlės akį nuo vąšelio ir į kiekvieną grandinėlės akį iki galo ({a} sc).
+2 eilė: 1 grandinėlės akis, apsukite, sc į kiekvieną akį iki galo ({a} sc).
+Kartokite 2 eilę, kol šluostė bus apie {a} cm aukščio.
+Apvadas: 1 grandinėlės akis, tolygiai sc aplink šluostę, po 3 sc kiekviename kampe. Sujunkite slankiąja akimi.
+1 eilė: hdc į 3-ią grandinėlės akį nuo vąšelio ir į kiekvieną grandinėlės akį iki galo ({a} hdc).
+2 eilė: 2 grandinėlės akys, apsukite, hdc į kiekvienos akies galinę kilpą iki galo ({a} hdc).
+Kartokite 2 eilę, kol juosta bus apie {a} cm arba tvirtai apjuos galvą.
+Perlenkite juostą per pusę išilgai, tada trumpuosius galus perverkite vienas per kitą, kad susidarytų persukimas.
+Susiūkite galus per visus sluoksnius, išverskite į gerąją pusę ir paslėpkite galus.
+{a} d.
+į magišką žiedą
+kad susidarytų žiedas
+magiškas žiedas
+žiedas
+Įvertinkite Loopkeeper
+Greitas įvertinimas padeda kitoms mezgėjoms mus rasti

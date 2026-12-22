@@ -1,0 +1,1415 @@
+Zavrieť
+Rad
+Pridať jeden rad
+−1 rad
+Späť
+z {goal}
+Ďalej
+rad {row}
+Režim sústredenia
+Ťuknite kamkoľvek a pripočítajte rad
+Sústredenie
+Počítanie hlasom
+Počúvam — povedzte „ďalej“, „späť“ alebo „zrušiť“
+Povoľte mikrofón na počítanie hlasom
+Počítanie hlasom vyžaduje Google Chrome v Androide
+ďalej, ďalší, plus, rad, pridaj, hore, počítaj, áno, hotovo, jeden
+späť, mínus, dole, predchádzajúci, odober
+zrušiť, ups, zruš, späť vziať
+Domov
+Projekty
+Zásoby
+Nástroje
+Štatistiky
+Nastavenia
+Späť
+Zrušiť
+Uložiť
+Uložiť zmeny
+Uložené
+Ukladá sa…
+Ukladá sa automaticky
+Odstrániť
+Odobrať
+Premenovať
+Upraviť
+Pridať
+Hotovo
+Pokračovať
+Ďalej
+Preskočiť
+Otvoriť
+Zavrieť
+Kopírovať
+Hľadať
+Viac
+Menej
+Nastaviť
+Obnoviť
+Obnoviť
+Vymazať
+Nepovinné
+Žiadne
+Všetko
+Dnes
+Práve teraz
+Spolu
+Začnime
+Začnite dnes
+Späť do aplikácie
+Späť na projekty
+Späť na zásoby
+Späť na nástroje
+Ďalšie akcie
+Skryť tip
+Zmeniť rozloženie
+Každý projekt pekne uložený
+Sledujte rady, čas, fotky a poznámky ku všetkému na háčiku či ihliciach.
+Každý rad započítaný
+Jedno veľké tlačidlo počíta rady aj očká. Pomýlili ste sa? Vrátite to jedným ťuknutím.
+Návody, ktoré si pamätajú za vás
+Počítadlá opakovaní a pripomienky radov vám presne povedia, kedy pridávať, uberať alebo zmeniť farbu.
+Fotky, poznámky, čas a postup ku každému kúsku — uložené súkromne vo vašom telefóne.
+Bez účtu, bez sledovania, bez reklám
+Snímka {a} z {b}
+Dobré ráno
+Dobrý deň
+Dobrý večer
+Načítavajú sa projekty…
+Čoskoro
+Nedávno dokončené
+Rady tento týždeň
+Čas tento týždeň
+Séria dní
+{a} % oproti min. týž.
+Aktívne {a} z posledných {b} dní
+Termín {x}
+Termín o {a} dní
+Termín o {a} dní · hotovo {b} %
+Termín dnes
+Termín zajtra
+Po termíne
+Naposledy pracované
+Začnite svoj prvý projekt
+Uchovajte každú rozrobenú prácu, hotový kúsok aj nápad
+Nový projekt
+Vytvoriť projekt
+Upraviť projekt
+Projekt
+Názov projektu *
+Pomenujte svoj projekt.
+Projekt sa nenašiel
+Možno bol odstránený.
+Projekt vytvorený
+Projekt odstránený
+Projekt duplikovaný
+Zmeny uložené
+Akcie projektu
+Sekcie projektu
+Poznámky k projektu
+Fotka projektu
+Duplikovať
+Označiť ako dokončené
+Označiť ako rozrobené
+Označené ako rozrobené
+Hotovo! Výborne 🎉
+Odstrániť projekt
+Odstrániť tento projekt?
+„{x}“, jeho počítadlo, fotky a poznámky budú natrvalo odstránené.
+Túto akciu nemožno vrátiť.
+Hľadať projekty
+Hľadať názov, priadzu, štítok…
+Zoradiť projekty
+Zoradiť podľa
+Naposledy pracované
+Naposledy pridané
+Najnovšie
+Názov (A–Z)
+Filtrovať podľa stavu
+Stav
+Plánované
+Rozrobené
+Pozastavené
+Dokončené
+Nezačaté
+Technika
+Pletenie
+Háčkovanie
+Typ
+Rovno (rady)
+V kruhu
+Háčik
+Ihlice
+Priadza
+Návod
+Názov návodu alebo autor
+Štítky
+Štítky oddeľte čiarkami.
+darček, deka, zima
+Termín
+Začaté
+Obálka
+Pridať titulnú fotku
+napr. Nedeľný sveter
+Cieľ radov
+Nastaviť cieľ
+Rad {a}
+Rad {a} z {b}
+{x} · Rad {a} z {b}
+{x} · Rad {a}
+{a} projektov · {b} rozrobených
+pred {a} h
+pred {a} dňami
+{x} · pred {a} h
+{x} · Práve teraz
+Háčik {a} mm
+Ihlice {a} mm
+Kruhové ihlice {a} mm
+Počítadlo
+Poznámky
+Fotky
+Podrobnosti
+Rady
+Očká
+Čas
+Časovač
+Spustiť časovač
+Pozastaviť časovač
+Časovač beží
+Relácia uložená
+Pridať jedno očko
+Ubrať jedno očko
+Pridať jeden rad
+Ubrať jeden rad
+Nastaviť počet radov
+Vynulovať rady na {a}?
+Vynulovať na {a}
+Prepojené počítadlá sa vynulujú tiež. Stále to môžete vrátiť.
+Stále to môžete vrátiť.
+Počítadlo vynulované
+Cieľ dosiahnutý
+celkový čas
+Pomocníci k návodu
+Uľahčite si zložité návody.
+<b>Uľahčite si zložité návody.</b> Pridajte <b>počítadlo</b> opakovaní alebo dielov (napr. „Hotové uši“) alebo <b>pripomienku</b> ako „Pridávať každý 6. rad“ — upozorníme vás na správny rad.
+Po každom dokončenom rade ťuknite na <b>+ Rad</b>. Pomýlili ste sa? <b>Späť</b> všetko vráti.
+Pridať počítadlo
+Pridať pripomienku
+Nové počítadlo
+Upraviť počítadlo
+Odstrániť počítadlo
+Toto počítadlo sa odstráni.
+Počítadlo pridané
+Názov
+napr. Opakovanie vzoru, Hotové uši
+Počítať nahor
+Opakovanie
+Diely
+Dĺžka opakovania (rady)
+Koľko dielov (napr. 2 uši)
+Cieľ (nepovinné)
+Prepojiť s počítadlom radov
+Pribúda, keď pridáte rad
+Prepojené
+Pomenujte počítadlo.
+Nastaviť hodnotu
+Upraviť {x}
+Plus jeden
+Mínus jeden
+Diel hotový
+Dokončiť diel
+z {a} · {b} opakovanie hotové
+z {a} · {b} opakovaní hotových
+z {a} · hotovo
+z {a}
+radov · diel {a} z {b}
+všetkých {a} dielov hotových
+{x}: diel {a} z {b}
+Všetky {a} {x} hotové
+Pripomienka
+Nová pripomienka
+Upraviť pripomienku
+Odstrániť pripomienku
+Pripomienka odstránená
+Čo urobiť
+napr. Pridať 4 očká
+Napíšte, na čo pripomienka slúži.
+Každých … radov
+Od radu
+Koľkokrát (nepovinné)
+Nechajte prázdne bez obmedzenia
+Každý {a}. rad od radu {b}
+Každých {a} radov od radu {b}
+Každý {a}. rad od radu {b} · {c}×
+Každých {a} radov od radu {b} · {c}×
+Rad {a}: {x}
+{a}. raz
+{a}. raz
+{a}. raz
+{a}. raz
+Ďalej:
+Ďalej: {x} · rad {a}
+(o {a})
+Rady {x} …
+Sústredenie
+Hlas
+Pridať fotku
+Pridať fotky
+Fotka
+Fotky pridané
+Pridáva sa {a} fotka…
+Pridáva sa {a} fotiek…
+Fotku sa nepodarilo pridať
+Nepodarilo sa uložiť. Skúste menšiu fotku.
+Odstrániť fotku
+Odstrániť túto fotku?
+Fotka odstránená
+Otvoriť fotku
+Odobrať fotku
+Toto je titulná fotka
+Obálka aktualizovaná
+Odfoťte svoj postup — prvá fotka bude obálkou.
+Poznámka uložená
+Počty očiek, zmeny, pripomienky…
+Pridajte svoj návod
+PDF alebo fotka papierového návodu. Potom ho sledujte so zvýrazňovačom riadkov, poznámkami a počítadlom radov.
+Pridať ďalší návod
+Pridáva sa návod…
+Súbor sa nepodarilo prečítať. Skúste PDF alebo fotku.
+Toto PDF sa nepodarilo otvoriť
+PDF · {a} strana · {b} poznámka
+PDF · {a} strany · {b} poznámka
+PDF · {a} strana · {b} poznámky
+PDF · {a} strany · {b} poznámky
+Fotka · {a} poznámky
+Fotka · {a} poznámka
+Čítačka návodov
+Možnosti návodu
+Zavrieť návod
+Strana {a} z {b}
+Načítava sa strana…
+Priblížiť
+Oddialiť
+Hore
+Dole
+Riadok
+Poznámka
+Kresliť
+Zvýrazňovač o riadok vyššie
+Zvýrazňovač o riadok nižšie
+Potiahnite <b>žltú čiaru</b> na rad, kde ste, alebo ťuknite na návod a presuňte ju. S každým <b>+ Rad</b> sa posunie nižšie.
+Ťuknite kamkoľvek na návod a umiestnite poznámku
+Nová poznámka
+Upraviť poznámku
+Poznámka {a}
+Uložiť poznámku
+napr. Tu prejdite na farbu B
+Veľkosť zvýrazňovača: malá
+Veľkosť zvýrazňovača: stredná
+Veľkosť zvýrazňovača: veľká
+Veľkosť zvýrazňovača zmenená
+Zvýrazňovač sleduje rady: zap.
+Zvýrazňovač sleduje rady: vyp.
+Zvýrazňovač sa posúva s každým radom
+Zvýrazňovač zostáva na mieste
+Premenovať návod
+Odstrániť návod
+Odstrániť tento návod?
+Súbor, poloha zvýrazňovača a poznámky budú odstránené.
+Návod odstránený
+Návod odobraný
+Odobrať tento návod?
+Nástroje na kreslenie
+Pero
+Zvýrazňovač
+Guma
+Vrátiť ťah
+Vymazať všetky kresby
+Vymazať všetky kresby?
+Všetky značky pera a zvýrazňovača na tomto návode budú odstránené.
+Pripnúť legendu schémy hore
+Pripnúť inú legendu
+Odobrať pripnutú legendu
+Legenda schémy
+Legenda pripnutá
+Potiahnite cez legendu schémy a pripnite ju
+Potiahnite ešte kúsok a vyberte legendu
+červená
+modrá
+zelená
+čierna
+žltá
+ružová
+tyrkysová
+Priadza z vašich zásob
+Zatiaľ nie je prepojená žiadna priadza
+Otvorte priadzu v zásobách a ťuknite na „Použiť v projekte“
+Otvorte priadzu a ťuknite na <b>Použiť v projekte</b>, aby ste odložili klbká. Vždy uvidíte, čo je naozaj voľné.
+Sledujte každé klbko a používajte pletacie kalkulačky
+Hľadať priadzu
+Hľadať značku, farbu, vlákno…
+Zoradiť priadze
+Najviac klbiek
+Značka (A–Z)
+Pridať priadzu
+Upraviť priadzu
+Odstrániť priadzu
+Odstrániť túto priadzu?
+„{x}“ bude odstránená zo zásob.
+Priadza odstránená
+Pridané do zásob
+Pridať do zásob
+Názov priadze
+napr. Merino DK
+Značka
+napr. Hearthside
+Pridajte značku alebo názov priadze.
+Značka, hrúbka, farba
+Farba
+Názov farby
+Farba {x}
+Vyberte ľubovoľnú farbu
+napr. Hrdzavá, 2311
+Hrúbka
+Vlákno
+napr. 80 % vlna
+Farbiaca šarža
+Klbká
+Na klbko
+Dĺžka klbka (m)
+Dĺžka klbka (yd)
+Gramy na klbko
+Z etikety, napr. 100
+Uložené v
+napr. Modrá krabica, polica 2
+Pridať jedno klbko
+Ubrať pol klbka
+Použiť v projekte
+Použiť v projekte
+Použité v
+Odložiť
+Odložiť pre projekt
+Uvoľniť z projektu
+Vrátené do zásob
+Najprv vytvorte projekt
+Zatiaľ nepoužité
+klbká
+klbiek v zásobách
+{a} klbko · {b} m
+{a} klbiek · {b} m
+{a} klbko · {b} yd
+{a} klbiek · {b} yd
+{x} · {a} klbiek
+{x} · {a} klbko · {b} yd
+{x} · {a} klbiek · {b} yd
+{a} z {b} klbiek sa používa
+{a} klbiek
+{a} používané
+{a} voľné
+{a} m voľných
+{a} yd voľných
+{a} voľných klbiek v zásobách
+{a} m · {b} g
+{a} yd · {b} g
+m potrebných celkom
+yd potrebných celkom
+celkom
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Nákupný zoznam
+Pridať do nákupného zoznamu
+Pridané do nákupného zoznamu
+Pridajte priadzu, ihlice, gombíky…
+{a} na kúpu
+Kúpené
+Vymazať kúpené
+Zatiaľ nič na kúpu
+Pridajte položky sem alebo otvorte priadzu a zvoľte „Pridať do nákupného zoznamu“.
+Kalkulačky a rýchle prehľady
+Kalkulačka hustoty
+Koľko očiek a radov pre vašu veľkosť
+Rovnomerné pridávanie a uberanie
+Presný postup, ako rozložiť zmeny v rade
+Náhrada priadze
+Koľko klbiek vašej priadze kúpiť
+Veľkosti ihlíc a háčikov
+Metrické, americké a britské veľkosti vedľa seba
+Prevodník jednotiek
+Centimetre, palce, yardy, gramy a unce
+Háčkovacie termíny US ↔ UK
+Už nikdy si nepomýlite double a treble
+Skratky a symboly
+Vyhľadajte každú skratku alebo symbol zo schémy
+Farebná paleta z fotky
+Vytiahnite farby priadze z akéhokoľvek obrázka
+Vzorku zmerajte na {a} cm.
+Vzorku zmerajte na {a} in.
+Očká na {a} cm
+Očká na {a} in
+Rady na {a} cm
+Rady na {a} in
+Požadovaná šírka (cm)
+Požadovaná šírka (in)
+Požadovaná dĺžka (cm)
+Požadovaná dĺžka (in)
+očiek na nahodenie
+radov na upletenie
+Pre {a} × {b} cm. Pridajte krajné očká, ak ich návod potrebuje.
+Pre {a} × {b} in. Pridajte krajné očká, ak ich návod potrebuje.
+Upraviť návod
+Máte inú hustotu ako návod? Prepočítajte počty očiek.
+Návod: očká na {a} cm
+Návod: očká na {a} in
+Vy: očká na {a} cm
+Vy: očká na {a} in
+Počet očiek v návode
+očiek pri vašej hustote
+Použite to všade, kde návod uvádza {a} očiek.
+Očká teraz
+Rovnomerne pridať {a} očiek →
+Rovnomerne ubrať {a} očiek →
+Rovnomerne pridať {a} oč.
+očká
+{x} — opakujte {a}×
+M1 = pridať jedno očko. K2tog = dve očká spolu (ubratie). Pri háčkovaní čítajte „K“ ako „1 očko do každého“, M1 ako „2 očká do ďalšieho“ a K2tog ako „2 očká spolu“.
+Podľa návodu:
+Vaša priadza:
+Požadované klbká
+Bezpečnostná rezerva
+klbiek na kúpu
+Presne {a} klbiek, zaokrúhlené nahor s rezervou.
+Nahraďte priadzou rovnakej hrúbky a overte hustotu vzorkou. Ak môžete, kupujte z jednej farbiacej šarže.
+Pletacie ihlice
+Háčiky
+Veľkosti podľa tabuľky Craft Yarn Council. Značky sa môžu mierne líšiť; metrická veľkosť je najspoľahlivejšia.
+Dĺžka
+Jednotky
+Metrické
+Imperiálne
+To isté očko môže mať rôzne názvy. Overte si, aké termíny návod používa — zvyčajne sú uvedené na začiatku.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Symboly háčkovaných schém
+Žiadne výsledky
+Vyberte fotku
+Západ slnka, kvet, izba, ktorú máte radi — nájdeme jej farby
+Skopírované {x}
+Fotku sa nepodarilo prečítať
+Vaša fotka
+Striedavo
+Približne
+Začiatok
+Uzatvorenie — dokončenie okraja, aby sa očká nepárali
+Kontrastná farba
+Retiazka
+Oblúčik z retiazky — medzera pod retiazkou
+Nahodenie
+Pokračujte
+Double crochet (US) · treble v britských termínoch
+Ubratie — zúži rad
+Obojstranné ihlice
+Double treble (US)
+Len predná slučka
+Len zadná slučka
+Nasledujúci
+Half double crochet (US) · half treble v britských termínoch
+Pridanie — rozšíri rad
+Hladké očko
+Dve hladké spolu — ubratie naklonené doprava
+Pliesť do prednej aj zadnej slučky toho istého očka — pridanie
+Ľavá (ihlica)
+Značka
+Pridať očko — zdvihnite niť medzi očkami a uplette ju
+Pridanie naklonené doľava
+Pridanie naklonené doprava
+Hlavná farba
+Magický krúžok — nastaviteľný začiatok pre prácu v kruhu
+Obratené očko
+Dve obratené spolu — ubratie
+Vložte značku
+Prevliecť prenesené očko
+Zostávajúce
+Kolo
+Pravá (ihlica)
+Lícna strana — strana, ktorá je vidieť
+Single crochet (US) · double crochet v britských termínoch
+Dva single crochet spolu — ubratie
+Preniesť
+Pevné očko spojovacie
+Preložiť značku
+Medzera
+Preniesť, preniesť, upliesť — ubratie naklonené doľava
+Očko (očká)
+Žerzej — lícne rady hladko, rubové obratene
+Cez zadnú slučku
+Spolu
+Treble (US) · double treble v britských termínoch
+Rubová strana — vnútorná
+S priadzou vzadu
+S priadzou vpredu
+Nahodenie na ihlicu
+Neviditeľné ubratie — cez predné slučky, úhľadné pri amigurumi
+Reliéfny stĺpik spredu
+Reliéfny stĺpik zozadu
+Puff očko — niekoľko voľných slučiek pretiahnutých naraz
+Pupienok — niekoľko nedokončených očiek uzavretých spolu
+Pikotka — malá ozdobná slučka z retiazky
+Vrkoč — očká prekrížené pomocou pomocnej ihlice
+Vrkoč 4 vpredu — 2 očká držané vpredu
+Vrkoč 4 vzadu — 2 očká držané vzadu
+Ovinúť a otočiť — pre skrátené rady
+Hustota — očká a rady na 10 cm / 4 in
+Vaše ručné práce v číslach
+Vaša história, série a záloha jedným ťuknutím
+Posledných 7 dní
+Posledných 30 dní
+Posledných 12 mesiacov
+Podľa mesiaca
+Celkovo
+Týždeň
+Mesiac
+Rok
+Strávený čas
+Čas podľa projektu
+napočítaných radov
+aktívnych dní
+aktuálna séria
+najdlhšia séria
+dokončených projektov
+na dokončený projekt
+Aktivita za posledných {a} týždňov
+{x}: {a} radov
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} radov
+{a} min · {b} radov
+{a} dní
+{a} mesiacov
+deň
+dní
+radov
+priadza
+počítadlo
+pripomienka
+ručné práce
+dokončené
+Vzhľad
+Motív
+Svetlý
+Tmavý
+Systém
+Jazyk
+Automaticky (jazyk zariadenia)
+Preklady sú nové — dajte nám vedieť, ak niečo znie čudne.
+Vibrácie
+Zavibruje pri každom rade, silnejšie pri pripomienkach
+Nechať obrazovku zapnutú
+Kým je otvorený projekt
+Imperiálne (yd, in)
+Metrické (m, cm)
+Pre dĺžky priadze a nástroje
+Vaše dáta
+Všetko sa ukladá súkromne v tomto zariadení. Pred výmenou telefónu si urobte zálohu.
+Exportovať zálohu
+{a} projektov s fotkami a návodmi v jednom súbore
+{a} projektov s fotkami a návodmi v jednom súbore · Pro
+Pripravuje sa záloha…
+Záloha uložená do stiahnutých súborov
+Zálohu sa nepodarilo vytvoriť
+Obnoviť zo zálohy
+Pridá projekty zo zálohy Loopkeeper
+Obnoviť {a} projekt?
+Obnoviť {a} projektov?
+Pridajú sa k vašim súčasným projektom.
+Záloha obnovená
+Tento súbor nie je zálohou Loopkeeper
+Tento súbor je príliš veľký na zálohu Loopkeeper
+Odstrániť ukážkové projekty
+Odstrániť ukážkové projekty?
+Odstránia sa len ukážkové projekty. Vaše projekty zostanú.
+{a} ukážok na odstránenie
+Ukážky odstránené
+Znovu zobraziť uvítacie obrazovky
+O aplikácii
+Vytvorilo Ravenmoor Labs
+Zásady ochrany súkromia
+Súkromie
+Podmienky
+Kontakt
+Nepodarilo sa uložiť
+Loopkeeper Pro
+Používate Loopkeeper Pro
+Prejsť na Loopkeeper Pro
+Vyskúšajte Loopkeeper Pro zadarmo na {a} dní
+Neobmedzené projekty, čítačka návodov, zásoby a viac
+Neobmedzené projekty, čítačka návodov, zásoby priadze a viac
+Miesto pre každý projekt
+Neobmedzené projekty
+Neobmedzené počítadlá a pripomienky
+PDF návody so zvýrazňovačom radov a poznámkami
+Opakovania, prepojené počítadlá a upozornenia radov pre zložité návody
+Zásoby priadze a nástroje
+Úplné štatistiky a zálohy
+Vyberte si plán
+Ročne
+Mesačne
+Navždy
+Najvýhodnejšie
+Zaplaťte raz, máte navždy
+Kedykoľvek zrušíte
+/ mesiac
+/ rok
+{price} / mesiac
+Spustiť {a}-dňovú skúšobnú verziu
+Mesačné predplatné
+{a} dní zadarmo, potom {price} ročne. Zrušte kedykoľvek v Google Play pred koncom skúšobnej doby a nič nezaplatíte.
+{price} mesačne. Obnovuje sa automaticky, kým nezrušíte v Google Play.
+Obnoviť nákupy
+Spravovať predplatné
+Nákupy fungujú vo verzii Loopkeeper z Google Play
+Na obnovenie nákupov otvorte verziu z Google Play
+Nákup sa nepodaril. Skúste to znova.
+Vitajte v Loopkeeper Pro!
+Bezplatný plán zahŕňa {a} projekty. S Pro máte neobmedzené projekty.
+Bezplatný plán zahŕňa {a} ďalšie počítadlo na projekt.
+Bezplatný plán zahŕňa {a} pripomienku na projekt.
+Zálohy sú súčasťou Loopkeeper Pro.
+Táto funkcia je súčasťou Loopkeeper Pro.
+Režim ukážky (na testovanie)
+Režim ukážky je zapnutý na testovanie.
+Počúvam…
+Mikrofón vypnutý
+Niečo sa pokazilo
+Skúsiť znova
+Stránka sa nenašla
+Počítanie
+Tento prehliadač nemá úložisko, zmeny sa neuložia.
+{a} projekt s fotkami a návodmi v jednom súbore
+Pletenie {a} %
+Háčkovanie {a} %
+{x} · {y}
+Dokončené {x}
+Z etikety, napr. {a}
+napr. {a} % vlna
+napr. Pridať {a} očiek
+napr. Hrdzavá, {a}
+{x} ✓
+Odložte klbká pre projekt, aby ste vedeli, čo je naozaj voľné
+Očká pre veľkosť
+Potrebné očká
+Aktívne
+Hlavné
+Späť
+raz
+v rade {a}
+voľných klbiek
+−{a} rad
+· {a} min
+· {a} h {b} min
++ Rad
+deka
+sveter
+čiapka
+hračka
+darček
+Rad
+z {a} · zostáva {b}
+Dobrú noc
+Sveter s vrkočmi
+Deka z granny štvorcov
+Rebrovaná čiapka
+Amigurumi zajačik
+Klasický granny štvorec
+Voľný sveter s vrkočmi
+Ukážkový projekt. Vrkoč prekrížte každý 8. rad.\nRukávy som predĺžila o 2 cm.
+Ukážkový projekt. Farbu meňte každé 4 rady.\nŠtvorce spojte spojovacími očkami.
+Ukážkový projekt. 12 cm rebrovanie 2x2, potom žerzej.
+Ukážkový projekt. Háčkujte v súvislých kolách. Označte prvé očko.
+Vlnená zmes, hrúbka aran, 9 klbiek
+Hrubý akryl, 6 farieb
+Merino DK, 1 klbko
+Bavlna 4-vláknová, biela a ružová
+Farebný pásik
+Spojené štvorce
+Rebrovanie (2x2)
+Hotové uši
+Hotové ruky
+Zmena farby
+Kolo uberania temena
+Rovnomerne pridať 6 oč.
+Korenie
+Džínsová
+Svetlosivá
+Snehobiela
+Staroružová
+Figa
+100 % akryl
+100 % merino vlna
+100 % bavlna
+Akryl a vlna
+Košík pri gauči
+Zásuvka 2
+Zvyšok zo svetra.
+Chunky
+Merino DK
+Bavlna 4-vláknová
+Super Bulky
+Priadza bez názvu
+Každý rad, každé očko, každé klbko — všetky vaše pletacie a háčkovacie projekty na jednom mieste, bez účtu a bez reklám.
+Plánovač projektu
+Čo urobiť, koľko očiek nahodiť, aké to bude dlhé
+Čo vyrábate?
+Kúpeľová hubka
+Hubka na riad
+Podložka pod pohár
+Obliečka na vankúš
+Šál
+Šatka
+Detská deka
+Deka
+Vlastná veľkosť
+Šírka (cm)
+Šírka (in)
+Dĺžka (cm)
+Dĺžka (in)
+Vzor
+Poznám svoju hustotu
+Vrúbkový vzor (každý rad hladko)
+Žerzej (jeden rad hladko, jeden obratene)
+Krátky stĺpik
+Dlhý stĺpik
+očiek na začiatok
+priadze
+Nahoďte {a} očiek.
+Uháčkujte {a} retiazkových očiek a pokračujte do 2. očka od háčika.
+Pokračujte asi {a} radov.
+Aké to bude dlhé?
+Doteraz hotové rady
+{a} radov ≈ {b} cm
+{a} radov ≈ {b} in
+Sú to odhady pre priemernú pletačku. Upleťte malú vzorku a zadajte svoju hustotu pre presné čísla.
+Začať tento projekt
+Nové oproti min. týž.
+Nepodarilo sa spojiť s Google Play. Zavrite Loopkeeper, znova ho otvorte a skúste to ešte raz.
+{price} jednorazovo. Bez predplatného — Pro máte navždy.
+Ročný plán · aktívny
+Mesačný plán · aktívny
+Doživotný plán · aktívny
+Zmeniť alebo zrušiť v Google Play
+Začnite niečo nové
+Vytvorte projekt a počítajte rady, merajte čas a majte fotky aj poznámky spolu.
+Napočítajte rad alebo spustite časovač, aby sa graf naplnil
+Vytvorte si zásoby priadze
+Uložte každé klbko s farbou, hrúbkou, šaržou a dĺžkou — a vidíte, čo je voľné pre ďalší projekt.
+{x} oproti min. týž.
+{a} radov
+{a} dní po termíne
+1 deň po termíne
+Otvoriť {x}
+Termín
+Zmeniť fotku
+Túto obrazovku sa nepodarilo načítať. Vaše projekty sú v bezpečí.
+Späť domov
+Zadajte oba počty očiek.
+Počty sú rovnaké — nie je čo meniť.
+To je viac než dvojnásobok. Rozložte to na dva rady.
+V jednom rade môžete ubrať najviac polovicu očiek.
+Nie je to obrázok
+Príliš veľké
+Projekt bez názvu
+Potvrdiť
+Dialóg
+Nastaviť „{x}“
+Odstrániť „{x}“?
+Počítadlo uložené
+Pripomienka pridaná
+Pripomienka uložená
+Kúpiť doživotný prístup
+Pro obnovené
+V tomto účte Google sa nenašiel žiadny predchádzajúci nákup
+Stránka návodu
+Všetko sa používa
+Odložené — viac, než máte v zásobách
+Priadza uložená
+V tomto období zatiaľ žiadna aktivita.
+Vyplňte vzorku a uvidíte výsledky.
+Vyplňte všetky tri čísla.
+Vyplňte všetky tri dĺžky.
+Skopírované
+napr. 2
+{a} už v tomto telefóne bude nahradených verziou zo zálohy.
+Odstrániť poznámku
+Rady {x}
+7-dňová skúšobná verzia zadarmo
+Včera
+{a} %
+Vyskúšajte ukážkový projekt
+Ahoj, som tvoj pletací kamarát!
+Ukážem ti Loopkeeper. Potrvá to len pár sekúnd.
+Začnite projekt
+Vytvorte projekt pre každý kúsok, na ktorom pracujete. Rady, čas, fotky a poznámky zostanú spolu.
+Len sa pozeráte?
+Otvorte hotový ukážkový projekt a vyskúšajte všetko skôr, než začnete vlastný.
+Váš týždeň na prvý pohľad
+Rady, čas ručných prác a séria dní sa aktualizujú, ako pracujete.
+Všetko na jednom mieste
+Projekty, zásoby priadze, šikovné kalkulačky a štatistiky sú tu dole.
+Jazyk, motív, vibrácie a zálohy sú tu. Túto prehliadku si môžete zopakovať aj z Nastavení.
+Napočítajte rad
+Po každom rade ťuknite na <b>+ Rad</b>. Kruh sa plní, ako sa blížite k cieľu.
+Pomýlili ste sa?
+<b>Späť</b> všetko vráti presne tak, ako bolo, vrátane počítadiel a pripomienok.
+Merajte čas
+Pri práci spustite časovač a uvidíte, ako dlho každý projekt trvá.
+Režim sústredenia
+Veľké a jednoduché počítadlo. Celá obrazovka je tlačidlom, ideálne s priadzou v rukách.
+Počítajte hlasom
+Ťuknite na mikrofón a Loopkeeper bude počítať rady podľa vášho hlasu, ruky zostanú na priadzi.
+Pripomienky v návode
+Pridajte pripomienky ako „uberať každý 6. rad“ a ďalšie počítadlá opakovaní.
+Zobraziť prehliadku znova
+Uháčkujte {a} retiazkových očiek a pokračujte do 3. očka od háčika.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Pre nových predplatiteľov 7 dní zadarmo, potom {price} ročne. Každý rok sa obnovuje automaticky, kým nezrušíte v Google Play. Zrušte pred koncom skúšobnej doby a nič nezaplatíte.
+Bez Pro môžete stále používať až 3 projekty, 1 PDF návod a 5 priadzí s počítadlom radov, časovačom a základnými nástrojmi.
+Neobmedzené PDF návody
+Pridajte všetky svoje návody a pri práci si pripnite legendu
+Úplné zásoby a všetky kalkulačky
+Sledujte každé klbko, plus nástroje na hustotu, pridávanie/uberanie, náhradu a paletu
+Medzi sekciami môžete prepínať aj potiahnutím doľava alebo doprava.
+Odhad z {a} očiek a {b} radov na 10 cm, asi {c} cm priadze na očko, plus 10 % navyše.
+Odhad z {a} očiek a {b} radov na 4 in, asi {c} in priadze na očko, plus 10 % navyše.
+Zdieľať kartu projektu
+Hotovo! Výborne
+Aktualizujte zásoby o priadzu použitú v tomto projekte:
+Aktualizovať zásoby
+Zásoby aktualizované: 1 priadza
+Zásoby aktualizované: {a} priadzí
+Pripravuje sa karta…
+Karta uložená do stiahnutých súborov
+Vytvorené s Loopkeeper
+čas ručných prác
+Pridať písaný návod
+Vložte text a odškrtávajte každý krok počas práce.
+Všetky kroky hotové!
+Krok {a} z {b}
+Upraviť písaný návod
+Písaný návod
+Vložte text návodu. Každý riadok bude krok, ktorý môžete odškrtnúť.
+Názov návodu
+Row 1: ch 21, sc in 2nd ch from hook…
+Získať text z môjho PDF
+Číta sa PDF…
+V tomto PDF sa nenašiel text. Môže ísť o sken; skúste text napísať alebo vložiť.
+Vyberte PDF
+Najprv vložte alebo napíšte návod
+Každý krok pridá aj rad do počítadla
+Predchádzajúci krok
+Krok hotový
+Upraviť text
+Začať znova od kroku 1
+Začať odznova?
+Všetky kroky sa odznačia. Počítadlo radov zostane rovnaké.
+Začať odznova
+Odobrať písaný návod
+Text aj váš postup budú odstránené.
+Pridať odkaz na návod
+Uložte webovú stránku alebo video s návodom a otvárajte ho odtiaľto.
+Názov (nepovinné)
+Uložiť odkaz
+Zadajte webovú adresu, napr. ravelry.com/patterns/…
+Odkaz uložený
+Odkaz na návod
+Pridať do Loopkeeper
+Do ktorého projektu?
+PDF návod
+Fotonávod
+{a} súborov
+Uchovajte kópiu na bezpečnom mieste, napr. na Disku Google, aby ste ju mohli obnoviť v novom telefóne.
+Poslať na Disk Google alebo do inej aplikácie
+V ponuke zdieľania vyberte Disk, e-mail alebo chat
+Uložiť do tohto telefónu
+Uloží sa do priečinka Stiahnuté
+Posledná záloha: {x}
+Zálohujte svoje projekty
+Vaša posledná záloha je staršia ako 2 týždne.
+Majte kópiu na Disku Google pre prípad straty alebo výmeny telefónu.
+Zálohovať
+Pripomenúť neskôr
+Stĺpcová značka: zap.
+Stĺpcová značka: vyp.
+Potiahnite stĺpcovú značku na očko, na ktorom pracujete
+Stĺpcová značka skrytá
+Filtrovať podľa štítka
+Sprievodca očkami
+Základy pletenia a háčkovania krok za krokom, s videami
+Pozrieť video
+návod na pletenie
+návod na háčkovanie
+Nahodenie s dlhým koncom
+Hladké očko (k)
+Obratené očko (p)
+Dve hladké spolu (k2tog)
+Preniesť, preniesť, upliesť (ssk)
+Nahodenie (yo)
+Uzatvorenie
+Posuvný uzol
+Retiazkové očko (ch)
+Spojovacie očko (sl st)
+Krátky stĺpik (sc)
+Polodlhý stĺpik (hdc)
+Dlhý stĺpik (dc)
+Magický krúžok
+Ubratie krátkych stĺpikov (sc2tog)
+Na ihlici urobte posuvný uzol a nechajte koniec asi 3× dlhší, než je šírka práce.
+Koniec držte cez palec a pracovnú niť cez ukazovák.
+Prejdite zdola slučkou na palci, zachyťte niť z ukazováka a pretiahnite ju.
+Pustite slučku z palca a jemne utiahnite. Opakujte pre každé očko.
+S priadzou vzadu vložte pravú ihlicu spredu dozadu do prvého očka.
+Oviňte priadzu okolo pravej ihlice proti smeru hodinových ručičiek.
+Pretiahnite novú slučku a zhoďte staré očko z ľavej ihlice.
+S priadzou vpredu vložte pravú ihlicu zozadu dopredu do prvého očka.
+Pretlačte novú slučku dozadu a zhoďte staré očko z ľavej ihlice.
+Vložte pravú ihlicu ako pri hladkom očku do ďalších dvoch očiek naraz.
+Upleťte ich spolu ako jedno očko. Toto ubratie sa nakláňa doprava.
+Preneste dve očká ako hladké, jedno po druhom, na pravú ihlicu.
+Vložte ľavú ihlicu do prednej časti oboch a upleťte ich spolu. Toto ubratie sa nakláňa doľava.
+Preneste priadzu dopredu medzi ihlicami.
+Upleťte ďalšie očko. Priadza prejde cez ihlicu a vytvorí nové očko s malou dierkou.
+Upleťte dve očká.
+Prvé očko preložte cez druhé a z ihlice.
+Upleťte ešte jedno očko a opakujte. Na konci odstrihnite priadzu a pretiahnite ju posledným očkom.
+Urobte slučku tak, aby koniec prechádzal cez pracovnú niť.
+Háčikom pretiahnite pracovnú niť slučkou a utiahnite.
+So slučkou na háčiku nahoďte priadzu na háčik.
+Pretiahnite ju slučkou na háčiku. To je jedno retiazkové očko.
+Vložte háčik do očka.
+Nahoďte priadzu a pretiahnite ju očkom aj slučkou na háčiku naraz.
+Vložte háčik do očka, nahoďte priadzu a vytiahnite slučku (2 slučky na háčiku).
+Nahoďte priadzu a pretiahnite ju oboma slučkami.
+Nahoďte priadzu, vložte háčik do očka, nahoďte a vytiahnite slučku (3 slučky na háčiku).
+Nahoďte priadzu a pretiahnite ju všetkými 3 slučkami.
+Nahoďte priadzu a pretiahnite ju 2 slučkami.
+Nahoďte priadzu a pretiahnite ju poslednými 2 slučkami.
+Dvakrát oviňte priadzu okolo dvoch prstov a vytvorte krúžok.
+Vložte háčik pod krúžok, vytiahnite slučku a urobte 1 retiazkové očko.
+Uháčkujte očká do krúžku a potom ho stiahnite koncom priadze.
+Vložte háčik do ďalšieho očka a vytiahnite slučku.
+Vložte háčik do nasledujúceho očka a vytiahnite ďalšiu slučku (3 slučky na háčiku).
+Potiahnite medzi sekciami
+Svetlý alebo tmavý
+Vyberte svetlý alebo tmavý vzhľad, alebo podľa nastavenia telefónu.
+Majte zálohu
+Pošlite kópiu projektov na Disk Google jedným ťuknutím.
+Počítajte ovládačom
+Počítať rady vie aj bluetooth ovládač na listovanie alebo spúšť fotoaparátu: vpred pridá rad, späť ho vráti.
+Zdieľajte a dokončite
+V tejto ponuke označíte projekt ako dokončený, aktualizujete zásoby a zdieľate kartu projektu.
+Písané návody
+Vložte písaný návod a odškrtávajte každý krok. Počítadlo radov môže ísť s vami.
+Odkazy na návody
+Ukladajte stránky a videá, podľa ktorých pracujete. Odkaz alebo PDF môžete do Loopkeeper zdieľať aj z inej aplikácie.
+PDF a fotonávody
+V čítačke návodov zvýrazňovač sleduje vaše rady. Pre schémy zapnite stĺpcovú značku v ponuke ⋯.
+Zabudli ste, ako sa robí očko? Pomoc krok za krokom s videom ku každému.
+Ťuknite na štítok a uvidíte len tieto projekty.
+Novinky v Loopkeeper
+Toto je nové od vašej poslednej návštevy.
+Počítanie tlačidlami hlasitosti
+Zvýšenie hlasitosti pridá rad, zníženie ho vráti
+Počítadlo radov v upozorneniach
+Pridávajte rady z upozornenia aj uzamknutej obrazovky
+Miniaplikácia na plochu: podržte prst na ploche, zvoľte Miniaplikácie a pridajte Loopkeeper.
+Povoľte upozornenia pre Loopkeeper v nastaveniach telefónu
+Otvorte Loopkeeper a začnite počítať
+Počítadlo radov
+Miniaplikácia a upozornenia
+Pridajte si miniaplikáciu Loopkeeper na plochu alebo v Nastaveniach zapnite počítadlo radov v upozorneniach.
+Stlačením zvýšenia hlasitosti pridáte rad a znížením ho vrátite, bez pozerania na obrazovku.
+zapošite konce
+od háčika
+do konca
+hladko
+obratene
+celý rad
+celé kolo
+otočte
+krát
+každý
+ďalší
+spojte
+každý
+a
+všetky
+kolá
+očko
+pracujte
+prvý
+posledný
+rovnaký
+kým
+zostávajúce
+do
+v
+od
+s
+ďalšie
+Odstrihnite a zaistite
+do
+Prekladač návodov
+Čítajte anglické návody vo svojom jazyku
+Vložte návod napísaný v angličtine. Skratky ako k2tog, yo či sc a bežné slová sa preložia do vášho jazyka, riadok po riadku.
+Sledujte ho krok za krokom
+Návody z iných jazykov, schémy a fotky nemožno preložiť. Počty očiek vždy porovnajte s originálom.
+Zobraziť v mojom jazyku
+Návod sa zobrazuje vo vašom jazyku
+Zobrazuje sa pôvodný návod
+Vaším tempom skončíte okolo {x}.
+Ak chcete skončiť do {x}: asi {a} radov denne.
+Váš rok {a} v priadzi
+Rok slučiek, radov a útulných večerov.
+radov tento rok
+hodín ručných prác
+dní s priadzou v rukách
+Najdlhšia séria: {a} dní
+začatých projektov
+Váš obľúbený projekt
+{a} radov tento rok
+Najrušnejší mesiac
+Pletenie alebo háčkovanie?
+Zdieľať môj rok
+Tento rok ste zatiaľ veľa nevyrobili. Napočítajte pár radov a vráťte sa!
+Váš rok v radoch, hodinách a projektoch, pripravený na zdieľanie
+Pozrite si svoj rok a zdieľajte ho
+Kedy to bude hotové?
+Loopkeeper podľa vášho tempa odhadne dátum dokončenia a povie vám, koľko radov denne potrebujete na stihnutie termínu.
+Čítajte anglické návody vo svojom jazyku. Vložte návod a každá skratka bude vysvetlená.
+Váš rok v priadzi
+Pozrite si svoj rok v radoch, hodinách a projektoch a zdieľajte ho.
+Premení anglické skratky do vášho jazyka. Pôvodný riadok zostane pod ním.
+Skryť
+Počítanie klopaním
+Dvakrát klopnite na stôl alebo telefón a pridáte rad
+Jemné klopanie
+Normálne
+Silné klopanie
+Vyskúšajte: položte telefón a dvakrát vedľa neho klopnite
+Zachytené klopnutia: {a}
+Snímač pohybu tohto telefónu neposiela dáta, preto klopanie tu nefunguje.
+Počítanie klopaním je vypnuté
+Zapnite to, položte telefón a dvakrát klopnite na stôl, aby ste pridali rad. Bez dotyku obrazovky, bez hovorenia.
+Vystačí mi priadza?
+Odvážte klbko a uvidíte, v ktorom rade sa minie
+Odvážte klbko
+Hmotnosť klbka ({x})
+V rade
+Odvážte znova o pár radov neskôr
+Váš projekt
+Rady v celom projekte
+Náhradné klbká
+Hmotnosť jedného klbka ({x})
+Vážte len klbko, nie pleteninu. Prácu nechajte ležať vedľa váhy, aby neťahala. Čím viac radov medzi váženiami, tým presnejší výsledok.
+Odvážte klbko dvakrát s odstupom pár radov a uvidíte výsledok.
+Druhé váženie musí byť ľahšie a v neskoršom rade.
+Asi {a} {x} priadze na rad
+Priadze máte dosť
+Zostane asi {a} {x}.
+rad, v ktorom sa priadza minie
+klbiek navyše na kúpu
+Potrebujete ešte asi {a} {x} priadze.
+Odvážte klbko dvakrát s odstupom pár radov. Loopkeeper vám povie, v ktorom rade sa minie a koľko klbiek kúpiť.
+Úprava veľkosti návodu
+Prepíšte celý návod na svoju hustotu
+Máte inú hustotu ako návod? Vložte návod a každý počet očiek a radov sa prepíše na vašu hustotu.
+Návod: rady na {a} cm
+Návod: rady na {a} in
+Vy: rady na {a} cm
+Vy: rady na {a} in
+Párne alebo nepárne ako v návode
+Násobok opakovania
+Opakovanie očiek
+Plus očká navyše
+Mení sa počty ako „88 sts“, „CO 88“ a „20 rows“. Rozmery, čísla radov, malé čísla a čísla v pokynoch (napr. k20) zostávajú, preto si tvarovanie a opakovania skontrolujte sami.
+Vyplňte obe hustoty.
+Zmenených čísel: {a}
+Nenašli sa žiadne počty očiek ani radov na zmenu.
+Iná hustota ako v návode? Vložte ho a každý počet očiek a radov sa prepíše za vás.
+Počítajte bez dotyku obrazovky
+Dvakrát klopnite na stôl, povedzte „ďalej“ alebo stlačte tlačidlo hlasitosti. Ruky zostanú na priadzi.
+Každý návod, na mieru pre vás
+Čítajte anglické návody vo svojom jazyku, prepíšte ich na svoju hustotu a zistite, či vám vystačí priadza.
+Tu je príklad: váženie v 20. rade a znova v 60. rade. Zvyšok vypočíta Loopkeeper.
+Každé zmenené číslo je označené a vedľa neho je číslo z návodu.
+Vložte anglický návod a čítajte ho vo svojom jazyku, riadok po riadku.
+Všetko je pripravené!
+Túto prehliadku si môžete kedykoľvek pozrieť v Nastaveniach. Príjemné pletenie!
+Váš postup v čase
+Pozrite si rady a čas ručných prác po týždňoch, mesiacoch alebo rokoch.
+Počítanie bez rúk
+Dvakrát klopnite na stôl, ťuknite na mikrofón alebo použite tlačidlá hlasitosti. Ruky zostanú na priadzi.
+Tu je všetko, čo Loopkeeper dokáže, za necelú minútu.
+Rady, čas, fotky a poznámky ku každému kúsku
+Rady, čas ručných prác a séria dní
+Alebo podľa nastavenia telefónu
+Doľava alebo doprava, kdekoľvek v aplikácii
+Po každom rade ťuknite na + Rad. Pozrite, jeden urobím za vás.
+Presne vráti počítadlá aj pripomienky
+„Uberať každý 6. rad“ a počítadlá opakovaní
+Uvidíte, ako dlho každý projekt trvá
+Celá obrazovka je jedným veľkým tlačidlom
+Ruky zostanú na priadzi. Vyberte si, čo vám vyhovuje:
+Dvakrát klopnite na stôl
+Povedzte „ďalej“ alebo „späť“
+Tlačidlá hlasitosti
+Hore pridá rad, dole ho vráti
+Bluetooth ovládač
+Funguje aj ovládač na listovanie alebo spúšť fotoaparátu
+Počítajte z plochy alebo uzamknutej obrazovky
+Označte ho ako hotový a aktualizujte zásoby
+Karta projektu
+Zdieľajte peknú kartu svojej práce
+Vaše návody
+Každý druh návodu a vaše miesto vždy označené.
+Odškrtávajte každý krok počas práce
+Anglické skratky vo vašom jazyku
+Zvýrazňovač sleduje vaše rady
+Ukladajte stránky a videá alebo zdieľajte z ľubovoľnej aplikácie
+Každé klbko, ktoré máte, aj koľko z neho zostalo
+Pokračujte, pár radov denne
+33 jazykov
+Kedykoľvek zmeníte v Nastaveniach
+Súkromné
+Všetko zostáva vo vašom telefóne
+Schéma z fotky
+Premeňte ľubovoľný obrázok na schému očiek
+Generátor amigurumi
+Návody kolo po kole pre gule, kruhy a rúrky
+Zápisník mier
+Miery vašich blízkych a tabuľky veľkostí
+Šírka v očkách:
+Počet farieb:
+Krížiková výšivka
+{a} očiek
+{a} očiek na šírku × {b} radov
+Uložiť schému
+Pridať do projektu
+1. rad je dole. Pletacie schémy čítajte na lícnych radoch sprava doľava. Najlepšie fungujú jednoduché obrázky s jasnými tvarmi.
+Pripravuje sa schéma…
+Fotku sa nepodarilo prečítať
+Guľa
+Plochý kruh
+Rúrka
+Priemer ({x})
+Dĺžka ({x})
+Vaša hustota krátkych stĺpikov (najlepšie malá vzorka háčkovaná v kruhu):
+{a} kôl, najviac {b} očiek
+Vyplňte veľkosť a hustotu.
+sc = krátky stĺpik, inc = 2 sc do toho istého očka, dec = 2 sc spolu. Háčkujte v špirále bez spájania; pomôže značka.
+Pridať osobu
+Upraviť miery
+Miery
+Niekto
+Hlava
+Hlava ({x})
+Krk
+Krk ({x})
+Hrudník
+Hrudník ({x})
+Pás
+Pás ({x})
+Boky
+Boky ({x})
+Dĺžka ruky
+Dĺžka ruky ({x})
+Ruka
+Ruka ({x})
+Dĺžka chodidla
+Dĺžka chodidla ({x})
+Výška ({x})
+Veľkosť topánok
+Veľkosť topánok (EU)
+Uložte si obvod hlavy, hrudníka a dĺžku chodidla ľudí, pre ktorých pletiete. Pri darčeku už nemusíte hádať.
+Tabuľky veľkostí
+Čiapky
+Svetre
+Ponožky
+Veľkosť
+Ženy ({x})
+Muži ({x})
+Predčasne narodené dieťa
+Novorodenec
+Bábätko, 3–6 mesiacov
+Bábätko, 6–12 mesiacov
+Batoľa
+Dieťa
+Tínedžer
+Žena
+Muž
+Čiapky pleťte o 2,5–5 cm (1–2 in) menšie, než je hlava, aby dobre sedeli.
+Obvod hrudníka tela. Pridajte voľnosť: asi 5–10 cm (2–4 in) pre klasický strih, viac pre oversize.
+Ponožky pleťte asi o 10 % užšie, než je chodidlo, aby nepadali.
+Video postupu
+Premeňte fotky na krátke video alebo koláž na zdieľanie
+Uložiť video
+Uložiť koláž
+Nahráva sa video…
+Video sa nepodarilo vytvoriť. Skúste koláž.
+Uložené do stiahnutých súborov
+Nastavte denný cieľ
+Pár radov denne sa nazbiera. Cestou získavajte odznaky.
+Nastaviť cieľ
+Dnešný cieľ
+Denný cieľ splnený!
+{a} z {b} radov
+{a} radov dnes
+Denný cieľ
+Koľko radov chcete denne upliesť alebo uháčkovať?
+Vyp.
+Alebo zadajte vlastný
+Denná pripomienka
+Jemné postrčenie, aby ste vzali priadzu do rúk
+Čas pripomienky
+Čas na trochu priadze? 🧶
+Pár radov dnes udrží vašu sériu.
+Povoľte upozornenia v nastaveniach telefónu, aby ste dostávali pripomienky
+Aktualizujte Loopkeeper z Google Play, aby ste dostávali pripomienky
+Denný cieľ a pripomienka
+Rady za deň a jemné postrčenie
+Odznaky
+Dosiahnuté míľniky a čo vás čaká
+Získané {a} z {b}
+Nový odznak!
+Prvý rad
+Napočítajte svoj prvý rad
+Zahrievanie
+Bežec radov
+Legenda radov
+Napočítajte {a} radov
+Prvé dokončenie
+Dokončite projekt
+Tvorca
+Majster tvorca
+Dokončite {a} projektov
+Dobre strávený čas
+Oddaná
+Venujte sa ručným prácam {a} hodín
+V ráži
+Nezastaviteľná
+Ručné práce {a} dní za sebou
+Plniteľka cieľov
+Drvička cieľov
+Splňte denný cieľ
+Splňte denný cieľ {a}×
+Ukáž sa
+Pridajte fotku k projektu
+Podľa návodu
+Pridajte návod k projektu
+Zberateľka priadze
+Pridajte {a} priadzí do zásob
+Výška
+Prekladajte anglické návody, upravte ich na svoju hustotu, premeňte fotky na schémy a vytvorte amigurumi návody za pár sekúnd.
+Nech priadza ide
+Nastavte si denný cieľ, získavajte odznaky, dostávajte jemné pripomienky a premeňte fotky postupu na video.
+Návody zadarmo
+Jednoduché návody, začnite ešte dnes
+Jednoduché návody, začnite ešte dnes. Každý sa zmení na projekt, ktorý môžete sledovať krok za krokom.
+Prezrieť návody zadarmo
+Začiatočník
+Ľahké
+Návod zadarmo od Loopkeeper. Urobte ho, darujte ho, predávajte, čo vyrobíte.
+Projekt vytvorený. Príjemnú tvorbu!
+Asi {a} × {b} cm
+Na hlavu s obvodom 54–58 cm
+Obvod asi {a} cm, výška {b} cm
+Priemer asi {a} cm
+Vrúbkovaný šál
+Len hladké očká. Ideálny prvý projekt.
+Utierka v ryžovom vzore
+Mäkká vrúbkovaná textúra z hladkých a obratených očiek.
+Rebrovaná čiapka
+Pletená v kruhu s jednoduchým temenom.
+Hrubý nákrčník
+Rýchly a hrejivý nákrčník z hrubej priadze.
+Klasický granny štvorec
+Jeden na podložku alebo veľa na deku.
+Žinka z krátkych stĺpikov
+Rady krátkych stĺpikov, nič viac.
+Prekrútená čelenka
+Rebrovaná čelenka s prekrútením vpredu.
+Amigurumi loptička
+Vypchatá loptička háčkovaná v špirále. Skvelá na hračky.
+Naskenovať etiketu
+Odfoťte etiketu priadze a údaje vyplníme za vás
+Číta sa etiketa…
+Vyplnené z etikety. Pred uložením skontrolujte údaje.
+Etiketu sa nepodarilo prečítať. Skúste ostrejšiu fotku pri dobrom svetle.
+Na skenovanie etikiet aktualizujte Loopkeeper z Google Play
+Hotovo, ďalší krok
+Nahoďte {a} oč. s dlhým koncom.
+1. rad: hladko cez celý rad ({a} oč.).
+Opakujte 1. rad, kým šál nebude mať asi {a} cm.
+Všetky očká uzatvorte hladko, voľne.
+Zapošite konce. Ak chcete, pridajte na oba konce strapce.
+Nahoďte {a} oč.
+1. rad: *1 hladko, 1 obratene* opakujte po posledné očko, 1 hladko.
+Opakujte 1. rad, kým utierka nebude vysoká asi {a} cm.
+Uzatvorte podľa vzoru a zapošite konce.
+Nahoďte {a} oč. na kruhové ihlice {b} cm. Vložte značku a spojte do kruhu bez pretočenia.
+1. kolo: *2 hladko, 2 obratene* dookola. Opakujte toto kolo, kým lem nebude mať {a} cm.
+Pleťte každé kolo hladko, kým čiapka nebude mať {a} cm od nahodenia.
+{a}. kolo temena: *{b} hladko, k2tog* dookola ({c} oč.). Ďalšie kolo upleťte hladko.
+{a}. kolo temena: *{b} hladko, k2tog* dookola ({c} oč.).
+{a}. kolo temena: k2tog dookola ({b} oč.). Keď budú očká tesné, prejdite na obojstranné ihlice.
+Odstrihnite priadzu, prevlečte ju zostávajúcimi {a} očkami, pevne stiahnite a zapošite konce.
+1. kolo: *2 hladko, 2 obratene* dookola. Toto kolo opakujte ešte {a}×.
+Pleťte každé kolo hladko, kým nákrčník nebude mať {a} cm.
+Ďalšie kolo: *2 hladko, 2 obratene* dookola. Toto kolo opakujte ešte {a}×.
+Voľne uzatvorte podľa vzoru a zapošite konce.
+Urobte magický krúžok.
+1. kolo: 3 retiazkové (počítajú sa ako 1 dc), 2 dc do krúžku, *2 retiazkové, 3 dc do krúžku* 3×, 2 retiazkové, spojte spojovacím očkom do vrchu 3 retiazkových (12 dc).
+2. kolo: spojovacími očkami do rohového oblúčika, (3 retiazkové, 2 dc, 2 retiazkové, 3 dc) do toho istého oblúčika, *1 retiazkové, (3 dc, 2 retiazkové, 3 dc) do ďalšieho rohu* 3×, 1 retiazkové, spojte (24 dc).
+3. kolo: spojovacími očkami do rohového oblúčika, (3 retiazkové, 2 dc, 2 retiazkové, 3 dc) do toho istého oblúčika, *1 retiazkové, 3 dc do ďalšieho oblúčika z 1 retiazkového, 1 retiazkové, (3 dc, 2 retiazkové, 3 dc) do ďalšieho rohu* 3×, 1 retiazkové, 3 dc do ďalšieho oblúčika z 1 retiazkového, 1 retiazkové, spojte (36 dc).
+4. kolo: pracujte ako 3. kolo, s 3 dc do každého oblúčika z 1 retiazkového po stranách (48 dc).
+{a}. kolo: pracujte ako 4. kolo ({b} dc).
+Odstrihnite, zaistite a zapošite konce.
+{a} retiazkových.
+1. rad: sc do 2. retiazkového očka od háčika a do každého retiazkového očka až do konca ({a} sc).
+2. rad: 1 retiazkové, otočte, sc do každého očka až do konca ({a} sc).
+Opakujte 2. rad, kým žinka nebude vysoká asi {a} cm.
+Lem: 1 retiazkové, rovnomerne sc dookola žinky s 3 sc v každom rohu. Spojte spojovacím očkom.
+1. rad: hdc do 3. retiazkového očka od háčika a do každého retiazkového očka až do konca ({a} hdc).
+2. rad: 2 retiazkové, otočte, hdc do zadnej slučky každého očka až do konca ({a} hdc).
+Opakujte 2. rad, kým pás nebude mať asi {a} cm alebo tesne neobopne hlavu.
+Pás preložte pozdĺžne na polovicu a oba krátke konce prevlečte jeden cez druhý, aby vzniklo prekrútenie.
+Konce zošite cez všetky vrstvy, otočte na lícnu stranu a zapošite konce.
+{a} deň
+do magického krúžku
+aby vznikol krúžok
+magický krúžok
+krúžok
+Ohodnoťte Loopkeeper
+Rýchle hodnotenie pomôže ďalším pletačkám nás nájsť

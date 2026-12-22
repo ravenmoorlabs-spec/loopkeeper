@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Guarda páginas y vídeos, o comparte desde cualquier app",
  "Every ball of yarn you own, with what’s left": "Cada ovillo que tienes, con lo que queda",
  "Keep it going, a few rows a day": "Mantenla con unas vueltas al día",
- "25 languages": "25 idiomas",
+ "33 languages": "33 idiomas",
  "Change it any time in Settings": "Cámbialo cuando quieras en Ajustes",
  "Private": "Privado",
  "Everything stays on your phone": "Todo se queda en tu móvil",

@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Simpan halaman dan video, atau bagikan dari aplikasi apa pun",
  "Every ball of yarn you own, with what’s left": "Setiap gulungan benangmu, beserta sisanya",
  "Keep it going, a few rows a day": "Jaga dengan beberapa baris sehari",
- "25 languages": "25 bahasa",
+ "33 languages": "33 bahasa",
  "Change it any time in Settings": "Ganti kapan saja di Pengaturan",
  "Private": "Privat",
  "Everything stays on your phone": "Semua tetap di ponselmu",

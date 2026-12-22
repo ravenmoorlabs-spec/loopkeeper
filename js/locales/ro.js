@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Salvează pagini și videoclipuri sau distribuie din orice aplicație",
  "Every ball of yarn you own, with what’s left": "Fiecare ghem pe care îl ai, cu cât a mai rămas",
  "Keep it going, a few rows a day": "Continuă, câteva rânduri pe zi",
- "25 languages": "25 de limbi",
+ "33 languages": "33 de limbi",
  "Change it any time in Settings": "Schimb-o oricând din Setări",
  "Private": "Privat",
  "Everything stays on your phone": "Totul rămâne pe telefonul tău",

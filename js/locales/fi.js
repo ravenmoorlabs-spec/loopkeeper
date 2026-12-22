@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Tallenna sivuja ja videoita tai jaa mistä tahansa sovelluksesta",
  "Every ball of yarn you own, with what’s left": "Jokainen keräsi ja mitä on jäljellä",
  "Keep it going, a few rows a day": "Pidä se käynnissä muutamalla kerroksella päivässä",
- "25 languages": "25 kieltä",
+ "33 languages": "33 kieltä",
  "Change it any time in Settings": "Vaihda milloin tahansa Asetuksissa",
  "Private": "Yksityinen",
  "Everything stays on your phone": "Kaikki pysyy puhelimessasi",

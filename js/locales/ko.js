@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "페이지와 동영상을 저장하거나 어떤 앱에서든 공유",
  "Every ball of yarn you own, with what’s left": "가진 실뭉치와 남은 양을 모두",
  "Keep it going, a few rows a day": "하루 몇 단으로 이어 가세요",
- "25 languages": "25개 언어",
+ "33 languages": "33개 언어",
  "Change it any time in Settings": "설정에서 언제든 변경",
  "Private": "비공개",
  "Everything stays on your phone": "모든 것이 휴대폰에만 남아요",

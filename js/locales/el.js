@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Αποθήκευσε σελίδες και βίντεο ή μοιράσου από οποιαδήποτε εφαρμογή",
  "Every ball of yarn you own, with what’s left": "Κάθε κουβάρι που έχεις, με ό,τι έχει απομείνει",
  "Keep it going, a few rows a day": "Συνέχισε, λίγες σειρές τη μέρα",
- "25 languages": "25 γλώσσες",
+ "33 languages": "33 γλώσσες",
  "Change it any time in Settings": "Άλλαξέ τη όποτε θέλεις στις Ρυθμίσεις",
  "Private": "Ιδιωτικό",
  "Everything stays on your phone": "Όλα μένουν στο κινητό σου",

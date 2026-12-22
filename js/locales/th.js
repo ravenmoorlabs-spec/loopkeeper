@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "บันทึกหน้าเว็บและวิดีโอ หรือแชร์จากแอปใดก็ได้",
  "Every ball of yarn you own, with what’s left": "ไหมทุกก้อนที่คุณมี พร้อมปริมาณที่เหลือ",
  "Keep it going, a few rows a day": "ทำต่อไปเรื่อยๆ วันละไม่กี่แถว",
- "25 languages": "25 ภาษา",
+ "33 languages": "33 ภาษา",
  "Change it any time in Settings": "เปลี่ยนได้ทุกเมื่อในการตั้งค่า",
  "Private": "ส่วนตัว",
  "Everything stays on your phone": "ทุกอย่างอยู่บนโทรศัพท์ของคุณ",

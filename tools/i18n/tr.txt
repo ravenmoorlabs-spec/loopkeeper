@@ -1200,7 +1200,7 @@ Fosforlu kalem sıralarını takip eder
 Sayfa ve videoları kaydet ya da her uygulamadan paylaş
 Sahip olduğun her yumak ve kalan miktar
 Günde birkaç sırayla seriyi sürdür
-25 dil
+33 dil
 Ayarlar’dan istediğin zaman değiştir
 Gizli
 Her şey telefonunda kalır

@@ -1,0 +1,1415 @@
+Zapri
+Vrsta
+Dodaj eno vrsto
+−1 vrsta
+Razveljavi
+od {goal}
+Naprej
+vrsta {row}
+Način osredotočenja
+Tapnite kjerkoli in preštejte vrsto
+Osredotočenje
+Štetje z glasom
+Poslušam — recite »naprej«, »nazaj« ali »razveljavi«
+Dovolite dostop do mikrofona za štetje z glasom
+Štetje z glasom zahteva Google Chrome v Androidu
+naprej, naslednja, plus, vrsta, dodaj, gor, štej, ja, končano, ena
+nazaj, minus, dol, prejšnja, odstrani
+razveljavi, ups, prekliči
+Domov
+Projekti
+Zaloga
+Orodja
+Statistika
+Nastavitve
+Nazaj
+Prekliči
+Shrani
+Shrani spremembe
+Shranjeno
+Shranjevanje …
+Samodejno shranjevanje
+Izbriši
+Odstrani
+Preimenuj
+Uredi
+Dodaj
+Končano
+Nadaljuj
+Naprej
+Preskoči
+Odpri
+Zapri
+Kopiraj
+Iskanje
+Več
+Manj
+Nastavi
+Ponastavi
+Obnovi
+Počisti
+Neobvezno
+Nič
+Vse
+Danes
+Pravkar
+Skupaj
+Začnimo
+Začnite danes
+Nazaj v aplikacijo
+Nazaj na projekte
+Nazaj na zalogo
+Nazaj na orodja
+Več dejanj
+Skrij namig
+Spremeni postavitev
+Vsak projekt, lepo shranjen
+Spremljajte vrste, čas, fotografije in zapiske za vse na kvački ali pletilkah.
+Vsaka vrsta preštevena
+En velik gumb šteje vrste in zanke. Ste se zmotili? Razveljavite z enim dotikom.
+Vzorci, ki si zapomnijo namesto vas
+Števci ponovitev in opomniki za vrste vam natanko povedo, kdaj dodati, sneti ali zamenjati barvo.
+Fotografije, zapiski, čas in napredek za vsak kos — zasebno shranjeni v vašem telefonu.
+Brez računa, brez sledenja, brez oglasov
+Diapozitiv {a} od {b}
+Dobro jutro
+Dober dan
+Dober večer
+Nalaganje projektov …
+Prihaja
+Nedavno končano
+Vrste ta teden
+Čas ta teden
+Zaporedni dnevi
+{a} % glede na prejšnji teden
+Aktivno {a} od zadnjih {b} dni
+Rok {x}
+Rok čez {a} dni
+Rok čez {a} dni · {b} % končano
+Rok danes
+Rok jutri
+Zamuja
+Nazadnje delano
+Začnite svoj prvi projekt
+Shranite vsako delo v teku, končan kos in idejo
+Nov projekt
+Ustvari projekt
+Uredi projekt
+Projekt
+Ime projekta *
+Poimenujte svoj projekt.
+Projekta ni mogoče najti
+Morda je bil izbrisan.
+Projekt ustvarjen
+Projekt izbrisan
+Projekt podvojen
+Spremembe shranjene
+Dejanja projekta
+Razdelki projekta
+Zapiski projekta
+Fotografija projekta
+Podvoji
+Označi kot končano
+Označi kot v teku
+Označeno kot v teku
+Končano! Bravo 🎉
+Izbriši projekt
+Želite izbrisati ta projekt?
+»{x}«, njegov števec, fotografije in zapiski bodo trajno odstranjeni.
+Tega ni mogoče razveljaviti.
+Iskanje projektov
+Iščite ime, prejo, oznako …
+Razvrsti projekte
+Razvrsti po
+Nazadnje delano
+Nazadnje dodano
+Najnovejši najprej
+Ime (A–Ž)
+Filtriraj po stanju
+Stanje
+Načrtovano
+V teku
+Na pavzi
+Končano
+Ni začeto
+Tehnika
+Pletenje
+Kvačkanje
+Vrsta
+Ravno (vrste)
+V krogu
+Kvačka
+Pletilke
+Preja
+Vzorec
+Ime vzorca ali oblikovalec
+Oznake
+Oznake ločite z vejicami.
+darilo, odeja, zima
+Rok
+Začeto
+Naslovnica
+Dodaj naslovno fotografijo
+npr. Nedeljska jopica
+Cilj vrst
+Nastavi cilj
+Vrsta {a}
+Vrsta {a} od {b}
+{x} · Vrsta {a} od {b}
+{x} · Vrsta {a}
+{a} projektov · {b} v teku
+pred {a} h
+pred {a} dnevi
+{x} · pred {a} h
+{x} · Pravkar
+Kvačka {a} mm
+Pletilke {a} mm
+Krožne pletilke {a} mm
+Števec
+Zapiski
+Fotografije
+Podrobnosti
+Vrste
+Zanke
+Čas
+Merilnik časa
+Zaženi merilnik
+Ustavi merilnik
+Merilnik teče
+Seja shranjena
+Dodaj eno zanko
+Odstrani eno zanko
+Dodaj eno vrsto
+Odstrani eno vrsto
+Nastavi število vrst
+Ponastaviti vrste na {a}?
+Ponastavi na {a}
+Povezani števci se prav tako ponastavijo. To lahko še vedno razveljavite.
+To lahko še vedno razveljavite.
+Števec ponastavljen
+Cilj dosežen
+skupni čas
+Pomočniki za vzorec
+Poenostavite zahtevne vzorce.
+<b>Poenostavite zahtevne vzorce.</b> Dodajte <b>števec</b> za ponovitve ali dele (npr. »Narejena ušesa«) ali <b>opomnik</b>, kot je »Dodaj vsako 6. vrsto« — označili bomo pravo vrsto.
+Tapnite <b>+ Vrsta</b> vsakič, ko končate vrsto. Ste se zmotili? <b>Razveljavi</b> vse povrne.
+Dodaj števec
+Dodaj opomnik
+Nov števec
+Uredi števec
+Izbriši števec
+Ta števec bo odstranjen.
+Števec dodan
+Ime
+npr. Ponovitev vzorca, Narejena ušesa
+Štej navzgor
+Ponovitev
+Deli
+Dolžina ponovitve (vrste)
+Koliko delov (npr. 2 ušesi)
+Cilj (neobvezno)
+Poveži s števcem vrst
+Narašča, ko dodate vrsto
+Povezano
+Poimenujte števec.
+Nastavi vrednost
+Uredi {x}
+Plus ena
+Minus ena
+Del končan
+Dokončaj del
+od {a} · {b} ponovitev končana
+od {a} · {b} ponovitev končanih
+od {a} · končano
+od {a}
+vrst · del {a} od {b}
+vseh {a} delov končanih
+{x}: del {a} od {b}
+Vseh {a} {x} končanih
+Opomnik
+Nov opomnik
+Uredi opomnik
+Izbriši opomnik
+Opomnik izbrisan
+Kaj narediti
+npr. Dodaj 4 zanke
+Napišite, čemu je opomnik namenjen.
+Vsakih … vrst
+Od vrste
+Kolikokrat (neobvezno)
+Pustite prazno za brez omejitve
+Vsako {a}. vrsto od vrste {b}
+Vsakih {a} vrst od vrste {b}
+Vsako {a}. vrsto od vrste {b} · {c}-krat
+Vsakih {a} vrst od vrste {b} · {c}-krat
+Vrsta {a}: {x}
+{a}. krat
+{a}. krat
+{a}. krat
+{a}. krat
+Naslednje:
+Naslednje: {x} · vrsta {a}
+(čez {a})
+Vrste {x} …
+Osredotočenje
+Glas
+Dodaj fotografijo
+Dodaj fotografije
+Fotografija
+Fotografije dodane
+Dodajanje {a} fotografije …
+Dodajanje {a} fotografij …
+Fotografije ni bilo mogoče dodati
+Shranjevanje ni uspelo. Poskusite z manjšo fotografijo.
+Izbriši fotografijo
+Želite izbrisati to fotografijo?
+Fotografija izbrisana
+Odpri fotografijo
+Odstrani fotografijo
+To je naslovna fotografija
+Naslovnica posodobljena
+Fotografirajte napredek — prva fotografija postane naslovnica.
+Zapisek shranjen
+Število zank, spremembe, opomniki …
+Dodajte svoj vzorec
+PDF ali fotografija papirnatega vzorca. Nato mu sledite z označevalnikom vrstice, zapiski in števcem vrst.
+Dodaj še en vzorec
+Dodajanje vzorca …
+Datoteke ni bilo mogoče prebrati. Poskusite s PDF-jem ali fotografijo.
+Tega PDF-ja ni bilo mogoče odpreti
+PDF · {a} stran · {b} zapisek
+PDF · {a} strani · {b} zapisek
+PDF · {a} stran · {b} zapiskov
+PDF · {a} strani · {b} zapiskov
+Fotografija · {a} zapiskov
+Fotografija · {a} zapisek
+Bralnik vzorcev
+Možnosti vzorca
+Zapri vzorec
+Stran {a} od {b}
+Nalaganje strani …
+Povečaj
+Pomanjšaj
+Gor
+Dol
+Vrstica
+Zapisek
+Riši
+Označevalnik eno vrstico višje
+Označevalnik eno vrstico nižje
+Povlecite <b>rumeno črto</b> na vrsto, kjer ste, ali tapnite vzorec, da jo premaknete. Z vsakim <b>+ Vrsta</b> se pomakne navzdol.
+Tapnite kjerkoli na vzorcu in postavite zapisek
+Nov zapisek
+Uredi zapisek
+Zapisek {a}
+Shrani zapisek
+npr. Tukaj preklopi na barvo B
+Velikost označevalnika: majhna
+Velikost označevalnika: srednja
+Velikost označevalnika: velika
+Velikost označevalnika spremenjena
+Označevalnik sledi vrstam: vklop
+Označevalnik sledi vrstam: izklop
+Označevalnik se premika z vsako vrsto
+Označevalnik ostane na mestu
+Preimenuj vzorec
+Izbriši vzorec
+Želite izbrisati ta vzorec?
+Datoteka, položaj označevalnika in zapiski bodo odstranjeni.
+Vzorec izbrisan
+Vzorec odstranjen
+Želite odstraniti ta vzorec?
+Orodja za risanje
+Pisalo
+Označevalnik
+Radirka
+Razveljavi potezo
+Počisti vse risbe
+Želite počistiti vse risbe?
+Vse oznake pisala in označevalnika na tem vzorcu bodo odstranjene.
+Pripni legendo sheme na vrh
+Pripni drugo legendo
+Odstrani pripeto legendo
+Legenda sheme
+Legenda pripeta
+Povlecite čez legendo sheme in jo pripnite
+Povlecite še malo, da izberete legendo
+rdeča
+modra
+zelena
+črna
+rumena
+roza
+turkizna
+Preja iz vaše zaloge
+Še ni povezane preje
+Odprite prejo v zalogi in tapnite »Uporabi v projektu«
+Odprite prejo in tapnite <b>Uporabi v projektu</b>, da odložite klobčiče. Vedno boste videli, kaj je zares prosto.
+Spremljajte vsak klobčič in uporabljajte pletilske kalkulatorje
+Iskanje preje
+Iščite znamko, barvo, vlakno …
+Razvrsti preje
+Največ klobčičev
+Znamka (A–Ž)
+Dodaj prejo
+Uredi prejo
+Izbriši prejo
+Želite izbrisati to prejo?
+»{x}« bo odstranjena iz zaloge.
+Preja izbrisana
+Dodano v zalogo
+Dodaj v zalogo
+Ime preje
+npr. Merino DK
+Znamka
+npr. Hearthside
+Dodajte znamko ali ime preje.
+Znamka, debelina, barva
+Barva
+Ime barve
+Barva {x}
+Izberite katerokoli barvo
+npr. Rja, 2311
+Debelina
+Vlakno
+npr. 80 % volna
+Serija barvanja
+Klobčiči
+Na klobčič
+Dolžina klobčiča (m)
+Dolžina klobčiča (yd)
+Grami na klobčič
+Z etikete, npr. 100
+Shranjeno v
+npr. Modra škatla, polica 2
+Dodaj en klobčič
+Odstrani pol klobčiča
+Uporabi v projektu
+Uporabi v projektu
+Uporabljeno v
+Odloži
+Odloži za projekt
+Sprosti iz projekta
+Vrnjeno v zalogo
+Najprej ustvarite projekt
+Še ni uporabljeno
+klobčiči
+klobčičev v zalogi
+{a} klobčič · {b} m
+{a} klobčičev · {b} m
+{a} klobčič · {b} yd
+{a} klobčičev · {b} yd
+{x} · {a} klobčičev
+{x} · {a} klobčič · {b} yd
+{x} · {a} klobčičev · {b} yd
+{a} od {b} klobčičev v uporabi
+{a} klobčičev
+{a} v uporabi
+{a} prostih
+{a} m prostih
+{a} yd prostih
+{a} prostih klobčičev v zalogi
+{a} m · {b} g
+{a} yd · {b} g
+m potrebnih skupaj
+yd potrebnih skupaj
+skupaj
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Nakupovalni seznam
+Dodaj na nakupovalni seznam
+Dodano na nakupovalni seznam
+Dodajte prejo, pletilke, gumbe …
+{a} za nakup
+Kupljeno
+Počisti kupljeno
+Še ni ničesar za nakup
+Dodajte stvari sem ali odprite prejo in izberite »Dodaj na nakupovalni seznam«.
+Kalkulatorji in hitri pregledi
+Kalkulator gostote
+Koliko zank in vrst za vašo velikost
+Enakomerno dodajanje in snemanje
+Natančna navodila za razporeditev sprememb v vrsti
+Zamenjava preje
+Koliko klobčičev vaše preje kupiti
+Velikosti pletilk in kvačk
+Metrične, ameriške in britanske velikosti druga ob drugi
+Pretvornik enot
+Centimetri, palci, jardi, grami in unče
+Izrazi kvačkanja US ↔ UK
+Nikoli več ne zamešajte double in treble
+Okrajšave in simboli
+Poiščite katerokoli okrajšavo ali simbol iz sheme
+Barvna paleta iz fotografije
+Izvlecite barve preje iz katerekoli slike
+Izmerite vzorec na {a} cm.
+Izmerite vzorec na {a} in.
+Zanke na {a} cm
+Zanke na {a} in
+Vrste na {a} cm
+Vrste na {a} in
+Želena širina (cm)
+Želena širina (in)
+Želena dolžina (cm)
+Želena dolžina (in)
+zank za nasnutek
+vrst za pletenje
+Za {a} × {b} cm. Dodajte robne zanke, če jih vzorec potrebuje.
+Za {a} × {b} in. Dodajte robne zanke, če jih vzorec potrebuje.
+Prilagodi vzorec
+Vaša gostota se razlikuje od vzorca? Preračunajte število zank.
+Vzorec: zanke na {a} cm
+Vzorec: zanke na {a} in
+Vi: zanke na {a} cm
+Vi: zanke na {a} in
+Število zank v vzorcu
+zank pri vaši gostoti
+To uporabite povsod, kjer vzorec navaja {a} zank.
+Zanke zdaj
+Enakomerno dodaj {a} zank →
+Enakomerno snemi {a} zank →
+Enakomerno dodaj {a} z.
+zanke
+{x} — ponovite {a}-krat
+M1 = naredi eno zanko (dodajanje). K2tog = dve zanki skupaj (snemanje). Pri kvačkanju »K« preberite kot »1 zanka v vsako«, M1 kot »2 zanki v naslednjo« in K2tog kot »2 zanki skupaj«.
+Iz vzorca:
+Vaša preja:
+Zahtevani klobčiči
+Varnostna rezerva
+klobčičev za nakup
+Natanko {a} klobčičev, zaokroženo navzgor z rezervo.
+Zamenjajte s prejo enake debeline in preverite gostoto s preizkusnim vzorcem. Če lahko, kupujte iz iste serije barvanja.
+Pletilke
+Kvačke
+Velikosti po tabeli Craft Yarn Council. Znamke se lahko nekoliko razlikujejo; metrična velikost je najzanesljivejša.
+Dolžina
+Enote
+Metrične
+Imperialne
+Ista zanka ima lahko različna imena. Preverite, katere izraze vzorec uporablja — običajno je navedeno na začetku.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Simboli kvačkanih shem
+Ni zadetkov
+Izberite fotografijo
+Sončni zahod, cvet, soba, ki jo imate radi — poiskali bomo njene barve
+Kopirano {x}
+Fotografije ni bilo mogoče prebrati
+Vaša fotografija
+Izmenično
+Približno
+Začetek
+Zaključevanje — dokončanje roba, da se zanke ne parajo
+Kontrastna barva
+Verižica
+Lok verižic — reža pod verižico
+Nasnutek
+Nadaljujte
+Double crochet (US) · treble v britanskih izrazih
+Snemanje — zoži vrsto
+Pletilke z dvema konicama
+Double treble (US)
+Samo sprednja zanka
+Samo zadnja zanka
+Naslednji
+Half double crochet (US) · half treble v britanskih izrazih
+Dodajanje — razširi vrsto
+Desna zanka
+Dve desni skupaj — snemanje nagnjeno v desno
+Pletite v sprednjo in zadnjo zanko iste zanke — dodajanje
+Leva (pletilka)
+Označevalec
+Naredi zanko — dvignite nit med zankama in jo spletite
+Dodajanje nagnjeno v levo
+Dodajanje nagnjeno v desno
+Glavna barva
+Čarobni obroček — nastavljiv začetek za delo v krogu
+Leva zanka
+Dve levi skupaj — snemanje
+Postavite označevalec
+Prevlecite sneto zanko čez
+Preostale
+Krog
+Desna (pletilka)
+Lice — vidna stran
+Single crochet (US) · double crochet v britanskih izrazih
+Dva single crochet skupaj — snemanje
+Snemi
+Verižna zanka
+Premakni označevalec
+Reža
+Snemi, snemi, splet — snemanje nagnjeno v levo
+Zanka (zanke)
+Gladki vzorec — desno na licu, levo na hrbtu
+Skozi zadnjo zanko
+Skupaj
+Treble (US) · double treble v britanskih izrazih
+Hrbet — notranja stran
+S prejo zadaj
+S prejo spredaj
+Ovoj
+Nevidno snemanje — skozi sprednje zanke, čisto pri amigurumiju
+Reliefni šibek spredaj
+Reliefni šibek zadaj
+Puff zanka — več ohlapnih zank, potegnjenih skupaj
+Bobek — več nedokončanih zank, zaključenih skupaj
+Pikot — majhna okrasna zanka iz verižic
+Kita — zanke prekrižane s pomožno pletilko
+Kita 4 spredaj — 2 zanki spredaj
+Kita 4 zadaj — 2 zanki zadaj
+Ovij in obrni — za skrajšane vrste
+Gostota — zanke in vrste na 10 cm / 4 in
+Vaše ročno delo v številkah
+Zgodovina, zaporedni dnevi in varnostna kopija z enim dotikom
+Zadnjih 7 dni
+Zadnjih 30 dni
+Zadnjih 12 mesecev
+Po mesecih
+Ves čas
+Teden
+Mesec
+Leto
+Porabljeni čas
+Čas po projektih
+preštetih vrst
+aktivnih dni
+trenutni niz
+najdaljši niz
+končanih projektov
+na končan projekt
+Dejavnost v zadnjih {a} tednih
+{x}: {a} vrst
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} vrst
+{a} min · {b} vrst
+{a} dni
+{a} mesecev
+dan
+dni
+vrst
+preja
+števec
+opomnik
+ročno delo
+končano
+Videz
+Tema
+Svetla
+Temna
+Sistem
+Jezik
+Samodejno (jezik naprave)
+Prevodi so novi — sporočite nam, če kaj zveni čudno.
+Vibriranje
+Zavibrira ob vsaki vrsti, močneje pri opomnikih
+Zaslon ostane vklopljen
+Ko je projekt odprt
+Imperialne (yd, in)
+Metrične (m, cm)
+Za dolžine preje in orodja
+Vaši podatki
+Vse je zasebno shranjeno v tej napravi. Pred menjavo telefona naredite varnostno kopijo.
+Izvozi varnostno kopijo
+{a} projektov s fotografijami in vzorci v eni datoteki
+{a} projektov s fotografijami in vzorci v eni datoteki · Pro
+Pripravljanje varnostne kopije …
+Varnostna kopija shranjena v prenose
+Varnostne kopije ni bilo mogoče ustvariti
+Obnovi iz varnostne kopije
+Doda projekte iz varnostne kopije Loopkeeper
+Želite obnoviti {a} projekt?
+Želite obnoviti {a} projektov?
+Dodani bodo k vašim trenutnim projektom.
+Varnostna kopija obnovljena
+Ta datoteka ni varnostna kopija Loopkeeper
+Ta datoteka je prevelika za varnostno kopijo Loopkeeper
+Odstrani primere projektov
+Želite odstraniti primere projektov?
+Odstranijo se le primeri. Vaši projekti ostanejo.
+{a} primerov za odstranitev
+Primeri odstranjeni
+Znova prikaži pozdravne zaslone
+O aplikaciji
+Izdelal Ravenmoor Labs
+Pravilnik o zasebnosti
+Zasebnost
+Pogoji
+Stik
+Shranjevanje ni uspelo
+Loopkeeper Pro
+Uporabljate Loopkeeper Pro
+Nadgradite na Loopkeeper Pro
+Preizkusite Loopkeeper Pro brezplačno {a} dni
+Neomejeni projekti, bralnik vzorcev, zaloga in več
+Neomejeni projekti, bralnik vzorcev, zaloga preje in več
+Prostor za vsak projekt
+Neomejeni projekti
+Neomejeni števci in opomniki
+PDF vzorci z označevalnikom vrst in zapiski
+Ponovitve, povezani števci in opozorila za vrste pri zahtevnih vzorcih
+Zaloga preje in orodja
+Popolna statistika in varnostne kopije
+Izberite paket
+Letno
+Mesečno
+Za vedno
+Najugodneje
+Plačate enkrat, vaše za vedno
+Prekličete kadarkoli
+/ mesec
+/ leto
+{price} / mesec
+Začni {a}-dnevni brezplačni preizkus
+Mesečna naročnina
+{a} dni brezplačno, nato {price} na leto. Prekličite kadarkoli v Google Play pred koncem preizkusa in ne boste nič plačali.
+{price} na mesec. Samodejno se podaljšuje, dokler ne prekličete v Google Play.
+Obnovi nakupe
+Upravljaj naročnino
+Nakupi delujejo v različici Loopkeeper iz Google Play
+Za obnovitev nakupov odprite različico iz Google Play
+Nakup ni uspel. Poskusite znova.
+Dobrodošli v Loopkeeper Pro!
+Brezplačni paket vključuje {a} projekte. S Pro so projekti neomejeni.
+Brezplačni paket vključuje {a} dodatni števec na projekt.
+Brezplačni paket vključuje {a} opomnik na projekt.
+Varnostne kopije so del Loopkeeper Pro.
+Ta funkcija je del Loopkeeper Pro.
+Način predogleda (za preizkus)
+Način predogleda je vklopljen za preizkus.
+Poslušam …
+Mikrofon izklopljen
+Nekaj je šlo narobe
+Poskusite znova
+Strani ni mogoče najti
+Štetje
+V tem brskalniku ni shrambe, zato spremembe ne bodo ohranjene.
+{a} projekt s fotografijami in vzorci v eni datoteki
+Pletenje {a} %
+Kvačkanje {a} %
+{x} · {y}
+Končano {x}
+Z etikete, npr. {a}
+npr. {a} % volna
+npr. Dodaj {a} zank
+npr. Rja, {a}
+{x} ✓
+Odložite klobčiče za projekt, da veste, kaj je zares prosto
+Zanke za velikost
+Potrebne zanke
+Aktivno
+Glavno
+Razveljavi
+enkrat
+v vrsti {a}
+prostih klobčičev
+−{a} vrsta
+· {a} min
+· {a} h {b} min
++ Vrsta
+odeja
+jopica
+kapa
+igrača
+darilo
+Vrsta
+od {a} · še {b}
+Lahko noč
+Jopica s kitami
+Odeja iz granny kvadratov
+Kapa z rebrastim vzorcem
+Amigurumi zajček
+Klasični granny kvadrat
+Široka jopica s kitami
+Primer projekta. Kito prekrižajte vsako 8. vrsto.\nRokave sem podaljšala za 2 cm.
+Primer projekta. Barvo zamenjajte vsake 4 vrste.\nKvadrate spojite z verižnimi zankami.
+Primer projekta. 12 cm rebrastega vzorca 2x2, nato gladki vzorec.
+Primer projekta. Kvačkajte v neprekinjenih krogih. Označite prvo zanko.
+Mešanica volne, debelina aran, 9 klobčičev
+Debel akril, 6 barv
+Merino DK, 1 klobčič
+Bombaž 4-nitni, bel in roza
+Barvna proga
+Spojeni kvadrati
+Rebrasti vzorec (2x2)
+Narejena ušesa
+Narejene roke
+Zamenjaj barvo
+Krog snemanja temena
+Enakomerno dodaj 6 z.
+Začimba
+Jeans
+Svetlo siva
+Snežno bela
+Stara roza
+Fige
+100 % akril
+100 % merino volna
+100 % bombaž
+Akril in volna
+Košara ob kavču
+Predal 2
+Ostanek od jopice.
+Chunky
+Merino DK
+Bombaž 4-nitni
+Super Bulky
+Preja brez imena
+Vsaka vrsta, vsaka zanka, vsak klobčič — vsi vaši pletilski in kvačkarski projekti na enem mestu, brez računa in brez oglasov.
+Načrtovalnik projekta
+Kaj narediti, koliko zank nasnuti, kako dolgo bo
+Kaj izdelujete?
+Kopalna gobica
+Gobica za posodo
+Podstavek za kozarec
+Prevleka za blazino
+Šal
+Ruta
+Otroška odeja
+Odeja
+Velikost po meri
+Širina (cm)
+Širina (in)
+Dolžina (cm)
+Dolžina (in)
+Vzorec
+Poznam svojo gostoto
+Ježkov vzorec (vsaka vrsta desno)
+Gladki vzorec (vrsta desno, vrsta levo)
+Nizki šibek
+Visoki šibek
+zank za začetek
+preje
+Nasnujte {a} zank.
+Skvačkajte {a} verižic, nato nadaljujte v 2. verižico od kvačke.
+Nadaljujte približno {a} vrst.
+Kako dolgo bo?
+Doslej narejene vrste
+{a} vrst ≈ {b} cm
+{a} vrst ≈ {b} in
+To so ocene za povprečno pletenje. Spletite majhen preizkusni vzorec in vnesite svojo gostoto za natančne številke.
+Začni ta projekt
+Novo glede na prejšnji teden
+Google Play ni dosegljiv. Zaprite Loopkeeper, ga znova odprite in poskusite še enkrat.
+{price} enkratno. Brez naročnine — Pro je vaš za vedno.
+Letni paket · aktiven
+Mesečni paket · aktiven
+Paket za vedno · aktiven
+Spremenite ali prekličite v Google Play
+Začnite nekaj novega
+Ustvarite projekt za štetje vrst, merjenje časa in shranjevanje fotografij in zapiskov skupaj.
+Preštejte vrsto ali zaženite merilnik, da se graf zapolni
+Ustvarite svojo zalogo preje
+Shranite vsak klobčič z barvo, debelino, serijo in dolžino — in vidite, kaj je prosto za naslednji projekt.
+{x} glede na prejšnji teden
+{a} vrst
+{a} dni zamude
+1 dan zamude
+Odpri {x}
+Rok
+Zamenjaj fotografijo
+Tega zaslona ni bilo mogoče naložiti. Vaši projekti so varni.
+Nazaj domov
+Vnesite oba števila zank.
+Števili sta enaki — ni kaj spreminjati.
+To je več kot dvakrat. Razporedite na dve vrsti.
+V eni vrsti lahko snamete največ polovico zank.
+Ni slika
+Preveliko
+Projekt brez imena
+Potrdi
+Pogovorno okno
+Nastavi »{x}«
+Izbrišem »{x}«?
+Števec shranjen
+Opomnik dodan
+Opomnik shranjen
+Kupi dostop za vedno
+Pro obnovljen
+V tem Google računu ni bilo najdenega prejšnjega nakupa
+Stran vzorca
+Vse v uporabi
+Odloženo — več, kot imate v zalogi
+Preja shranjena
+V tem obdobju še ni dejavnosti.
+Izpolnite preizkusni vzorec za rezultate.
+Izpolnite vsa tri števila.
+Izpolnite vse tri dolžine.
+Kopirano
+npr. 2
+{a} v tem telefonu bo zamenjanih z različico iz varnostne kopije.
+Izbriši zapisek
+Vrste {x}
+7-dnevni brezplačni preizkus
+Včeraj
+{a} %
+Preizkusite primer projekta
+Živijo, jaz sem tvoj pletilski prijatelj!
+Naj ti pokažem Loopkeeper. Traja le nekaj sekund.
+Začnite projekt
+Ustvarite projekt za vsak kos, ki ga delate. Vrste, čas, fotografije in zapiski ostanejo skupaj.
+Samo gledate?
+Odprite pripravljen primer projekta in preizkusite vse, preden začnete svojega.
+Vaš teden na prvi pogled
+Vrste, čas ročnega dela in zaporedni dnevi se posodabljajo med delom.
+Vse na enem mestu
+Projekti, zaloga preje, priročni kalkulatorji in statistika so tukaj spodaj.
+Jezik, tema, vibriranje in varnostne kopije so tukaj. Ta ogled lahko ponovite tudi v Nastavitvah.
+Preštejte vrsto
+Tapnite <b>+ Vrsta</b> vsakič, ko končate vrsto. Krog se polni, ko se približujete cilju.
+Ste se zmotili?
+<b>Razveljavi</b> vse povrne natanko tako, kot je bilo, tudi števce in opomnike.
+Merite čas
+Med delom zaženite merilnik in videli boste, koliko traja vsak projekt.
+Način osredotočenja
+Velik, preprost števec. Ves zaslon postane gumb, idealno s prejo v rokah.
+Štejte z glasom
+Tapnite mikrofon in Loopkeeper bo štel vrste po vašem glasu, roke pa ostanejo na preji.
+Opomniki v vzorcu
+Dodajte opomnike, kot je »snemaj vsako 6. vrsto«, in dodatne števce ponovitev.
+Znova prikaži ogled
+Skvačkajte {a} verižic, nato nadaljujte v 3. verižico od kvačke.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Za nove naročnike 7 dni brezplačno, nato {price} na leto. Samodejno se podaljšuje vsako leto, dokler ne prekličete v Google Play. Prekličite pred koncem preizkusa in ne boste nič plačali.
+Brez Pro lahko še vedno uporabljate do 3 projekte, 1 PDF vzorec in 5 prej, s števcem vrst, merilnikom časa in osnovnimi orodji.
+Neomejeni PDF vzorci
+Dodajte vse svoje vzorce in med delom pripnite legendo
+Polna zaloga in vsi kalkulatorji
+Spremljajte vsak klobčič, plus orodja za gostoto, dodajanje/snemanje, zamenjavo in paleto
+Med razdelki lahko preklapljate tudi s potegom levo ali desno.
+Ocena iz {a} zank in {b} vrst na 10 cm, približno {c} cm preje na zanko, plus 10 % več.
+Ocena iz {a} zank in {b} vrst na 4 in, približno {c} in preje na zanko, plus 10 % več.
+Deli kartico projekta
+Končano! Bravo
+Posodobite zalogo s prejo, ki jo je porabil ta projekt:
+Posodobi zalogo
+Zaloga posodobljena: 1 preja
+Zaloga posodobljena: {a} prej
+Pripravljanje kartice …
+Kartica shranjena v prenose
+Narejeno z Loopkeeper
+čas ročnega dela
+Dodaj pisni vzorec
+Prilepite besedilo in med delom odkljukajte vsak korak.
+Vsi koraki končani!
+Korak {a} od {b}
+Uredi pisni vzorec
+Pisni vzorec
+Prilepite besedilo vzorca. Vsaka vrstica postane korak, ki ga lahko odkljukate.
+Ime vzorca
+Row 1: ch 21, sc in 2nd ch from hook…
+Vzemi besedilo iz mojega PDF-ja
+Branje PDF-ja …
+V tem PDF-ju ni besedila. Morda je skeniran; poskusite besedilo vtipkati ali prilepiti.
+Izberite PDF
+Najprej prilepite ali vtipkajte vzorec
+Vsak korak doda tudi vrsto v števec
+Prejšnji korak
+Korak končan
+Uredi besedilo
+Znova od 1. koraka
+Začnem znova?
+Vse kljukice bodo odstranjene. Števec vrst ostane enak.
+Začni znova
+Odstrani pisni vzorec
+Besedilo in vaš napredek bosta odstranjena.
+Dodaj povezavo do vzorca
+Shranite spletno stran ali video z vzorcem in ga odpirajte od tukaj.
+Ime (neobvezno)
+Shrani povezavo
+Vnesite spletni naslov, npr. ravelry.com/patterns/…
+Povezava shranjena
+Povezava do vzorca
+Dodaj v Loopkeeper
+V kateri projekt dodati?
+PDF vzorec
+Vzorec s fotografije
+{a} datotek
+Kopijo hranite na varnem, npr. v Google Drive, da jo lahko obnovite v novem telefonu.
+Pošlji v Google Drive ali drugo aplikacijo
+V meniju za deljenje izberite Drive, e-pošto ali klepet
+Shrani v ta telefon
+Shrani se v mapo Prenosi
+Zadnja varnostna kopija: {x}
+Naredite varnostno kopijo projektov
+Vaša zadnja varnostna kopija je starejša od 2 tednov.
+Hranite kopijo v Google Drive za primer izgube ali menjave telefona.
+Varnostno kopiraj
+Opomni me pozneje
+Označevalec stolpca: vklop
+Označevalec stolpca: izklop
+Povlecite označevalec stolpca na zanko, ki jo delate
+Označevalec stolpca skrit
+Filtriraj po oznaki
+Vodnik po zankah
+Osnove pletenja in kvačkanja korak za korakom, z videi
+Oglejte si video
+pletenje za začetnike
+kvačkanje za začetnike
+Nasnutek z dolgim koncem
+Desna zanka (k)
+Leva zanka (p)
+Dve desni skupaj (k2tog)
+Snemi, snemi, splet (ssk)
+Ovoj (yo)
+Zaključevanje
+Drsni vozel
+Verižica (ch)
+Verižna zanka (sl st)
+Nizki šibek (sc)
+Polvisoki šibek (hdc)
+Visoki šibek (dc)
+Čarobni obroček
+Snemanje nizkih šibkov (sc2tog)
+Na pletilki naredite drsni vozel in pustite konec, ki je približno 3-krat daljši od širine kosa.
+Konec držite čez palec, delovno nit pa čez kazalec.
+Pojdite od spodaj skozi zanko na palcu, ujemite nit s kazalca in jo potegnite skozi.
+Spustite zanko s palca in rahlo zategnite. Ponovite za vsako zanko.
+S prejo zadaj vstavite desno pletilko od spredaj nazaj v prvo zanko.
+Prejo ovijte okoli desne pletilke v nasprotni smeri urinega kazalca.
+Potegnite novo zanko skozi in staro zanko spustite z leve pletilke.
+S prejo spredaj vstavite desno pletilko od zadaj naprej v prvo zanko.
+Novo zanko potisnite nazaj in staro spustite z leve pletilke.
+Desno pletilko vstavite kot za desno v naslednji dve zanki hkrati.
+Spletite ju skupaj kot eno zanko. To snemanje je nagnjeno v desno.
+Snemite dve zanki kot za desno, eno za drugo, na desno pletilko.
+Levo pletilko vstavite v sprednji del obeh in ju spletite skupaj. To snemanje je nagnjeno v levo.
+Prejo prenesite naprej med pletilkama.
+Spletite naslednjo zanko. Preja gre čez pletilko in naredi novo zanko z luknjico.
+Spletite dve zanki.
+Prvo zanko dvignite čez drugo in s pletilke.
+Spletite še eno zanko in ponovite. Na koncu prejo odrežite in jo potegnite skozi zadnjo zanko.
+Naredite zanko tako, da konec prečka delovno nit.
+S kvačko potegnite delovno nit skozi zanko in zategnite.
+Z zanko na kvački ovijte prejo okoli kvačke.
+Potegnite jo skozi zanko na kvački. To je ena verižica.
+Kvačko vstavite v zanko.
+Ovijte prejo in jo hkrati potegnite skozi zanko in zanko na kvački.
+Kvačko vstavite v zanko, ovijte prejo in potegnite zanko (2 zanki na kvački).
+Ovijte prejo in potegnite skozi obe zanki.
+Ovijte prejo, vstavite kvačko v zanko, ovijte in potegnite zanko (3 zanke na kvački).
+Ovijte prejo in potegnite skozi vse 3 zanke.
+Ovijte prejo in potegnite skozi 2 zanki.
+Ovijte prejo in potegnite skozi zadnji 2 zanki.
+Prejo dvakrat ovijte okoli dveh prstov, da naredite obroček.
+Kvačko vstavite pod obroček, potegnite zanko in skvačkajte 1 verižico.
+Zanke kvačkajte v obroček, nato potegnite konec, da ga zaprete.
+Kvačko vstavite v naslednjo zanko in potegnite zanko.
+Kvačko vstavite v zanko za njo in potegnite še eno zanko (3 zanke na kvački).
+Poteg med razdelki
+Svetlo ali temno
+Izberite svetel ali temen videz ali sledite nastavitvi telefona.
+Imejte varnostno kopijo
+Pošljite kopijo projektov v Google Drive z enim dotikom.
+Štetje z daljinskim upravljalnikom
+Vrste lahko šteje tudi Bluetooth listalnik strani ali sprožilec kamere: naprej doda vrsto, nazaj jo razveljavi.
+Delite in dokončajte
+V tem meniju projekt označite kot končan, posodobite zalogo in delite kartico projekta.
+Pisni vzorci
+Prilepite pisni vzorec in odkljukajte vsak korak. Števec vrst vam lahko sledi.
+Povezave do vzorcev
+Shranjujte spletne strani in videe, ki jim sledite. Povezavo ali PDF lahko v Loopkeeper delite tudi iz katerekoli aplikacije.
+PDF vzorci in vzorci s fotografij
+V bralniku vzorcev označevalnik sledi vašim vrstam. Za sheme vklopite označevalec stolpca v meniju ⋯.
+Ste pozabili, kako se naredi zanka? Pomoč korak za korakom z videom za vsako.
+Tapnite oznako in videli boste le te projekte.
+Novo v Loopkeeper
+Tole je novo od vašega zadnjega obiska.
+Štetje z gumbi za glasnost
+Gumb za glasneje doda vrsto, za tišje jo razveljavi, med štetjem
+Števec vrst v obvestilih
+Dodajajte vrste iz obvestila in z zaklenjenega zaslona
+Gradnik na začetnem zaslonu: pridržite začetni zaslon, izberite Gradniki in dodajte Loopkeeper.
+Dovolite obvestila za Loopkeeper v nastavitvah telefona
+Odprite Loopkeeper in začnite šteti
+Števec vrst
+Gradnik in obvestila
+Dodajte gradnik Loopkeeper na začetni zaslon ali v Nastavitvah vklopite števec vrst v obvestilih.
+Pritisnite glasneje, da dodate vrsto, in tišje, da razveljavite, ne da bi gledali zaslon.
+všijte konce
+od kvačke
+do konca
+kot desno
+kot levo
+čez celo vrsto
+čez cel krog
+obrnite
+-krat
+vsako
+naslednjo
+spojite
+vsako
+in
+vse
+krogi
+zanka
+delajte
+prvo
+zadnjo
+isto
+dokler
+preostale
+v
+v
+od
+z
+še
+Odrežite in zaključite
+do
+Prevajalnik vzorcev
+Berite angleške vzorce v svojem jeziku
+Prilepite vzorec v angleščini. Okrajšave, kot so k2tog, yo ali sc, in pogoste besede se po vrsticah pretvorijo v vaš jezik.
+Sledite mu korak za korakom
+Vzorcev iz drugih jezikov, shem in fotografij ni mogoče prevesti. Število zank vedno preverite z izvirnikom.
+Prikaži v mojem jeziku
+Vzorec je prikazan v vašem jeziku
+Prikazan je izvirni vzorec
+Z vašim tempom boste končali okoli {x}.
+Da končate do {x}: približno {a} vrst na dan.
+Vaše leto {a} v preji
+Leto zank, vrst in prijetnih večerov.
+vrst letos
+ur ročnega dela
+dni s prejo v rokah
+Najdaljši niz: {a} dni
+začetih projektov
+Vaš najljubši projekt
+{a} vrst letos
+Najbolj dejaven mesec
+Pletenje ali kvačkanje?
+Deli moje leto
+Letos še niste dovolj ustvarjali. Preštejte nekaj vrst in se vrnite!
+Vaše leto v vrstah, urah in projektih, pripravljeno za deljenje
+Oglejte si svoje leto in ga delite
+Kdaj bo končano?
+Loopkeeper glede na vaš tempo oceni datum zaključka in vam pove, koliko vrst na dan potrebujete, da ujamete rok.
+Berite angleške vzorce v svojem jeziku. Prilepite vzorec in vsaka okrajšava bo pojasnjena.
+Vaše leto v preji
+Oglejte si svoje leto v vrstah, urah in projektih ter ga delite.
+Pretvori angleške okrajšave v vaš jezik. Izvirna vrstica ostane spodaj.
+Skrij
+Štetje s trkanjem
+Dvakrat potrkajte po mizi ali telefonu in dodajte vrsto
+Rahlo trkanje
+Običajno
+Močno trkanje
+Poskusite: odložite telefon in dvakrat potrkajte zraven njega
+Zaznana trkanja: {a}
+Senzor gibanja tega telefona ne pošilja podatkov, zato trkanje tukaj ne deluje.
+Štetje s trkanjem je izklopljeno
+Vklopite ga, odložite telefon in dvakrat potrkajte po mizi, da dodate vrsto. Brez dotikanja zaslona, brez govorjenja.
+Mi bo preje dovolj?
+Stehtajte klobčič in poglejte, v kateri vrsti zmanjka
+Stehtajte klobčič
+Teža klobčiča ({x})
+V vrsti
+Stehtajte znova nekaj vrst pozneje
+Vaš projekt
+Vrste v celem projektu
+Rezervni klobčiči
+Teža enega klobčiča ({x})
+Tehtajte samo klobčič, ne pletiva. Delo naj leži ob tehtnici, da ne vleče. Več vrst kot je med tehtanjema, natančnejši je rezultat.
+Klobčič stehtajte dvakrat, z razmikom nekaj vrst, da vidite rezultat.
+Drugo tehtanje mora biti lažje in v poznejši vrsti.
+Približno {a} {x} preje na vrsto
+Preje imate dovolj
+Ostalo bo približno {a} {x}.
+vrsta, v kateri preje zmanjka
+klobčičev za dokup
+Potrebujete še približno {a} {x} preje.
+Klobčič stehtajte dvakrat z razmikom nekaj vrst. Loopkeeper vam pove, v kateri vrsti zmanjka in koliko klobčičev kupiti.
+Sprememba velikosti vzorca
+Prepišite cel vzorec za svojo gostoto
+Vaša gostota se razlikuje od vzorca? Prilepite vzorec in vsako število zank in vrst bo prepisano za vašo gostoto.
+Vzorec: vrste na {a} cm
+Vzorec: vrste na {a} in
+Vi: vrste na {a} cm
+Vi: vrste na {a} in
+Sodo ali liho, kot v vzorcu
+Večkratnik ponovitve
+Ponovitev zank
+Plus dodatne zanke
+Spremenijo se števila, kot so »88 sts«, »CO 88« in »20 rows«. Mere, številke vrst, majhna števila in števila v navodilih (npr. k20) ostanejo enaka, zato oblikovanje in ponovitve preverite sami.
+Izpolnite obe gostoti.
+Spremenjenih števil: {a}
+Ni najdenih števil zank ali vrst za spremembo.
+Druga gostota kot v vzorcu? Prilepite ga in vsako število zank in vrst bo prepisano za vas.
+Štejte brez dotikanja zaslona
+Dvakrat potrkajte po mizi, recite »naprej« ali pritisnite gumb za glasnost. Roke ostanejo na preji.
+Vsak vzorec, po vaši meri
+Berite angleške vzorce v svojem jeziku, prepišite jih za svojo gostoto in ugotovite, ali vam bo preje dovolj.
+Tukaj je primer: tehtanje v 20. vrsti in znova v 60. vrsti. Ostalo izračuna Loopkeeper.
+Vsako spremenjeno število je označeno, poleg njega pa je število iz vzorca.
+Prilepite angleški vzorec in ga berite v svojem jeziku, vrstico za vrstico.
+Vse je pripravljeno!
+Ta ogled si lahko kadarkoli znova ogledate v Nastavitvah. Prijetno pletenje!
+Vaš napredek skozi čas
+Oglejte si vrste in čas ročnega dela po tednih, mesecih ali letih.
+Štetje brez rok
+Dvakrat potrkajte po mizi, tapnite mikrofon ali uporabite gumbe za glasnost. Roke ostanejo na preji.
+Tukaj je vse, kar zmore Loopkeeper, v manj kot minuti.
+Vrste, čas, fotografije in zapiski za vsak kos
+Vrste, čas ročnega dela in zaporedni dnevi
+Ali sledite nastavitvi telefona
+Levo ali desno, kjerkoli v aplikaciji
+Po vsaki vrsti tapnite + Vrsta. Poglejte, eno bom naredil namesto vas.
+Natanko povrne števce in opomnike
+»Snemaj vsako 6. vrsto« in števci ponovitev
+Poglejte, koliko traja vsak projekt
+Ves zaslon postane en velik gumb
+Roke ostanejo na preji. Izberite, kar vam ustreza:
+Dvakrat potrkajte po mizi
+Recite »naprej« ali »nazaj«
+Gumbi za glasnost
+Gor doda vrsto, dol jo razveljavi
+Bluetooth upravljalnik
+Deluje tudi listalnik strani ali sprožilec kamere
+Štejte z začetnega ali zaklenjenega zaslona
+Označite ga kot končan in posodobite zalogo
+Kartica projekta
+Delite lepo kartico svojega dela
+Vaši vzorci
+Vsaka vrsta vzorca, z vedno označenim mestom.
+Med delom odkljukajte vsak korak
+Angleške okrajšave v vašem jeziku
+Označevalnik sledi vašim vrstam
+Shranjujte strani in videe ali delite iz katerekoli aplikacije
+Vsak klobčič, ki ga imate, in koliko ga je ostalo
+Vztrajajte, nekaj vrst na dan
+33 jezikov
+Spremenite kadarkoli v Nastavitvah
+Zasebno
+Vse ostane v vašem telefonu
+Shema iz fotografije
+Spremenite katerokoli sliko v shemo zank
+Izdelovalnik amigurumijev
+Vzorci krog za krogom za žoge, kroge in cevi
+Beležka mer
+Mere vaših najdražjih in tabele velikosti
+Širina v zankah:
+Število barv:
+Križni vbod
+{a} zank
+{a} zank širine × {b} vrst
+Shrani shemo
+Dodaj v projekt
+1. vrsta je spodaj. Pletilske sheme na licu berite od desne proti levi. Najbolje delujejo preproste slike z jasnimi oblikami.
+Pripravljanje sheme …
+Fotografije ni bilo mogoče prebrati
+Žoga
+Ploščat krog
+Cev
+Premer ({x})
+Dolžina ({x})
+Vaša gostota nizkih šibkov (najbolje majhen preizkusni vzorec, kvačkan v krogu):
+{a} krogov, do {b} zank
+Izpolnite velikost in gostoto.
+sc = nizki šibek, inc = 2 sc v isto zanko, dec = 2 sc skupaj. Kvačkajte v spirali brez spajanja; pomaga označevalec.
+Dodaj osebo
+Uredi mere
+Mere
+Nekdo
+Glava
+Glava ({x})
+Vrat
+Vrat ({x})
+Prsi
+Prsi ({x})
+Pas
+Pas ({x})
+Boki
+Boki ({x})
+Dolžina roke
+Dolžina roke ({x})
+Dlan
+Dlan ({x})
+Dolžina stopala
+Dolžina stopala ({x})
+Višina ({x})
+Velikost čevljev
+Velikost čevljev (EU)
+Shranite obseg glave, prsi in dolžino stopala ljudi, za katere pletete. Nič več ugibanja pri darilih.
+Tabele velikosti
+Kape
+Puloverji
+Nogavice
+Velikost
+Ženske ({x})
+Moški ({x})
+Nedonošenček
+Novorojenček
+Dojenček, 3–6 mesecev
+Dojenček, 6–12 mesecev
+Malček
+Otrok
+Najstnik
+Ženska
+Moški
+Kape pletite 2,5–5 cm (1–2 in) manjše od obsega glave, da se lepo prilegajo.
+Obseg prsi telesa. Dodajte prostor: približno 5–10 cm (2–4 in) za klasičen kroj, več za ohlapen.
+Nogavice pletite približno 10 % ožje od stopala, da ne zdrsnejo.
+Video napredka
+Spremenite fotografije v kratek video ali kolaž za deljenje
+Shrani video
+Shrani kolaž
+Snemanje videa …
+Videa ni bilo mogoče ustvariti. Poskusite s kolažem.
+Shranjeno v prenose
+Nastavite dnevni cilj
+Nekaj vrst na dan se nabere. Sproti zbirajte značke.
+Nastavi cilj
+Današnji cilj
+Dnevni cilj dosežen!
+{a} od {b} vrst
+{a} vrst danes
+Dnevni cilj
+Koliko vrst želite vsak dan splesti ali skvačkati?
+Izklop
+Ali vpišite svoje
+Dnevni opomnik
+Nežna spodbuda, da primete prejo
+Čas opomnika
+Čas za malo preje? 🧶
+Nekaj vrst danes ohrani vaš niz.
+Dovolite obvestila v nastavitvah telefona, da boste prejemali opomnike
+Posodobite Loopkeeper iz Google Play, da boste prejemali opomnike
+Dnevni cilj in opomnik
+Vrste na dan in nežna spodbuda
+Značke
+Doseženi mejniki in kaj sledi
+Pridobljenih {a} od {b}
+Nova značka!
+Prva vrsta
+Preštejte svojo prvo vrsto
+Ogrevanje
+Tekačica vrst
+Legenda vrst
+Preštejte {a} vrst
+Prvi zaključek
+Dokončajte projekt
+Ustvarjalka
+Mojstrica
+Dokončajte {a} projektov
+Dobro porabljen čas
+Predana
+Ustvarjajte {a} ur
+V zagonu
+Neustavljiva
+Ustvarjajte {a} dni zapored
+Dosegalka ciljev
+Rušilka ciljev
+Dosezite dnevni cilj
+Dosezite dnevni cilj {a}-krat
+Pokaži
+Dodajte fotografijo projektu
+Po pravilih
+Dodajte vzorec projektu
+Zbirateljica preje
+Dodajte {a} prej v zalogo
+Višina
+Prevajajte angleške vzorce, prilagodite jih svoji gostoti, spremenite fotografije v sheme in ustvarite amigurumi vzorce v nekaj sekundah.
+Naj preja teče
+Nastavite dnevni cilj, zbirajte značke, prejmite nežen opomnik in spremenite fotografije napredka v video.
+Brezplačni vzorci
+Preprosti vzorci, začnite že danes
+Preprosti vzorci, začnite že danes. Vsak postane projekt, ki mu sledite korak za korakom.
+Prebrskaj brezplačne vzorce
+Začetnik
+Lahko
+Brezplačen vzorec od Loopkeeper. Izdelajte ga, podarite ga, prodajte, kar naredite.
+Projekt ustvarjen. Prijetno ustvarjanje!
+Približno {a} × {b} cm
+Za obseg glave 54–58 cm
+Obseg približno {a} cm, višina {b} cm
+Premer približno {a} cm
+Šal v ježkovem vzorcu
+Samo desne zanke. Popoln prvi projekt.
+Krpa v rižkovem vzorcu
+Mehka, bunkasta tekstura iz desnih in levih zank.
+Kapa z rebrastim vzorcem
+Pletena v krogu s preprostim temenom.
+Debel ovratnik
+Hiter, topel ovratnik iz debele preje.
+Klasični granny kvadrat
+Enega za podstavek ali veliko za odejo.
+Krpa iz nizkih šibkov
+Vrste nizkih šibkov, nič drugega.
+Zavit trak za ušesa
+Rebrast trak za lase z zavojem spredaj.
+Amigurumi žogica
+Polnjena žogica, kvačkana v spirali. Odlična za igrače.
+Skeniraj etiketo
+Fotografirajte etiketo preje in podatke bomo izpolnili mi
+Branje etikete …
+Izpolnjeno z etikete. Pred shranjevanjem preverite podatke.
+Etikete ni bilo mogoče prebrati. Poskusite z ostrejšo fotografijo v dobri svetlobi.
+Za skeniranje etiket posodobite Loopkeeper iz Google Play
+Končano, naslednji korak
+Nasnujte {a} z. z dolgim koncem.
+1. vrsta: desno čez celo vrsto ({a} z.).
+Ponavljajte 1. vrsto, dokler šal ne meri približno {a} cm.
+Vse zanke ohlapno zaključite desno.
+Všijte konce. Če želite, na oba konca dodajte rese.
+Nasnujte {a} z.
+1. vrsta: *1 desna, 1 leva* ponavljajte do zadnje zanke, 1 desna.
+Ponavljajte 1. vrsto, dokler krpa ni visoka približno {a} cm.
+Zaključite po vzorcu in všijte konce.
+Nasnujte {a} z. na krožne pletilke {b} cm. Postavite označevalec in spojite v krog, ne da bi zasukali.
+1. krog: *2 desni, 2 levi* naokoli. Ponavljajte ta krog, dokler rob ne meri {a} cm.
+Vsak krog pletite desno, dokler kapa ne meri {a} cm od nasnutka.
+{a}. krog temena: *{b} desnih, k2tog* naokoli ({c} z.). Naslednji krog spletite desno.
+{a}. krog temena: *{b} desnih, k2tog* naokoli ({c} z.).
+{a}. krog temena: k2tog naokoli ({b} z.). Ko so zanke tesne, preidite na pletilke z dvema konicama.
+Prejo odrežite, napeljite skozi preostalih {a} zank, močno zategnite in všijte konce.
+1. krog: *2 desni, 2 levi* naokoli. Ta krog ponovite še {a}-krat.
+Vsak krog pletite desno, dokler ovratnik ne meri {a} cm.
+Naslednji krog: *2 desni, 2 levi* naokoli. Ta krog ponovite še {a}-krat.
+Ohlapno zaključite po vzorcu in všijte konce.
+Naredite čarobni obroček.
+1. krog: 3 verižice (štejejo kot 1 dc), 2 dc v obroček, *2 verižici, 3 dc v obroček* 3-krat, 2 verižici, spojite z verižno zanko v vrh 3 verižic (12 dc).
+2. krog: z verižnimi zankami do kotnega loka, (3 verižice, 2 dc, 2 verižici, 3 dc) v isti lok, *1 verižica, (3 dc, 2 verižici, 3 dc) v naslednji kot* 3-krat, 1 verižica, spojite (24 dc).
+3. krog: z verižnimi zankami do kotnega loka, (3 verižice, 2 dc, 2 verižici, 3 dc) v isti lok, *1 verižica, 3 dc v naslednji lok iz 1 verižice, 1 verižica, (3 dc, 2 verižici, 3 dc) v naslednji kot* 3-krat, 1 verižica, 3 dc v naslednji lok iz 1 verižice, 1 verižica, spojite (36 dc).
+4. krog: delajte kot 3. krog, s 3 dc v vsak lok iz 1 verižice ob straneh (48 dc).
+{a}. krog: delajte kot 4. krog ({b} dc).
+Odrežite, zaključite in všijte konce.
+{a} verižic.
+1. vrsta: sc v 2. verižico od kvačke in v vsako verižico do konca ({a} sc).
+2. vrsta: 1 verižica, obrnite, sc v vsako zanko do konca ({a} sc).
+Ponavljajte 2. vrsto, dokler krpa ni visoka približno {a} cm.
+Rob: 1 verižica, enakomerno sc okoli krpe s 3 sc v vsakem kotu. Spojite z verižno zanko.
+1. vrsta: hdc v 3. verižico od kvačke in v vsako verižico do konca ({a} hdc).
+2. vrsta: 2 verižici, obrnite, hdc v zadnjo zanko vsake zanke do konca ({a} hdc).
+Ponavljajte 2. vrsto, dokler trak ne meri približno {a} cm ali se tesno ne ovije okoli glave.
+Trak prepognite po dolžini na pol, nato kratka konca potegnite drug skozi drugega, da nastane zavoj.
+Konca sešijte skozi vse plasti, obrnite na lice in všijte konce preje.
+{a} dan
+v čarobni obroček
+da nastane obroček
+čarobni obroček
+obroček
+Ocenite Loopkeeper
+Hitra ocena pomaga drugim pletiljam, da nas najdejo

@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Spara sidor och videor, eller dela från vilken app som helst",
  "Every ball of yarn you own, with what’s left": "Varje nystan du har, med vad som är kvar",
  "Keep it going, a few rows a day": "Håll igång med några varv om dagen",
- "25 languages": "25 språk",
+ "33 languages": "33 språk",
  "Change it any time in Settings": "Ändra när som helst i Inställningar",
  "Private": "Privat",
  "Everything stays on your phone": "Allt stannar på din telefon",

@@ -3,7 +3,7 @@ import json, re, sys, os
 D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(D, '..', '..', 'js', 'locales')
 master = open(f'{D}/master.txt', encoding='utf-8').read().rstrip('\n').split('\n')
 NAMES = dict(tr='Türkçe', es='Español', pt='Português', fr='Français', de='Deutsch', it='Italiano', nl='Nederlands', pl='Polski', ru='Русский',
-             uk='Українська', cs='Čeština', sv='Svenska', da='Dansk', nb='Norsk', fi='Suomi', ja='日本語', ko='한국어', zh='简体中文', id='Bahasa Indonesia', vi='Tiếng Việt', th='ไทย', ro='Română', hu='Magyar', el='Ελληνικά')
+             uk='Українська', cs='Čeština', sv='Svenska', da='Dansk', nb='Norsk', fi='Suomi', ja='日本語', ko='한국어', zh='简体中文', id='Bahasa Indonesia', vi='Tiếng Việt', th='ไทย', ro='Română', hu='Magyar', el='Ελληνικά', ar='العربية', sk='Slovenčina', hr='Hrvatski', bg='Български', sl='Slovenščina', lt='Lietuvių', lv='Latviešu', et='Eesti')
 EN = dict(re.findall(r"'([\w.]+)': '((?:[^'\\]|\\.)*)'", open(OUT + '/en.js', encoding='utf-8').read()))
 ph = lambda s: sorted(re.findall(r'\{\w+\}', s))
 ok = True

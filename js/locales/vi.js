@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Lưu trang web và video, hoặc chia sẻ từ bất kỳ ứng dụng nào",
  "Every ball of yarn you own, with what’s left": "Mọi cuộn len bạn có, cùng lượng còn lại",
  "Keep it going, a few rows a day": "Duy trì đều đặn, vài hàng mỗi ngày",
- "25 languages": "25 ngôn ngữ",
+ "33 languages": "33 ngôn ngữ",
  "Change it any time in Settings": "Đổi bất cứ lúc nào trong Cài đặt",
  "Private": "Riêng tư",
  "Everything stays on your phone": "Mọi thứ ở lại trên điện thoại của bạn",

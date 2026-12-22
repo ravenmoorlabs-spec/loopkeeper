@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "ページや動画を保存、どのアプリからでも共有",
  "Every ball of yarn you own, with what’s left": "持っている毛糸と残量をすべて",
  "Keep it going, a few rows a day": "1日数段で記録をキープ",
- "25 languages": "25言語",
+ "33 languages": "33言語",
  "Change it any time in Settings": "設定からいつでも変更",
  "Private": "プライベート",
  "Everything stays on your phone": "すべてスマホの中だけに保存",
