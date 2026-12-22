@@ -1,0 +1,1415 @@
+Închide
+Rând
+Adaugă un rând
+−1 rând
+Anulează
+din {goal}
+Următorul
+rândul {row}
+Mod concentrare
+Atinge oriunde pentru a număra un rând
+Concentrare
+Numărare vocală
+Ascult — spune „următorul”, „înapoi” sau „anulează”
+Permite accesul la microfon pentru a număra vocal
+Numărarea vocală necesită Google Chrome pe Android
+următorul, plus, rând, adaugă, sus, numără, da, gata, unu, înainte
+înapoi, minus, jos, precedentul, scoate
+anulează, hopa, renunță
+Acasă
+Proiecte
+Stoc
+Unelte
+Statistici
+Setări
+Înapoi
+Anulează
+Salvează
+Salvează modificările
+Salvat
+Se salvează…
+Se salvează automat
+Șterge
+Elimină
+Redenumește
+Editează
+Adaugă
+Gata
+Continuă
+Următorul
+Omite
+Deschide
+Închide
+Copiază
+Caută
+Mai mult
+Mai puțin
+Setează
+Resetează
+Restaurează
+Golește
+Opțional
+Niciunul
+Toate
+Azi
+Chiar acum
+Total
+Să începem
+Începe azi
+Înapoi în aplicație
+Înapoi la proiecte
+Înapoi la stoc
+Înapoi la unelte
+Mai multe acțiuni
+Ascunde sfatul
+Schimbă aspectul
+Fiecare proiect, păstrat frumos
+Urmărește rândurile, timpul, fotografiile și notițele pentru tot ce ai pe croșetă sau pe andrele.
+Fiecare rând, numărat
+Un singur buton mare numără rândurile și ochiurile. Ai greșit? Anulezi cu o atingere.
+Modele care țin minte pentru tine
+Contoarele de repetări și mementourile de rând îți spun exact când să crești, să scazi sau să schimbi culoarea.
+Fotografii, notițe, timp și progres pentru fiecare piesă — păstrate în siguranță pe telefonul tău.
+Fără cont, fără urmărire, fără reclame
+Pagina {a} din {b}
+Bună dimineața
+Bună ziua
+Bună seara
+Se încarcă proiectele…
+Urmează
+Terminate recent
+Rânduri săptămâna aceasta
+Timp săptămâna aceasta
+Zile la rând
+{a}% față de săpt. trecută
+Activ în {a} din ultimele {b} zile
+Termen {x}
+Termen în {a} zile
+Termen în {a} zile · {b}% gata
+Termen azi
+Termen mâine
+Întârziat
+Ultima lucrare
+Începe primul proiect
+Păstrează fiecare lucru în lucru, piesă terminată și idee
+Proiect nou
+Creează proiect
+Editează proiectul
+Proiect
+Numele proiectului *
+Dă un nume proiectului.
+Proiectul nu a fost găsit
+Este posibil să fi fost șters.
+Proiect creat
+Proiect șters
+Proiect duplicat
+Modificări salvate
+Acțiuni proiect
+Secțiuni proiect
+Notițe proiect
+Fotografie proiect
+Duplică
+Marchează ca terminat
+Marchează ca în lucru
+Marcat ca în lucru
+Gata! Bravo 🎉
+Șterge proiectul
+Ștergi acest proiect?
+„{x}”, contorul, fotografiile și notițele lui vor fi șterse definitiv.
+Acțiunea nu poate fi anulată.
+Caută proiecte
+Caută nume, fir, etichetă…
+Sortează proiectele
+Sortează după
+Lucrate recent
+Adăugate recent
+Cele mai noi întâi
+Nume (A–Z)
+Filtrează după stare
+Stare
+Planificat
+În lucru
+Pus pe pauză
+Terminat
+Neînceput
+Tehnică
+Tricotat
+Croșetat
+Tip
+Plat (pe rânduri)
+În cerc
+Croșetă
+Andrele
+Fir
+Model
+Numele modelului sau designerul
+Etichete
+Separă etichetele prin virgule.
+cadou, pătură, iarnă
+Termen
+Început
+Copertă
+Adaugă fotografie de copertă
+ex. Cardigan de duminică
+Obiectiv de rânduri
+Setează un obiectiv
+Rândul {a}
+Rândul {a} din {b}
+{x} · Rândul {a} din {b}
+{x} · Rândul {a}
+{a} proiecte · {b} în lucru
+acum {a} h
+acum {a} zile
+{x} · acum {a} h
+{x} · Chiar acum
+Croșetă {a} mm
+Andrele {a} mm
+Andrele circulare {a} mm
+Contor
+Notițe
+Fotografii
+Detalii
+Rânduri
+Ochiuri
+Timp
+Cronometru
+Pornește cronometrul
+Oprește cronometrul
+Cronometrul merge
+Sesiune salvată
+Adaugă un ochi
+Scoate un ochi
+Adaugă un rând
+Scoate un rând
+Setează numărul de rânduri
+Resetezi rândurile la {a}?
+Resetează la {a}
+Contoarele legate se resetează și ele. Poți totuși anula.
+Poți totuși anula.
+Contor resetat
+Obiectiv atins
+timp total
+Ajutoare pentru model
+Fă modelele complicate ușoare.
+<b>Fă modelele complicate ușoare.</b> Adaugă un <b>contor</b> pentru repetări sau piese (cum ar fi „Urechi făcute”) sau un <b>memento</b> precum „Crește la fiecare 6 rânduri” — îți semnalăm rândul potrivit.
+Atinge <b>+ Rând</b> de fiecare dată când termini un rând. Ai greșit? <b>Anulează</b> pune totul la loc.
+Adaugă contor
+Adaugă memento
+Contor nou
+Editează contorul
+Șterge contorul
+Acest contor va fi șters.
+Contor adăugat
+Nume
+ex. Repetare model, Urechi făcute
+Numără crescător
+Repetare
+Piese
+Lungimea repetării (rânduri)
+Câte piese (ex. 2 urechi)
+Obiectiv (opțional)
+Leagă de contorul de rânduri
+Crește când adaugi un rând
+Legat
+Dă un nume contorului.
+Setează valoarea
+Editează {x}
+Plus unu
+Minus unu
+Piesă gata
+Termină piesa
+din {a} · {b} repetare gata
+din {a} · {b} repetări gata
+din {a} · gata
+din {a}
+rânduri · piesa {a} din {b}
+toate cele {a} piese gata
+{x}: piesa {a} din {b}
+Toate cele {a} {x} gata
+Memento
+Memento nou
+Editează mementoul
+Șterge mementoul
+Memento șters
+Ce ai de făcut
+ex. Crește 4 ochiuri
+Scrie pentru ce este mementoul.
+La fiecare … rânduri
+Începând cu rândul
+De câte ori (opțional)
+Lasă gol pentru fără limită
+La fiecare {a} rând de la rândul {b}
+La fiecare {a} rânduri de la rândul {b}
+La fiecare {a} rând de la rândul {b} · de {c} ori
+La fiecare {a} rânduri de la rândul {b} · de {c} ori
+Rândul {a}: {x}
+A {a}-a oară
+A {a}-a oară
+A {a}-a oară
+A {a}-a oară
+Următorul:
+Următorul: {x} · rândul {a}
+(peste {a})
+Rândurile {x} …
+Concentrare
+Voce
+Adaugă o fotografie
+Adaugă fotografii
+Fotografie
+Fotografii adăugate
+Se adaugă {a} fotografie…
+Se adaugă {a} fotografii…
+Nu am putut adăuga fotografia
+Nu am putut salva. Încearcă o fotografie mai mică.
+Șterge fotografia
+Ștergi această fotografie?
+Fotografie ștearsă
+Deschide fotografia
+Elimină fotografia
+Aceasta este fotografia de copertă
+Copertă actualizată
+Fotografiază-ți progresul — prima fotografie devine coperta.
+Notiță salvată
+Număr de ochiuri, modificări, mementouri…
+Adaugă modelul tău
+PDF sau o fotografie a unui model pe hârtie. Apoi urmărește-l cu un marcator de rând, notițe și contorul de rânduri.
+Adaugă alt model
+Se adaugă modelul…
+Nu am putut citi fișierul. Încearcă un PDF sau o fotografie.
+Nu am putut deschide acest PDF
+PDF · {a} pagină · {b} notiță
+PDF · {a} pagini · {b} notiță
+PDF · {a} pagină · {b} notițe
+PDF · {a} pagini · {b} notițe
+Fotografie · {a} notițe
+Fotografie · {a} notiță
+Cititor de modele
+Opțiuni model
+Închide modelul
+Pagina {a} din {b}
+Se încarcă pagina…
+Mărește
+Micșorează
+Sus
+Jos
+Linie
+Notiță
+Desenează
+Marcatorul un rând mai sus
+Marcatorul un rând mai jos
+Trage <b>linia galbenă</b> la rândul la care ești sau atinge modelul ca s-o muți. Coboară la fiecare <b>+ Rând</b>.
+Atinge oriunde pe model pentru a pune notița
+Notiță nouă
+Editează notița
+Notița {a}
+Salvează notița
+ex. Treci la culoarea B aici
+Mărime marcator: Mică
+Mărime marcator: Medie
+Mărime marcator: Mare
+Mărimea marcatorului s-a schimbat
+Marcatorul urmează rândurile: pornit
+Marcatorul urmează rândurile: oprit
+Marcatorul se mută cu fiecare rând
+Marcatorul rămâne pe loc
+Redenumește modelul
+Șterge modelul
+Ștergi acest model?
+Fișierul, poziția marcatorului și notițele vor fi șterse.
+Model șters
+Model eliminat
+Elimini acest model?
+Unelte de desen
+Pix
+Marker
+Radieră
+Anulează linia
+Șterge toate desenele
+Ștergi toate desenele?
+Toate urmele de pix și marker de pe acest model vor fi șterse.
+Fixează legenda schemei sus
+Fixează altă legendă
+Elimină legenda fixată
+Legenda schemei
+Legendă fixată
+Trage peste legenda schemei pentru a o fixa
+Trage puțin mai mult pentru a selecta legenda
+roșu
+albastru
+verde
+negru
+galben
+roz
+turcoaz
+Fir din stocul tău
+Niciun fir legat încă
+Deschide un fir din stoc și atinge „Folosește în proiect”
+Deschide un fir și atinge <b>Folosește în proiect</b> pentru a pune deoparte gheme. Vei vedea mereu ce e cu adevărat liber.
+Urmărește fiecare ghem și folosește calculatoarele de tricotat
+Caută fir
+Caută marcă, culoare, fibră…
+Sortează firele
+Cele mai multe gheme
+Marcă (A–Z)
+Adaugă fir
+Editează firul
+Șterge firul
+Ștergi acest fir?
+„{x}” va fi șters din stocul tău.
+Fir șters
+Adăugat în stoc
+Adaugă în stoc
+Numele firului
+ex. Merino DK
+Marcă
+ex. Hearthside
+Adaugă o marcă sau un nume de fir.
+Marcă, grosime, culoare
+Culoare
+Numele culorii
+Culoarea {x}
+Alege orice culoare
+ex. Rugină, 2311
+Grosime
+Fibră
+ex. 80% lână
+Lot de vopsire
+Gheme
+Per ghem
+Lungime per ghem (m)
+Lungime per ghem (yd)
+Grame per ghem
+De pe etichetă, ex. 100
+Păstrat în
+ex. Cutia albastră, raftul 2
+Adaugă un ghem
+Scoate o jumătate de ghem
+Folosește în proiect
+Folosește într-un proiect
+Folosit în
+Pune deoparte
+Pune deoparte pentru proiect
+Eliberează din proiect
+Readus în stoc
+Creează mai întâi un proiect
+Nefolosit încă
+gheme
+gheme în stoc
+{a} ghem · {b} m
+{a} gheme · {b} m
+{a} ghem · {b} yd
+{a} gheme · {b} yd
+{x} · {a} gheme
+{x} · {a} ghem · {b} yd
+{x} · {a} gheme · {b} yd
+{a} din {b} gheme folosite
+{a} gheme
+{a} folosite
+{a} libere
+{a} m libere
+{a} yd libere
+{a} gheme libere în stoc
+{a} m · {b} g
+{a} yd · {b} g
+m necesari în total
+yd necesari în total
+în total
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Listă de cumpărături
+Adaugă în lista de cumpărături
+Adăugat în lista de cumpărături
+Adaugă fir, andrele, nasturi…
+{a} de cumpărat
+Cumpărat
+Șterge produsele cumpărate
+Nimic de cumpărat încă
+Adaugă produse aici sau deschide un fir și alege „Adaugă în lista de cumpărături”.
+Calculatoare și referințe rapide
+Calculator de densitate
+Câte ochiuri și rânduri pentru mărimea ta
+Crește și scade uniform
+Instrucțiuni exacte pentru a distribui modificările pe un rând
+Înlocuire fir
+Câte gheme din firul tău să cumperi
+Mărimi andrele și croșete
+Mărimi metrice, US și UK una lângă alta
+Convertor de unități
+Centimetri, inci, yarzi, grame și uncii
+Termeni croșetat US ↔ UK
+Nu mai confunda niciodată un double cu un treble
+Abrevieri și simboluri
+Caută orice abreviere sau simbol de schemă
+Paletă de culori din fotografie
+Extrage culori de fir din orice imagine
+Măsoară mostra pe {a} cm.
+Măsoară mostra pe {a} in.
+Ochiuri în {a} cm
+Ochiuri în {a} in
+Rânduri în {a} cm
+Rânduri în {a} in
+Lățimea dorită (cm)
+Lățimea dorită (in)
+Lungimea dorită (cm)
+Lungimea dorită (in)
+ochiuri de montat
+rânduri de lucrat
+Pentru {a} × {b} cm. Adaugă ochiurile de margine de care are nevoie modelul.
+Pentru {a} × {b} in. Adaugă ochiurile de margine de care are nevoie modelul.
+Ajustează un model
+Densitatea ta diferă de a modelului? Convertește numărul de ochiuri.
+Model: ochiuri în {a} cm
+Model: ochiuri în {a} in
+Tu: ochiuri în {a} cm
+Tu: ochiuri în {a} in
+Număr de ochiuri în model
+ochiuri la densitatea ta
+Folosește acest număr oriunde modelul spune {a} ochiuri.
+Ochiuri acum
+Crește {a} ochiuri uniform →
+Scade {a} ochiuri uniform →
+Crește {a} och. uniform
+ochiuri
+{x} — repetă de {a} ori
+M1 = creează un ochi (creștere). K2tog = tricotează două împreună (scădere). La croșetat, citește „K” ca „lucrează 1 ochi în fiecare”, M1 ca „2 ochiuri în următorul” și K2tog ca „lucrează 2 împreună”.
+Din model:
+Firul tău:
+Gheme cerute
+Marjă de siguranță
+gheme de cumpărat
+Exact {a} gheme, rotunjit în sus cu marja ta.
+Înlocuiește cu fire de aceeași grosime și verifică densitatea cu o mostră. Cumpără din același lot de vopsire dacă poți.
+Andrele
+Croșete
+Mărimile urmează tabelul Craft Yarn Council. Mărcile pot diferi puțin; mărimea metrică este cea mai sigură.
+Lungime
+Unități
+Metric
+Imperial
+Același ochi poate avea nume diferite. Verifică ce termeni folosește modelul tău — de obicei sunt indicați la început.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Simboluri de schemă croșetat
+Niciun rezultat
+Alege o fotografie
+Un apus, o floare, o cameră pe care o iubești — îi găsim culorile
+Copiat {x}
+Nu am putut citi fotografia
+Fotografia ta
+Alternează
+Aproximativ
+Început
+Închidere — finisează marginea ca ochiurile să nu se desfacă
+Culoare de contrast
+Lănțișor
+Spațiu de lănțișor — golul de sub lănțișor
+Montare ochiuri
+Continuă
+Double crochet (US) · treble în termeni UK
+Scădere — îngustează rândul
+Andrele cu două capete
+Double treble (US)
+Doar bucla din față
+Doar bucla din spate
+Următorul
+Half double crochet (US) · half treble în termeni UK
+Creștere — lărgește rândul
+Ochi pe față
+Două ochiuri tricotate împreună — scădere înclinată spre dreapta
+Tricotează în bucla din față și din spate a aceluiași ochi — o creștere
+Andreaua stângă
+Marcaj
+Creează un ochi — ridică firul dintre ochiuri și tricotează-l
+Creștere înclinată spre stânga
+Creștere înclinată spre dreapta
+Culoare principală
+Inel magic — început reglabil pentru lucrul în cerc
+Ochi pe dos
+Două ochiuri pe dos împreună — scădere
+Pune marcaj
+Trece ochiul trecut peste
+Rămase
+Tur
+Andreaua dreaptă
+Fața lucrului — partea care se vede
+Single crochet (US) · double crochet în termeni UK
+Două single crochet împreună — scădere
+Trece
+Ochi glisat
+Mută marcajul
+Spațiu
+Trece, trece, tricotează — scădere înclinată spre stânga
+Ochi
+Ochi jerseu — pe față pe rândurile de pe față, pe dos pe rândurile de pe dos
+Prin bucla din spate
+Împreună
+Treble (US) · double treble în termeni UK
+Dosul lucrului — partea interioară
+Cu firul în spate
+Cu firul în față
+Jeté
+Scădere invizibilă — prin buclele din față, curată la amigurumi
+Double crochet în relief din față
+Double crochet în relief din spate
+Ochi puf — mai multe bucle lejere trase împreună
+Bobiță — mai multe ochiuri neterminate închise împreună
+Picot — buclă mică decorativă din lănțișor
+Torsadă — ochiuri încrucișate cu ajutorul unei andrele auxiliare
+Torsadă 4 față — 2 och. ținute în față
+Torsadă 4 spate — 2 och. ținute în spate
+Înfășoară și întoarce — pentru rânduri scurte
+Densitate — ochiuri și rânduri pe 10 cm / 4 in
+Lucrul tău manual, în cifre
+Istoricul lucrului, zilele la rând și backup cu o atingere
+Ultimele 7 zile
+Ultimele 30 de zile
+Ultimele 12 luni
+Pe luni
+Tot timpul
+Săptămână
+Lună
+An
+Timp petrecut
+Timp pe proiect
+rânduri numărate
+zile active
+zile la rând acum
+cel mai lung șir
+proiecte terminate
+per proiect terminat
+Activitatea din ultimele {a} săptămâni
+{x}: {a} rânduri
+{x}: {a} min
+{x}: {a} h {b} min
+{a} h {b} min
+{a} min
+{a} h {b} min · {c} rânduri
+{a} min · {b} rânduri
+{a} zile
+{a} luni
+zi
+zile
+rânduri
+fir
+contor
+memento
+lucru manual
+terminat
+Aspect
+Temă
+Luminoasă
+Întunecată
+Sistem
+Limbă
+Automat (limba dispozitivului)
+Traducerile sunt noi — spune-ne dacă ceva sună ciudat.
+Vibrație
+Vibrează la fiecare rând, mai puternic la mementouri
+Ecran mereu pornit
+Cât timp e deschis un proiect
+Imperial (yd, in)
+Metric (m, cm)
+Pentru lungimi de fir și unelte
+Datele tale
+Totul e păstrat privat pe acest dispozitiv. Fă un backup înainte să schimbi telefonul.
+Exportă backup
+{a} proiecte, cu fotografii și modele, într-un singur fișier
+{a} proiecte, cu fotografii și modele, într-un singur fișier · Pro
+Se pregătește backupul…
+Backup salvat în descărcări
+Nu am putut crea backupul
+Restaurează din backup
+Adaugă proiecte dintr-un fișier de backup Loopkeeper
+Restaurezi {a} proiect?
+Restaurezi {a} proiecte?
+Vor fi adăugate lângă proiectele tale actuale.
+Backup restaurat
+Fișierul nu este un backup Loopkeeper
+Fișierul e prea mare pentru a fi un backup Loopkeeper
+Elimină proiectele exemplu
+Elimini proiectele exemplu?
+Se elimină doar proiectele exemplu. Proiectele tale rămân.
+{a} exemple de eliminat
+Exemple eliminate
+Arată din nou ecranele de bun venit
+Despre
+Creat de Ravenmoor Labs
+Politica de confidențialitate
+Confidențialitate
+Termeni
+Contact
+Nu am putut salva
+Loopkeeper Pro
+Ai Loopkeeper Pro
+Treci la Loopkeeper Pro
+Încearcă Loopkeeper Pro gratuit {a} zile
+Proiecte nelimitate, cititor de modele, stoc și altele
+Proiecte nelimitate, cititor de modele, stoc de fire și altele
+Fă loc pentru fiecare proiect
+Proiecte nelimitate
+Contoare și mementouri nelimitate
+Deschide modele PDF cu marcator de rând și notițe
+Repetări, contoare legate și alerte de rând pentru modele complexe
+Stoc de fire și unelte
+Statistici complete și backup
+Alege un plan
+Anual
+Lunar
+Pe viață
+Cel mai avantajos
+Plătești o dată, ai pentru totdeauna
+Anulezi oricând
+/ lună
+/ an
+{price} / lună
+Începe perioada gratuită de {a} zile
+Abonament lunar
+Gratuit {a} zile, apoi {price} pe an. Anulează oricând în Google Play înainte de sfârșitul perioadei de probă și nu vei plăti nimic.
+{price} pe lună. Se reînnoiește automat până anulezi în Google Play.
+Restaurează achizițiile
+Gestionează abonamentul
+Achizițiile funcționează în versiunea Google Play a Loopkeeper
+Deschide versiunea Google Play pentru a restaura achizițiile
+Plata nu a reușit. Încearcă din nou.
+Bun venit în Loopkeeper Pro!
+Planul gratuit include {a} proiecte. Treci la Pro pentru proiecte nelimitate.
+Planul gratuit include {a} contor suplimentar per proiect.
+Planul gratuit include {a} memento per proiect.
+Backupurile fac parte din Loopkeeper Pro.
+Această funcție face parte din Loopkeeper Pro.
+Mod previzualizare (pentru testare)
+Modul previzualizare este pornit pentru testare.
+Ascult…
+Microfon oprit
+Ceva nu a mers bine
+Încearcă din nou
+Pagina nu a fost găsită
+Numărare
+Acest browser nu are stocare, așa că modificările nu vor fi păstrate.
+{a} proiect, cu fotografii și modele, într-un singur fișier
+Tricotat {a}%
+Croșetat {a}%
+{x} · {y}
+Terminat {x}
+De pe etichetă, ex. {a}
+ex. {a}% lână
+ex. Crește {a} ochiuri
+ex. Rugină, {a}
+{x} ✓
+Pune deoparte gheme pentru un proiect ca să știi ce e cu adevărat liber
+Ochiuri pentru o mărime
+Ochiuri de care ai nevoie
+Activ
+Principal
+Anulează
+o dată
+la rândul {a}
+gheme libere
+−{a} rând
+· {a} min
+· {a} h {b} min
++ Rând
+pătură
+cardigan
+căciulă
+jucărie
+cadou
+Rând
+din {a} · mai sunt {b}
+Noapte bună
+Cardigan cu torsade
+Pătură din granny squares
+Căciulă cu patent
+Iepuraș amigurumi
+Granny square clasic
+Cardigan lejer cu torsade
+Proiect exemplu. Încrucișează torsada la fiecare 8 rânduri.\nAm adăugat 2 cm la mâneci.
+Proiect exemplu. Schimbă culoarea la fiecare 4 rânduri.\nUnește pătratele cu ochi glisat.
+Proiect exemplu. Patent 2x2 pe 12 cm, apoi ochi jerseu.
+Proiect exemplu. Lucrează în ture continue. Marchează primul ochi.
+Amestec de lână, grosime aran, 9 gheme
+Acril gros, 6 culori
+Merino DK, 1 ghem
+Bumbac 4 fire, alb și roz
+Dungă de culoare
+Pătrate unite
+Model patent (2x2)
+Urechi făcute
+Brațe făcute
+Schimbă culoarea
+Tur de scădere la creștet
+Crește 6 och. uniform
+Condiment
+Denim
+Gri deschis
+Alb ca zăpada
+Roz vechi
+Smochină
+100% acril
+100% lână merino
+100% bumbac
+Acril și lână
+Coșul de lângă canapea
+Sertarul 2
+Rămas de la cardigan.
+Chunky
+Merino DK
+Bumbac 4 fire
+Super Bulky
+Fir fără nume
+Fiecare rând, fiecare ochi, fiecare ghem — toate proiectele tale de tricotat și croșetat într-un singur loc, fără cont, fără reclame.
+Planificator de proiect
+Ce să faci, câte ochiuri să montezi, cât de lung iese
+Ce faci?
+Burete de baie
+Burete de vase
+Suport de pahar
+Față de pernă
+Fular
+Șal
+Păturică de bebeluș
+Pătură
+Mărime personalizată
+Lățime (cm)
+Lățime (in)
+Lungime (cm)
+Lungime (in)
+Ochi
+Îmi știu densitatea
+Ochi pe față (fiecare rând pe față)
+Jerseu (un rând pe față, un rând pe dos)
+Single crochet
+Double crochet
+ochiuri pentru început
+de fir
+Montează {a} ochiuri.
+Fă {a} lănțișoare, apoi lucrează în al 2-lea lănțișor de la croșetă.
+Continuă aproximativ {a} rânduri.
+Cât de lung va fi?
+Rânduri făcute până acum
+{a} rânduri ≈ {b} cm
+{a} rânduri ≈ {b} in
+Acestea sunt estimări pentru un tricotat obișnuit. Tricotează o mostră mică și introdu-ți densitatea pentru cifre exacte.
+Începe acest proiect
+Nou față de săpt. trecută
+Nu am putut accesa Google Play. Închide Loopkeeper, deschide-l din nou și mai încearcă o dată.
+{price} o singură dată. Fără abonament — Pro rămâne al tău.
+Plan anual · activ
+Plan lunar · activ
+Plan pe viață · activ
+Schimbă sau anulează în Google Play
+Începe ceva nou
+Creează un proiect pentru a număra rânduri, a cronometra sesiunile și a ține împreună fotografiile și notițele.
+Numără un rând sau pornește cronometrul pentru a completa graficul
+Construiește-ți stocul de fire
+Păstrează fiecare ghem cu culoarea, grosimea, lotul de vopsire și lungimea — și vezi ce e liber pentru următorul proiect.
+{x} față de săpt. trecută
+{a} rânduri
+{a} zile întârziere
+1 zi întârziere
+Deschide {x}
+Termen
+Schimbă fotografia
+Ecranul nu s-a putut încărca. Proiectele tale sunt în siguranță.
+Înapoi acasă
+Introdu ambele numere de ochiuri.
+Numerele sunt egale — nu e nimic de schimbat.
+Asta înseamnă mai mult decât dublu. Împarte pe două rânduri.
+Poți scădea cel mult jumătate din ochiuri pe un rând.
+Nu este o imagine
+Prea mare
+Proiect fără nume
+Confirmă
+Dialog
+Setează „{x}”
+Ștergi „{x}”?
+Contor salvat
+Memento adăugat
+Memento salvat
+Cumpără acces pe viață
+Pro restaurat
+Nu am găsit nicio achiziție anterioară pe acest cont Google
+Pagină de model
+Toate folosite
+Pus deoparte — mai mult decât ai în stoc
+Fir salvat
+Nicio activitate în această perioadă încă.
+Completează mostra pentru a vedea rezultatele.
+Completează toate cele trei numere.
+Completează toate cele trei lungimi.
+Copiat
+ex. 2
+{a} deja pe acest telefon vor fi înlocuite cu versiunea din backup.
+Șterge notița
+Rândurile {x}
+Perioadă gratuită de 7 zile
+Ieri
+{a}%
+Încearcă un proiect exemplu
+Bună, sunt prietenul tău de tricotat!
+Hai să-ți arăt Loopkeeper. Durează doar câteva secunde.
+Începe un proiect
+Creează un proiect pentru fiecare piesă la care lucrezi. Rândurile, timpul, fotografiile și notițele rămân împreună.
+Doar te uiți?
+Deschide un proiect exemplu gata făcut și încearcă totul înainte de a începe unul al tău.
+Săptămâna ta dintr-o privire
+Rândurile, timpul de lucru și zilele la rând se actualizează pe măsură ce lucrezi.
+Totul într-un singur loc
+Proiectele, stocul de fire, calculatoarele utile și statisticile sunt aici jos.
+Limba, tema, vibrația și backupurile sunt aici. Poți relua acest tur și din Setări.
+Numără un rând
+Atinge <b>+ Rând</b> de fiecare dată când termini un rând. Cercul se umple pe măsură ce te apropii de obiectiv.
+Ai greșit?
+<b>Anulează</b> pune totul la loc exact cum era, inclusiv contoarele și mementourile.
+Cronometrează sesiunile
+Pornește cronometrul cât lucrezi ca să vezi cât durează fiecare proiect.
+Mod concentrare
+Un contor mare și simplu. Tot ecranul devine un buton, perfect când ai firul în mâini.
+Numără cu vocea
+Atinge microfonul și Loopkeeper numără rândurile după vocea ta, ca mâinile să rămână pe fir.
+Mementouri pentru model
+Adaugă mementouri ca „scade la fiecare 6 rânduri” și contoare suplimentare pentru repetări.
+Arată turul din nou
+Fă {a} lănțișoare, apoi lucrează în al 3-lea lănțișor de la croșetă.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Gratuit 7 zile pentru abonații noi, apoi {price} pe an. Se reînnoiește automat în fiecare an până anulezi în Google Play. Anulează înainte de sfârșitul perioadei de probă și nu vei plăti nimic.
+Fără Pro poți folosi în continuare până la 3 proiecte, 1 model PDF și 5 fire, cu contorul de rânduri, cronometrul și uneltele de bază.
+Modele PDF nelimitate
+Adaugă toate modelele pe care le ai și fixează legenda schemei cât lucrezi
+Stoc complet și toate calculatoarele
+Urmărește fiecare ghem, plus unelte pentru densitate, creșteri/scăderi, înlocuire și paletă
+Poți glisa și la stânga sau la dreapta pentru a schimba secțiunile.
+Estimat din {a} ochiuri și {b} rânduri pe 10 cm, cam {c} cm de fir per ochi, plus 10% în plus.
+Estimat din {a} ochiuri și {b} rânduri pe 4 in, cam {c} in de fir per ochi, plus 10% în plus.
+Distribuie cardul proiectului
+Gata! Bravo
+Actualizează stocul cu firul folosit în acest proiect:
+Actualizează stocul
+Stoc actualizat: 1 fir
+Stoc actualizat: {a} fire
+Se pregătește cardul…
+Card salvat în descărcări
+Făcut cu Loopkeeper
+timp de lucru
+Adaugă un model scris
+Lipește textul și bifează fiecare pas pe măsură ce lucrezi.
+Toți pașii gata!
+Pasul {a} din {b}
+Editează modelul scris
+Model scris
+Lipește textul modelului. Fiecare linie devine un pas pe care îl poți bifa.
+Numele modelului
+Row 1: ch 21, sc in 2nd ch from hook…
+Ia textul din PDF-ul meu
+Se citește PDF-ul…
+Nu am găsit text în acest PDF. Poate fi o scanare; încearcă să tastezi sau să lipești textul.
+Alege un PDF
+Lipește sau tastează mai întâi modelul
+Fiecare pas adaugă și un rând la contor
+Pasul anterior
+Pas gata
+Editează textul
+Ia-o de la pasul 1
+O iei de la capăt?
+Toți pașii vor fi debifați. Contorul de rânduri rămâne la fel.
+Ia-o de la capăt
+Elimină modelul scris
+Textul și progresul tău vor fi șterse.
+Adaugă un link de model
+Salvează o pagină web sau un video cu un model ca să-l deschizi de aici.
+Nume (opțional)
+Salvează linkul
+Introdu o adresă web, cum ar fi ravelry.com/patterns/…
+Link salvat
+Link de model
+Adaugă în Loopkeeper
+În ce proiect îl adaugi?
+Model PDF
+Model foto
+{a} fișiere
+Păstrează o copie într-un loc sigur, cum ar fi Google Drive, ca s-o poți restaura pe un telefon nou.
+Trimite la Google Drive sau în altă aplicație
+Alege Drive, e-mail sau o conversație în meniul de partajare
+Salvează pe acest telefon
+Ajunge în folderul Descărcări
+Ultimul backup: {x}
+Fă backup proiectelor
+Ultimul tău backup are mai mult de 2 săptămâni.
+Păstrează o copie în Google Drive în caz că pierzi sau schimbi telefonul.
+Fă backup
+Amintește-mi mai târziu
+Marcaj de coloană: pornit
+Marcaj de coloană: oprit
+Trage marcajul de coloană la ochiul la care lucrezi
+Marcaj de coloană ascuns
+Filtrează după etichetă
+Ghid de ochiuri
+Noțiuni de bază pas cu pas pentru tricotat și croșetat, cu videoclipuri
+Urmărește un video
+tutorial tricotat
+tutorial croșetat
+Montare cu coadă lungă
+Ochi pe față (k)
+Ochi pe dos (p)
+Două împreună pe față (k2tog)
+Trece, trece, tricotează (ssk)
+Jeté (yo)
+Închidere
+Nod glisant
+Lănțișor (ch)
+Ochi glisat (sl st)
+Single crochet (sc)
+Half double crochet (hdc)
+Double crochet (dc)
+Inel magic
+Scădere single crochet (sc2tog)
+Fă un nod glisant pe andrea, lăsând o coadă de aproximativ 3 ori lățimea piesei.
+Ține coada peste degetul mare și firul de lucru peste arătător.
+Intră de jos prin bucla de pe degetul mare, prinde firul de pe arătător și trage-l prin ea.
+Lasă bucla de pe degetul mare și strânge ușor. Repetă pentru fiecare ochi.
+Cu firul în spate, introdu andreaua dreaptă din față spre spate în primul ochi.
+Înfășoară firul în jurul andrelei drepte în sens invers acelor de ceasornic.
+Trage noua buclă prin ochi și dă jos ochiul vechi de pe andreaua stângă.
+Cu firul în față, introdu andreaua dreaptă din spate spre față în primul ochi.
+Împinge noua buclă înapoi prin ochi și dă jos ochiul vechi de pe andreaua stângă.
+Introdu andreaua dreaptă ca pentru ochi pe față în următoarele două ochiuri deodată.
+Tricotează-le împreună ca pe un singur ochi. Scăderea aceasta se înclină spre dreapta.
+Trece două ochiuri ca pentru ochi pe față, pe rând, pe andreaua dreaptă.
+Introdu andreaua stângă prin fața amândurora și tricotează-le împreună. Scăderea aceasta se înclină spre stânga.
+Adu firul în față, între andrele.
+Tricotează ochiul următor. Firul trece peste andrea și formează un ochi nou cu o mică gaură.
+Tricotează două ochiuri.
+Ridică primul ochi peste al doilea și dă-l jos de pe andrea.
+Mai tricotează un ochi și repetă. La final, taie firul și trage-l prin ultimul ochi.
+Fă o buclă astfel încât coada să treacă peste firul de lucru.
+Trage firul de lucru prin buclă cu croșeta și strânge.
+Cu o buclă pe croșetă, înfășoară firul peste croșetă.
+Trage-l prin bucla de pe croșetă. Acesta e un lănțișor.
+Introdu croșeta în ochi.
+Jeté și trage prin ochi și prin bucla de pe croșetă dintr-o mișcare.
+Introdu croșeta în ochi, jeté și trage o buclă (2 bucle pe croșetă).
+Jeté și trage prin ambele bucle.
+Jeté, introdu croșeta în ochi, jeté și trage o buclă (3 bucle pe croșetă).
+Jeté și trage prin toate cele 3 bucle.
+Jeté și trage prin 2 bucle.
+Jeté și trage prin ultimele 2 bucle.
+Înfășoară firul de două ori în jurul a două degete pentru a face un inel.
+Introdu croșeta sub inel, trage o buclă și fă 1 lănțișor.
+Lucrează ochiurile în inel, apoi trage de coadă ca să-l închizi.
+Introdu croșeta în ochiul următor și trage o buclă.
+Introdu croșeta în ochiul de după și mai trage o buclă (3 bucle pe croșetă).
+Glisează între secțiuni
+Luminos sau întunecat
+Alege un aspect luminos sau întunecat, ori urmează setarea telefonului.
+Păstrează un backup
+Trimite o copie a proiectelor în Google Drive cu o atingere.
+Numără cu o telecomandă
+O telecomandă Bluetooth de întors pagini sau de cameră poate număra și ea: înainte adaugă un rând, înapoi îl anulează.
+Distribuie și termină
+Din acest meniu marchezi proiectul ca terminat, actualizezi stocul și distribui un card al proiectului.
+Modele scrise
+Lipește un model scris și bifează fiecare pas. Contorul de rânduri te poate urma.
+Linkuri de modele
+Salvează paginile web și videoclipurile pe care le urmezi. Poți și să trimiți un link sau un PDF către Loopkeeper din orice aplicație.
+Modele PDF și foto
+În cititorul de modele, un marcator îți urmează rândurile. Pentru scheme, pornește marcajul de coloană din meniul ⋯.
+Ai uitat cum se face un ochi? Ajutor pas cu pas cu un video pentru fiecare.
+Atinge o etichetă ca să vezi doar acele proiecte.
+Nou în Loopkeeper
+Iată ce e nou de la ultima ta vizită.
+Numără cu butoanele de volum
+Volum sus adaugă un rând, volum jos îl anulează, cât numeri
+Contor de rânduri în notificări
+Adaugă rânduri din notificare și de pe ecranul de blocare
+Widget pe ecranul principal: ține apăsat pe ecranul principal, alege Widgeturi și adaugă Loopkeeper.
+Permite notificările pentru Loopkeeper în setările telefonului
+Deschide Loopkeeper pentru a începe numărarea
+Contor de rânduri
+Widget și notificări
+Adaugă widgetul Loopkeeper pe ecranul principal sau pornește contorul de rânduri în notificări din Setări.
+Apasă volum sus pentru a adăuga un rând și volum jos pentru a anula, fără să te uiți la ecran.
+ascunde capetele
+de la croșetă
+până la capăt
+ca pe față
+ca pe dos
+pe tot rândul
+pe tot turul
+întoarce
+ori
+fiecare
+următorul
+unește
+la fiecare
+și
+toate
+ture
+ochi
+lucrează
+primul
+ultimul
+același
+până când
+rămase
+în
+în
+de la
+cu
+încă
+Taie firul și închide
+până la
+Traducător de modele
+Citește modele în engleză în limba ta
+Lipește un model scris în engleză. Abrevierile ca k2tog, yo sau sc și cuvintele uzuale sunt traduse în limba ta, rând cu rând.
+Urmărește-l pas cu pas
+Modelele din alte limbi, schemele și fotografiile nu pot fi traduse. Verifică mereu numărul de ochiuri cu originalul.
+Arată în limba mea
+Modelul e afișat în limba ta
+Modelul original e afișat
+În ritmul tău, vei termina în jur de {x}.
+Ca să termini până pe {x}: cam {a} rânduri pe zi.
+Anul tău {a} în fire
+Un an de bucle, rânduri și seri călduroase.
+rânduri anul acesta
+ore de lucru
+zile cu firul în mână
+Cel mai lung șir: {a} zile
+proiecte începute
+Proiectul tău preferat
+{a} rânduri anul acesta
+Cea mai activă lună
+Tricotat sau croșetat?
+Distribuie anul meu
+Încă nu ai lucrat destul anul acesta. Numără câteva rânduri și revino!
+Anul tău în rânduri, ore și proiecte, gata de distribuit
+Vezi-ți anul și distribuie-l
+Când va fi gata?
+Loopkeeper folosește ritmul tău pentru a estima data de finalizare și îți spune câte rânduri pe zi îți trebuie ca să prinzi termenul.
+Citește modele în engleză în limba ta. Lipește un model și fiecare abreviere e explicată.
+Anul tău în fire
+Vezi-ți anul în rânduri, ore și proiecte și distribuie-l.
+Transformă abrevierile englezești în limba ta. Linia originală rămâne dedesubt.
+Ascunde
+Numără prin ciocănit
+Ciocănește de două ori în masă sau în telefon pentru a adăuga un rând
+Ciocănituri ușoare
+Normal
+Ciocănituri ferme
+Încearcă: lasă telefonul jos și ciocănește de două ori lângă el
+Ciocănituri auzite: {a}
+Senzorul de mișcare al acestui telefon nu trimite date, așa că ciocănitul nu poate funcționa aici.
+Numărarea prin ciocănit e oprită
+Pornește funcția, lasă telefonul jos și ciocănește de două ori în masă pentru a adăuga un rând. Fără mâini pe ecran, fără să vorbești.
+Îmi ajunge firul?
+Cântărește ghemul și vezi la ce rând se termină
+Cântărește ghemul
+Greutatea ghemului ({x})
+La rândul
+Cântărește-l din nou câteva rânduri mai târziu
+Proiectul tău
+Rânduri în tot proiectul
+Gheme de rezervă
+Greutatea unui ghem ({x})
+Cântărește doar ghemul, nu și lucrul. Lasă lucrul lângă cântar ca să nu tragă. Cu cât sunt mai multe rânduri între cântăriri, cu atât rezultatul e mai exact.
+Cântărește ghemul de două ori, la câteva rânduri distanță, ca să vezi rezultatul.
+A doua cântărire trebuie să fie mai ușoară și la un rând ulterior.
+Cam {a} {x} de fir per rând
+Ai destul fir
+Vor rămâne cam {a} {x}.
+rândul la care se termină firul
+gheme de cumpărat în plus
+Îți mai trebuie cam {a} {x} de fir.
+Cântărește ghemul de două ori, la câteva rânduri distanță. Loopkeeper îți spune la ce rând se termină și câte gheme să cumperi.
+Redimensionare model
+Rescrie un model întreg pentru densitatea ta
+Densitatea ta diferă de a modelului? Lipește modelul și fiecare număr de ochiuri și rânduri e rescris pentru densitatea ta.
+Model: rânduri în {a} cm
+Model: rânduri în {a} in
+Tu: rânduri în {a} cm
+Tu: rânduri în {a} in
+Par sau impar, ca în model
+Multiplu al unei repetări
+Repetare de ochiuri
+Plus ochiuri în plus
+Numerele ca „88 sts”, „CO 88” și „20 rows” se schimbă. Măsurătorile, numerele rândurilor, numerele mici și cele din instrucțiuni (ca k20) rămân la fel, așa că verifică singur formele și repetările.
+Completează ambele densități.
+{a} numere schimbate
+Nu am găsit numere de ochiuri sau rânduri de schimbat.
+Altă densitate decât modelul? Lipește-l și fiecare număr de ochiuri și rânduri e rescris pentru tine.
+Numără fără să atingi ecranul
+Ciocănește de două ori în masă, spune „următorul” sau apasă un buton de volum. Mâinile rămân pe fir.
+Orice model, făcut pentru tine
+Citește modele în engleză în limba ta, rescrie-le pentru densitatea ta și află dacă îți ajunge firul.
+Iată un exemplu: cântărit la rândul 20 și din nou la rândul 60. Loopkeeper calculează restul.
+Fiecare număr schimbat e marcat, cu numărul din model alături.
+Lipește un model în engleză și citește-l în limba ta, rând cu rând.
+Ești gata!
+Poți revedea acest tur oricând din Setări. Spor la tricotat!
+Progresul tău în timp
+Vezi rândurile și timpul de lucru pe săptămână, lună sau an.
+Numără fără mâini
+Ciocănește de două ori în masă, atinge microfonul sau folosește butoanele de volum. Mâinile rămân pe fir.
+Iată tot ce poate face Loopkeeper, în mai puțin de un minut.
+Rânduri, timp, fotografii și notițe pentru fiecare piesă
+Rânduri, timp de lucru și zilele la rând
+Sau urmează setarea telefonului
+Stânga sau dreapta, oriunde în aplicație
+Atinge + Rând după fiecare rând. Uite, fac eu unul pentru tine.
+Pune la loc exact contoarele și mementourile
+„Scade la fiecare 6 rânduri” și contoare de repetări
+Vezi cât durează fiecare proiect
+Tot ecranul devine un singur buton mare
+Mâinile rămân pe fir. Alege ce ți se potrivește:
+Ciocănește de două ori în masă
+Spune „următorul” sau „înapoi”
+Butoanele de volum
+Sus adaugă un rând, jos îl anulează
+Telecomandă Bluetooth
+Merge și o telecomandă de pagini sau de cameră
+Numără de pe ecranul principal sau de blocare
+Marchează-l terminat și actualizează stocul
+Card de proiect
+Distribuie un card frumos cu lucrul tău
+Modelele tale
+Orice fel de model, cu locul tău mereu marcat.
+Bifează fiecare pas pe măsură ce lucrezi
+Abrevieri englezești în limba ta
+Un marcator îți urmează rândurile
+Salvează pagini și videoclipuri sau distribuie din orice aplicație
+Fiecare ghem pe care îl ai, cu cât a mai rămas
+Continuă, câteva rânduri pe zi
+25 de limbi
+Schimb-o oricând din Setări
+Privat
+Totul rămâne pe telefonul tău
+Schemă din fotografie
+Transformă orice imagine într-o schemă de ochiuri
+Generator amigurumi
+Modele tur cu tur pentru bile, cercuri și tuburi
+Carnet de mărimi
+Măsurile celor dragi, plus tabele de mărimi
+Lățimea în ochiuri:
+Numărul de culori:
+Goblen (cruciuliță)
+{a} ochiuri
+{a} ochiuri lățime × {b} rânduri
+Salvează schema
+Adaugă la un proiect
+Rândul 1 e jos. Citește schemele de tricotat de la dreapta la stânga pe rândurile de pe față. Imaginile simple, cu forme clare, dau cele mai bune rezultate.
+Se pregătește schema…
+Nu am putut citi fotografia
+Bilă
+Cerc plat
+Tub
+Diametru ({x})
+Lungime ({x})
+Densitatea ta în single crochet (cel mai bine o mostră mică lucrată în cerc):
+{a} ture, până la {b} ochiuri
+Completează mărimea și densitatea.
+sc = single crochet, inc = 2 sc în același ochi, dec = 2 sc împreună. Lucrează în spirală fără să unești; un marcaj te ajută.
+Adaugă o persoană
+Editează măsurile
+Măsuri
+Cineva
+Cap
+Cap ({x})
+Gât
+Gât ({x})
+Bust
+Bust ({x})
+Talie
+Talie ({x})
+Șolduri
+Șolduri ({x})
+Lungimea brațului
+Lungimea brațului ({x})
+Mână
+Mână ({x})
+Lungimea tălpii
+Lungimea tălpii ({x})
+Înălțime ({x})
+Mărime pantofi
+Mărime pantofi (EU)
+Salvează mărimile capului, bustului și piciorului celor pentru care tricotezi. Nu mai ghicești când faci un cadou.
+Tabele de mărimi
+Căciuli
+Pulovere
+Șosete
+Mărime
+Femei ({x})
+Bărbați ({x})
+Bebeluș prematur
+Nou-născut
+Bebeluș, 3–6 luni
+Bebeluș, 6–12 luni
+Copil mic
+Copil
+Adolescent
+Femeie
+Bărbat
+Fă căciulile cu 2,5–5 cm (1–2 in) mai mici decât capul ca să stea bine.
+Măsuri de bust ale corpului. Adaugă lejeritate: cam 5–10 cm (2–4 in) pentru croială clasică, mai mult pentru oversize.
+Tricotează șosetele cu circa 10% mai strâmte decât piciorul ca să nu alunece.
+Video de progres
+Transformă fotografiile într-un video scurt sau un colaj de distribuit
+Salvează video
+Salvează colajul
+Se înregistrează videoul…
+Nu am putut face videoul. Încearcă colajul.
+Salvat în descărcări
+Setează un obiectiv zilnic
+Câteva rânduri pe zi se adună. Câștigă insigne pe parcurs.
+Setează obiectivul
+Obiectivul de azi
+Obiectiv zilnic atins!
+{a} din {b} rânduri
+{a} rânduri azi
+Obiectiv zilnic
+Câte rânduri vrei să tricotezi sau să croșetezi în fiecare zi?
+Oprit
+Sau scrie propriul număr
+Memento zilnic
+Un mic îndemn să iei firul în mână
+Ora mementoului
+E timpul pentru puțin fir? 🧶
+Câteva rânduri azi îți păstrează șirul de zile.
+Permite notificările în setările telefonului pentru a primi mementouri
+Actualizează Loopkeeper din Google Play pentru a primi mementouri
+Obiectiv zilnic și memento
+Rânduri pe zi și un mic îndemn
+Insigne
+Etapele atinse și ce urmează
+{a} din {b} câștigate
+Insignă nouă!
+Primul rând
+Numără primul rând
+Încălzirea
+Alergător de rânduri
+Legenda rândurilor
+Numără {a} rânduri
+Primul proiect terminat
+Termină un proiect
+Creator
+Maestru creator
+Termină {a} proiecte
+Timp bine petrecut
+Dedicat
+Lucrează {a} ore
+În formă
+De neoprit
+Lucrează {a} zile la rând
+Țintaș
+Campionul obiectivelor
+Atinge obiectivul zilnic
+Atinge obiectivul zilnic de {a} ori
+Arată și povestește
+Adaugă o fotografie la un proiect
+Ca la carte
+Adaugă un model la un proiect
+Colecționar de fire
+Adaugă {a} fire în stoc
+Înălțime
+Tradu modele în engleză, redimensionează-le pentru densitatea ta, transformă fotografii în scheme și creează modele amigurumi în câteva secunde.
+Ține firul în mișcare
+Setează un obiectiv zilnic, câștigă insigne, primește un mic memento și transformă fotografiile de progres într-un video.
+Modele gratuite
+Modele ușoare de început azi
+Modele ușoare de început azi. Fiecare devine un proiect pe care îl poți urma pas cu pas.
+Vezi modelele gratuite
+Începător
+Ușor
+Un model gratuit de la Loopkeeper. Fă-l, dăruiește-l, vinde ce faci.
+Proiect creat. Spor la lucru!
+Aproximativ {a} × {b} cm
+Se potrivește unui cap de 54–58 cm
+Circumferință aproximativă {a} cm, înălțime {b} cm
+Diametru aproximativ {a} cm
+Fular în ochi pe față
+Doar ochiuri pe față. Primul proiect perfect.
+Lavetă în punct de orez
+O textură moale, în relief, făcută din ochiuri pe față și pe dos.
+Căciulă cu patent
+Tricotată în cerc, cu creștet simplu.
+Guler gros
+Un guler călduros, rapid de făcut, din fir gros.
+Granny square clasic
+Fă unul pentru un suport de pahar sau mai multe pentru o pătură.
+Lavetă în single crochet
+Rânduri de single crochet, nimic altceva.
+Bentiță răsucită
+O bentiță cu patent, răsucită în față.
+Bilă amigurumi
+O bilă umplută, lucrată în spirală. Perfectă pentru jucării.
+Scanează eticheta
+Fotografiază eticheta firului și completăm noi detaliile
+Se citește eticheta…
+Completat de pe etichetă. Verifică detaliile înainte de a salva.
+Nu am putut citi eticheta. Încearcă o fotografie mai clară, în lumină bună.
+Actualizează Loopkeeper din Google Play pentru a scana etichete
+Gata, pasul următor
+Montează {a} och. cu metoda cu coadă lungă.
+Rândul 1: pe față tot rândul ({a} och.).
+Repetă Rândul 1 până când fularul are cam {a} cm.
+Închide toate ochiurile pe față, lejer.
+Ascunde capetele. Adaugă franjuri la ambele capete dacă vrei.
+Montează {a} och.
+Rândul 1: *1 pe față, 1 pe dos* repetă până la ultimul ochi, 1 pe față.
+Repetă Rândul 1 până când laveta are cam {a} cm înălțime.
+Închide după model și ascunde capetele.
+Montează {a} och. pe andrele circulare de {b} cm. Pune un marcaj și unește în cerc fără să răsucești.
+Turul 1: *2 pe față, 2 pe dos* pe tot turul. Repetă acest tur până când bordura are {a} cm.
+Tricotează pe față fiecare tur până când căciula are {a} cm de la marginea de montare.
+Turul de creștet {a}: *{b} pe față, k2tog* pe tot turul ({c} och.). Tricotează următorul tur pe față.
+Turul de creștet {a}: *{b} pe față, k2tog* pe tot turul ({c} och.).
+Turul de creștet {a}: k2tog pe tot turul ({b} och.). Treci pe andrele cu două capete când ochiurile devin strânse.
+Taie firul, trece-l prin cele {a} ochiuri rămase, strânge bine și ascunde capetele.
+Turul 1: *2 pe față, 2 pe dos* pe tot turul. Repetă acest tur încă de {a} ori.
+Tricotează pe față fiecare tur până când gulerul are {a} cm.
+Turul următor: *2 pe față, 2 pe dos* pe tot turul. Repetă acest tur încă de {a} ori.
+Închide lejer după model și ascunde capetele.
+Fă un inel magic.
+Turul 1: 3 lănț. (contează ca 1 dc), 2 dc în inel, *2 lănț., 3 dc în inel* de 3 ori, 2 lănț., unește cu ochi glisat în vârful celor 3 lănț. (12 dc).
+Turul 2: ochi glisat până la spațiul din colț, (3 lănț., 2 dc, 2 lănț., 3 dc) în același spațiu, *1 lănț., (3 dc, 2 lănț., 3 dc) în colțul următor* de 3 ori, 1 lănț., unește (24 dc).
+Turul 3: ochi glisat până la spațiul din colț, (3 lănț., 2 dc, 2 lănț., 3 dc) în același spațiu, *1 lănț., 3 dc în următorul spațiu de 1 lănț., 1 lănț., (3 dc, 2 lănț., 3 dc) în colțul următor* de 3 ori, 1 lănț., 3 dc în următorul spațiu de 1 lănț., 1 lănț., unește (36 dc).
+Turul 4: lucrează ca Turul 3, cu 3 dc în fiecare spațiu de 1 lănț. de pe laturi (48 dc).
+Turul {a}: lucrează ca Turul 4 ({b} dc).
+Taie firul, închide și ascunde capetele.
+{a} lănț.
+Rândul 1: sc în al 2-lea lănț. de la croșetă și în fiecare lănț. până la capăt ({a} sc).
+Rândul 2: 1 lănț., întoarce, sc în fiecare ochi până la capăt ({a} sc).
+Repetă Rândul 2 până când laveta are cam {a} cm înălțime.
+Bordură: 1 lănț., sc uniform de jur împrejurul lavetei, cu 3 sc în fiecare colț. Unește cu ochi glisat.
+Rândul 1: hdc în al 3-lea lănț. de la croșetă și în fiecare lănț. până la capăt ({a} hdc).
+Rândul 2: 2 lănț., întoarce, hdc în bucla din spate a fiecărui ochi până la capăt ({a} hdc).
+Repetă Rândul 2 până când banda are cam {a} cm sau înconjoară bine capul.
+Îndoaie banda în jumătate pe lungime, apoi petrece cele două capete scurte unul prin celălalt pentru a face răsucirea.
+Coase capetele împreună prin toate straturile, întoarce pe față și ascunde capetele.
+{a} zi
+într-un inel magic
+pentru a forma un inel
+inel magic
+inel
+Evaluează Loopkeeper
+O recenzie rapidă îi ajută pe alți pasionați de tricotat să ne găsească

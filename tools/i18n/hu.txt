@@ -1,0 +1,1415 @@
+Bezárás
+Sor
+Egy sor hozzáadása
+−1 sor
+Visszavonás
+/ {goal}
+Következő
+{row}. sor
+Fókusz mód
+Koppints bárhová egy sor számolásához
+Fókusz
+Hangalapú számolás
+Figyelek — mondd: „következő”, „vissza” vagy „visszavon”
+Engedélyezd a mikrofont a hangalapú számoláshoz
+A hangalapú számoláshoz Google Chrome kell Androidon
+következő, plusz, sor, hozzáad, fel, számol, igen, kész, egy, tovább
+vissza, mínusz, le, előző, elvesz
+visszavon, hoppá, mégse
+Kezdőlap
+Projektek
+Készlet
+Eszközök
+Statisztika
+Beállítások
+Vissza
+Mégse
+Mentés
+Módosítások mentése
+Mentve
+Mentés…
+Automatikusan ment
+Törlés
+Eltávolítás
+Átnevezés
+Szerkesztés
+Hozzáadás
+Kész
+Tovább
+Következő
+Kihagyás
+Megnyitás
+Bezárás
+Másolás
+Keresés
+Több
+Kevesebb
+Beállítás
+Visszaállítás
+Helyreállítás
+Törlés
+Nem kötelező
+Nincs
+Összes
+Ma
+Épp most
+Összesen
+Kezdjük
+Kezdd el ma
+Vissza az alkalmazásba
+Vissza a projektekhez
+Vissza a készlethez
+Vissza az eszközökhöz
+További műveletek
+Tipp elrejtése
+Elrendezés váltása
+Minden projekt szépen megőrizve
+Kövesd a sorokat, az időt, a fotókat és a jegyzeteket mindenhez, ami a horgolótűdön vagy kötőtűdön van.
+Minden sor számon tartva
+Egy nagy gomb számolja a sorokat és a szemeket. Elrontottad? Egy koppintással visszavonhatod.
+Minták, amelyek emlékeznek helyetted
+Az ismétlésszámlálók és sorjelzők pontosan megmondják, mikor szaporíts, fogyassz vagy válts színt.
+Fotók, jegyzetek, idő és haladás minden darabhoz — privát módon a telefonodon tárolva.
+Nincs fiók, nincs követés, nincs reklám
+{a}. dia / {b}
+Jó reggelt
+Jó napot
+Jó estét
+Projektek betöltése…
+Hamarosan esedékes
+Nemrég befejezett
+Sorok ezen a héten
+Idő ezen a héten
+Napos sorozat
+{a}% az előző héthez képest
+Aktív az elmúlt {b} napból {a} napon
+Határidő: {x}
+{a} nap múlva esedékes
+{a} nap múlva esedékes · {b}% kész
+Ma esedékes
+Holnap esedékes
+Lejárt
+Utoljára dolgoztál rajta
+Kezdd el az első projekted
+Őrizz meg minden félkész munkát, kész darabot és ötletet
+Új projekt
+Projekt létrehozása
+Projekt szerkesztése
+Projekt
+Projekt neve *
+Adj nevet a projektnek.
+A projekt nem található
+Lehet, hogy törölték.
+Projekt létrehozva
+Projekt törölve
+Projekt duplikálva
+Módosítások mentve
+Projektműveletek
+Projekt részei
+Projektjegyzetek
+Projektfotó
+Duplikálás
+Megjelölés készként
+Megjelölés folyamatban lévőként
+Folyamatban lévőként megjelölve
+Kész! Szép munka 🎉
+Projekt törlése
+Törlöd ezt a projektet?
+A(z) „{x}”, a számlálója, fotói és jegyzetei véglegesen törlődnek.
+Ez nem vonható vissza.
+Projektek keresése
+Név, fonal, címke keresése…
+Projektek rendezése
+Rendezés
+Legutóbb dolgoztál rajta
+Legutóbb hozzáadott
+Legújabb elöl
+Név (A–Z)
+Szűrés állapot szerint
+Állapot
+Tervezett
+Folyamatban
+Szüneteltetve
+Kész
+Nincs elkezdve
+Technika
+Kötés
+Horgolás
+Típus
+Síkban (sorok)
+Körben
+Horgolótű
+Kötőtű
+Fonal
+Minta
+Minta neve vagy tervezője
+Címkék
+A címkéket vesszővel válaszd el.
+ajándék, takaró, tél
+Határidő
+Elkezdve
+Borító
+Borítófotó hozzáadása
+pl. Vasárnapi kardigán
+Sorcél
+Cél beállítása
+{a}. sor
+{a}. sor / {b}
+{x} · {a}. sor / {b}
+{x} · {a}. sor
+{a} projekt · {b} folyamatban
+{a} órája
+{a} napja
+{x} · {a} órája
+{x} · Épp most
+{a} mm-es horgolótű
+{a} mm-es kötőtű
+{a} mm-es körkötőtű
+Számláló
+Jegyzetek
+Fotók
+Részletek
+Sorok
+Szemek
+Idő
+Időmérő
+Időmérő indítása
+Időmérő szüneteltetése
+Az időmérő fut
+Munkamenet mentve
+Egy szem hozzáadása
+Egy szem elvétele
+Egy sor hozzáadása
+Egy sor elvétele
+Sorszám beállítása
+Visszaállítod a sorokat erre: {a}?
+Visszaállítás erre: {a}
+Az összekapcsolt számlálók is visszaállnak. Ezt még visszavonhatod.
+Ezt még visszavonhatod.
+Számláló visszaállítva
+Cél elérve
+teljes idő
+Mintasegédek
+Tedd könnyűvé a bonyolult mintákat.
+<b>Tedd könnyűvé a bonyolult mintákat.</b> Adj hozzá <b>számlálót</b> az ismétlésekhez vagy darabokhoz (pl. „Kész fülek”), vagy <b>emlékeztetőt</b>, például „Szaporíts minden 6. sorban” — jelezzük a megfelelő sort.
+Koppints a <b>+ Sor</b> gombra minden kész sor után. Elrontottad? A <b>Visszavonás</b> mindent visszaállít.
+Számláló hozzáadása
+Emlékeztető hozzáadása
+Új számláló
+Számláló szerkesztése
+Számláló törlése
+Ez a számláló törlődik.
+Számláló hozzáadva
+Név
+pl. Mintaismétlés, Kész fülek
+Felfelé számol
+Ismétlés
+Darabok
+Ismétlés hossza (sor)
+Hány darab (pl. 2 fül)
+Cél (nem kötelező)
+Összekapcsolás a sorszámlálóval
+Nő, amikor hozzáadsz egy sort
+Összekapcsolva
+Adj nevet a számlálónak.
+Érték beállítása
+{x} szerkesztése
+Plusz egy
+Mínusz egy
+Darab kész
+Darab befejezése
+/ {a} · {b} ismétlés kész
+/ {a} · {b} ismétlés kész
+/ {a} · kész
+/ {a}
+sor · {a}. darab / {b}
+mind a(z) {a} darab kész
+{x}: {a}. darab / {b}
+Mind a(z) {a} {x} kész
+Emlékeztető
+Új emlékeztető
+Emlékeztető szerkesztése
+Emlékeztető törlése
+Emlékeztető törölve
+Teendő
+pl. Szaporíts 4 szemet
+Írd le, mire szól az emlékeztető.
+Minden … sorban
+Kezdő sor
+Hányszor (nem kötelező)
+Hagyd üresen, ha nincs korlát
+Minden {a}. sorban a(z) {b}. sortól
+Minden {a}. sorban a(z) {b}. sortól
+Minden {a}. sorban a(z) {b}. sortól · {c} alkalommal
+Minden {a}. sorban a(z) {b}. sortól · {c} alkalommal
+{a}. sor: {x}
+{a}. alkalom
+{a}. alkalom
+{a}. alkalom
+{a}. alkalom
+Következő:
+Következő: {x} · {a}. sor
+({a} múlva)
+Sorok: {x} …
+Fókusz
+Hang
+Fotó hozzáadása
+Fotók hozzáadása
+Fotó
+Fotók hozzáadva
+{a} fotó hozzáadása…
+{a} fotó hozzáadása…
+Nem sikerült hozzáadni a fotót
+Nem sikerült menteni. Próbálj kisebb fotót.
+Fotó törlése
+Törlöd ezt a fotót?
+Fotó törölve
+Fotó megnyitása
+Fotó eltávolítása
+Ez a borítófotó
+Borító frissítve
+Örökítsd meg a haladást — az első fotó lesz a borító.
+Jegyzet mentve
+Szemszámok, változtatások, emlékeztetők…
+Add hozzá a mintádat
+PDF vagy egy papíralapú minta fotója. Utána sorjelzővel, jegyzetekkel és a sorszámlálóval követheted.
+Másik minta hozzáadása
+Minta hozzáadása…
+Nem sikerült beolvasni a fájlt. Próbálj PDF-et vagy fotót.
+Nem sikerült megnyitni a PDF-et
+PDF · {a} oldal · {b} jegyzet
+PDF · {a} oldal · {b} jegyzet
+PDF · {a} oldal · {b} jegyzet
+PDF · {a} oldal · {b} jegyzet
+Fotó · {a} jegyzet
+Fotó · {a} jegyzet
+Mintaolvasó
+Minta beállításai
+Minta bezárása
+{a}. oldal / {b}
+Oldal betöltése…
+Nagyítás
+Kicsinyítés
+Fel
+Le
+Vonal
+Jegyzet
+Rajz
+Sorjelző egy sorral feljebb
+Sorjelző egy sorral lejjebb
+Húzd a <b>sárga vonalat</b> arra a sorra, ahol tartasz, vagy koppints a mintára az áthelyezéshez. Minden <b>+ Sor</b> után lejjebb lép.
+Koppints bárhová a mintán a jegyzet elhelyezéséhez
+Új jegyzet
+Jegyzet szerkesztése
+{a}. jegyzet
+Jegyzet mentése
+pl. Itt válts B színre
+Sorjelző mérete: kicsi
+Sorjelző mérete: közepes
+Sorjelző mérete: nagy
+Sorjelző mérete módosítva
+A sorjelző követi a sorokat: be
+A sorjelző követi a sorokat: ki
+A sorjelző minden sorral lép
+A sorjelző a helyén marad
+Minta átnevezése
+Minta törlése
+Törlöd ezt a mintát?
+A fájl, a sorjelző helyzete és a jegyzetek törlődnek.
+Minta törölve
+Minta eltávolítva
+Eltávolítod ezt a mintát?
+Rajzeszközök
+Toll
+Kiemelő
+Radír
+Vonás visszavonása
+Minden rajz törlése
+Törlöd az összes rajzot?
+A mintán lévő összes toll- és kiemelőjel törlődik.
+Mintajelmagyarázat rögzítése felül
+Másik jelmagyarázat rögzítése
+Rögzített jelmagyarázat eltávolítása
+Jelmagyarázat
+Jelmagyarázat rögzítve
+Húzd végig a jelmagyarázaton a rögzítéshez
+Húzd még egy kicsit tovább a kijelöléshez
+piros
+kék
+zöld
+fekete
+sárga
+rózsaszín
+türkiz
+Fonal a készletedből
+Még nincs hozzákapcsolt fonal
+Nyiss meg egy fonalat a készletben, és koppints a „Használat projektben” gombra
+Nyiss meg egy fonalat, és koppints a <b>Használat projektben</b> gombra a gombolyagok félretételéhez. Mindig látni fogod, mi szabad valójában.
+Kövesd nyomon az összes gombolyagot, és használd a kötős kalkulátorokat
+Fonal keresése
+Márka, szín, alapanyag keresése…
+Fonalak rendezése
+Legtöbb gombolyag
+Márka (A–Z)
+Fonal hozzáadása
+Fonal szerkesztése
+Fonal törlése
+Törlöd ezt a fonalat?
+A(z) „{x}” törlődik a készletedből.
+Fonal törölve
+Hozzáadva a készlethez
+Hozzáadás a készlethez
+Fonal neve
+pl. Merino DK
+Márka
+pl. Hearthside
+Adj meg egy márkát vagy fonalnevet.
+Márka, vastagság, szín
+Szín
+Szín neve
+{x} szín
+Válassz bármilyen színt
+pl. Rozsda, 2311
+Vastagság
+Alapanyag
+pl. 80% gyapjú
+Festési tétel
+Gombolyagok
+Gombolyagonként
+Hossz gombolyagonként (m)
+Hossz gombolyagonként (yd)
+Gramm gombolyagonként
+A címkéről, pl. 100
+Tárolási hely
+pl. Kék doboz, 2. polc
+Egy gombolyag hozzáadása
+Fél gombolyag elvétele
+Használat projektben
+Használat egy projektben
+Felhasználva itt
+Félretétel
+Félretétel projekthez
+Felszabadítás a projektből
+Visszakerült a készletbe
+Előbb hozz létre egy projektet
+Még nincs felhasználva
+gombolyag
+gombolyag a készletben
+{a} gombolyag · {b} m
+{a} gombolyag · {b} m
+{a} gombolyag · {b} yd
+{a} gombolyag · {b} yd
+{x} · {a} gombolyag
+{x} · {a} gombolyag · {b} yd
+{x} · {a} gombolyag · {b} yd
+{b} gombolyagból {a} használatban
+{a} gombolyag
+{a} használatban
+{a} szabad
+{a} m szabad
+{a} yd szabad
+{a} szabad gombolyag a készletedben
+{a} m · {b} g
+{a} yd · {b} g
+m szükséges összesen
+yd szükséges összesen
+összesen
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Bevásárlólista
+Hozzáadás a bevásárlólistához
+Hozzáadva a bevásárlólistához
+Fonal, kötőtű, gombok hozzáadása…
+{a} megvenni
+Megvéve
+Megvett tételek törlése
+Még nincs mit venni
+Adj hozzá tételeket itt, vagy nyiss meg egy fonalat, és válaszd a „Hozzáadás a bevásárlólistához” lehetőséget.
+Kalkulátorok és gyors segédletek
+Kötéssűrűség-kalkulátor
+Hány szem és sor kell a méretedhez
+Egyenletes szaporítás és fogyasztás
+Pontos útmutató a változások sorban való elosztásához
+Fonalcsere
+Hány gombolyagot vegyél a fonaladból
+Kötőtű- és horgolótűméretek
+Metrikus, amerikai és angol méretek egymás mellett
+Mértékegység-átváltó
+Centiméter, hüvelyk, yard, gramm és uncia
+Amerikai ↔ angol horgolási kifejezések
+Soha többé ne keverd össze a double-t és a treble-t
+Rövidítések és jelek
+Keress meg bármilyen mintarövidítést vagy jelet
+Színpaletta fotóból
+Fonalszínek kinyerése bármilyen képből
+Mérd le a mintadarabot {a} cm-en.
+Mérd le a mintadarabot {a} hüvelyken.
+Szemek {a} cm-en
+Szemek {a} hüvelyken
+Sorok {a} cm-en
+Sorok {a} hüvelyken
+Kívánt szélesség (cm)
+Kívánt szélesség (in)
+Kívánt hosszúság (cm)
+Kívánt hosszúság (in)
+felszedendő szem
+kötendő sor
+{a} × {b} cm-hez. Add hozzá a szélszemeket, ha a minta igényli.
+{a} × {b} hüvelykhez. Add hozzá a szélszemeket, ha a minta igényli.
+Minta igazítása
+Más a kötéssűrűséged, mint a mintáé? Számold át a szemszámokat.
+Minta: szemek {a} cm-en
+Minta: szemek {a} hüvelyken
+Te: szemek {a} cm-en
+Te: szemek {a} hüvelyken
+Szemszám a mintában
+szem a te kötéssűrűségeddel
+Használd ezt mindenhol, ahol a minta {a} szemet ír.
+Jelenlegi szemszám
+{a} szem egyenletes szaporítása →
+{a} szem egyenletes fogyasztása →
+{a} szem egyenletes szaporítása
+szem
+{x} — ismételd {a}-szor
+M1 = egy szem szaporítása. K2tog = két szem együtt lekötése (fogyasztás). Horgolásnál a „K” jelentése „1 szem mindegyikbe”, az M1 „2 szem a következőbe”, a K2tog pedig „2 szem összehorgolása”.
+A mintából:
+A fonalad:
+Előírt gombolyagok
+Biztonsági ráhagyás
+megveendő gombolyag
+Pontosan {a} gombolyag, felfelé kerekítve a ráhagyással.
+Azonos vastagságú fonalra cserélj, és ellenőrizd a kötéssűrűséget egy mintadarabbal. Ha lehet, egy festési tételből vásárolj.
+Kötőtűk
+Horgolótűk
+A méretek a Craft Yarn Council táblázatát követik. A márkák kissé eltérhetnek; a metrikus méret a legmegbízhatóbb.
+Hosszúság
+Mértékegységek
+Metrikus
+Angolszász
+Ugyanannak a szemnek több neve lehet. Nézd meg, milyen kifejezéseket használ a mintád — általában az elején szerepel.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Horgolásminta-jelek
+Nincs találat
+Válassz fotót
+Egy naplemente, egy virág, egy szoba, amit szeretsz — megkeressük a színeit
+Másolva: {x}
+Nem sikerült beolvasni a fotót
+A fotód
+Váltakozva
+Körülbelül
+Kezdet
+Láncolás — a szél lezárása, hogy a szemek ne szaladjanak fel
+Kontrasztszín
+Láncszem
+Láncív — a lánc alatti rés
+Szemfelszedés
+Folytatás
+Double crochet (US) · treble az angol kifejezésekben
+Fogyasztás — keskenyebbé teszi a sort
+Zoknikötőtűk
+Double treble (US)
+Csak az elülső hurok
+Csak a hátsó hurok
+Következő
+Half double crochet (US) · half treble az angol kifejezésekben
+Szaporítás — szélesebbé teszi a sort
+Simaszem
+Két szem együtt lekötése simán — jobbra dőlő fogyasztás
+Ugyanabba a szembe elöl és hátul kötés — szaporítás
+Bal (kötőtű)
+Jelölő
+Egy szem szaporítása — emeld fel a szemek közötti szálat és kösd le
+Balra dőlő szaporítás
+Jobbra dőlő szaporítás
+Alapszín
+Varázsgyűrű — állítható kezdés körben horgoláshoz
+Fordítottszem
+Két szem együtt lekötése fordítva — fogyasztás
+Jelölő elhelyezése
+Átemelt szem áthúzása
+Megmaradt
+Kör
+Jobb (kötőtű)
+Színoldal — a látható oldal
+Single crochet (US) · double crochet az angol kifejezésekben
+Két single crochet összehorgolása — fogyasztás
+Átemelés
+Kispálca
+Jelölő áthelyezése
+Rés
+Átemel, átemel, lekötés — balra dőlő fogyasztás
+Szem(ek)
+Harisnyakötés — színoldalon sima, visszáján fordított
+A hátsó szálon át
+Együtt
+Treble (US) · double treble az angol kifejezésekben
+Fonákoldal — a belső oldal
+Fonal hátul
+Fonal elöl
+Ráhajtás
+Láthatatlan fogyasztás — az elülső hurkokon át, szép amigurumihoz
+Elülső domború pálca
+Hátsó domború pálca
+Puffszem — több laza hurok együtt áthúzva
+Bogyó — több befejezetlen szem együtt lezárva
+Pikó — kis díszítő lánchurok
+Csavart minta — szemek keresztezése segédtűvel
+4 szemes csavar elöl — 2 szem elöl tartva
+4 szemes csavar hátul — 2 szem hátul tartva
+Körbetekerés és fordítás — rövidített sorokhoz
+Kötéssűrűség — szemek és sorok 10 cm / 4 in-en
+A kézimunkád számokban
+Kézimunka-előzmények, sorozatok és egyérintéses biztonsági mentés
+Elmúlt 7 nap
+Elmúlt 30 nap
+Elmúlt 12 hónap
+Havonta
+Mindenkori
+Hét
+Hónap
+Év
+Eltöltött idő
+Idő projektenként
+megszámolt sor
+aktív nap
+jelenlegi sorozat
+leghosszabb sorozat
+befejezett projekt
+befejezett projektenként
+Aktivitás az elmúlt {a} hétben
+{x}: {a} sor
+{x}: {a} perc
+{x}: {a} óra {b} perc
+{a} óra {b} perc
+{a} perc
+{a} óra {b} perc · {c} sor
+{a} perc · {b} sor
+{a} nap
+{a} hónap
+nap
+nap
+sor
+fonal
+számláló
+emlékeztető
+kézimunka
+kész
+Megjelenés
+Téma
+Világos
+Sötét
+Rendszer
+Nyelv
+Automatikus (eszköz nyelve)
+A fordítások újak — szólj, ha valami furcsán hangzik.
+Rezgés
+Rezgés minden sornál, erősebben emlékeztetőknél
+Képernyő ébren tartása
+Amíg egy projekt nyitva van
+Angolszász (yd, in)
+Metrikus (m, cm)
+Fonalhosszakhoz és eszközökhöz
+Az adataid
+Minden privát módon ezen az eszközön tárolódik. Telefoncsere előtt készíts biztonsági mentést.
+Biztonsági mentés exportálása
+{a} projekt fotókkal és mintákkal, egyetlen fájlban
+{a} projekt fotókkal és mintákkal, egyetlen fájlban · Pro
+Biztonsági mentés előkészítése…
+A biztonsági mentés a letöltésekbe került
+Nem sikerült létrehozni a biztonsági mentést
+Visszaállítás biztonsági mentésből
+Projektek hozzáadása Loopkeeper biztonsági mentésből
+Visszaállítasz {a} projektet?
+Visszaállítasz {a} projektet?
+A jelenlegi projektjeid mellé kerülnek.
+Biztonsági mentés visszaállítva
+Ez a fájl nem Loopkeeper biztonsági mentés
+Ez a fájl túl nagy ahhoz, hogy Loopkeeper biztonsági mentés legyen
+Mintaprojektek eltávolítása
+Eltávolítod a mintaprojekteket?
+Csak a mintaprojektek törlődnek. A saját projektjeid megmaradnak.
+{a} mintaprojekt eltávolítható
+Mintaprojektek eltávolítva
+Üdvözlőképernyők újra
+Névjegy
+Készítette: Ravenmoor Labs
+Adatvédelmi irányelvek
+Adatvédelem
+Feltételek
+Kapcsolat
+Nem sikerült menteni
+Loopkeeper Pro
+Loopkeeper Pro-t használsz
+Váltás Loopkeeper Pro-ra
+Próbáld ki a Loopkeeper Pro-t {a} napig ingyen
+Korlátlan projekt, mintaolvasó, készlet és sok más
+Korlátlan projekt, mintaolvasó, fonalkészlet és sok más
+Legyen hely minden projektnek
+Korlátlan projekt
+Korlátlan számláló és emlékeztető
+PDF-minták megnyitása sorjelzővel és jegyzetekkel
+Ismétlések, összekapcsolt számlálók és sorjelzések bonyolult mintákhoz
+Fonalkészlet és eszközök
+Teljes statisztika és biztonsági mentés
+Válassz csomagot
+Éves
+Havi
+Élethosszig
+Legjobb ár
+Egyszer fizetsz, örökre a tiéd
+Bármikor lemondható
+/ hó
+/ év
+{price} / hó
+{a} napos ingyenes próba indítása
+Havi előfizetés
+{a} napig ingyenes, utána évi {price}. A próbaidő vége előtt bármikor lemondhatod a Google Playen, és nem kell fizetned.
+Havi {price}. Automatikusan megújul, amíg le nem mondod a Google Playen.
+Vásárlások visszaállítása
+Előfizetés kezelése
+A vásárlás a Loopkeeper Google Play-verziójában működik
+Nyisd meg a Google Play-verziót a vásárlások visszaállításához
+A vásárlás nem sikerült. Próbáld újra.
+Üdv a Loopkeeper Pro-ban!
+Az ingyenes csomag {a} projektet tartalmaz. Válts Pro-ra a korlátlan projektekért.
+Az ingyenes csomag projektenként {a} extra számlálót tartalmaz.
+Az ingyenes csomag projektenként {a} emlékeztetőt tartalmaz.
+A biztonsági mentés a Loopkeeper Pro része.
+Ez a funkció a Loopkeeper Pro része.
+Előnézeti mód (teszteléshez)
+Az előnézeti mód be van kapcsolva teszteléshez.
+Figyelek…
+Mikrofon kikapcsolva
+Valami hiba történt
+Próbáld újra
+Az oldal nem található
+Számolás
+Ebben a böngészőben nem érhető el tárhely, így a módosítások nem maradnak meg.
+{a} projekt fotókkal és mintákkal, egyetlen fájlban
+Kötés {a}%
+Horgolás {a}%
+{x} · {y}
+Befejezve: {x}
+A címkéről, pl. {a}
+pl. {a}% gyapjú
+pl. Szaporíts {a} szemet
+pl. Rozsda, {a}
+{x} ✓
+Tegyél félre gombolyagokat egy projekthez, hogy tudd, mi szabad valójában
+Szemszám mérethez
+Szükséges szemszám
+Aktív
+Fő
+Visszavonás
+egyszer
+a(z) {a}. sorban
+szabad gombolyag
+−{a} sor
+· {a} perc
+· {a} óra {b} perc
++ Sor
+takaró
+kardigán
+sapka
+játék
+ajándék
+Sor
+/ {a} · még {b}
+Jó éjt
+Csavart mintás kardigán
+Nagymama-négyzetes takaró
+Patentmintás sapka
+Amigurumi nyuszi
+Klasszikus nagymama-négyzet
+Bő, csavart mintás kardigán
+Mintaprojekt. Csavarás minden 8. sorban.\n2 cm-rel hosszabb ujj.
+Mintaprojekt. Válts színt 4 soronként.\nA négyzeteket kispálcával kösd össze.
+Mintaprojekt. 12 cm 2x2 patent, utána harisnyakötés.
+Mintaprojekt. Folyamatos körökben dolgozz. Jelöld meg az első szemet.
+Gyapjúkeverék, aran vastagság, 9 gombolyag
+Vastag akril, 6 szín
+Merino DK, 1 gombolyag
+4 szálas pamut, fehér és rózsaszín
+Színes csík
+Összekötött négyzetek
+Patentminta (2x2)
+Kész fülek
+Kész karok
+Színváltás
+Tetőfogyasztó kör
+6 szem egyenletes szaporítása
+Fűszer
+Farmer
+Világosszürke
+Hófehér
+Fáradt rózsa
+Füge
+100% akril
+100% merinó gyapjú
+100% pamut
+Akril és gyapjú
+Kosár a kanapé mellett
+2. fiók
+A kardigánból maradt.
+Chunky
+Merino DK
+4 szálas pamut
+Super Bulky
+Névtelen fonal
+Minden sor, minden szem, minden gombolyag — az összes kötött és horgolt projekted egy helyen, fiók és reklám nélkül.
+Projekttervező
+Mit készíts, hány szemmel kezdj, milyen hosszú lesz
+Mit készítesz?
+Fürdőszivacs
+Mosogatószivacs
+Poháralátét
+Párnahuzat
+Sál
+Kendő
+Babatakaró
+Takaró
+Egyéni méret
+Szélesség (cm)
+Szélesség (in)
+Hosszúság (cm)
+Hosszúság (in)
+Minta
+Tudom a kötéssűrűségemet
+Lustakötés (minden sor sima)
+Harisnyakötés (egy sor sima, egy sor fordított)
+Rövidpálca
+Egyráhajtásos pálca
+szem a kezdéshez
+fonal
+Szedj fel {a} szemet.
+Horgolj {a} láncszemet, majd a horgolótűtől számított 2. láncszembe dolgozz.
+Folytasd kb. {a} soron át.
+Milyen hosszú lesz?
+Eddig kész sorok
+{a} sor ≈ {b} cm
+{a} sor ≈ {b} in
+Ezek átlagos kötésre vonatkozó becslések. Köss egy kis mintadarabot, és add meg a saját kötéssűrűségedet a pontos számokért.
+Projekt indítása
+Új az előző héthez képest
+Nem sikerült elérni a Google Playt. Zárd be a Loopkeepert, nyisd meg újra, és próbáld még egyszer.
+Egyszeri {price}. Nincs előfizetés — a Pro örökre a tiéd.
+Éves csomag · aktív
+Havi csomag · aktív
+Élethosszig tartó csomag · aktív
+Módosítás vagy lemondás a Google Playen
+Kezdj valami újba
+Hozz létre egy projektet a sorok számolásához, a munkamenetek időméréséhez, és hogy a fotók és jegyzetek együtt legyenek.
+Számolj egy sort vagy indítsd el az időmérőt a diagram kitöltéséhez
+Építsd fel a fonalkészleted
+Tárold minden gombolyag színét, vastagságát, festési tételét és hosszát — és lásd, mi szabad a következő projekthez.
+{x} az előző héthez képest
+{a} sor
+{a} nap késés
+1 nap késés
+{x} megnyitása
+Határidő
+Fotó cseréje
+Ez a képernyő nem töltődött be. A projektjeid biztonságban vannak.
+Vissza a kezdőlapra
+Add meg mindkét szemszámot.
+A számok egyformák — nincs mit változtatni.
+Ez több mint a duplája. Oszd el két sorra.
+Egy sorban legfeljebb a szemek felét fogyaszthatod.
+Ez nem kép
+Túl nagy
+Névtelen projekt
+Megerősítés
+Párbeszédablak
+„{x}” beállítása
+Törlöd: „{x}”?
+Számláló mentve
+Emlékeztető hozzáadva
+Emlékeztető mentve
+Élethosszig tartó hozzáférés vásárlása
+Pro visszaállítva
+Nem található korábbi vásárlás ezen a Google-fiókon
+Mintaoldal
+Mind használatban
+Félretéve — ez több, mint ami a készletedben van
+Fonal mentve
+Ebben az időszakban még nincs aktivitás.
+Töltsd ki a mintadarab adatait az eredményhez.
+Töltsd ki mindhárom számot.
+Töltsd ki mindhárom hosszt.
+Másolva
+pl. 2
+A telefonon már meglévő {a} lecserélődik a biztonsági mentés verziójára.
+Jegyzet törlése
+Sorok: {x}
+7 napos ingyenes próba
+Tegnap
+{a}%
+Próbálj ki egy mintaprojektet
+Szia, én vagyok a kötőtársad!
+Hadd mutassam meg a Loopkeepert. Csak néhány másodperc.
+Kezdj egy projektet
+Hozz létre egy projektet minden darabhoz, amin dolgozol. A sorok, az idő, a fotók és a jegyzetek együtt maradnak.
+Csak nézelődsz?
+Nyiss meg egy kész mintaprojektet, és próbálj ki mindent, mielőtt a sajátodba kezdesz.
+A heted egy pillantásra
+A sorok, a kézimunkával töltött idő és a napos sorozatod munka közben frissül.
+Minden egy helyen
+A projektek, a fonalkészlet, a hasznos kalkulátorok és a statisztikák itt lent vannak.
+A nyelv, a téma, a rezgés és a biztonsági mentés itt található. Ezt a bemutatót a Beállításokból is újranézheted.
+Számolj egy sort
+Koppints a <b>+ Sor</b> gombra minden kész sor után. A kör egyre teltebb, ahogy közeledsz a célhoz.
+Elrontottad?
+A <b>Visszavonás</b> mindent pontosan visszaállít, a számlálókat és emlékeztetőket is.
+Mérd a munkameneteidet
+Indítsd el az időmérőt munka közben, hogy lásd, mennyi ideig tart egy projekt.
+Fókusz mód
+Egy nagy, egyszerű számláló. Az egész képernyő gombbá válik, tökéletes, ha fonal van a kezedben.
+Számolj a hangoddal
+Koppints a mikrofonra, és a Loopkeeper a hangod alapján számolja a sorokat, így a kezed a fonalon marad.
+Mintaemlékeztetők
+Adj hozzá emlékeztetőket, pl. „fogyassz minden 6. sorban”, és extra számlálókat az ismétlésekhez.
+Bemutató újra
+Horgolj {a} láncszemet, majd a horgolótűtől számított 3. láncszembe dolgozz.
+Single crochet (US) · double crochet (UK)
+Double crochet (US) · treble (UK)
+Új előfizetőknek 7 napig ingyenes, utána évi {price}. Minden évben automatikusan megújul, amíg le nem mondod a Google Playen. Ha a próbaidő vége előtt lemondod, nem kell fizetned.
+Pro nélkül is használhatsz legfeljebb 3 projektet, 1 PDF-mintát és 5 fonalat a sorszámlálóval, az időmérővel és az alapeszközökkel.
+Korlátlan PDF-minta
+Add hozzá az összes mintádat, és rögzítsd a jelmagyarázatot munka közben
+Teljes készlet és minden kalkulátor
+Kövess minden gombolyagot, plusz kötéssűrűség-, szaporítás/fogyasztás-, fonalcsere- és palettaeszközök
+Balra vagy jobbra húzással is válthatsz a részek között.
+Becslés {a} szem és {b} sor / 10 cm alapján, kb. {c} cm fonal szemenként, plusz 10% ráhagyás.
+Becslés {a} szem és {b} sor / 4 in alapján, kb. {c} in fonal szemenként, plusz 10% ráhagyás.
+Projektkártya megosztása
+Kész! Szép munka
+Frissítsd a készletet a projektben felhasznált fonallal:
+Készlet frissítése
+Készlet frissítve: 1 fonal
+Készlet frissítve: {a} fonal
+Kártya előkészítése…
+A kártya a letöltésekbe került
+Készült a Loopkeeperrel
+kézimunkával töltött idő
+Írott minta hozzáadása
+Illeszd be a szöveget, és pipáld ki a lépéseket haladás közben.
+Minden lépés kész!
+{a}. lépés / {b}
+Írott minta szerkesztése
+Írott minta
+Illeszd be a minta szövegét. Minden sor egy kipipálható lépés lesz.
+Minta neve
+Row 1: ch 21, sc in 2nd ch from hook…
+Szöveg kinyerése a PDF-emből
+PDF beolvasása…
+Nem található szöveg ebben a PDF-ben. Lehet, hogy szkennelt; próbáld begépelni vagy beilleszteni a szöveget.
+PDF kiválasztása
+Előbb illeszd be vagy írd be a mintát
+Minden lépés egy sort is hozzáad a számlálóhoz
+Előző lépés
+Lépés kész
+Szöveg szerkesztése
+Újrakezdés az 1. lépéstől
+Újrakezded?
+Minden pipa törlődik. A sorszámláló nem változik.
+Újrakezdés
+Írott minta eltávolítása
+A szöveg és a haladásod törlődik.
+Mintalink hozzáadása
+Ments el egy mintás weboldalt vagy videót, hogy innen nyisd meg.
+Név (nem kötelező)
+Link mentése
+Adj meg egy webcímet, pl. ravelry.com/patterns/…
+Link mentve
+Mintalink
+Hozzáadás a Loopkeeperhez
+Melyik projekthez adod?
+PDF-minta
+Fotós minta
+{a} fájl
+Tarts egy másolatot biztonságos helyen, például a Google Drive-on, hogy új telefonon is visszaállíthasd.
+Küldés a Google Drive-ra vagy másik alkalmazásba
+Válaszd a Drive-ot, e-mailt vagy egy csevegést a megosztás menüben
+Mentés erre a telefonra
+A Letöltések mappába kerül
+Utolsó biztonsági mentés: {x}
+Mentsd a projektjeidet
+Az utolsó biztonsági mentés több mint 2 hetes.
+Tarts egy másolatot a Google Drive-on arra az esetre, ha elveszíted vagy lecseréled a telefonod.
+Mentés
+Emlékeztess később
+Oszlopjelző: be
+Oszlopjelző: ki
+Húzd az oszlopjelzőt arra a szemre, amelyiken dolgozol
+Oszlopjelző elrejtve
+Szűrés címke szerint
+Szemkalauz
+Lépésről lépésre kötés és horgolás alapjai, videókkal
+Videó megnézése
+kötés útmutató
+horgolás útmutató
+Hosszú szálas szemfelszedés
+Simaszem (k)
+Fordítottszem (p)
+Két szem együtt simán (k2tog)
+Átemel, átemel, lekötés (ssk)
+Ráhajtás (yo)
+Láncolás
+Csúszócsomó
+Láncszem (ch)
+Kispálca (sl st)
+Rövidpálca (sc)
+Félpálca (hdc)
+Egyráhajtásos pálca (dc)
+Varázsgyűrű
+Rövidpálca-fogyasztás (sc2tog)
+Készíts csúszócsomót a tűre, és hagyj kb. a darab szélességének háromszorosát kitevő szálvéget.
+Tartsd a szálvéget a hüvelykujjadon, a munkafonalat a mutatóujjadon.
+Menj alulról a hüvelykujjon lévő hurokba, fogd meg a fonalat a mutatóujjadról, és húzd át.
+Engedd le a hüvelykujjon lévő hurkot, és finoman húzd meg. Ismételd minden szemnél.
+A fonal hátul van; szúrd a jobb tűt elölről hátra az első szembe.
+Tekerd a fonalat a jobb tű köré az óramutató járásával ellentétesen.
+Húzd át az új hurkot, és csúsztasd le a régi szemet a bal tűről.
+A fonal elöl van; szúrd a jobb tűt hátulról előre az első szembe.
+Told hátra az új hurkot, és csúsztasd le a régi szemet a bal tűről.
+Szúrd a jobb tűt simán a következő két szembe egyszerre.
+Kösd le őket együtt egy szemként. Ez a fogyasztás jobbra dől.
+Emelj át két szemet simán, egyenként, a jobb tűre.
+Szúrd a bal tűt mindkettő elejébe, és kösd le őket együtt. Ez a fogyasztás balra dől.
+Hozd előre a fonalat a tűk között.
+Kösd le a következő szemet. A fonal átmegy a tűn, és új szemet ad egy kis lyukkal.
+Köss le két szemet.
+Emeld az első szemet a második fölött át, le a tűről.
+Köss még egy szemet, és ismételd. A végén vágd el a fonalat, és húzd át az utolsó szemen.
+Készíts egy hurkot úgy, hogy a szálvég keresztezze a munkafonalat.
+Húzd át a munkafonalat a hurkon a horgolótűvel, és húzd meg.
+Egy hurokkal a tűn vedd rá a fonalat a tűre.
+Húzd át a tűn lévő hurkon. Ez egy láncszem.
+Szúrd a tűt a szembe.
+Vedd rá a fonalat, és egy mozdulattal húzd át a szemen és a tűn lévő hurkon.
+Szúrd a tűt a szembe, vedd rá a fonalat, és húzz fel egy hurkot (2 hurok a tűn).
+Vedd rá a fonalat, és húzd át mindkét hurkon.
+Ráhajtás, szúrd a tűt a szembe, vedd rá a fonalat, és húzz fel egy hurkot (3 hurok a tűn).
+Vedd rá a fonalat, és húzd át mind a 3 hurkon.
+Vedd rá a fonalat, és húzd át 2 hurkon.
+Vedd rá a fonalat, és húzd át az utolsó 2 hurkon.
+Tekerd a fonalat kétszer két ujjad köré, hogy gyűrű legyen.
+Szúrd a tűt a gyűrű alá, húzz fel egy hurkot, és horgolj 1 láncszemet.
+Horgold a szemeket a gyűrűbe, majd a szálvéggel húzd össze.
+Szúrd a tűt a következő szembe, és húzz fel egy hurkot.
+Szúrd a tűt az azt követő szembe, és húzz fel még egy hurkot (3 hurok a tűn).
+Lapozás a részek között
+Világos vagy sötét
+Válassz világos vagy sötét megjelenést, vagy kövesd a telefon beállítását.
+Legyen biztonsági mentés
+Küldj másolatot a projektjeidről a Google Drive-ra egy koppintással.
+Számolás távirányítóval
+Egy Bluetooth lapozó vagy kamera-távirányító is számolhat: előre egy sort ad, vissza visszavon.
+Megosztás és befejezés
+Ebből a menüből jelölheted késznek a projektet, frissítheted a készletet, és megoszthatsz egy projektkártyát.
+Írott minták
+Illessz be egy írott mintát, és pipáld ki a lépéseket. A sorszámláló is követheti.
+Mintalinkek
+Mentsd el a weboldalakat és videókat, amelyeket követsz. Bármelyik alkalmazásból is megoszthatsz egy linket vagy PDF-et a Loopkeeperrel.
+PDF- és fotós minták
+A mintaolvasóban egy sorjelző követi a soraidat. Diagramokhoz kapcsold be az oszlopjelzőt a ⋯ menüben.
+Elfelejtetted, hogy megy egy szem? Lépésről lépésre segítség, mindegyikhez videóval.
+Koppints egy címkére, hogy csak azokat a projekteket lásd.
+Újdonságok a Loopkeeperben
+Ez az új a legutóbbi látogatásod óta.
+Számolás hangerőgombokkal
+Számolás közben a hangerő fel egy sort ad, a hangerő le visszavon
+Sorszámláló az értesítésekben
+Sorok hozzáadása az értesítésből és a lezárási képernyőről
+Kezdőképernyő-modul: tartsd lenyomva a kezdőképernyőt, válaszd a Modulokat, és add hozzá a Loopkeepert.
+Engedélyezd a Loopkeeper értesítéseit a telefon beállításaiban
+Nyisd meg a Loopkeepert a számolás indításához
+Sorszámláló
+Modul és értesítések
+Add hozzá a Loopkeeper modult a kezdőképernyőhöz, vagy kapcsold be a sorszámlálót az értesítésekben a Beállításokban.
+Nyomd meg a hangerő fel gombot egy sor hozzáadásához, a hangerő le gombot a visszavonáshoz, a képernyő nézése nélkül.
+szálvégek eldolgozása
+a horgolótűtől
+a végéig
+simán
+fordítva
+a sor végéig
+körbe
+fordíts
+alkalommal
+mindegyik
+következő
+összekötés
+minden
+és
+összes
+kör
+szem
+dolgozz
+első
+utolsó
+ugyanaz
+amíg
+megmaradt
+-ba
+-ban
+-tól
+-val
+több
+Vágd el a fonalat és zárd le
+-ig
+Mintafordító
+Angol minták olvasása a saját nyelveden
+Illessz be egy angolul írt mintát. A k2tog, yo vagy sc rövidítések és a gyakori szavak soronként a te nyelvedre változnak.
+Kövesd lépésről lépésre
+Más nyelvű minták, diagramok és fotók nem fordíthatók. Mindig ellenőrizd a szemszámokat az eredetivel.
+Mutasd a nyelvemen
+A minta a te nyelveden látható
+Az eredeti minta látható
+A tempódban nagyjából {x} körül végzel.
+Hogy {x}-ig kész legyen: kb. napi {a} sor.
+A(z) {a}-es éved fonalban
+Egy év hurkokból, sorokból és meghitt estékből.
+sor ebben az évben
+óra kézimunka
+nap fonallal a kézben
+Leghosszabb sorozat: {a} nap
+elkezdett projekt
+A kedvenc projekted
+{a} sor ebben az évben
+A legaktívabb hónapod
+Kötés vagy horgolás?
+Az évem megosztása
+Idén még nem kézimunkáztál eleget. Számolj néhány sort, és gyere vissza!
+Az éved sorokban, órákban és projektekben, megosztásra készen
+Nézd meg és oszd meg az évedet
+Mikor lesz kész?
+A Loopkeeper a tempód alapján megbecsüli a befejezés dátumát, és megmondja, napi hány sor kell a határidőhöz.
+Olvass angol mintákat a saját nyelveden. Illessz be egy mintát, és minden rövidítés magyarázatot kap.
+Az éved fonalban
+Nézd meg az évedet sorokban, órákban és projektekben, és oszd meg.
+Az angol rövidítéseket a te nyelvedre alakítja. Az eredeti sor alatta marad.
+Elrejtés
+Kopogtatásos számolás
+Kopogj kétszer az asztalon vagy a telefonon egy sor hozzáadásához
+Halk kopogás
+Normál
+Erős kopogás
+Próbáld ki: tedd le a telefont, és kopogj kétszer mellette
+Érzékelt kopogások: {a}
+A telefon mozgásérzékelője nem küld adatot, így itt a kopogás nem működik.
+A kopogtatásos számolás ki van kapcsolva
+Kapcsold be, tedd le a telefont, és kopogj kétszer az asztalon egy sor hozzáadásához. Se érintés, se beszéd.
+Elég lesz a fonal?
+Mérd meg a gombolyagot, és lásd, melyik sornál fogy el
+Gombolyag mérése
+Gombolyag súlya ({x})
+Ennél a sornál
+Mérd meg újra néhány sorral később
+A projekted
+Sorok a teljes projektben
+Tartalék gombolyagok
+Egy gombolyag súlya ({x})
+Csak a gombolyagot mérd, a kötést ne. Tedd a munkát a mérleg mellé, hogy ne húzza. Minél több sor van a két mérés között, annál pontosabb az eredmény.
+Mérd meg a gombolyagot kétszer, néhány sor különbséggel, hogy lásd az eredményt.
+A második mérésnek könnyebbnek és későbbi sornál kell lennie.
+Kb. {a} {x} fonal soronként
+Elég fonalad van
+Kb. {a} {x} marad meg.
+a sor, ahol elfogy a fonal
+további megveendő gombolyag
+Még kb. {a} {x} fonal kell.
+Mérd meg a gombolyagot kétszer, néhány sor különbséggel. A Loopkeeper megmondja, melyik sornál fogy el, és hány gombolyagot vegyél.
+Mintaméretező
+Egy teljes minta átírása a te kötéssűrűségedre
+Más a kötéssűrűséged, mint a mintáé? Illeszd be a mintát, és minden szem- és sorszám a te kötéssűrűségedre íródik át.
+Minta: sorok {a} cm-en
+Minta: sorok {a} hüvelyken
+Te: sorok {a} cm-en
+Te: sorok {a} hüvelyken
+Páros vagy páratlan, mint a mintában
+Ismétlés többszöröse
+Szemismétlés
+Plusz extra szemek
+Az olyan számok, mint „88 sts”, „CO 88” és „20 rows”, megváltoznak. A méretek, sorszámok, kis számok és az utasításokon belüli számok (pl. k20) maradnak, ezért a formázást és az ismétléseket ellenőrizd magad.
+Töltsd ki mindkét kötéssűrűséget.
+{a} szám módosítva
+Nem találtam módosítható szem- vagy sorszámot.
+Más a kötéssűrűséged, mint a mintáé? Illeszd be, és minden szem- és sorszám átíródik neked.
+Számolás a képernyő érintése nélkül
+Kopogj kétszer az asztalon, mondd, hogy „következő”, vagy nyomd meg a hangerőgombot. A kezed a fonalon marad.
+Bármilyen minta, neked szabva
+Olvass angol mintákat a nyelveden, írd át őket a kötéssűrűségedre, és tudd meg, elég lesz-e a fonal.
+Íme egy példa: mérés a 20. sornál, majd újra a 60. sornál. A többit a Loopkeeper kiszámolja.
+Minden módosított szám jelölve van, mellette a minta eredeti számával.
+Illessz be egy angol mintát, és olvasd a saját nyelveden, soronként.
+Minden kész!
+Ezt a bemutatót bármikor újranézheted a Beállításokban. Jó kötögetést!
+A haladásod az idő során
+Nézd meg a soraidat és a kézimunkával töltött időt hetente, havonta vagy évente.
+Számolás kéz nélkül
+Kopogj kétszer az asztalon, koppints a mikrofonra, vagy használd a hangerőgombokat. A kezed a fonalon marad.
+Íme minden, amit a Loopkeeper tud, kevesebb mint egy perc alatt.
+Sorok, idő, fotók és jegyzetek minden darabhoz
+Sorok, kézimunkával töltött idő és napos sorozat
+Vagy kövesd a telefon beállítását
+Balra vagy jobbra, bárhol az alkalmazásban
+Koppints a + Sor gombra minden sor után. Nézd, csinálok egyet helyetted.
+Pontosan visszaállítja a számlálókat és emlékeztetőket
+„Fogyassz minden 6. sorban” és ismétlésszámlálók
+Lásd, mennyi ideig tart egy projekt
+Az egész képernyő egyetlen nagy gombbá válik
+A kezed a fonalon marad. Válaszd, ami neked való:
+Kopogj kétszer az asztalon
+Mondd: „következő” vagy „vissza”
+Hangerőgombok
+Fel egy sort ad, le visszavon
+Bluetooth-távirányító
+Lapozó vagy kamera-távirányító is működik
+Számolás a kezdő- vagy lezárási képernyőről
+Jelöld késznek, és frissítsd a készletet
+Projektkártya
+Oszd meg a munkádat egy szép kártyán
+A mintáid
+Mindenféle minta, a helyed mindig megjelölve.
+Pipáld ki a lépéseket haladás közben
+Angol rövidítések a te nyelveden
+Egy sorjelző követi a soraidat
+Ments oldalakat és videókat, vagy ossz meg bármelyik alkalmazásból
+Minden gombolyagod, azzal, ami még megmaradt
+Tartsd a lendületet, napi néhány sorral
+25 nyelv
+Bármikor módosíthatod a Beállításokban
+Privát
+Minden a telefonodon marad
+Diagram fotóból
+Bármilyen képből szemdiagram
+Amigurumi-készítő
+Körről körre minták golyókhoz, körlapokhoz és csövekhez
+Méretnotesz
+A szeretteid méretei, plusz mérettáblázatok
+Szélesség szemekben:
+Színek száma:
+Keresztszemes
+{a} szem
+{a} szem széles × {b} sor
+Diagram mentése
+Hozzáadás egy projekthez
+Az 1. sor alul van. A kötésdiagramot színoldali sorokon jobbról balra olvasd. Az egyszerű, tiszta formájú képek a legjobbak.
+Diagram előkészítése…
+Nem sikerült beolvasni a fotót
+Golyó
+Lapos kör
+Cső
+Átmérő ({x})
+Hosszúság ({x})
+A rövidpálcás kötéssűrűséged (legjobb egy körben horgolt kis mintadarab):
+{a} kör, legfeljebb {b} szem
+Töltsd ki a méretet és a kötéssűrűségedet.
+sc = rövidpálca, inc = 2 rövidpálca ugyanabba a szembe, dec = 2 rövidpálca összehorgolása. Spirálban dolgozz, összekötés nélkül; egy szemjelölő segít.
+Személy hozzáadása
+Méretek szerkesztése
+Méretek
+Valaki
+Fej
+Fej ({x})
+Nyak
+Nyak ({x})
+Mellbőség
+Mellbőség ({x})
+Derék
+Derék ({x})
+Csípő
+Csípő ({x})
+Karhossz
+Karhossz ({x})
+Kéz
+Kéz ({x})
+Talphossz
+Talphossz ({x})
+Magasság ({x})
+Cipőméret
+Cipőméret (EU)
+Mentsd el azok fej-, mell- és lábméretét, akiknek kötsz. Nincs több találgatás ajándékkészítéskor.
+Mérettáblázatok
+Sapkák
+Pulóverek
+Zoknik
+Méret
+Nők ({x})
+Férfiak ({x})
+Koraszülött baba
+Újszülött
+Baba, 3–6 hónapos
+Baba, 6–12 hónapos
+Kisgyermek
+Gyermek
+Tinédzser
+Nő
+Férfi
+A sapkát 2,5–5 cm-rel (1–2 in) kisebbre kösd a fejnél, hogy szépen tartson.
+Testi mellbőség. Adj hozzá bőséget: kb. 5–10 cm (2–4 in) a klasszikus szabáshoz, többet az oversize-hoz.
+A zoknit kb. 10%-kal szűkebbre kösd a lábnál, hogy ne csússzon le.
+Haladásvideó
+Készíts a fotóidból rövid videót vagy kollázst megosztáshoz
+Videó mentése
+Kollázs mentése
+Videó rögzítése…
+Nem sikerült elkészíteni a videót. Próbáld a kollázst.
+Mentve a letöltésekbe
+Napi cél beállítása
+Napi néhány sor is sokra megy. Szerezz jelvényeket közben.
+Cél beállítása
+Mai cél
+Napi cél teljesítve!
+{a} / {b} sor
+{a} sor ma
+Napi cél
+Hány sort szeretnél naponta kötni vagy horgolni?
+Ki
+Vagy írd be a sajátod
+Napi emlékeztető
+Egy kedves figyelmeztetés, hogy kézbe vedd a fonalat
+Emlékeztető ideje
+Ideje egy kis fonalnak? 🧶
+Ma néhány sor, és megmarad a sorozatod.
+Engedélyezd az értesítéseket a telefon beállításaiban az emlékeztetőkhöz
+Frissítsd a Loopkeepert a Google Playen az emlékeztetőkhöz
+Napi cél és emlékeztető
+Napi sorok és egy kedves figyelmeztetés
+Jelvények
+Elért mérföldkövek és ami következik
+{a} / {b} megszerezve
+Új jelvény!
+Első sor
+Számold meg az első sorodat
+Bemelegítés
+Sorfutó
+Sorlegenda
+Számolj {a} sort
+Első befejezés
+Fejezz be egy projektet
+Alkotó
+Mesteralkotó
+Fejezz be {a} projektet
+Jól töltött idő
+Elkötelezett
+Kézimunkázz {a} órát
+Lendületben
+Megállíthatatlan
+Kézimunkázz {a} napig egymás után
+Célba érő
+Célbajnok
+Érd el a napi célodat
+Érd el a napi célodat {a}-szor
+Mutasd meg
+Adj fotót egy projekthez
+Szabály szerint
+Adj mintát egy projekthez
+Fonalgyűjtő
+Adj {a} fonalat a készletedhez
+Magasság
+Fordíts angol mintákat, méretezd át őket a kötéssűrűségedre, alakíts fotókat diagrammá, és készíts amigurumi-mintát másodpercek alatt.
+Maradjon mozgásban a fonal
+Állíts be napi célt, gyűjts jelvényeket, kapj kedves emlékeztetőt, és alakítsd a haladásfotóidat videóvá.
+Ingyenes minták
+Könnyű minták, hogy még ma kezdhess
+Könnyű minták, hogy még ma kezdhess. Mindegyikből projekt lesz, amit lépésről lépésre követhetsz.
+Ingyenes minták böngészése
+Kezdő
+Könnyű
+Ingyenes minta a Loopkeepertől. Készítsd el, ajándékozd el, add el, amit készítesz.
+Projekt létrehozva. Jó alkotást!
+Kb. {a} × {b} cm
+54–58 cm-es fejre
+Kb. {a} cm kerület, {b} cm magas
+Kb. {a} cm átmérő
+Lustakötéses sál
+Csak simaszemek. A tökéletes első projekt.
+Rizsmintás konyharuha
+Puha, rücskös felület sima és fordított szemekből.
+Patentmintás sapka
+Körben kötve, egyszerű tetővel.
+Vastag csősál
+Gyors, meleg csősál vastag fonalból.
+Klasszikus nagymama-négyzet
+Egy poháralátétnek vagy sok egy takarónak.
+Rövidpálcás mosdókesztyű
+Rövidpálca sorok, semmi más.
+Csavart fülmelegítő
+Patentmintás fejpánt, elöl egy csavarral.
+Amigurumi labda
+Spirálban horgolt, tömött labda. Remek játékokhoz.
+Címke beolvasása
+Fotózd le a fonal címkéjét, és kitöltjük az adatokat
+Címke beolvasása…
+Kitöltve a címke alapján. Mentés előtt ellenőrizd az adatokat.
+Nem sikerült beolvasni a címkét. Próbálj élesebb fotót jó fényben.
+Frissítsd a Loopkeepert a Google Playen a címkék beolvasásához
+Kész, következő lépés
+Szedj fel {a} szemet hosszú szálas szemfelszedéssel.
+1. sor: végig simán ({a} szem).
+Ismételd az 1. sort, amíg a sál kb. {a} cm hosszú lesz.
+Láncold le az összes szemet simán, lazán.
+Dolgozd el a szálvégeket. Ha tetszik, tegyél rojtot mindkét végére.
+Szedj fel {a} szemet.
+1. sor: *1 sima, 1 fordított* ismételd az utolsó szemig, 1 sima.
+Ismételd az 1. sort, amíg a konyharuha kb. {a} cm magas lesz.
+Láncold le a minta szerint, és dolgozd el a szálvégeket.
+Szedj fel {a} szemet egy {b} cm-es körkötőtűre. Tegyél be jelölőt, és csavarodás nélkül zárd körbe.
+1. kör: *2 sima, 2 fordított* körbe. Ismételd ezt a kört, amíg a szegély {a} cm lesz.
+Köss minden kört simán, amíg a sapka a szemfelszedéstől {a} cm lesz.
+{a}. tetőkör: *{b} sima, k2tog* körbe ({c} szem). A következő kört kösd simán.
+{a}. tetőkör: *{b} sima, k2tog* körbe ({c} szem).
+{a}. tetőkör: k2tog körbe ({b} szem). Válts zoknikötőtűre, ha a szemek szorossá válnak.
+Vágd el a fonalat, fűzd át a maradék {a} szemen, húzd szorosra, és dolgozd el a szálvégeket.
+1. kör: *2 sima, 2 fordított* körbe. Ismételd ezt a kört még {a}-szor.
+Köss minden kört simán, amíg a csősál {a} cm lesz.
+Következő kör: *2 sima, 2 fordított* körbe. Ismételd ezt a kört még {a}-szor.
+Láncold le lazán a minta szerint, és dolgozd el a szálvégeket.
+Készíts varázsgyűrűt.
+1. kör: 3 lsz (1 egyráhajtásos pálcának számít), 2 dc a gyűrűbe, *2 lsz, 3 dc a gyűrűbe* 3-szor, 2 lsz, kispálcával zárd a 3 lsz tetejébe (12 dc).
+2. kör: kispálcával a sarokívig, (3 lsz, 2 dc, 2 lsz, 3 dc) ugyanabba az ívbe, *1 lsz, (3 dc, 2 lsz, 3 dc) a következő sarokba* 3-szor, 1 lsz, zárd (24 dc).
+3. kör: kispálcával a sarokívig, (3 lsz, 2 dc, 2 lsz, 3 dc) ugyanabba az ívbe, *1 lsz, 3 dc a következő 1 lsz-es ívbe, 1 lsz, (3 dc, 2 lsz, 3 dc) a következő sarokba* 3-szor, 1 lsz, 3 dc a következő 1 lsz-es ívbe, 1 lsz, zárd (36 dc).
+4. kör: úgy dolgozz, mint a 3. körben, az oldalakon minden 1 lsz-es ívbe 3 dc-t (48 dc).
+{a}. kör: úgy dolgozz, mint a 4. körben ({b} dc).
+Vágd el a fonalat, zárd le, és dolgozd el a szálvégeket.
+{a} lsz.
+1. sor: sc a tűtől számított 2. lsz-be és minden lsz-be a sor végéig ({a} sc).
+2. sor: 1 lsz, fordíts, sc minden szembe a sor végéig ({a} sc).
+Ismételd a 2. sort, amíg a kendő kb. {a} cm magas lesz.
+Szegély: 1 lsz, horgolj egyenletesen sc-t körbe, minden sarokba 3 sc-t. Zárd kispálcával.
+1. sor: hdc a tűtől számított 3. lsz-be és minden lsz-be a sor végéig ({a} hdc).
+2. sor: 2 lsz, fordíts, hdc minden szem hátsó hurkába a sor végéig ({a} hdc).
+Ismételd a 2. sort, amíg a pánt kb. {a} cm lesz, vagy szorosan körbeéri a fejet.
+Hajtsd félbe a pántot hosszában, majd a két rövid végét fűzd át egymáson, hogy csavar legyen.
+Varrd össze a végeket minden rétegen át, fordítsd színére, és dolgozd el a szálvégeket.
+{a} nap
+varázsgyűrűbe
+gyűrűt alkotva
+varázsgyűrű
+gyűrű
+Értékeld a Loopkeepert
+Egy gyors értékelés segít más kötőknek megtalálni minket

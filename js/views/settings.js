@@ -10,7 +10,7 @@ import { PLAY_URL } from '../rate.js';
 import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.2.3';
+export const VERSION = '1.2.4';
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {

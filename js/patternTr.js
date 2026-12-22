@@ -62,7 +62,7 @@ export function translateLine(line) {
     return `\u0001${keep.length - 1}\u0002`;
   });
   // Sıra sayıları: 2nd → 2. (dile göre)
-  const ORD = { tr: n => n + '.', de: n => n + '.', cs: n => n + '.', da: n => n + '.', fi: n => n + '.', nb: n => n + '.', pl: n => n + '.',
+  const ORD = { tr: n => n + '.', de: n => n + '.', cs: n => n + '.', da: n => n + '.', fi: n => n + '.', nb: n => n + '.', pl: n => n + '.', hu: n => n + '.',
     fr: n => n + 'e', nl: n => n + 'e', es: n => n + 'º', pt: n => n + 'º', it: n => n + 'º', ru: n => n + '-й', uk: n => n + '-й', id: n => 'ke-' + n, sv: n => n + ':e' };
   if (ORD[l]) out = out.replace(/\b(\d+)(st|nd|rd|th)\b/gi, (m, n) => ORD[l](n));
   for (const [r, w] of words) out = out.replace(r, (m, off) => (off === 0 ? w : lc(w, l)));

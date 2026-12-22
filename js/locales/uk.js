@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Зберігайте сторінки й відео або діліться з будь-якого застосунку",
  "Every ball of yarn you own, with what’s left": "Кожен моток, що у вас є, і залишки",
  "Keep it going, a few rows a day": "Підтримуйте її кількома рядами на день",
- "20 languages": "20 мов",
+ "25 languages": "25 мов",
  "Change it any time in Settings": "Змінюйте будь-коли в Налаштуваннях",
  "Private": "Приватно",
  "Everything stays on your phone": "Усе лишається на вашому телефоні",

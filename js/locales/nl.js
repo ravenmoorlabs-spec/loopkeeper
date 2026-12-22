@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Bewaar pagina’s en video’s, of deel vanuit elke app",
  "Every ball of yarn you own, with what’s left": "Elke bol garen die je hebt, met wat er over is",
  "Keep it going, a few rows a day": "Hou hem vol met een paar toeren per dag",
- "20 languages": "20 talen",
+ "25 languages": "25 talen",
  "Change it any time in Settings": "Wijzig het altijd via Instellingen",
  "Private": "Privé",
  "Everything stays on your phone": "Alles blijft op je telefoon",

@@ -10,7 +10,8 @@ export const LANGS = [
   ['fr', 'Français', 'fr-FR'], ['de', 'Deutsch', 'de-DE'], ['it', 'Italiano', 'it-IT'], ['nl', 'Nederlands', 'nl-NL'],
   ['pl', 'Polski', 'pl-PL'], ['ru', 'Русский', 'ru-RU'], ['uk', 'Українська', 'uk-UA'], ['cs', 'Čeština', 'cs-CZ'],
   ['sv', 'Svenska', 'sv-SE'], ['da', 'Dansk', 'da-DK'], ['nb', 'Norsk', 'nb-NO'], ['fi', 'Suomi', 'fi-FI'],
-  ['ja', '日本語', 'ja-JP'], ['ko', '한국어', 'ko-KR'], ['zh', '简体中文', 'zh-CN'], ['id', 'Bahasa Indonesia', 'id-ID']
+  ['ja', '日本語', 'ja-JP'], ['ko', '한국어', 'ko-KR'], ['zh', '简体中文', 'zh-CN'], ['id', 'Bahasa Indonesia', 'id-ID'],
+  ['vi', 'Tiếng Việt', 'vi-VN'], ['th', 'ไทย', 'th-TH'], ['ro', 'Română', 'ro-RO'], ['hu', 'Magyar', 'hu-HU'], ['el', 'Ελληνικά', 'el-GR']
 ];
 
 let dict = en, current = 'en';

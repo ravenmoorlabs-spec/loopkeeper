@@ -1,0 +1,1415 @@
+Đóng
+Hàng
+Thêm một hàng
+−1 hàng
+Hoàn tác
+/ {goal}
+Tiếp
+hàng {row}
+Chế độ tập trung
+Chạm vào bất kỳ đâu để đếm một hàng
+Tập trung
+Đếm bằng giọng nói
+Đang nghe — hãy nói “tiếp”, “lùi” hoặc “hoàn tác”
+Cho phép truy cập micrô để đếm bằng giọng nói
+Đếm bằng giọng nói cần Google Chrome trên Android
+tiếp, tiếp theo, thêm, cộng, hàng, lên, đếm, có, xong, một
+lùi, trừ, xuống, trước, bớt
+hoàn tác, ối, hủy
+Trang chủ
+Dự án
+Kho len
+Công cụ
+Thống kê
+Cài đặt
+Quay lại
+Hủy
+Lưu
+Lưu thay đổi
+Đã lưu
+Đang lưu…
+Tự động lưu
+Xóa
+Gỡ bỏ
+Đổi tên
+Sửa
+Thêm
+Xong
+Tiếp tục
+Tiếp
+Bỏ qua
+Mở
+Đóng
+Sao chép
+Tìm kiếm
+Thêm nữa
+Bớt
+Đặt
+Đặt lại
+Khôi phục
+Xóa hết
+Không bắt buộc
+Không có
+Tất cả
+Hôm nay
+Vừa xong
+Tổng
+Bắt đầu
+Bắt đầu hôm nay
+Quay lại ứng dụng
+Quay lại dự án
+Quay lại kho len
+Quay lại công cụ
+Thao tác khác
+Ẩn gợi ý
+Đổi bố cục
+Mọi dự án, được lưu giữ chu đáo
+Theo dõi số hàng, thời gian, ảnh và ghi chú cho mọi thứ trên kim móc hay que đan của bạn.
+Không bỏ sót hàng nào
+Một nút lớn đếm hàng và mũi. Lỡ tay? Chạm một lần để hoàn tác.
+Chart nhớ giúp bạn
+Bộ đếm lặp và nhắc hàng cho bạn biết chính xác khi nào tăng mũi, giảm mũi hay đổi màu.
+Ảnh, ghi chú, thời gian và tiến độ cho từng sản phẩm — lưu riêng tư trên điện thoại của bạn.
+Không tài khoản, không theo dõi, không quảng cáo
+Trang {a} / {b}
+Chào buổi sáng
+Chào buổi chiều
+Chào buổi tối
+Đang tải dự án…
+Sắp đến hạn
+Vừa hoàn thành
+Số hàng tuần này
+Thời gian tuần này
+Chuỗi ngày
+{a}% so với tuần trước
+Hoạt động {a} trong {b} ngày gần đây
+Hạn {x}
+Còn {a} ngày đến hạn
+Còn {a} ngày · xong {b}%
+Hạn hôm nay
+Hạn ngày mai
+Quá hạn
+Làm gần nhất
+Bắt đầu dự án đầu tiên
+Lưu giữ mọi sản phẩm đang làm, đã xong và mọi ý tưởng
+Dự án mới
+Tạo dự án
+Sửa dự án
+Dự án
+Tên dự án *
+Hãy đặt tên cho dự án.
+Không tìm thấy dự án
+Có thể dự án đã bị xóa.
+Đã tạo dự án
+Đã xóa dự án
+Đã nhân bản dự án
+Đã lưu thay đổi
+Thao tác với dự án
+Các phần của dự án
+Ghi chú dự án
+Ảnh dự án
+Nhân bản
+Đánh dấu đã xong
+Đánh dấu đang làm
+Đã đánh dấu đang làm
+Xong rồi! Giỏi lắm 🎉
+Xóa dự án
+Xóa dự án này?
+“{x}”, bộ đếm, ảnh và ghi chú của nó sẽ bị xóa vĩnh viễn.
+Không thể hoàn tác thao tác này.
+Tìm dự án
+Tìm tên, len, thẻ…
+Sắp xếp dự án
+Sắp xếp theo
+Làm gần đây
+Thêm gần đây
+Mới nhất trước
+Tên (A–Z)
+Lọc theo trạng thái
+Trạng thái
+Dự định
+Đang làm
+Tạm dừng
+Đã xong
+Chưa bắt đầu
+Loại hình
+Đan
+Móc
+Kiểu
+Phẳng (theo hàng)
+Đan vòng
+Kim móc
+Que đan
+Len
+Chart
+Tên chart hoặc nhà thiết kế
+Thẻ
+Phân tách các thẻ bằng dấu phẩy.
+quà tặng, chăn, mùa đông
+Ngày đến hạn
+Bắt đầu
+Ảnh bìa
+Thêm ảnh bìa
+vd. Áo cardigan Chủ nhật
+Mục tiêu số hàng
+Đặt mục tiêu
+Hàng {a}
+Hàng {a} / {b}
+{x} · Hàng {a} / {b}
+{x} · Hàng {a}
+{a} dự án · {b} đang làm
+{a} giờ trước
+{a} ngày trước
+{x} · {a} giờ trước
+{x} · Vừa xong
+Kim móc {a} mm
+Que đan {a} mm
+Kim vòng {a} mm
+Bộ đếm
+Ghi chú
+Ảnh
+Chi tiết
+Hàng
+Mũi
+Thời gian
+Hẹn giờ
+Bắt đầu hẹn giờ
+Tạm dừng hẹn giờ
+Đang hẹn giờ
+Đã lưu phiên
+Thêm một mũi
+Bớt một mũi
+Thêm một hàng
+Bớt một hàng
+Đặt số hàng
+Đặt lại số hàng về {a}?
+Đặt lại về {a}
+Các bộ đếm liên kết cũng được đặt lại. Bạn vẫn có thể hoàn tác.
+Bạn vẫn có thể hoàn tác.
+Đã đặt lại bộ đếm
+Đã đạt mục tiêu
+tổng thời gian
+Trợ giúp chart
+Làm chart phức tạp trở nên dễ dàng.
+<b>Làm chart phức tạp trở nên dễ dàng.</b> Thêm <b>bộ đếm</b> cho phần lặp hoặc các chi tiết (như “Tai đã làm”), hoặc <b>lời nhắc</b> như “Tăng mũi mỗi 6 hàng” — chúng tôi sẽ đánh dấu đúng hàng.
+Chạm <b>+ Hàng</b> mỗi khi bạn xong một hàng. Lỡ tay? <b>Hoàn tác</b> đưa mọi thứ về như cũ.
+Thêm bộ đếm
+Thêm lời nhắc
+Bộ đếm mới
+Sửa bộ đếm
+Xóa bộ đếm
+Bộ đếm này sẽ bị xóa.
+Đã thêm bộ đếm
+Tên
+vd. Lặp mẫu, Tai đã làm
+Đếm lên
+Lặp lại
+Chi tiết
+Độ dài lặp (hàng)
+Bao nhiêu chi tiết (vd. 2 tai)
+Mục tiêu (không bắt buộc)
+Liên kết với bộ đếm hàng
+Tăng lên khi bạn thêm một hàng
+Đã liên kết
+Hãy đặt tên cho bộ đếm.
+Đặt giá trị
+Sửa {x}
+Cộng một
+Trừ một
+Xong chi tiết
+Hoàn thành chi tiết
+/ {a} · xong {b} lần lặp
+/ {a} · xong {b} lần lặp
+/ {a} · xong
+/ {a}
+hàng · chi tiết {a} / {b}
+xong cả {a} chi tiết
+{x}: chi tiết {a} / {b}
+Xong cả {a} {x}
+Lời nhắc
+Lời nhắc mới
+Sửa lời nhắc
+Xóa lời nhắc
+Đã xóa lời nhắc
+Việc cần làm
+vd. Tăng 4 mũi
+Hãy viết lời nhắc này để làm gì.
+Mỗi … hàng
+Bắt đầu từ hàng
+Bao nhiêu lần (không bắt buộc)
+Để trống nếu không giới hạn
+Mỗi {a} hàng từ hàng {b}
+Mỗi {a} hàng từ hàng {b}
+Mỗi {a} hàng từ hàng {b} · {c} lần
+Mỗi {a} hàng từ hàng {b} · {c} lần
+Hàng {a}: {x}
+Lần thứ {a}
+Lần thứ {a}
+Lần thứ {a}
+Lần thứ {a}
+Tiếp theo:
+Tiếp theo: {x} · hàng {a}
+(còn {a})
+Hàng {x} …
+Tập trung
+Giọng nói
+Thêm ảnh
+Thêm ảnh
+Ảnh
+Đã thêm ảnh
+Đang thêm {a} ảnh…
+Đang thêm {a} ảnh…
+Không thể thêm ảnh đó
+Không thể lưu. Hãy thử ảnh nhỏ hơn.
+Xóa ảnh
+Xóa ảnh này?
+Đã xóa ảnh
+Mở ảnh
+Gỡ ảnh
+Đây là ảnh bìa
+Đã cập nhật ảnh bìa
+Chụp lại tiến độ — ảnh đầu tiên sẽ là ảnh bìa.
+Đã lưu ghi chú
+Số mũi, thay đổi, lời nhắc…
+Thêm chart của bạn
+PDF hoặc ảnh chụp chart giấy. Sau đó làm theo với thước đánh dấu dòng, ghi chú và bộ đếm hàng.
+Thêm chart khác
+Đang thêm chart…
+Không đọc được tệp đó. Hãy thử PDF hoặc ảnh.
+Không mở được PDF này
+PDF · {a} trang · {b} ghi chú
+PDF · {a} trang · {b} ghi chú
+PDF · {a} trang · {b} ghi chú
+PDF · {a} trang · {b} ghi chú
+Ảnh · {a} ghi chú
+Ảnh · {a} ghi chú
+Trình đọc chart
+Tùy chọn chart
+Đóng chart
+Trang {a} / {b}
+Đang tải trang…
+Phóng to
+Thu nhỏ
+Lên
+Xuống
+Dòng
+Ghi chú
+Vẽ
+Thước đánh dấu lên một dòng
+Thước đánh dấu xuống một dòng
+Kéo <b>vạch vàng</b> đến hàng bạn đang làm, hoặc chạm vào chart để di chuyển. Vạch tự xuống mỗi lần bạn nhấn <b>+ Hàng</b>.
+Chạm vào bất kỳ đâu trên chart để đặt ghi chú
+Ghi chú mới
+Sửa ghi chú
+Ghi chú {a}
+Lưu ghi chú
+vd. Đổi sang màu B ở đây
+Cỡ thước đánh dấu: Nhỏ
+Cỡ thước đánh dấu: Vừa
+Cỡ thước đánh dấu: Lớn
+Đã đổi cỡ thước đánh dấu
+Thước theo hàng: bật
+Thước theo hàng: tắt
+Thước đánh dấu di chuyển theo từng hàng
+Thước đánh dấu đứng yên
+Đổi tên chart
+Xóa chart
+Xóa chart này?
+Tệp, vị trí thước đánh dấu và ghi chú sẽ bị xóa.
+Đã xóa chart
+Đã gỡ chart
+Gỡ chart này?
+Công cụ vẽ
+Bút
+Bút dạ quang
+Tẩy
+Hoàn tác nét vẽ
+Xóa mọi hình vẽ
+Xóa mọi hình vẽ?
+Mọi nét bút và dạ quang trên chart này sẽ bị xóa.
+Ghim chú giải ký hiệu lên đầu
+Ghim chú giải khác
+Gỡ chú giải đã ghim
+Chú giải ký hiệu
+Đã ghim chú giải
+Kéo qua chú giải ký hiệu để ghim
+Kéo thêm một chút để chọn chú giải
+đỏ
+xanh dương
+xanh lá
+đen
+vàng
+hồng
+xanh ngọc
+Len từ kho của bạn
+Chưa liên kết len nào
+Mở một cuộn len trong kho và chạm “Dùng trong dự án”
+Mở một cuộn len và chạm <b>Dùng trong dự án</b> để giữ riêng các cuộn. Bạn sẽ luôn thấy len nào thật sự còn trống.
+Theo dõi từng cuộn len và dùng các công cụ tính
+Tìm len
+Tìm hãng, màu, chất liệu…
+Sắp xếp len
+Nhiều cuộn nhất
+Hãng (A–Z)
+Thêm len
+Sửa len
+Xóa len
+Xóa len này?
+“{x}” sẽ bị xóa khỏi kho len.
+Đã xóa len
+Đã thêm vào kho
+Thêm vào kho
+Tên len
+vd. Merino DK
+Hãng
+vd. Hearthside
+Thêm hãng hoặc tên len.
+Hãng, độ dày, màu
+Màu
+Tên màu
+Màu {x}
+Chọn màu bất kỳ
+vd. Gỉ sắt, 2311
+Độ dày
+Chất liệu
+vd. 80% len lông cừu
+Mẻ nhuộm
+Cuộn
+Mỗi cuộn
+Chiều dài mỗi cuộn (m)
+Chiều dài mỗi cuộn (yd)
+Gam mỗi cuộn
+Theo nhãn, vd. 100
+Cất ở
+vd. Hộp xanh, kệ 2
+Thêm một cuộn
+Bớt nửa cuộn
+Dùng trong dự án
+Dùng trong một dự án
+Dùng trong
+Giữ riêng
+Giữ riêng cho dự án
+Trả lại từ dự án
+Đã trả lại kho len
+Hãy tạo dự án trước
+Chưa dùng
+cuộn
+cuộn trong kho
+{a} cuộn · {b} m
+{a} cuộn · {b} m
+{a} cuộn · {b} yd
+{a} cuộn · {b} yd
+{x} · {a} cuộn
+{x} · {a} cuộn · {b} yd
+{x} · {a} cuộn · {b} yd
+Đang dùng {a} / {b} cuộn
+{a} cuộn
+{a} đang dùng
+{a} còn trống
+Còn trống {a} m
+Còn trống {a} yd
+{a} cuộn còn trống trong kho
+{a} m · {b} g
+{a} yd · {b} g
+m cần tổng cộng
+yd cần tổng cộng
+tổng cộng
+Lace
+Fingering
+Sport
+DK
+Worsted
+Aran
+Bulky
+Super bulky
+Danh sách mua sắm
+Thêm vào danh sách mua sắm
+Đã thêm vào danh sách mua sắm
+Thêm len, que đan, cúc áo…
+Cần mua {a}
+Đã mua
+Xóa các món đã mua
+Chưa có gì cần mua
+Thêm món ở đây, hoặc mở một cuộn len và chọn “Thêm vào danh sách mua sắm”.
+Công cụ tính và tra cứu nhanh
+Tính mật độ mũi
+Bao nhiêu mũi và hàng cho kích thước của bạn
+Tăng & giảm mũi đều
+Hướng dẫn chính xác để rải đều thay đổi trên một hàng
+Thay thế len
+Cần mua bao nhiêu cuộn len của bạn
+Cỡ que đan & kim móc
+Cỡ hệ mét, Mỹ và Anh cạnh nhau
+Đổi đơn vị
+Centimét, inch, yard, gam và ounce
+Thuật ngữ móc Mỹ ↔ Anh
+Không bao giờ nhầm double và treble nữa
+Viết tắt & ký hiệu
+Tra mọi chữ viết tắt hoặc ký hiệu chart
+Bảng màu từ ảnh
+Lấy màu len từ bất kỳ bức ảnh nào
+Đo mẫu thử trên {a} cm.
+Đo mẫu thử trên {a} in.
+Số mũi trong {a} cm
+Số mũi trong {a} in
+Số hàng trong {a} cm
+Số hàng trong {a} in
+Chiều rộng mong muốn (cm)
+Chiều rộng mong muốn (in)
+Chiều dài mong muốn (cm)
+Chiều dài mong muốn (in)
+mũi cần lên
+hàng cần làm
+Cho {a} × {b} cm. Cộng thêm mũi biên nếu chart cần.
+Cho {a} × {b} in. Cộng thêm mũi biên nếu chart cần.
+Điều chỉnh chart
+Mật độ của bạn khác chart? Quy đổi số mũi của chart.
+Chart: số mũi trong {a} cm
+Chart: số mũi trong {a} in
+Bạn: số mũi trong {a} cm
+Bạn: số mũi trong {a} in
+Số mũi trong chart
+mũi theo mật độ của bạn
+Dùng số này mỗi khi chart ghi {a} mũi.
+Số mũi hiện tại
+Tăng {a} mũi đều →
+Giảm {a} mũi đều →
+Tăng đều {a} mũi
+mũi
+{x} — lặp {a} lần
+M1 = tạo một mũi (tăng). K2tog = đan hai mũi chung (giảm). Với móc, đọc “K” là “làm 1 mũi vào mỗi mũi”, M1 là “2 mũi vào mũi kế” và K2tog là “móc chụm 2 mũi”.
+Theo chart:
+Len của bạn:
+Số cuộn chart yêu cầu
+Biên an toàn
+cuộn cần mua
+Chính xác {a} cuộn, làm tròn lên kèm biên an toàn.
+Đổi len cùng độ dày và kiểm tra mật độ bằng mẫu thử. Nên mua cùng một mẻ nhuộm nếu được.
+Que đan
+Kim móc
+Cỡ theo bảng của Craft Yarn Council. Các hãng có thể chênh nhẹ; cỡ hệ mét là đáng tin nhất.
+Chiều dài
+Đơn vị
+Hệ mét
+Hệ Anh-Mỹ
+Cùng một mũi có thể có tên khác nhau. Hãy xem chart dùng thuật ngữ nào — thường ghi ở gần đầu.
+single crochet
+double crochet
+half double crochet
+treble
+double treble
+treble (triple)
+triple treble
+half treble
+slip stitch
+yarn over
+yarn over hook
+miss
+skip
+tension
+gauge
+bind off
+cast off
+Ký hiệu chart móc
+Không có kết quả
+Chọn ảnh
+Một hoàng hôn, một bông hoa, căn phòng bạn yêu thích — chúng tôi sẽ tìm ra màu của nó
+Đã sao chép {x}
+Không đọc được ảnh đó
+Ảnh của bạn
+Xen kẽ
+Khoảng
+Bắt đầu
+Chốt mũi — hoàn thiện mép để mũi không bị tuột
+Màu tương phản
+Mũi bính
+Khoảng trống bính — khe dưới chuỗi bính
+Lên mũi
+Tiếp tục
+Mũi kép (Mỹ) · treble theo thuật ngữ Anh
+Giảm mũi — làm hàng hẹp lại
+Que đan hai đầu
+Mũi kép đôi (Mỹ)
+Chỉ móc sợi trước
+Chỉ móc sợi sau
+Tiếp theo
+Mũi nửa kép (Mỹ) · half treble theo thuật ngữ Anh
+Tăng mũi — làm hàng rộng ra
+Mũi lên
+Đan chung hai mũi — mũi giảm nghiêng phải
+Đan vào sợi trước và sau của cùng một mũi — mũi tăng
+Que trái
+Khoen đánh dấu
+Tạo một mũi — nhấc sợi ngang giữa hai mũi và đan
+Tạo một mũi nghiêng trái
+Tạo một mũi nghiêng phải
+Màu chính
+Vòng tròn ma thuật — khởi đầu điều chỉnh được để móc vòng
+Mũi xuống
+Đan xuống chung hai mũi — mũi giảm
+Đặt khoen đánh dấu
+Chuyển mũi trượt qua
+Còn lại
+Vòng
+Que phải
+Mặt phải — mặt nhìn thấy
+Mũi đơn (Mỹ) · double crochet theo thuật ngữ Anh
+Móc chụm hai mũi đơn — mũi giảm
+Trượt
+Mũi trượt
+Chuyển khoen đánh dấu
+Khoảng trống
+Trượt, trượt, đan — mũi giảm nghiêng trái
+Mũi
+Mũi jersey — đan lên ở hàng mặt phải, đan xuống ở hàng mặt trái
+Qua sợi sau
+Chung
+Mũi treble (Mỹ) · double treble theo thuật ngữ Anh
+Mặt trái — mặt trong
+Len ở phía sau
+Len ở phía trước
+Vòng len
+Mũi giảm ẩn — qua sợi trước, gọn gàng cho amigurumi
+Mũi kép nổi trước
+Mũi kép nổi sau
+Mũi puff — nhiều vòng lỏng kéo qua cùng lúc
+Mũi bobble — nhiều mũi chưa hoàn thành khép lại cùng nhau
+Picot — vòng bính nhỏ trang trí
+Mũi xoắn — mũi bắt chéo nhau bằng que xoắn
+Xoắn 4 trước — giữ 2 mũi phía trước
+Xoắn 4 sau — giữ 2 mũi phía sau
+Quấn và quay — cho hàng ngắn
+Mật độ — số mũi và hàng trên 10 cm / 4 in
+Công việc đan móc của bạn, qua những con số
+Lịch sử đan móc, chuỗi ngày và sao lưu một chạm
+7 ngày qua
+30 ngày qua
+12 tháng qua
+Theo tháng
+Toàn thời gian
+Tuần
+Tháng
+Năm
+Thời gian đã dùng
+Thời gian theo dự án
+hàng đã đếm
+ngày hoạt động
+chuỗi hiện tại
+chuỗi dài nhất
+dự án đã xong
+mỗi dự án hoàn thành
+Hoạt động trong {a} tuần qua
+{x}: {a} hàng
+{x}: {a} phút
+{x}: {a} giờ {b} phút
+{a} giờ {b} phút
+{a} phút
+{a} giờ {b} phút · {c} hàng
+{a} phút · {b} hàng
+{a} ngày
+{a} tháng
+ngày
+ngày
+hàng
+len
+bộ đếm
+lời nhắc
+đan móc
+đã xong
+Giao diện
+Chủ đề
+Sáng
+Tối
+Hệ thống
+Ngôn ngữ
+Tự động (ngôn ngữ thiết bị)
+Bản dịch còn mới — hãy báo cho chúng tôi nếu có chỗ nào đọc kỳ lạ.
+Rung
+Rung mỗi hàng, mạnh hơn khi có lời nhắc
+Giữ màn hình sáng
+Khi đang mở một dự án
+Hệ Anh-Mỹ (yd, in)
+Hệ mét (m, cm)
+Cho chiều dài len và công cụ
+Dữ liệu của bạn
+Mọi thứ được lưu riêng tư trên thiết bị này. Hãy sao lưu trước khi đổi điện thoại.
+Xuất bản sao lưu
+{a} dự án, kèm ảnh và chart, trong một tệp
+{a} dự án, kèm ảnh và chart, trong một tệp · Pro
+Đang chuẩn bị bản sao lưu…
+Đã lưu bản sao lưu vào thư mục tải xuống
+Không thể tạo bản sao lưu
+Khôi phục từ bản sao lưu
+Thêm dự án từ tệp sao lưu Loopkeeper
+Khôi phục {a} dự án?
+Khôi phục {a} dự án?
+Chúng sẽ được thêm cạnh các dự án hiện tại của bạn.
+Đã khôi phục bản sao lưu
+Tệp đó không phải bản sao lưu Loopkeeper
+Tệp đó quá lớn để là bản sao lưu Loopkeeper
+Xóa dự án mẫu
+Xóa dự án mẫu?
+Chỉ dự án mẫu bị xóa. Dự án của bạn vẫn còn.
+{a} mẫu cần dọn
+Đã xóa mẫu
+Hiện lại màn hình chào mừng
+Giới thiệu
+Thực hiện bởi Ravenmoor Labs
+Chính sách quyền riêng tư
+Quyền riêng tư
+Điều khoản
+Liên hệ
+Không thể lưu
+Loopkeeper Pro
+Bạn đang dùng Loopkeeper Pro
+Nâng cấp lên Loopkeeper Pro
+Dùng thử Loopkeeper Pro miễn phí {a} ngày
+Không giới hạn dự án, trình đọc chart, kho len và hơn thế
+Không giới hạn dự án, trình đọc chart, kho len và hơn thế nữa
+Có chỗ cho mọi dự án
+Không giới hạn dự án
+Không giới hạn bộ đếm & lời nhắc
+Mở chart PDF với thước đánh dấu hàng và ghi chú
+Lặp, bộ đếm liên kết và nhắc hàng cho chart phức tạp
+Kho len & công cụ
+Thống kê đầy đủ & sao lưu
+Chọn gói
+Hằng năm
+Hằng tháng
+Trọn đời
+Tiết kiệm nhất
+Trả một lần, dùng mãi mãi
+Hủy bất cứ lúc nào
+/ tháng
+/ năm
+{price} / tháng
+Bắt đầu dùng thử miễn phí {a} ngày
+Đăng ký hằng tháng
+Miễn phí {a} ngày, sau đó {price} mỗi năm. Hủy bất cứ lúc nào trong Google Play trước khi hết thời gian dùng thử, bạn sẽ không bị tính phí.
+{price} mỗi tháng. Tự động gia hạn cho đến khi bạn hủy trong Google Play.
+Khôi phục giao dịch mua
+Quản lý gói đăng ký
+Mua hàng hoạt động trong phiên bản Google Play của Loopkeeper
+Mở phiên bản Google Play để khôi phục giao dịch mua
+Giao dịch chưa thành công. Vui lòng thử lại.
+Chào mừng đến với Loopkeeper Pro!
+Gói miễn phí gồm {a} dự án. Nâng cấp Pro để không giới hạn dự án.
+Gói miễn phí gồm {a} bộ đếm thêm cho mỗi dự án.
+Gói miễn phí gồm {a} lời nhắc cho mỗi dự án.
+Sao lưu là một phần của Loopkeeper Pro.
+Tính năng này là một phần của Loopkeeper Pro.
+Chế độ xem trước (để thử nghiệm)
+Đang bật chế độ xem trước để thử nghiệm.
+Đang nghe…
+Micrô tắt
+Đã xảy ra lỗi
+Thử lại
+Không tìm thấy trang
+Đang đếm
+Trình duyệt này không có bộ nhớ, nên thay đổi sẽ không được giữ lại.
+{a} dự án, kèm ảnh và chart, trong một tệp
+Đan {a}%
+Móc {a}%
+{x} · {y}
+Xong {x}
+Theo nhãn, vd. {a}
+vd. {a}% len lông cừu
+vd. Tăng {a} mũi
+vd. Gỉ sắt, {a}
+{x} ✓
+Giữ riêng các cuộn cho một dự án để biết len nào thật sự còn trống
+Số mũi theo kích thước
+Số mũi bạn cần
+Đang làm
+Chính
+Hoàn tác
+một lần
+ở hàng {a}
+cuộn còn trống
+−{a} hàng
+· {a} phút
+· {a} giờ {b} phút
++ Hàng
+chăn
+áo cardigan
+mũ
+thú bông
+quà tặng
+Hàng
+/ {a} · còn {b}
+Chúc ngủ ngon
+Áo cardigan vặn thừng
+Chăn granny square
+Mũ len gân
+Thỏ amigurumi
+Granny square cổ điển
+Áo cardigan vặn thừng dáng rộng
+Dự án mẫu. Bắt chéo thừng mỗi 8 hàng.\nThêm 2 cm vào tay áo.
+Dự án mẫu. Đổi màu mỗi 4 hàng.\nNối các ô bằng mũi trượt.
+Dự án mẫu. Gân 2x2 trong 12 cm, sau đó mũi jersey.
+Dự án mẫu. Móc vòng liên tục. Đánh dấu mũi đầu tiên.
+Len pha, độ dày aran, 9 cuộn
+Acrylic dày, 6 màu
+Merino DK, 1 cuộn
+Cotton 4 sợi, trắng và hồng
+Sọc màu
+Các ô đã nối
+Mẫu gân (2x2)
+Tai đã làm
+Tay đã làm
+Đổi màu
+Vòng giảm đỉnh mũ
+Tăng đều 6 mũi
+Quế
+Denim
+Xám nhạt
+Trắng tuyết
+Hồng cổ
+Sung
+100% acrylic
+100% len merino
+100% cotton
+Acrylic và len lông cừu
+Giỏ cạnh ghế sofa
+Ngăn kéo 2
+Còn dư từ áo cardigan.
+Chunky
+Merino DK
+Cotton 4 sợi
+Super Bulky
+Len chưa đặt tên
+Từng hàng, từng mũi, từng cuộn len — mọi dự án đan và móc của bạn ở một nơi, không tài khoản, không quảng cáo.
+Lập kế hoạch dự án
+Làm gì, lên bao nhiêu mũi, dài bao nhiêu
+Bạn đang làm gì?
+Bông tắm
+Miếng rửa chén
+Lót ly
+Vỏ gối tựa
+Khăn quàng
+Khăn choàng
+Chăn em bé
+Chăn
+Kích thước tùy chỉnh
+Chiều rộng (cm)
+Chiều rộng (in)
+Chiều dài (cm)
+Chiều dài (in)
+Mũi
+Tôi biết mật độ của mình
+Mũi garter (đan lên mọi hàng)
+Mũi jersey (một hàng lên, một hàng xuống)
+Mũi đơn
+Mũi kép
+mũi để bắt đầu
+len
+Lên {a} mũi.
+Móc {a} mũi bính, rồi móc vào mũi bính thứ 2 tính từ kim.
+Tiếp tục khoảng {a} hàng.
+Sẽ dài bao nhiêu?
+Số hàng đã làm
+{a} hàng ≈ {b} cm
+{a} hàng ≈ {b} in
+Đây là ước tính cho người đan trung bình. Hãy đan một mẫu thử nhỏ và nhập mật độ của bạn để có con số chính xác.
+Bắt đầu dự án này
+Mới so với tuần trước
+Không kết nối được Google Play. Hãy đóng Loopkeeper, mở lại và thử thêm lần nữa.
+{price} một lần. Không đăng ký — Pro là của bạn mãi mãi.
+Gói năm · đang hoạt động
+Gói tháng · đang hoạt động
+Gói trọn đời · đang hoạt động
+Thay đổi hoặc hủy trong Google Play
+Bắt đầu điều gì đó mới
+Tạo một dự án để đếm hàng, bấm giờ các phiên làm và giữ ảnh cùng ghi chú bên nhau.
+Đếm một hàng hoặc bật hẹn giờ để điền biểu đồ này
+Xây dựng kho len của bạn
+Lưu từng cuộn len với màu, độ dày, mẻ nhuộm và chiều dài — và xem len nào còn trống cho dự án tiếp theo.
+{x} so với tuần trước
+{a} hàng
+Quá hạn {a} ngày
+Quá hạn 1 ngày
+Mở {x}
+Hạn
+Đổi ảnh
+Không tải được màn hình này. Dự án của bạn vẫn an toàn.
+Về trang chủ
+Nhập cả hai số mũi.
+Hai số bằng nhau — không cần thay đổi gì.
+Như vậy là hơn gấp đôi. Hãy chia ra hai hàng.
+Bạn chỉ có thể giảm tối đa một nửa số mũi trong một hàng.
+Không phải ảnh
+Quá lớn
+Dự án chưa đặt tên
+Xác nhận
+Hộp thoại
+Đặt “{x}”
+Xóa “{x}”?
+Đã lưu bộ đếm
+Đã thêm lời nhắc
+Đã lưu lời nhắc
+Mua quyền dùng trọn đời
+Đã khôi phục Pro
+Không tìm thấy giao dịch mua trước đó trên tài khoản Google này
+Trang chart
+Đang dùng hết
+Đã giữ riêng — nhiều hơn số bạn có trong kho
+Đã lưu len
+Chưa có hoạt động nào trong khoảng thời gian này.
+Điền mẫu thử để xem kết quả.
+Điền cả ba số.
+Điền cả ba chiều dài.
+Đã sao chép
+vd. 2
+{a} đã có trên điện thoại này sẽ được thay bằng phiên bản sao lưu.
+Xóa ghi chú
+Hàng {x}
+Dùng thử miễn phí 7 ngày
+Hôm qua
+{a}%
+Thử một dự án mẫu
+Chào bạn, mình là bạn đồng hành đan móc của bạn!
+Để mình dẫn bạn đi một vòng Loopkeeper. Chỉ mất vài giây thôi.
+Bắt đầu một dự án
+Tạo một dự án cho mỗi sản phẩm bạn đang làm. Số hàng, thời gian, ảnh và ghi chú sẽ ở cùng nhau.
+Chỉ xem thử thôi?
+Mở một dự án mẫu có sẵn và thử mọi thứ trước khi bắt đầu dự án của riêng bạn.
+Tuần của bạn trong nháy mắt
+Số hàng, thời gian đan móc và chuỗi ngày cập nhật khi bạn làm.
+Mọi thứ ở một nơi
+Dự án, kho len, công cụ tính tiện lợi và thống kê ở dưới đây.
+Ngôn ngữ, chủ đề, rung và sao lưu nằm ở đây. Bạn cũng có thể xem lại phần hướng dẫn này từ Cài đặt.
+Đếm một hàng
+Chạm <b>+ Hàng</b> mỗi khi bạn xong một hàng. Vòng tròn đầy dần khi bạn gần tới mục tiêu.
+Lỡ tay?
+<b>Hoàn tác</b> đưa mọi thứ về đúng như cũ, cả bộ đếm và lời nhắc.
+Bấm giờ các phiên làm
+Bật hẹn giờ khi làm để biết mỗi dự án mất bao lâu.
+Chế độ tập trung
+Bộ đếm to và đơn giản. Cả màn hình thành một nút bấm, tiện khi tay đang cầm len.
+Đếm bằng giọng nói
+Chạm micrô và Loopkeeper đếm hàng bằng giọng của bạn, để tay bạn vẫn ở trên len.
+Lời nhắc chart
+Thêm lời nhắc như “giảm mũi mỗi 6 hàng” và bộ đếm thêm cho phần lặp.
+Xem lại hướng dẫn
+Móc {a} mũi bính, rồi móc vào mũi bính thứ 3 tính từ kim.
+Mũi đơn (Mỹ) · double crochet (Anh)
+Mũi kép (Mỹ) · treble (Anh)
+Miễn phí 7 ngày cho người đăng ký mới, sau đó {price} mỗi năm. Tự động gia hạn mỗi năm cho đến khi bạn hủy trong Google Play. Hủy trước khi hết thời gian dùng thử để không bị tính phí.
+Không có Pro, bạn vẫn dùng được tối đa 3 dự án, 1 chart PDF và 5 loại len, cùng bộ đếm hàng, hẹn giờ và công cụ cơ bản.
+Không giới hạn chart PDF
+Thêm mọi chart bạn có và ghim chú giải ký hiệu khi làm
+Kho len đầy đủ & mọi công cụ tính
+Theo dõi từng cuộn len, cùng công cụ mật độ, tăng/giảm mũi, thay thế len và bảng màu
+Bạn cũng có thể vuốt trái hoặc phải để chuyển mục.
+Ước tính từ {a} mũi và {b} hàng trên 10 cm, khoảng {c} cm len mỗi mũi, cộng thêm 10%.
+Ước tính từ {a} mũi và {b} hàng trên 4 in, khoảng {c} in len mỗi mũi, cộng thêm 10%.
+Chia sẻ thẻ dự án
+Xong rồi! Giỏi lắm
+Cập nhật kho len với lượng len dự án này đã dùng:
+Cập nhật kho len
+Đã cập nhật kho: 1 loại len
+Đã cập nhật kho: {a} loại len
+Đang chuẩn bị thẻ…
+Đã lưu thẻ vào thư mục tải xuống
+Làm với Loopkeeper
+thời gian đan móc
+Thêm chart dạng chữ
+Dán văn bản và đánh dấu từng bước khi làm.
+Xong mọi bước!
+Bước {a} / {b}
+Sửa chart dạng chữ
+Chart dạng chữ
+Dán văn bản chart. Mỗi dòng thành một bước bạn có thể đánh dấu.
+Tên chart
+Row 1: ch 21, sc in 2nd ch from hook…
+Lấy văn bản từ PDF của tôi
+Đang đọc PDF…
+Không tìm thấy chữ trong PDF này. Có thể là bản quét; hãy thử gõ hoặc dán văn bản.
+Chọn PDF
+Hãy dán hoặc gõ chart trước
+Mỗi bước cũng thêm một hàng vào bộ đếm
+Bước trước
+Xong bước
+Sửa văn bản
+Làm lại từ bước 1
+Làm lại từ đầu?
+Mọi bước sẽ bị bỏ đánh dấu. Bộ đếm hàng vẫn giữ nguyên.
+Làm lại
+Gỡ chart dạng chữ
+Văn bản và tiến độ của bạn sẽ bị xóa.
+Thêm liên kết chart
+Lưu trang web hoặc video chart để mở từ đây.
+Tên (không bắt buộc)
+Lưu liên kết
+Nhập địa chỉ web, như ravelry.com/patterns/…
+Đã lưu liên kết
+Liên kết chart
+Thêm vào Loopkeeper
+Thêm vào dự án nào?
+Chart PDF
+Chart ảnh
+{a} tệp
+Giữ một bản sao ở nơi an toàn, như Google Drive, để khôi phục trên điện thoại mới.
+Gửi đến Google Drive hoặc ứng dụng khác
+Chọn Drive, email hoặc một cuộc trò chuyện trong menu chia sẻ
+Lưu vào điện thoại này
+Lưu vào thư mục Tải xuống
+Sao lưu gần nhất: {x}
+Sao lưu dự án của bạn
+Bản sao lưu gần nhất đã hơn 2 tuần.
+Giữ một bản sao trong Google Drive phòng khi bạn mất hoặc đổi điện thoại.
+Sao lưu
+Nhắc tôi sau
+Thước cột: bật
+Thước cột: tắt
+Kéo thước cột đến mũi bạn đang làm
+Đã ẩn thước cột
+Lọc theo thẻ
+Hướng dẫn mũi
+Kiến thức cơ bản từng bước cho đan và móc, kèm video
+Xem video
+hướng dẫn đan len
+hướng dẫn móc len
+Lên mũi kiểu đuôi dài
+Mũi lên (k)
+Mũi xuống (p)
+Đan chung hai mũi (k2tog)
+Trượt, trượt, đan (ssk)
+Vòng len (yo)
+Chốt mũi
+Nút thắt trượt
+Mũi bính (ch)
+Mũi trượt (sl st)
+Mũi đơn (sc)
+Mũi nửa kép (hdc)
+Mũi kép (dc)
+Vòng tròn ma thuật
+Mũi đơn giảm (sc2tog)
+Tạo nút thắt trượt trên que, chừa đuôi dài khoảng 3 lần chiều rộng sản phẩm.
+Giữ đuôi len trên ngón cái và sợi len làm việc trên ngón trỏ.
+Luồn que lên qua vòng ở ngón cái, bắt sợi len từ ngón trỏ và kéo qua.
+Thả vòng ngón cái và siết nhẹ. Lặp lại cho mỗi mũi.
+Để len phía sau, luồn que phải từ trước ra sau vào mũi đầu tiên.
+Quấn len quanh que phải ngược chiều kim đồng hồ.
+Kéo vòng mới qua và tuột mũi cũ khỏi que trái.
+Để len phía trước, luồn que phải từ sau ra trước vào mũi đầu tiên.
+Đẩy vòng mới ra phía sau và tuột mũi cũ khỏi que trái.
+Luồn que phải theo kiểu mũi lên vào hai mũi kế tiếp cùng lúc.
+Đan chúng chung thành một mũi. Mũi giảm này nghiêng sang phải.
+Trượt lần lượt hai mũi theo kiểu mũi lên sang que phải.
+Luồn que trái vào phía trước cả hai mũi và đan chung. Mũi giảm này nghiêng sang trái.
+Đưa len ra phía trước giữa hai que.
+Đan mũi kế tiếp. Len vắt qua que tạo một mũi mới với một lỗ nhỏ.
+Đan hai mũi.
+Nhấc mũi thứ nhất qua mũi thứ hai và ra khỏi que.
+Đan thêm một mũi và lặp lại. Cuối cùng, cắt len và kéo qua mũi cuối.
+Tạo một vòng để đuôi len bắt chéo qua sợi len làm việc.
+Dùng kim móc kéo sợi len làm việc qua vòng và siết lại.
+Với một vòng trên kim, vắt len qua kim.
+Kéo qua vòng trên kim. Đó là một mũi bính.
+Luồn kim vào mũi.
+Vắt len và kéo qua mũi và vòng trên kim cùng một lúc.
+Luồn kim vào mũi, vắt len và kéo lên một vòng (2 vòng trên kim).
+Vắt len và kéo qua cả hai vòng.
+Vắt len, luồn kim vào mũi, vắt len và kéo lên một vòng (3 vòng trên kim).
+Vắt len và kéo qua cả 3 vòng.
+Vắt len và kéo qua 2 vòng.
+Vắt len và kéo qua 2 vòng cuối.
+Quấn len hai vòng quanh hai ngón tay để tạo vòng.
+Luồn kim dưới vòng, kéo lên một vòng và móc 1 mũi bính.
+Móc các mũi vào vòng, rồi kéo đuôi len để khép lại.
+Luồn kim vào mũi kế tiếp và kéo lên một vòng.
+Luồn kim vào mũi tiếp theo và kéo lên thêm một vòng (3 vòng trên kim).
+Vuốt giữa các mục
+Sáng hoặc tối
+Chọn giao diện sáng hoặc tối, hoặc theo cài đặt của điện thoại.
+Giữ bản sao lưu
+Gửi bản sao dự án lên Google Drive chỉ với một chạm.
+Đếm bằng điều khiển
+Bút lật trang Bluetooth hoặc điều khiển chụp ảnh cũng đếm hàng được: nút tiến thêm một hàng, nút lùi hoàn tác.
+Chia sẻ và hoàn thành
+Từ menu này, đánh dấu dự án đã xong, cập nhật kho len và chia sẻ thẻ dự án.
+Chart dạng chữ
+Dán một chart dạng chữ và đánh dấu từng bước. Bộ đếm hàng có thể chạy theo.
+Liên kết chart
+Lưu trang web và video bạn làm theo. Bạn cũng có thể chia sẻ liên kết hoặc PDF vào Loopkeeper từ bất kỳ ứng dụng nào.
+Chart PDF và ảnh
+Trong trình đọc chart, thước đánh dấu chạy theo hàng của bạn. Bật thước cột trong menu ⋯ cho chart ký hiệu.
+Quên cách làm một mũi? Hướng dẫn từng bước kèm video cho từng mũi.
+Chạm vào một thẻ để chỉ xem các dự án đó.
+Mới trong Loopkeeper
+Đây là những điểm mới kể từ lần cuối bạn ghé.
+Đếm bằng nút âm lượng
+Tăng âm lượng thêm một hàng, giảm âm lượng hoàn tác, khi đang đếm
+Bộ đếm hàng trong thông báo
+Thêm hàng từ thông báo và màn hình khóa
+Tiện ích màn hình chính: chạm và giữ màn hình chính, chọn Tiện ích và thêm Loopkeeper.
+Cho phép thông báo của Loopkeeper trong cài đặt điện thoại
+Mở Loopkeeper để bắt đầu đếm
+Bộ đếm hàng
+Tiện ích và thông báo
+Thêm tiện ích Loopkeeper vào màn hình chính, hoặc bật bộ đếm hàng trong thông báo ở Cài đặt.
+Nhấn tăng âm lượng để thêm một hàng và giảm âm lượng để hoàn tác, không cần nhìn màn hình.
+giấu đầu len
+tính từ kim
+đến hết
+kiểu mũi lên
+kiểu mũi xuống
+hết hàng
+hết vòng
+quay
+lần
+mỗi
+kế tiếp
+nối
+mỗi
+và
+tất cả
+vòng
+mũi
+làm
+đầu tiên
+cuối cùng
+cùng
+cho đến khi
+còn lại
+vào
+vào
+từ
+với
+thêm
+Cắt len và chốt
+đến
+Dịch chart
+Đọc chart tiếng Anh bằng ngôn ngữ của bạn
+Dán một chart viết bằng tiếng Anh. Các chữ viết tắt như k2tog, yo hoặc sc và từ thông dụng được chuyển sang ngôn ngữ của bạn, từng dòng một.
+Làm theo từng bước
+Chart từ ngôn ngữ khác, chart ký hiệu và ảnh không dịch được. Luôn kiểm tra số mũi với bản gốc.
+Hiện bằng ngôn ngữ của tôi
+Đang hiện chart bằng ngôn ngữ của bạn
+Đang hiện chart gốc
+Với tốc độ của bạn, bạn sẽ xong khoảng {x}.
+Để xong trước {x}: khoảng {a} hàng mỗi ngày.
+Năm {a} của bạn với len
+Một năm của vòng len, hàng đan và những buổi tối ấm áp.
+hàng trong năm nay
+giờ đan móc
+ngày có len trong tay
+Chuỗi dài nhất: {a} ngày
+dự án đã bắt đầu
+Dự án yêu thích của bạn
+{a} hàng trong năm nay
+Tháng bận rộn nhất
+Đan hay móc?
+Chia sẻ năm của tôi
+Năm nay bạn chưa đan móc đủ. Hãy đếm vài hàng rồi quay lại nhé!
+Năm của bạn qua số hàng, số giờ và dự án, sẵn sàng để chia sẻ
+Xem năm của bạn và chia sẻ
+Khi nào sẽ xong?
+Loopkeeper dùng tốc độ của bạn để ước tính ngày hoàn thành, và cho biết mỗi ngày cần bao nhiêu hàng để kịp hạn.
+Đọc chart tiếng Anh bằng ngôn ngữ của bạn. Dán chart vào và mọi chữ viết tắt đều được giải thích.
+Năm của bạn với len
+Xem năm của bạn qua số hàng, số giờ và dự án, rồi chia sẻ.
+Chuyển chữ viết tắt tiếng Anh sang ngôn ngữ của bạn. Dòng gốc vẫn ở bên dưới.
+Ẩn
+Gõ để đếm
+Gõ hai lần lên bàn hoặc lên điện thoại để thêm một hàng
+Gõ nhẹ
+Bình thường
+Gõ mạnh
+Thử nhé: đặt điện thoại xuống và gõ hai lần bên cạnh
+Số lần gõ nghe được: {a}
+Cảm biến chuyển động của điện thoại này không gửi dữ liệu, nên không thể đếm bằng cách gõ.
+Gõ để đếm đang tắt
+Bật tính năng này, đặt điện thoại xuống và gõ hai lần lên bàn để thêm một hàng. Không cần chạm màn hình, không cần nói.
+Len có đủ không?
+Cân cuộn len và xem len hết ở hàng nào
+Cân cuộn len
+Khối lượng cuộn len ({x})
+Ở hàng
+Cân lại sau vài hàng
+Dự án của bạn
+Số hàng của cả dự án
+Cuộn len dự phòng
+Khối lượng một cuộn ({x})
+Chỉ cân cuộn len, không cân phần đã đan. Để sản phẩm nằm cạnh cân để không bị kéo. Càng nhiều hàng giữa hai lần cân, kết quả càng chính xác.
+Cân cuộn len hai lần, cách nhau vài hàng, để xem kết quả.
+Lần cân thứ hai phải nhẹ hơn và ở hàng sau.
+Khoảng {a} {x} len mỗi hàng
+Bạn có đủ len
+Sẽ dư khoảng {a} {x}.
+hàng mà len của bạn hết
+cuộn cần mua thêm
+Bạn cần thêm khoảng {a} {x} len.
+Cân cuộn len hai lần, cách nhau vài hàng. Loopkeeper cho bạn biết len hết ở hàng nào và cần mua bao nhiêu cuộn.
+Đổi cỡ chart
+Viết lại cả chart theo mật độ của bạn
+Mật độ của bạn khác chart? Dán chart vào và mọi số mũi, số hàng sẽ được viết lại theo mật độ của bạn.
+Chart: số hàng trong {a} cm
+Chart: số hàng trong {a} in
+Bạn: số hàng trong {a} cm
+Bạn: số hàng trong {a} in
+Chẵn hoặc lẻ, như chart
+Bội số của phần lặp
+Lặp mũi
+Cộng thêm mũi
+Các số như “88 sts”, “CO 88” và “20 rows” được thay đổi. Số đo, số thứ tự hàng, số nhỏ và số trong hướng dẫn (như k20) giữ nguyên, vì vậy hãy tự kiểm tra phần tạo dáng và lặp mũi.
+Điền cả hai mật độ.
+Đã thay đổi {a} số
+Không tìm thấy số mũi hay số hàng nào để thay đổi.
+Mật độ khác chart? Dán chart vào và mọi số mũi, số hàng được viết lại cho bạn.
+Đếm mà không chạm màn hình
+Gõ hai lần lên bàn, nói “tiếp” hoặc nhấn nút âm lượng. Tay bạn vẫn ở trên len.
+Mọi chart, làm riêng cho bạn
+Đọc chart tiếng Anh bằng ngôn ngữ của bạn, viết lại theo mật độ của bạn và biết len có đủ không.
+Đây là một ví dụ: cân ở hàng 20 và lại ở hàng 60. Loopkeeper tính phần còn lại.
+Mọi số đã thay đổi đều được đánh dấu, kèm số gốc của chart bên cạnh.
+Dán một chart tiếng Anh và đọc nó bằng ngôn ngữ của bạn, từng dòng một.
+Bạn đã sẵn sàng!
+Bạn có thể xem lại phần hướng dẫn này bất cứ lúc nào trong Cài đặt. Chúc bạn đan móc vui vẻ!
+Tiến độ của bạn theo thời gian
+Xem số hàng và thời gian đan móc theo tuần, tháng hoặc năm.
+Đếm rảnh tay
+Gõ hai lần lên bàn, chạm micrô hoặc dùng nút âm lượng. Tay bạn vẫn ở trên len.
+Đây là mọi điều Loopkeeper làm được, trong chưa đầy một phút.
+Số hàng, thời gian, ảnh và ghi chú cho từng sản phẩm
+Số hàng, thời gian đan móc và chuỗi ngày
+Hoặc theo cài đặt của điện thoại
+Trái hoặc phải, ở bất kỳ đâu trong ứng dụng
+Chạm + Hàng sau mỗi hàng. Xem này, mình làm thử một hàng cho bạn.
+Đưa bộ đếm và lời nhắc về đúng như cũ
+“Giảm mũi mỗi 6 hàng” và bộ đếm lặp
+Xem mỗi dự án mất bao lâu
+Cả màn hình thành một nút lớn
+Tay bạn vẫn ở trên len. Chọn cách bạn thích:
+Gõ hai lần lên bàn
+Nói “tiếp” hoặc “lùi”
+Nút âm lượng
+Tăng thêm một hàng, giảm để hoàn tác
+Điều khiển Bluetooth
+Bút lật trang hoặc điều khiển chụp ảnh cũng dùng được
+Đếm từ màn hình chính hoặc màn hình khóa
+Đánh dấu đã xong và cập nhật kho len
+Thẻ dự án
+Chia sẻ một tấm thẻ xinh xắn về sản phẩm của bạn
+Chart của bạn
+Mọi loại chart, luôn đánh dấu chỗ bạn đang làm.
+Đánh dấu từng bước khi làm
+Chữ viết tắt tiếng Anh bằng ngôn ngữ của bạn
+Thước đánh dấu chạy theo hàng của bạn
+Lưu trang web và video, hoặc chia sẻ từ bất kỳ ứng dụng nào
+Mọi cuộn len bạn có, cùng lượng còn lại
+Duy trì đều đặn, vài hàng mỗi ngày
+25 ngôn ngữ
+Đổi bất cứ lúc nào trong Cài đặt
+Riêng tư
+Mọi thứ ở lại trên điện thoại của bạn
+Chart từ ảnh
+Biến bất kỳ bức ảnh nào thành chart mũi
+Tạo chart amigurumi
+Chart từng vòng cho quả bóng, hình tròn và ống
+Sổ số đo
+Số đo của những người thân yêu, cùng bảng cỡ
+Chiều rộng tính bằng mũi:
+Số màu:
+Thêu chữ thập
+{a} mũi
+Rộng {a} mũi × {b} hàng
+Lưu chart
+Thêm vào dự án
+Hàng 1 ở dưới cùng. Đọc chart đan từ phải sang trái ở hàng mặt phải. Ảnh đơn giản với hình rõ nét cho kết quả tốt nhất.
+Đang chuẩn bị chart…
+Không đọc được ảnh đó
+Quả bóng
+Hình tròn phẳng
+Ống
+Đường kính ({x})
+Chiều dài ({x})
+Mật độ mũi đơn của bạn (tốt nhất là một mẫu thử nhỏ móc vòng):
+{a} vòng, tối đa {b} mũi
+Điền kích thước và mật độ của bạn.
+sc = mũi đơn, inc = 2 mũi đơn vào cùng một mũi, dec = móc chụm 2 mũi đơn. Móc xoắn ốc không nối vòng; khoen đánh dấu sẽ giúp ích.
+Thêm một người
+Sửa số đo
+Số đo
+Ai đó
+Vòng đầu
+Vòng đầu ({x})
+Vòng cổ
+Vòng cổ ({x})
+Vòng ngực
+Vòng ngực ({x})
+Vòng eo
+Vòng eo ({x})
+Vòng hông
+Vòng hông ({x})
+Dài tay
+Dài tay ({x})
+Bàn tay
+Bàn tay ({x})
+Dài bàn chân
+Dài bàn chân ({x})
+Chiều cao ({x})
+Cỡ giày
+Cỡ giày (EU)
+Lưu số đo đầu, ngực và bàn chân của những người bạn đan tặng. Không còn phải đoán khi làm quà.
+Bảng cỡ
+Mũ
+Áo len
+Tất
+Cỡ
+Nữ ({x})
+Nam ({x})
+Trẻ sinh non
+Sơ sinh
+Em bé 3–6 tháng
+Em bé 6–12 tháng
+Trẻ tập đi
+Trẻ em
+Thiếu niên
+Nữ
+Nam
+Làm mũ nhỏ hơn vòng đầu 2,5–5 cm (1–2 in) để mũ ôm vừa vặn.
+Số đo vòng ngực cơ thể. Cộng thêm độ rộng: khoảng 5–10 cm (2–4 in) cho dáng cổ điển, nhiều hơn cho dáng rộng.
+Đan tất có chu vi nhỏ hơn bàn chân khoảng 10% để tất không bị tuột.
+Video tiến độ
+Biến ảnh của bạn thành video ngắn hoặc ảnh ghép để chia sẻ
+Lưu video
+Lưu ảnh ghép
+Đang ghi video…
+Không tạo được video. Hãy thử ảnh ghép.
+Đã lưu vào thư mục tải xuống
+Đặt mục tiêu mỗi ngày
+Vài hàng mỗi ngày cộng lại thành nhiều. Nhận huy hiệu khi bạn tiến bộ.
+Đặt mục tiêu
+Mục tiêu hôm nay
+Đã đạt mục tiêu hôm nay!
+{a} / {b} hàng
+{a} hàng hôm nay
+Mục tiêu mỗi ngày
+Bạn muốn đan hoặc móc bao nhiêu hàng mỗi ngày?
+Tắt
+Hoặc tự nhập
+Nhắc nhở mỗi ngày
+Một lời nhắc nhẹ nhàng để cầm len lên
+Giờ nhắc
+Đến giờ đan móc rồi? 🧶
+Vài hàng hôm nay giúp giữ chuỗi ngày của bạn.
+Cho phép thông báo trong cài đặt điện thoại để nhận lời nhắc
+Cập nhật Loopkeeper từ Google Play để nhận lời nhắc
+Mục tiêu và nhắc nhở mỗi ngày
+Số hàng mỗi ngày và một lời nhắc nhẹ nhàng
+Huy hiệu
+Các cột mốc bạn đã đạt và điều tiếp theo
+Đã nhận {a} / {b}
+Huy hiệu mới!
+Hàng đầu tiên
+Đếm hàng đầu tiên
+Khởi động
+Chạy hàng
+Huyền thoại hàng
+Đếm {a} hàng
+Lần đầu hoàn thành
+Hoàn thành một dự án
+Người làm
+Bậc thầy làm
+Hoàn thành {a} dự án
+Thời gian đáng giá
+Tận tâm
+Đan móc trong {a} giờ
+Đang hăng say
+Không thể ngăn cản
+Đan móc {a} ngày liên tiếp
+Người đạt mục tiêu
+Người phá mục tiêu
+Đạt mục tiêu mỗi ngày
+Đạt mục tiêu mỗi ngày {a} lần
+Khoe thành quả
+Thêm ảnh vào một dự án
+Đúng bài bản
+Thêm chart vào một dự án
+Nhà sưu tầm len
+Thêm {a} loại len vào kho
+Chiều cao
+Dịch chart tiếng Anh, đổi cỡ theo mật độ của bạn, biến ảnh thành chart và tạo chart amigurumi trong vài giây.
+Giữ nhịp đan móc
+Đặt mục tiêu mỗi ngày, nhận huy hiệu, nhận lời nhắc nhẹ nhàng và biến ảnh tiến độ thành video.
+Chart miễn phí
+Chart dễ để bắt đầu hôm nay
+Chart dễ để bắt đầu hôm nay. Mỗi chart thành một dự án bạn có thể làm theo từng bước.
+Xem chart miễn phí
+Người mới bắt đầu
+Dễ
+Chart miễn phí từ Loopkeeper. Làm, tặng, hay bán sản phẩm bạn làm ra đều được.
+Đã tạo dự án. Chúc bạn làm vui!
+Khoảng {a} × {b} cm
+Vừa vòng đầu 54–58 cm
+Chu vi khoảng {a} cm, cao {b} cm
+Đường kính khoảng {a} cm
+Khăn quàng mũi garter
+Chỉ có mũi lên. Dự án đầu tiên hoàn hảo.
+Khăn lau mũi gạo
+Bề mặt mềm, gồ ghề tạo bởi mũi lên và mũi xuống.
+Mũ len gân
+Đan vòng với phần đỉnh đơn giản.
+Khăn ống len dày
+Khăn ống ấm áp, làm nhanh với len dày.
+Granny square cổ điển
+Làm một ô để lót ly hoặc nhiều ô cho một tấm chăn.
+Khăn lau mũi đơn
+Chỉ có các hàng mũi đơn, không gì khác.
+Băng đô xoắn giữ ấm tai
+Băng đô gân có chỗ xoắn phía trước.
+Bóng amigurumi
+Quả bóng nhồi bông móc xoắn ốc. Tuyệt vời cho đồ chơi.
+Quét nhãn
+Chụp ảnh nhãn len và chúng tôi sẽ điền thông tin
+Đang đọc nhãn…
+Đã điền từ nhãn. Hãy kiểm tra thông tin trước khi lưu.
+Không đọc được nhãn. Hãy thử ảnh rõ hơn trong ánh sáng tốt.
+Cập nhật Loopkeeper từ Google Play để quét nhãn
+Xong, bước tiếp theo
+Lên {a} mũi bằng cách lên mũi kiểu đuôi dài.
+Hàng 1: đan lên hết hàng ({a} mũi).
+Lặp lại Hàng 1 cho đến khi khăn dài khoảng {a} cm.
+Chốt tất cả mũi kiểu mũi lên, thật lỏng tay.
+Giấu đầu len. Thêm tua rua ở hai đầu nếu thích.
+Lên {a} mũi.
+Hàng 1: *1 mũi lên, 1 mũi xuống* lặp đến mũi cuối, 1 mũi lên.
+Lặp lại Hàng 1 cho đến khi khăn cao khoảng {a} cm.
+Chốt mũi theo mẫu và giấu đầu len.
+Lên {a} mũi trên que vòng {b} cm. Đặt khoen đánh dấu và nối vòng, không để xoắn.
+Vòng 1: *2 mũi lên, 2 mũi xuống* hết vòng. Lặp lại vòng này cho đến khi vành mũ dài {a} cm.
+Đan lên mọi vòng cho đến khi mũ dài {a} cm tính từ mép lên mũi.
+Vòng đỉnh {a}: *{b} mũi lên, k2tog* hết vòng ({c} mũi). Đan lên vòng tiếp theo.
+Vòng đỉnh {a}: *{b} mũi lên, k2tog* hết vòng ({c} mũi).
+Vòng đỉnh {a}: k2tog hết vòng ({b} mũi). Chuyển sang que hai đầu khi mũi bị chật.
+Cắt len, luồn qua {a} mũi còn lại, kéo chặt và giấu đầu len.
+Vòng 1: *2 mũi lên, 2 mũi xuống* hết vòng. Lặp lại vòng này thêm {a} lần.
+Đan lên mọi vòng cho đến khi khăn ống dài {a} cm.
+Vòng tiếp theo: *2 mũi lên, 2 mũi xuống* hết vòng. Lặp lại vòng này thêm {a} lần.
+Chốt mũi lỏng tay theo mẫu và giấu đầu len.
+Tạo vòng tròn ma thuật.
+Vòng 1: 3 mũi bính (tính là 1 mũi kép), 2 mũi kép vào vòng, *2 mũi bính, 3 mũi kép vào vòng* 3 lần, 2 mũi bính, nối bằng mũi trượt vào đỉnh 3 mũi bính (12 mũi kép).
+Vòng 2: mũi trượt đến khoảng trống góc, (3 mũi bính, 2 mũi kép, 2 mũi bính, 3 mũi kép) vào cùng khoảng trống, *1 mũi bính, (3 mũi kép, 2 mũi bính, 3 mũi kép) vào góc kế tiếp* 3 lần, 1 mũi bính, nối (24 mũi kép).
+Vòng 3: mũi trượt đến khoảng trống góc, (3 mũi bính, 2 mũi kép, 2 mũi bính, 3 mũi kép) vào cùng khoảng trống, *1 mũi bính, 3 mũi kép vào khoảng trống 1 bính kế tiếp, 1 mũi bính, (3 mũi kép, 2 mũi bính, 3 mũi kép) vào góc kế tiếp* 3 lần, 1 mũi bính, 3 mũi kép vào khoảng trống 1 bính kế tiếp, 1 mũi bính, nối (36 mũi kép).
+Vòng 4: làm như Vòng 3, với 3 mũi kép vào mỗi khoảng trống 1 bính dọc các cạnh (48 mũi kép).
+Vòng {a}: làm như Vòng 4 ({b} mũi kép).
+Cắt len, chốt và giấu đầu len.
+Móc {a} mũi bính.
+Hàng 1: mũi đơn vào mũi bính thứ 2 tính từ kim và vào mỗi mũi bính đến hết hàng ({a} mũi đơn).
+Hàng 2: 1 mũi bính, quay, mũi đơn vào mỗi mũi đến hết hàng ({a} mũi đơn).
+Lặp lại Hàng 2 cho đến khi khăn cao khoảng {a} cm.
+Viền: 1 mũi bính, móc mũi đơn đều quanh khăn với 3 mũi đơn ở mỗi góc. Nối bằng mũi trượt.
+Hàng 1: mũi nửa kép vào mũi bính thứ 3 tính từ kim và vào mỗi mũi bính đến hết hàng ({a} mũi nửa kép).
+Hàng 2: 2 mũi bính, quay, mũi nửa kép vào sợi sau của mỗi mũi đến hết hàng ({a} mũi nửa kép).
+Lặp lại Hàng 2 cho đến khi băng dài khoảng {a} cm, hoặc ôm vừa quanh đầu.
+Gấp đôi băng theo chiều dọc, rồi lồng hai đầu ngắn vào nhau để tạo chỗ xoắn.
+Khâu hai đầu lại với nhau qua mọi lớp, lộn mặt phải ra và giấu đầu len.
+{a} ngày
+vào vòng tròn ma thuật
+để tạo thành vòng
+vòng tròn ma thuật
+vòng
+Đánh giá Loopkeeper
+Một đánh giá nhanh giúp những người đan móc khác tìm thấy chúng tôi

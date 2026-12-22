@@ -1201,7 +1201,7 @@ export default {
  "Save pages and videos, or share from any app": "Ukládejte stránky a videa nebo sdílejte z libovolné aplikace",
  "Every ball of yarn you own, with what’s left": "Každé klubko, které máte, i kolik zbývá",
  "Keep it going, a few rows a day": "Udržujte ji pár řadami denně",
- "20 languages": "20 jazyků",
+ "25 languages": "25 jazyků",
  "Change it any time in Settings": "Kdykoli ho změníte v Nastavení",
  "Private": "Soukromé",
  "Everything stays on your phone": "Vše zůstává ve vašem telefonu",

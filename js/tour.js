@@ -152,7 +152,7 @@ export async function startGrandTour() {
       list: [['star', 'Badges', 'Milestones you’ve reached and what’s next'], ['calendar', 'Your year in yarn', 'See your year and share it'], ['stash', 'Stash', 'Every ball of yarn you own, with what’s left'], ['scan', 'Scan the label', 'Take a photo of the yarn label and we’ll fill in the details'],
         ['flame', 'Day streak', 'Keep it going, a few rows a day']] },
     { go: '#/settings', chapter: 'Settings', sel: '#replayTour', title: 'You’re all set!', text: 'You can watch this tour again any time from Settings. Happy knitting!',
-      list: [['bell', 'Daily reminder', 'A gentle nudge to pick up your yarn'], ['globe', '20 languages', 'Change it any time in Settings'], ['upload', 'Keep a backup', 'Send a copy of your projects to Google Drive in one tap.'],
+      list: [['bell', 'Daily reminder', 'A gentle nudge to pick up your yarn'], ['globe', '25 languages', 'Change it any time in Settings'], ['upload', 'Keep a backup', 'Send a copy of your projects to Google Drive in one tap.'],
         ['shield', 'Private', 'Everything stays on your phone']] },
   ];
   run('home', document.body, { steps, done: async () => {

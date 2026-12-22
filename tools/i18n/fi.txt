@@ -1200,7 +1200,7 @@ Korostus seuraa kerroksiasi
 Tallenna sivuja ja videoita tai jaa mistä tahansa sovelluksesta
 Jokainen keräsi ja mitä on jäljellä
 Pidä se käynnissä muutamalla kerroksella päivässä
-20 kieltä
+25 kieltä
 Vaihda milloin tahansa Asetuksissa
 Yksityinen
 Kaikki pysyy puhelimessasi
