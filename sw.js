@@ -4,7 +4,7 @@
 //     Yeni sürüm arka planda indirilir, uygulama bir sonraki öne gelişte ona geçer.
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v101';
+const CACHE = 'loopkeeper-v102';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -15,7 +15,8 @@ const CORE = [
   './samples/cardigan-1.jpg', './samples/granny-1.jpg', './samples/bunny-1.jpg',
   './img/photos/empty-projects.jpg', './img/photos/empty-shop.jpg', './img/photos/empty-stash.jpg', './img/photos/tool-convert.jpg', './img/photos/tool-gauge.jpg', './img/photos/tool-glossary.jpg', './img/photos/tool-palette.jpg', './img/photos/tool-planner.jpg', './img/photos/tool-sizes.jpg', './img/photos/tool-spread.jpg', './img/photos/tool-substitute.jpg', './img/photos/tool-terms.jpg', './img/photos/tool-translate.jpg', './img/photos/tool-yarnleft.jpg', './img/photos/tool-resize.jpg', './img/photos/tool-chart.jpg', './img/photos/tool-rounds.jpg', './img/photos/tool-measure.jpg', './img/patterns/scarf.jpg', './img/patterns/seed.jpg', './img/patterns/wash.jpg', './img/patterns/headband.jpg', './img/patterns/cowl.jpg', './img/patterns/beanie.jpg', './img/patterns/granny.jpg', './img/patterns/ball.jpg',
   './img/splash/intro2.mp4', './img/splash/intro2.jpg', './img/splash/intro2-end.jpg',
-  './img/cat/sit.webp', './img/cat/wave.webp', './img/cat/nap.webp'
+  './img/cat/sit.webp', './img/cat/wave.webp', './img/cat/nap.webp',
+  './img/cat/sit.webm', './img/cat/wave.webm', './img/cat/nap.webm'
 ];
 
 self.addEventListener('install', e => {
@@ -69,7 +70,7 @@ self.addEventListener('fetch', e => {
   // Listede olmayan dosyalar (örn. diğer dil dosyaları) ilk kullanımda indirilip bu sürümün önbelleğine eklenir.
   // Video: oynatıcı dosyayı parça parça (Range) ister; önbellekteki dosyadan istenen parçayı ver
   const range = req.headers.get('range');
-  if (range && url.pathname.endsWith('.mp4')) {
+  if (range && /\.(mp4|webm)$/.test(url.pathname)) {
     e.respondWith((async () => {
       const c = await caches.open(CACHE);
       let res = await c.match(req.url);
@@ -82,7 +83,7 @@ self.addEventListener('fetch', e => {
       en = Math.min(en, size - 1);
       if (s >= size || s > en) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
       return new Response(buf.slice(s, en + 1), { status: 206, headers: {
-        'Content-Type': 'video/mp4', 'Content-Range': `bytes ${s}-${en}/${size}`, 'Content-Length': String(en - s + 1), 'Accept-Ranges': 'bytes' } });
+        'Content-Type': url.pathname.endsWith('.webm') ? 'video/webm' : 'video/mp4', 'Content-Range': `bytes ${s}-${en}/${size}`, 'Content-Length': String(en - s + 1), 'Accept-Ranges': 'bytes' } });
     })());
     return;
   }

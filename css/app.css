@@ -263,6 +263,12 @@ input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: de
 .mascot .m-img, .mascot .m-blinkimg { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; max-width: none; transform: translateX(-50%); pointer-events: none;
   filter: drop-shadow(0 1.5px 1.5px rgba(40,20,10,.22)); }
 .mascot .m-awake { animation: m-sway 5s ease-in-out infinite; }
+/* Canlı video: yüklenip oynamaya başlayınca görselin yerini alır */
+.mascot .m-vid { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; transform: translateX(-50%); pointer-events: none; opacity: 0; transition: opacity .25s ease;
+  filter: drop-shadow(0 1.5px 1.5px rgba(40,20,10,.22)); }
+.mascot .live .m-vid { opacity: 1; }
+.mascot .live .m-img, .mascot .live .m-blinkimg { opacity: 0 !important; transition: opacity .25s ease; animation: none; }
+.mascot .live.m-awake, .mascot.m-paw .live.m-awake { animation: none; }
 .mascot .m-blinkimg { opacity: 0; animation: m-blink 5.5s infinite; }
 .mascot.m-paw .m-awake { transform-origin: 40% 100%; animation: m-wave 2.6s ease-in-out infinite; }
 .mascot.hop .m-awake { animation: m-hop .55s cubic-bezier(.3,1.6,.5,1); }
