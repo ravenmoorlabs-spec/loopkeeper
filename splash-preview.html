@@ -2,7 +2,8 @@
 <title>Loopkeeper açılış önizleme</title><link rel="stylesheet" href="css/app.css"><style>/* ===== Açılış v2: kedi yumağı kovalar, iplik ilmek ilmek iz bırakır, kedi atlayıp yakalar ===== */
 /* Zaman çizelgesi (~2.2 sn): 0.1–1.0 yumak ortaya yuvarlanır ve iplik izi çizilir · 0.85–1.15 kedi atlar
    · 1.15 yakalar (puf!) · 1.15+ harfler zıplayarak gelir · 1.35+ kalpler · 1.65 göz kırpar */
-#splash .sp-run { height: 130px; overflow: visible; }
+/* Koşu alanı yazının altında, normal akışta: uzun ekranlarda açıklama yazısının üstüne binmez */
+#splash .sp-run { position: relative; order: 1; left: auto; right: auto; bottom: auto; width: 100vw; height: 130px; margin-top: 6px; overflow: visible; }
 #splash .sp-kitten { width: 140px; }
 #splash .sp-yarn { width: 76px; }
 .sp-trail { position: absolute; left: 0; bottom: 6px; width: calc(50vw - 6px); height: 52px; overflow: visible; }
