@@ -40,8 +40,12 @@ import { canAddProject, refreshEntitlement } from './pro.js';
 import { NAV_ICONS } from './navicons.js';
 import './swipe.js';
 import './longpress.js';
-// Açılış animasyonu: en az ~2 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
+// Açılış videosu: günün ilk açılışında tamamı (4 sn), sonraki açılışlarda sadece son kısmı (~2 sn) oynar.
+// Uygulama hazır olunca ve video bitince kapanır; dokununca hemen kapanır; testlerde gösterilmez.
+// Video oynatılamazsa (eski uygulama sürümü, sorunlu cihaz) son kare görsel olarak kısa süre gösterilir.
 const SPLASH_AT = performance.now();
+const INTRO = 'img/splash/intro2.mp4', INTRO_END = 'img/splash/intro2-end.jpg', INTRO_SHORT_AT = 1.9;
+let appReady = false, introDone = false;
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
   // Uygulama kendini yenilediyse (ör. dil değişimi) animasyonu ikinci kez gösterme
@@ -49,12 +53,35 @@ const SPLASH_AT = performance.now();
   if (navigator.webdriver || skip) { sp.remove(); return; }
   sp.addEventListener('click', () => closeSplash(sp));
   setTimeout(() => closeSplash(sp), 7000);   // açılışta bir sorun olsa bile ekranı kapatmasın
+  const v = sp.querySelector('video');
+  const finish = () => { introDone = true; tryCloseSplash(); };
+  if (!v) { setTimeout(finish, 2350); return; }
+  let still = false, stall = 0;
+  const showStill = () => { if (still || introDone) return; still = true; clearTimeout(stall); try { v.pause(); } catch (e) {} v.poster = INTRO_END; v.removeAttribute('src'); v.load(); setTimeout(finish, 1600); };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { showStill(); return; }
+  let full = true;
+  try { const d = new Date().toDateString(); full = localStorage.getItem('lk-intro-day') !== d; localStorage.setItem('lk-intro-day', d); } catch (e) {}
+  const from = full ? 0 : INTRO_SHORT_AT;
+  stall = setTimeout(showStill, 1800);          // video hiç başlamazsa beklemeden görsele geç
+  v.addEventListener('playing', () => clearTimeout(stall), { once: true });
+  v.addEventListener('ended', finish);
+  v.addEventListener('error', showStill);
+  // Video önbellekten bütün dosya olarak okunur (internetsiz de çalışır, parça parça istek sorunu olmaz)
+  fetch(INTRO).then(r => r.ok ? r.blob() : Promise.reject(new Error('intro'))).then(b => {
+    if (still) return;
+    v.addEventListener('loadedmetadata', () => {
+      if (from) v.currentTime = from;
+      const p = v.play(); if (p && p.catch) p.catch(showStill);
+    }, { once: true });
+    v.src = URL.createObjectURL(b); v.load();
+  }).catch(showStill);
 })();
-function closeSplash(sp) { if (!sp.isConnected || sp.classList.contains('out')) return; sp.classList.add('out'); setTimeout(() => sp.remove(), 500); }
-function hideSplash() {
-  const sp = document.getElementById('splash'); if (!sp) return;
-  setTimeout(() => closeSplash(sp), Math.max(0, 2350 - (performance.now() - SPLASH_AT)));
+function closeSplash(sp) {
+  if (!sp.isConnected || sp.classList.contains('out')) return; sp.classList.add('out');
+  setTimeout(() => { const v = sp.querySelector('video'); if (v && v.src.startsWith('blob:')) { try { URL.revokeObjectURL(v.src); } catch (e) {} } sp.remove(); }, 500);
 }
+function tryCloseSplash() { const sp = document.getElementById('splash'); if (sp && appReady && introDone) closeSplash(sp); }
+function hideSplash() { appReady = true; tryCloseSplash(); }
 const NAV = [['home', 'Home'], ['projects', 'Projects'], ['stash', 'Stash'], ['tools', 'Tools'], ['stats', 'Stats']];
 const root = $('#app');
 let cleanup = null;

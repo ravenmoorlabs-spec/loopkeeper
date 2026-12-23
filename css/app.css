@@ -236,42 +236,16 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .empty h2 { font-size: 22px; }
 .empty p { color: var(--ink-2); max-width: 32ch; }
 
-/* ---------- Açılış animasyonu: örgü ören kadın ---------- */
-#splash { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: 10px;
-  background: radial-gradient(circle at 50% 40%, #fff8f4, #fbe7df 70%); transition: opacity .45s ease, transform .45s ease; }
+/* ---------- Açılış: 3D animasyon videosu ----------
+   Yumak kızın sepetinden düşer, ip "Loopkeeper" yazar, yavru kedi yumağı yakalar.
+   Video ekran genişliğine sığar (yazı kenarlardan kesilmez); üstte/altta kalan boşluk videonun kenar renkleriyle dolar. */
+#splash { position: fixed; inset: 0; z-index: 100; overflow: hidden; background: linear-gradient(#1c2029 0%, #252a35 45%, #434a5a 100%);
+  transition: opacity .45s ease, transform .45s ease; }
 #splash.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
 html.no-splash #splash { display: none; }
-.sp-art { width: min(62vw, 260px); height: auto; overflow: visible; animation: sp-pop .6s cubic-bezier(.3,1.5,.5,1) both; }
-.sp-name { font: 800 30px/1 Inter, system-ui, sans-serif; letter-spacing: -.02em; color: #3a2622; animation: sp-up .5s .35s both; }
-.sp-tag { max-width: 300px; margin: 2px 24px 4px; text-align: center; font: 500 15px/1.45 Inter, system-ui, sans-serif; color: #7a5a52; animation: sp-up .5s .65s both; }
-.sp-dots { display: flex; gap: 6px; animation: sp-up .4s .9s both; }
-.sp-dots i { width: 7px; height: 7px; border-radius: 50%; background: #ef7b63; animation: sp-dot 1s infinite; }
-.sp-dots i:nth-child(2) { animation-delay: .15s; } .sp-dots i:nth-child(3) { animation-delay: .3s; }
-.sp-n1, .sp-h1 { transform-origin: 110px 160px; animation: sp-knitL .7s ease-in-out infinite alternate; }
-.sp-n2, .sp-h2 { transform-origin: 110px 160px; animation: sp-knitR .7s ease-in-out infinite alternate; }
-.sp-scarf { transform-origin: 110px 160px; animation: sp-grow 2s cubic-bezier(.4,0,.3,1) both; }
-.sp-head { transform-origin: 110px 124px; animation: sp-nod 1.4s ease-in-out infinite alternate; }
-.sp-strand { animation: sp-wiggle .7s ease-in-out infinite alternate; transform-origin: 128px 168px; }
-.sp-ball { transform-origin: 172px 188px; animation: sp-roll 2.2s linear infinite; }
-.sp-hearts path { transform-box: fill-box !important; transform-origin: center; animation: sp-float 1.8s ease-in-out infinite alternate; }
-.sp-hearts path:nth-child(3) { animation-delay: .9s; } .sp-hearts path:nth-child(4) { animation-delay: 1.3s; }
-.sp-hearts path:nth-child(2) { animation-delay: .5s; }
-@keyframes sp-pop { from { opacity: 0; transform: scale(.85); } }
-@keyframes sp-up { from { opacity: 0; transform: translateY(10px); } }
-@keyframes sp-dot { 50% { opacity: .25; transform: translateY(-3px); } }
-@keyframes sp-knitL { from { transform: rotate(-7deg) translateY(2px); } to { transform: rotate(7deg) translateY(-3px); } }
-@keyframes sp-knitR { from { transform: rotate(7deg) translateY(-3px); } to { transform: rotate(-7deg) translateY(2px); } }
-@keyframes sp-nod { from { transform: rotate(-3deg); } to { transform: rotate(3deg) translateY(1px); } }
-@keyframes sp-wiggle { from { transform: skewY(-3deg); } to { transform: skewY(3deg); } }
-@keyframes sp-grow { from { transform: scaleY(.15); } }
-@keyframes sp-roll { to { transform: rotate(-360deg); } }
-@keyframes sp-float { to { transform: translateY(-10px) scale(1.2); } }
-/* Açılış sahnesi kısa ve yumuşak olduğu için, telefonda animasyonlar kısılmış olsa da oynar */
-#splash svg * { transform-box: view-box; }
-.sp-strand-l { transform-origin: 92px 84px; animation: sp-sway 1.6s ease-in-out infinite alternate; }
-.sp-strand-r { transform-origin: 128px 84px; animation: sp-sway 1.6s .3s ease-in-out infinite alternate-reverse; }
-@keyframes sp-sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
-@media (prefers-color-scheme: dark) { #splash { background: radial-gradient(circle at 50% 40%, #33252a, #1a1315 70%); } .sp-name { color: #fbe7df; } .sp-tag { color: #d8b9ae; } }
+.sv-stage { position: absolute; left: 50%; top: 50%; width: min(100vw, 100vh * 9 / 16); aspect-ratio: 9 / 16; transform: translate(-50%, -50%); }
+.sv-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: transparent;
+  -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(transparent, #000 4%, #000 96%, transparent); }
 
 /* Uygulama hissi: bağlantı/düğme/görsellere uzun basınca tarayıcı menüsü çıkmasın, metin seçilmesin.
    Yazı alanları ve seçilebilir metinler (.selectable, pre) bundan muaf. */
@@ -281,42 +255,6 @@ img { -webkit-user-drag: none; }
 input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: default; -webkit-user-select: text; user-select: text; }
 
 .start-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-
-/* Yavru kedi yumağı kovalar, ekranın ortasını geçince üstüne atlayıp yakalar,
-   sonra yumakla birlikte takla atarak sağdan çıkar; o sırada uygulama açılır */
-.sp-run { position: absolute; left: 0; right: 0; bottom: calc(15% + env(safe-area-inset-bottom)); height: 110px; overflow: hidden; pointer-events: none; }
-.sp-kitten, .sp-yarn { position: absolute; left: 0; bottom: 6px; overflow: visible; }
-.sp-kitten { width: 118px; height: auto; transform-origin: 55% 60%; animation: sp-chase 2.25s .1s linear both; }
-.sp-yarn { width: 66px; height: auto; bottom: 8px; animation: sp-flee 2.25s .1s linear both; }
-#splash .sp-run svg * { transform-box: fill-box; }
-.sp-kbody { transform-origin: center; animation: sp-kbob .3s ease-in-out infinite alternate; }
-.sp-kf { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate; }
-.sp-kb { transform-origin: 50% 0; animation: sp-kleg .3s ease-in-out infinite alternate-reverse; }
-.sp-ktail { transform-origin: 100% 100%; animation: sp-ktail .3s ease-in-out infinite alternate; }
-.sp-khead { transform-origin: 30% 80%; animation: sp-khead .6s ease-in-out infinite alternate; }
-.sp-caught { opacity: 0; animation: sp-caught 2.25s .1s step-end both; }
-.sp-yball { transform-origin: center; animation: sp-yspin .5s linear infinite, sp-ybounce .35s ease-in-out infinite alternate; }
-.sp-ythread { animation: sp-wiggle .3s ease-in-out infinite alternate; transform-origin: 100% 50%; }
-@keyframes sp-chase {
-  0%   { transform: translateX(-150px) translateY(0) rotate(0deg); }
-  52%  { transform: translateX(calc(52vw - 150px)) translateY(0) rotate(0deg); animation-timing-function: ease-out; }
-  62%  { transform: translateX(calc(57vw - 118px)) translateY(-34px) rotate(-12deg); animation-timing-function: ease-in; }
-  70%  { transform: translateX(calc(61vw - 96px)) translateY(0) rotate(4deg); animation-timing-function: linear; }
-  100% { transform: translateX(calc(100vw + 40px)) translateY(-6px) rotate(724deg); }
-}
-@keyframes sp-flee {
-  0%   { transform: translateX(-30px); opacity: 1; }
-  70%  { transform: translateX(calc(61vw - 40px)); opacity: 1; }
-  71%  { opacity: 0; }
-  100% { transform: translateX(calc(61vw - 40px)); opacity: 0; }
-}
-@keyframes sp-caught { 0% { opacity: 0; } 70% { opacity: 1; } }
-@keyframes sp-kbob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-4px) rotate(2deg); } }
-@keyframes sp-kleg { from { transform: rotate(32deg); } to { transform: rotate(-32deg); } }
-@keyframes sp-ktail { from { transform: rotate(-14deg); } to { transform: rotate(10deg); } }
-@keyframes sp-khead { from { transform: rotate(-3deg); } to { transform: rotate(4deg); } }
-@keyframes sp-yspin { to { transform: rotate(360deg); } }
-@keyframes sp-ybounce { from { translate: 0 0; } to { translate: 0 -5px; } }
 
 /* Maskot: başlıkların yanında oturan yavru kedi */
 .mascot { display: inline-block; width: 1.5em; height: 1.24em; margin-inline-start: .22em; vertical-align: -.12em; color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; }
