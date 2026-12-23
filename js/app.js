@@ -44,7 +44,7 @@ import './longpress.js';
 // Uygulama hazır olunca ve video bitince kapanır; dokununca hemen kapanır; testlerde gösterilmez.
 // Video oynatılamazsa (eski uygulama sürümü, sorunlu cihaz) son kare görsel olarak kısa süre gösterilir.
 const SPLASH_AT = performance.now();
-const INTRO = 'img/splash/intro2.mp4', INTRO_END = 'img/splash/intro2-end.jpg', INTRO_SHORT_AT = 1.9;
+const INTRO = 'img/splash/intro2.mp4', INTRO_END = 'img/splash/intro2-end.jpg', INTRO_MID = 'img/splash/intro2-mid.jpg', INTRO_SHORT_AT = 1.9;
 let appReady = false, introDone = false, startIntro = () => {};
 // Açılış videosunun ne yaptığını kısa bir kayıtta tutar (Ayarlar > sürüme 5 dokunuş > tanılama ekranında görünür)
 const splog = [];
@@ -65,6 +65,7 @@ function slog(m) { splog.push(Math.round(performance.now() - SPLASH_AT) + 'ms ' 
   let full = true;
   try { const d = new Date().toDateString(); full = localStorage.getItem('lk-intro-day') !== d; localStorage.setItem('lk-intro-day', d); } catch (e) {}
   const from = full ? 0 : INTRO_SHORT_AT;
+  if (from) v.poster = INTRO_MID;   // kısa açılış: ilk görünen kare videonun başlayacağı yer olsun
   slog((full ? 'full' : 'short') + ' sw=' + !!(navigator.serviceWorker && navigator.serviceWorker.controller));
   ['loadedmetadata', 'canplay', 'playing', 'waiting', 'stalled', 'ended'].forEach(e => v.addEventListener(e, () => slog(e + ' t=' + v.currentTime.toFixed(2)), { once: e !== 'waiting' }));
   v.addEventListener('playing', () => clearTimeout(stall));
