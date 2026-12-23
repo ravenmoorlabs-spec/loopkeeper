@@ -113,14 +113,14 @@ function renderOne(root, p) {
   </div>`;
   $('#libStart', root).onclick = async () => {
     if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
-    const btn = $('#libStart', root); btn.disabled = true;
+    const btn = $('#libStart', root); btn.disabled = true; btn.classList.add('busy');
     const name = td(p.title), text = lines.map(loc).join('\n');
     const proj = newProject({ name, craft: p.craft, status: 'active', startDate: dayKey(), tool: td(toolText(p)), yarn: td(weightLabel(p.weight)) + ` · ${fmtNum(p.grams)} g`,
       notes: td(p.size) });
     proj.written = { name, text, steps: splitSteps(text), at: 0, rows: true };
     try {
       const blob = await (await fetch(`img/patterns/${p.img}.jpg`)).blob();
-      const ph = await addPhoto(proj.id, blob); proj.photoIds = [ph.id]; proj.coverId = ph.id;
+      const ph = await addPhoto(proj.id, blob, true); proj.photoIds = [ph.id]; proj.coverId = ph.id;
     } catch (e) { /* kapak olmadan da olur */ }
     await putProject(proj);
     toast('Project created. Happy making!');

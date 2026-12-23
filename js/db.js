@@ -84,10 +84,11 @@ async function shrink(file, max, quality) {
   return new Promise(res => c.toBlob(res, 'image/jpeg', quality));
 }
 
-export async function addPhoto(projectId, file) {
+export async function addPhoto(projectId, file, ready = false) {
   if (!/^image\//.test(file?.type || '')) throw new Error('Not an image');
   if (file.size > 40 * 1024 * 1024) throw new Error('Too large');
-  const [blob, thumb] = await Promise.all([shrink(file, 1600, .84), shrink(file, 480, .8)]);
+  // ready: uygulamanın kendi küçük örnek resimleri; yeniden boyutlandırmaya gerek yok (telefonda zaman alıyordu)
+  const [blob, thumb] = ready ? [file, file] : await Promise.all([shrink(file, 1600, .84), shrink(file, 480, .8)]);
   const photo = { id: uid(), projectId, blob, thumb, createdAt: Date.now() };
   await tx('photos', 'readwrite', (s, m) => m ? m.set(photo.id, photo) : wait(s.put(photo)));
   return photo;

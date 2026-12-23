@@ -210,7 +210,7 @@ export async function addTrySample() {
     const { addPhoto } = await import('./db.js');
     for (const f of SAMPLE_PHOTOS['Granny square blanket'] || []) {
       const res = await fetch(`samples/${f}.jpg`); if (!res.ok) throw new Error('offline');
-      const ph = await addPhoto(p.id, await res.blob()); p.photoIds.push(ph.id);
+      const ph = await addPhoto(p.id, await res.blob(), true); p.photoIds.push(ph.id);
     }
     p.coverId = p.photoIds[0]; await putProject(p);
     prefs.set('sample-pattern-v1', false);

@@ -1070,3 +1070,4 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 }
 [dir=rtl] .slides { direction: ltr; }
 [dir=rtl] .slide { direction: rtl; }
+.btn.busy { opacity: .85; } .btn.busy svg { animation: spin .8s linear infinite; }

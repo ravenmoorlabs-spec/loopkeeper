@@ -91,7 +91,17 @@ export async function addSamplePattern() {
       const res = await fetch('samples/granny-square-pattern.pdf');
       if (!res.ok) throw new Error('offline');
       const blob = await res.blob();
-      const meta = await importPattern(p, new File([blob], 'Classic Granny Square.pdf', { type: 'application/pdf' }), 'Classic Granny Square');
+      // Hızlı yol: küçük resim önceden hazırlandı, PDF okuyucuyu açılışta çalıştırmaya gerek yok (telefonda saniyeler sürüyordu)
+      let meta;
+      try {
+        const tr = await fetch('samples/granny-square-pattern-thumb.jpg'); if (!tr.ok) throw new Error('thumb');
+        const id = uid(), name = 'Classic Granny Square';
+        await putFile({ id, projectId: p.id, name, type: 'pdf', blob: new File([blob], 'Classic Granny Square.pdf', { type: 'application/pdf' }), thumb: await tr.blob(), pages: 2, createdAt: Date.now() });
+        meta = { id, name, type: 'pdf', pages: 2, ratio: 841.89 / 595.276, ruler: { page: 1, y: .12, size: 'm', on: true }, markers: [], zoom: 1, follow: true, addedAt: Date.now() };
+        (p.patterns ||= []).push(meta);
+      } catch (e) {
+        meta = await importPattern(p, new File([blob], 'Classic Granny Square.pdf', { type: 'application/pdf' }), 'Classic Granny Square');
+      }
       meta.ruler = { page: 1, y: .62, size: 'm', on: true };
       meta.sample = true;
       meta.markers = [{ id: uid(), page: 1, x: .78, y: .66, text: 'Remember: ch 1 between clusters on the sides' }];

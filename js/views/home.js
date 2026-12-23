@@ -121,7 +121,7 @@ export async function renderHome(root) {
   bindGoal(root, () => renderHome(root));
   const tryBtn = $('#trySample', root);
   if (tryBtn) tryBtn.onclick = async () => {
-    tryBtn.disabled = true;
+    tryBtn.disabled = true; tryBtn.classList.add('busy');
     const { addTrySample } = await import('../model.js');
     location.hash = '#/project/' + await addTrySample();
   };
