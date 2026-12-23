@@ -11,6 +11,7 @@ import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.4';
+export const WEB_BUILD = 90;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -148,7 +149,7 @@ export async function renderSettings(root) {
       <a class="set-row link-row" href="${PLAY_URL}" target="_blank" rel="noopener">${icon('star')}<span class="grow"><b>Rate Loopkeeper</b><br><span class="tiny">A quick review helps other knitters find us</span></span>${icon('chev', 'class="ic-more"')}</a>
       <a class="set-row link-row" href="privacy.html">${icon('shield')}<span class="grow"><b>Privacy policy</b><br><span class="tiny">No accounts, no tracking, no ads</span></span>${icon('chev', 'class="ic-more"')}</a>
       <div class="set-row">${icon('mail')}<span class="grow"><b>Contact</b><br><span class="tiny">ravenmoorlabs@gmail.com</span></span></div>
-      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
+      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b> <span class="tiny" translate="no">(${WEB_BUILD})</span><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
     </div>
     <button class="btn btn-ghost btn-block" id="replay" style="margin-top:8px">Show welcome screens again</button>
     <button class="btn btn-ghost btn-block" id="replayTour">Show the tour again</button>

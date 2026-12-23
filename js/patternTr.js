@@ -36,7 +36,10 @@ function build() {
   // kısaltma + isteğe bağlı bitişik sayı (k2, ch3); harf sınırlarıyla
   const re = new RegExp(`(?<![\\p{L}])(${abbrs.join('|')})(\\d+)?(?![\\p{L}])`, 'giu');
   const tk = k => { const v = td(k); return k.startsWith('pt:') && v === k ? k.slice(3) : v; };
-  const words = PHRASES.map(([en, key]) => [new RegExp(`(?<![\\p{L}])${en.replace(/ /g, '\\s+')}(?![\\p{L}])`, 'giu'), tk(key)]);
+  // Tüm kelime/ifadeler tek bir düzenli ifadede (satır başına tek tarama; eskiden her ifade için ayrı tarama yapılıyordu)
+  const wmap = new Map(PHRASES.map(([en, key]) => [en.toLowerCase(), tk(key)]));
+  const alts = PHRASES.map(([en]) => en).sort((a, b) => b.length - a.length).map(en => en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+'));
+  const words = { re: new RegExp(`(?<![\\p{L}])(?:${alts.join('|')})(?![\\p{L}])`, 'giu'), map: wmap };
   built = { lang: lang(), labels, re, words };
   return built;
 }
@@ -44,7 +47,16 @@ function build() {
 const lc = (s, l) => (l === 'de' ? s : s.charAt(0).toLocaleLowerCase(l) + s.slice(1));
 
 // Bir satırı çevirir. Değişiklik yoksa aynı metni döndürür.
+// Aynı satır tekrar tekrar çevrilmesin (ücretsiz kalıp sayfası ve adım ekranı aynı satırları kullanır)
+const LINE_CACHE = new Map();
 export function translateLine(line) {
+  const ck = lang() + '\u0000' + line;
+  const hit = LINE_CACHE.get(ck); if (hit !== undefined) return hit;
+  const res = translateLineRaw(line);
+  if (LINE_CACHE.size > 3000) LINE_CACHE.clear();
+  LINE_CACHE.set(ck, res); return res;
+}
+function translateLineRaw(line) {
   const { labels, re, words } = build();
   const l = lang();
   // Yer tutucular: önce kısaltmalar (kelime listesi bunları bozmasın)
@@ -65,7 +77,7 @@ export function translateLine(line) {
   const ORD = { tr: n => n + '.', de: n => n + '.', cs: n => n + '.', da: n => n + '.', fi: n => n + '.', nb: n => n + '.', pl: n => n + '.', hu: n => n + '.', sk: n => n + '.', hr: n => n + '.', sl: n => n + '.', lv: n => n + '.', et: n => n + '.', bg: n => n + '-и', lt: n => n + '-as',
     fr: n => n + 'e', nl: n => n + 'e', es: n => n + 'º', pt: n => n + 'º', it: n => n + 'º', ru: n => n + '-й', uk: n => n + '-й', id: n => 'ke-' + n, sv: n => n + ':e' };
   if (ORD[l]) out = out.replace(/\b(\d+)(st|nd|rd|th)\b/gi, (m, n) => ORD[l](n));
-  for (const [r, w] of words) out = out.replace(r, (m, off) => (off === 0 ? w : lc(w, l)));
+  out = out.replace(words.re, (m, off) => { const w = words.map.get(m.toLowerCase().replace(/\s+/g, ' ')); return w == null ? m : (off === 0 ? w : lc(w, l)); });
   out = out.replace(/\u0001(\d+)\u0002/g, (m, i) => keep[+i]);
   // satır başını büyük harf yap
   return out.charAt(0).toLocaleUpperCase(l) + out.slice(1);

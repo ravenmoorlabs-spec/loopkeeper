@@ -130,8 +130,10 @@ export async function renderSteps(root, id) {
     $('#stEnd', root).hidden = at < n;
     $('#stNext', root).disabled = at >= n; $('#stBack', root).disabled = at <= 0;
     $('#stRowsN', root).textContent = fmtNum(p.counter.rows);
-    if (reveal) requestAnimationFrame(() => { const c = $('.st.cur', list) || $('#stEnd', root); c?.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+    if (reveal) requestAnimationFrame(() => { const c = $('.st.cur', list) || $('#stEnd', root); if (c && !(first && at === 0)) c.scrollIntoView({ block: 'center', behavior: first ? 'auto' : 'smooth' }); first = false; });
+    else first = false;
   };
+  let first = true;
   const next = () => {
     if (w.at >= w.steps.length) return;
     w.at++;
