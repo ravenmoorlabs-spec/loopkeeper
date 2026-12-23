@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Loopkeeper açılış önizleme 3D</title><style>/* =====================================================================
+   LOOPKEEPER STUDIO — TASARIM SİSTEMİ
+   Renkler, yazı tipleri, boşluklar ve ortak bileşenler burada tanımlı.
+   Uygulamanın her ekranı bu kuralları kullanır; böylece her şey tutarlı görünür.
+   ===================================================================== */
+
+/* ---------- 0. Yazı tipi: Inter (uygulamayla birlikte gelir, internet gerekmez) ---------- */
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/inter-Regular.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/inter-Medium.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/inter-SemiBold.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/inter-Bold.woff") format("woff"); }
+
+
+body{margin:0}
+/* Açılış: gerçek zamanlı 3D yumak. Mercan zeminde iplik sarılarak yumak oluşur ve dönerek durur,
+   şişler saplanır, isim harf harf gelir. WebGL yoksa hazır görsel gösterilir. */
+#splash { position: fixed; inset: 0; z-index: 100; overflow: hidden; display: grid; place-content: center; justify-items: center; gap: 8px;
+  background: radial-gradient(120% 70% at 50% 38%, #ff9a7c 0%, #f2694d 55%, #d9472f 100%); transition: opacity .45s ease, transform .45s ease; }
+#splash.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+html.no-splash #splash { display: none; }
+.s3-stage { position: relative; width: min(66vw, 290px); aspect-ratio: 1; margin-top: -5vh; }
+.s3-glow { position: absolute; inset: -18%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,214,190,.55), rgba(255,214,190,0)); animation: s3-fade .9s .1s both; }
+.s3-shadow { position: absolute; left: 22%; right: 22%; top: 86%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(110,20,5,.42), rgba(110,20,5,0));
+  transform-origin: center; animation: s3-shadow 1.25s cubic-bezier(.2,.7,.3,1) both; }
+.s3-ball, .s3-still { position: absolute; inset: 0; width: 100%; height: 100%; }
+.s3-ball { animation: s3-hit .5s 1.38s both; transform-origin: 50% 85%; }
+.s3-still { display: none; }
+#splash.nogl .s3-ball { display: none; } #splash.nogl .s3-still { display: block; animation: s3-pop .6s cubic-bezier(.3,1.6,.5,1) both; }
+/* yumağa sarılan iplik: dışarıdan gelip yumağa akar */
+.s3-wind { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; animation: s3-windout .35s 1.05s both; }
+.s3-wind path { fill: none; stroke: #f3ebe1; stroke-width: 2.6; stroke-linecap: round; filter: drop-shadow(0 1.5px 1.2px rgba(110,20,5,.3)); }
+.s3-wind path.tw { stroke: rgba(170,140,120,.55); stroke-width: 1.1; stroke-dasharray: 1.2 2.2; filter: none; animation: s3-flow .22s linear infinite; }
+.s3-needles { position: absolute; left: -14.56%; top: -25.8%; width: 140.35%; height: 140.35%; max-width: none; opacity: 0;
+  animation: s3-stab .42s 1.2s cubic-bezier(.2,1.4,.4,1) both; }
+.s3-spark { position: absolute; left: 63%; top: 30%; }
+.s3-spark i { position: absolute; width: 6px; height: 6px; margin: -3px; border-radius: 50%; background: #fff; opacity: 0; animation: s3-spark .5s 1.42s ease-out both; }
+.s3-spark i:nth-child(even) { background: #ffd9a8; width: 4px; height: 4px; margin: -2px; }
+.s3-name { display: flex; font: 800 34px/1 Inter, system-ui, sans-serif; letter-spacing: -.025em; color: #fff; margin-top: 10px; text-shadow: 0 2px 14px rgba(120,25,8,.28); }
+.s3-name span { display: inline-block; animation: s3-letter .55s calc(1.3s + var(--i) * 40ms) cubic-bezier(.25,1.6,.5,1) both; }
+.s3-tag { max-width: 300px; margin: 2px 24px 4px; text-align: center; font: 500 15px/1.45 Inter, system-ui, sans-serif; color: rgba(255,255,255,.9); animation: s3-up .5s 1.65s both; }
+.s3-dots { display: flex; gap: 6px; animation: s3-up .4s 1.85s both; }
+.s3-dots i { width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: s3-dot 1s infinite; }
+.s3-dots i:nth-child(2) { animation-delay: .15s; } .s3-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes s3-fade { from { opacity: 0; transform: scale(.6); } }
+@keyframes s3-shadow { from { opacity: 0; transform: scaleX(.3); } }
+@keyframes s3-pop { from { opacity: 0; transform: scale(.4); } }
+@keyframes s3-windout { to { opacity: 0; } }
+@keyframes s3-flow { to { stroke-dashoffset: -3.4; } }
+@keyframes s3-stab { 0% { opacity: 0; transform: translate(22%, -22%); } 25% { opacity: 1; } 100% { opacity: 1; transform: translate(0, 0); } }
+@keyframes s3-hit { 0% { transform: none; } 30% { transform: scale(1.05, .95) rotate(-2deg); } 65% { transform: scale(.98, 1.02); } 100% { transform: none; } }
+@keyframes s3-spark { 0% { opacity: 0; transform: rotate(var(--a)) translateX(0); } 10% { opacity: 1; } 100% { opacity: 0; transform: rotate(var(--a)) translateX(56px) scale(.4); } }
+@keyframes s3-letter { from { opacity: 0; transform: translateY(24px) scale(.6) rotate(-8deg); } }
+@keyframes s3-up { from { opacity: 0; transform: translateY(10px); } }
+@keyframes s3-dot { 50% { opacity: .35; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .s3-name span, .s3-tag, .s3-dots, .s3-needles, .s3-ball, .s3-shadow, .s3-glow { animation: none; opacity: 1; } .s3-wind { display: none; } }
+
+#replay{position:fixed;z-index:200;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translateX(-50%);border:0;border-radius:999px;padding:11px 20px;font:700 15px Inter,system-ui,sans-serif;background:rgba(58,38,34,.85);color:#fff}
+</style></head><body>
+  <div id="splash" aria-hidden="true">
+    <div class="s3-stage">
+      <div class="s3-glow"></div>
+      <div class="s3-shadow"></div>
+      <svg class="s3-wind" viewBox="0 0 100 100"><path d="M-60 140 C -20 120, 0 112, 22 96 C 36 86, 30 70, 18 66"/><path class="tw" d="M-60 140 C -20 120, 0 112, 22 96 C 36 86, 30 70, 18 66"/></svg>
+      <canvas class="s3-ball"></canvas>
+      <img class="s3-still" src="img/splash/ball.webp" alt="" style="left:-14.56%;top:-25.8%;width:140.35%;height:140.35%">
+      <img class="s3-needles" src="img/splash/needles.webp" alt="" decoding="async">
+      <div class="s3-spark"><i style="--a:180deg"></i><i style="--a:215deg"></i><i style="--a:250deg"></i><i style="--a:290deg"></i><i style="--a:330deg"></i><i style="--a:10deg"></i><i style="--a:45deg"></i><i style="--a:140deg"></i></div>
+    </div>
+    <div class="s3-name"><span style="--i:0">L</span><span style="--i:1">o</span><span style="--i:2">o</span><span style="--i:3">p</span><span style="--i:4">k</span><span style="--i:5">e</span><span style="--i:6">e</span><span style="--i:7">p</span><span style="--i:8">e</span><span style="--i:9">r</span></div>
+    <div class="s3-tag">Every row, every stitch, every skein — all your knitting and crochet projects in one place, no account, no ads.</div>
+    <div class="s3-dots"><i></i><i></i><i></i></div>
+  </div>
+
+<button id="replay">↻ Tekrar oynat</button>
+<script type="module">
+import { startBall3D } from './js/ball3d.js';
+let h=null;
+function play(){ const s=document.getElementById('splash'); const c=s.cloneNode(true); s.replaceWith(c); if(h) h.stop();
+  try { h=startBall3D(c.querySelector('.s3-ball'), window.__clock?{clock:window.__clock, manual:true}:{}); } catch(e) { console.error(e); h=null; }
+  if(!h) c.classList.add('nogl'); window.__h=h; }
+document.getElementById('replay').onclick=play; play();
+</script>
+</body></html>
