@@ -747,7 +747,7 @@ body.no-scroll { overflow: hidden; }
 [data-theme="dark"] .nav a .nimg { filter: saturate(.6) brightness(.92) opacity(.82); }
 [data-theme="dark"] .nav a.on .nimg { filter: none; }
 /* Seçili sekmede simgenin arkasından başını uzatan yavru kedi */
-.nav a .npeek { position: absolute; z-index: 0; top: -9px; left: calc(50% + 3px); width: 26px; height: auto; pointer-events: none;
+.nav a .npeek { position: absolute; z-index: 0; top: 0; left: calc(50% + 5px); width: 24px; height: auto; pointer-events: none;
   filter: drop-shadow(0 1px 1px rgba(40,20,10,.25)); animation: npeek .55s .12s cubic-bezier(.3,1.5,.5,1) both; }
 @keyframes npeek { from { transform: translateY(14px) scale(.6); opacity: 0; } 40% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .nav a .nimg { transition: none; } .nav a .npeek { animation: none; } }
