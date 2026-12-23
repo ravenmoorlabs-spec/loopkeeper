@@ -1,13 +1,21 @@
 // Loopkeeper'ın maskotu: sayfa başlıklarının yanında oturan 3D turuncu yavru kedi (açılış videosundaki kedi).
-// Canlı hali: arka planı şeffaf, döngüde oynayan kısa video (etrafına bakar, göz kırpar, kuyruk sallar).
-// Video oynayamazsa ya da telefon şeffaflığı desteklemezse aynı karenin görseli gösterilir (göz kırpma ile).
-// Dokununca zıplar; 10 sn dokunulmazsa gözlerini kapatıp uyuklar.
+// Canlı hali: arka planı şeffaf, döngüde oynayan kısa videolar.
+//  - Uyanıkken: etrafına bakar, göz kırpar, kuyruk sallar (Stok sayfasında pati sallar).
+//  - 10 sn dokunulmazsa: esner, bir tur döner, kıvrılıp yatar ve uyur; arada bir yuvarlanıp gerinir.
+//  - Dokununca: kalkıp tekrar oturur.
+// Video oynayamazsa ya da telefon şeffaflığı desteklemezse aynı karelerin görselleri gösterilir.
 // v: 'sit' (oturan) veya 'paw' (pati sallayan, Stok sayfası)
 export function mascot(v = 'sit') {
   const pose = v === 'paw' ? 'wave' : 'sit';
-  const vid = n => VIDEO_OK === false ? '' : `<video class="m-vid" src="img/cat/${n}.webm" muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback${n === 'nap' ? '' : ' autoplay'}></video>`;
-  return `<span class="mascot m-${v}" aria-hidden="true"><span class="m-awake"><img class="m-img" src="img/cat/${pose}.webp" alt="" draggable="false" decoding="async">${pose === 'sit' ? '<img class="m-blinkimg" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">' : ''}${vid(pose)}</span><span class="m-asleep"><img class="m-img" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">${vid('nap')}${ZZZ}</span></span>`;
+  const live = VIDEO_OK !== false;
+  const awakeVid = live ? `<video class="m-vid" src="img/cat/${pose}.webm" muted loop playsinline autoplay preload="auto" disablepictureinpicture disableremoteplayback></video>` : '';
+  const sleepVids = live ? SLEEP.map(n => `<video class="m-sv" data-n="${n}" src="img/cat/${n}.webm" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback${n === 'sleep' ? ' loop' : ''}></video>`).join('') : '';
+  return `<span class="mascot m-${v}" aria-hidden="true"><span class="m-awake"><img class="m-img" src="img/cat/${pose}.webp" alt="" draggable="false" decoding="async">${pose === 'sit' ? '<img class="m-blinkimg" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">' : ''}${awakeVid}</span><span class="m-asleep"><img class="m-curl" src="img/cat/curl.webp" alt="" draggable="false" decoding="async">${sleepVids}${ZZZ}</span></span>`;
 }
+const SLEEP = ['lie', 'sleep', 'roll', 'up'];   // yatma, uyuma döngüsü, yuvarlanıp gerinme, kalkma
+const ZZZ = `<svg class="m-zzz" viewBox="0 0 24 24"><g fill="#9b8bd6" font-family="Inter, system-ui, sans-serif" font-weight="800">
+  <text class="z1" x="2" y="22" font-size="7">z</text><text class="z2" x="8" y="15" font-size="9">z</text><text class="z3" x="15" y="8" font-size="11">z</text></g></svg>`;
+
 // Telefonun şeffaf videoyu gerçekten şeffaf gösterip göstermediğini ilk oynayan videoda bir kez kontrol et
 let VIDEO_OK = null;
 function alphaWorks(v) {
@@ -17,34 +25,80 @@ function alphaWorks(v) {
     return x.getImageData(0, 0, 1, 1).data[3] < 40;   // sol üst köşe saydam olmalı
   } catch (e) { return false; }
 }
+function dropVideos() { document.querySelectorAll('.mascot video').forEach(x => { try { x.pause(); } catch (er) {} x.remove(); }); }
 document.addEventListener('playing', e => {
   const v = e.target; if (!(v instanceof HTMLVideoElement) || !v.classList.contains('m-vid')) return;
   if (VIDEO_OK === null) VIDEO_OK = alphaWorks(v);
-  if (VIDEO_OK) v.closest('.m-awake, .m-asleep')?.classList.add('live');
-  else document.querySelectorAll('.m-vid').forEach(x => { try { x.pause(); } catch (er) {} x.remove(); });
+  if (VIDEO_OK) v.closest('.m-awake')?.classList.add('live'); else dropVideos();
 }, true);
-document.addEventListener('error', e => { const v = e.target; if (v instanceof HTMLVideoElement && v.classList.contains('m-vid')) v.remove(); }, true);
-function syncNapVideos(sleeping) {
-  document.querySelectorAll('.mascot .m-vid').forEach(v => {
-    const nap = !!v.closest('.m-asleep'); const want = sleeping ? nap : !nap;
-    if (want) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } else v.pause();
+document.addEventListener('error', e => { const v = e.target; if (v instanceof HTMLVideoElement && v.closest?.('.mascot')) v.remove(); }, true);
+
+// ---------- Uyku sahnesi ----------
+const H = document.documentElement;
+let state = 'awake', rollT = 0, seq = 0;
+const vids = n => [...document.querySelectorAll(`.mascot .m-sv[data-n="${n}"]`)];
+const awakeVids = () => [...document.querySelectorAll('.mascot .m-vid')];
+const canAnimate = () => VIDEO_OK === true && vids('lie').length > 0;
+// Bir sahneyi baştan oynat; ilk karesi ekrana gelince göster, bitince onEnd
+function go(n, { onStart, onEnd } = {}) {
+  const my = ++seq, vs = vids(n);
+  if (!vs.length) { onStart?.(); onEnd?.(); return; }
+  let shown = false;
+  vs.forEach((v, i) => {
+    try { v.currentTime = 0; } catch (e) {}
+    v.onended = i === 0 && onEnd ? () => { if (my === seq) onEnd(); } : null;
+    v.addEventListener('playing', () => {
+      if (my !== seq || shown) return; shown = true;
+      document.querySelectorAll('.mascot .m-sv').forEach(x => { const on = x.dataset.n === n; x.classList.toggle('cur', on); if (!on) x.pause(); });
+      onStart?.();
+    }, { once: true });
+    const p = v.play(); if (p && p.catch) p.catch(() => { if (my === seq && !shown) { shown = true; onStart?.(); onEnd?.(); } });
   });
 }
-const ZZZ = `<svg class="m-zzz" viewBox="0 0 24 24"><g fill="#9b8bd6" font-family="Inter, system-ui, sans-serif" font-weight="800">
-  <text class="z1" x="2" y="22" font-size="7">z</text><text class="z2" x="8" y="15" font-size="9">z</text><text class="z3" x="15" y="8" font-size="11">z</text></g></svg>`;
-// 10 saniye dokunulmazsa kedi uyur; dokununca gerinerek uyanır
+function scheduleRoll() {
+  clearTimeout(rollT);
+  rollT = setTimeout(() => {
+    if (state !== 'asleep') return;
+    go('roll', { onEnd: () => { if (state === 'asleep') { go('sleep'); scheduleRoll(); } } });
+  }, 14000 + Math.random() * 12000);
+}
+function fallAsleep() {
+  if (state !== 'awake') return;
+  if (!canAnimate()) { state = 'asleep'; H.classList.add('m-sleeping', 'm-static', 'm-zz'); return; }
+  state = 'lying';
+  go('lie', {
+    onStart: () => { H.classList.add('m-sleeping'); awakeVids().forEach(v => v.pause()); },
+    onEnd: () => { if (state !== 'lying') return; state = 'asleep'; H.classList.add('m-zz'); go('sleep'); scheduleRoll(); }
+  });
+}
+function awake() {
+  state = 'awake'; seq++; clearTimeout(rollT);
+  H.classList.remove('m-sleeping', 'm-static', 'm-zz');
+  document.querySelectorAll('.mascot .m-sv').forEach(v => { v.classList.remove('cur'); v.pause(); });
+  awakeVids().forEach(v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); });
+}
+function wakeUp(instant) {
+  clearTimeout(rollT);
+  if (state === 'awake' || state === 'waking') return;
+  if (instant || state === 'lying' || H.classList.contains('m-static') || !canAnimate()) {
+    if (H.classList.contains('m-static') && !instant) { H.classList.add('m-waking'); setTimeout(() => H.classList.remove('m-waking'), 700); }
+    awake(); return;
+  }
+  state = 'waking'; H.classList.remove('m-zz');
+  go('up', { onEnd: () => { if (state === 'waking') awake(); } });
+}
+// 10 saniye dokunulmazsa kedi uyur; dokununca kalkar
 const IDLE_MS = 10000;
 let idle = 0;
-function wake() {
-  const h = document.documentElement;
-  if (h.classList.contains('m-sleeping')) { h.classList.remove('m-sleeping'); h.classList.add('m-waking'); setTimeout(() => h.classList.remove('m-waking'), 700); syncNapVideos(false); }
-  clearTimeout(idle); idle = setTimeout(() => { h.classList.add('m-sleeping'); syncNapVideos(true); }, IDLE_MS);
+function poke(instant) {
+  wakeUp(instant === true);
+  clearTimeout(idle); idle = setTimeout(fallAsleep, IDLE_MS);
 }
-['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(t => addEventListener(t, wake, { passive: true, capture: true }));
-addEventListener('scroll', wake, { passive: true, capture: true });
-addEventListener('hashchange', wake);
-document.addEventListener('visibilitychange', () => { if (!document.hidden) wake(); });
-wake();
+['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(t => addEventListener(t, poke, { passive: true, capture: true }));
+addEventListener('scroll', poke, { passive: true, capture: true });
+addEventListener('hashchange', () => poke(true));   // yeni sayfadaki kedi uyanık başlasın
+document.addEventListener('visibilitychange', () => { if (!document.hidden) poke(true); });
+poke(true);
 // Dokununca küçük bir zıplama
 document.addEventListener('click', e => {
   const m = e.target.closest?.('.mascot'); if (!m) return;

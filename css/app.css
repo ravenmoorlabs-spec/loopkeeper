@@ -257,40 +257,44 @@ input, textarea, [contenteditable], .selectable, pre { -webkit-touch-callout: de
 .start-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
 /* Maskot: başlıkların yanında oturan 3D yavru kedi */
-.mascot { position: relative; display: inline-block; height: 1.5em; width: 1.05em; margin-inline-start: .22em; vertical-align: -.3em; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.mascot { position: relative; display: inline-block; height: 1.5em; width: 1em; margin-inline-start: .22em; vertical-align: -.3em; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .mascot.m-paw { width: 1.2em; }
-.mascot .m-awake, .mascot .m-asleep { position: absolute; inset: 0; display: block; transform-origin: 50% 100%; }
-.mascot .m-img, .mascot .m-blinkimg { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; max-width: none; transform: translateX(-50%); pointer-events: none;
+.mascot .m-awake { position: absolute; inset: 0; display: block; transform-origin: 50% 100%; }
+.mascot .m-img, .mascot .m-blinkimg, .mascot .m-vid { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; max-width: none; transform: translateX(-50%); pointer-events: none;
   filter: drop-shadow(0 1.5px 1.5px rgba(40,20,10,.22)); }
 .mascot .m-awake { animation: m-sway 5s ease-in-out infinite; }
-/* Canlı video: yüklenip oynamaya başlayınca görselin yerini alır */
-.mascot .m-vid { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; transform: translateX(-50%); pointer-events: none; opacity: 0; transition: opacity .25s ease;
-  filter: drop-shadow(0 1.5px 1.5px rgba(40,20,10,.22)); }
-.mascot .live .m-vid { opacity: 1; }
-.mascot .live .m-img, .mascot .live .m-blinkimg { opacity: 0 !important; transition: opacity .25s ease; animation: none; }
-.mascot .live.m-awake, .mascot.m-paw .live.m-awake { animation: none; }
 .mascot .m-blinkimg { opacity: 0; animation: m-blink 5.5s infinite; }
 .mascot.m-paw .m-awake { transform-origin: 40% 100%; animation: m-wave 2.6s ease-in-out infinite; }
 .mascot.hop .m-awake { animation: m-hop .55s cubic-bezier(.3,1.6,.5,1); }
+/* Canlı video: yüklenip oynamaya başlayınca görselin yerini alır */
+.mascot .m-vid { opacity: 0; transition: opacity .25s ease; }
+.mascot .live .m-vid { opacity: 1; }
+.mascot .live .m-img, .mascot .live .m-blinkimg { opacity: 0 !important; transition: opacity .25s ease; animation: none; }
+.mascot .live.m-awake, .mascot.m-paw .live.m-awake { animation: none; }
 @keyframes m-sway { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-4deg); } 82% { transform: rotate(3deg); } }
 @keyframes m-wave { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-5deg); } 50% { transform: rotate(2deg); } }
 @keyframes m-blink { 0%, 92%, 96.5%, 100% { opacity: 0; } 93%, 95.5% { opacity: 1; } }
 @keyframes m-hop { 30% { transform: translateY(-30%) rotate(-6deg); } 60% { transform: translateY(0) scale(1.06, .92); } }
 
-/* Maskot uykusu: 10 sn dokunulmazsa gözlerini kapatıp uyuklar */
-.mascot .m-asleep { opacity: 0; transition: opacity .5s ease; }
-.mascot .m-awake { transition: opacity .35s ease; }
+/* Maskot uykusu: 10 sn dokunulmazsa kedi esneyip bir tur döner, kıvrılıp yatar.
+   Uyku sahnesinin tuvali oturan kedinin kutusundan biraz daha geniş (kedi dönerken ve gerinirken taşar). */
+.mascot .m-asleep { position: absolute; left: -13.93%; top: 0; width: 136.27%; height: 136.39%; opacity: 0; pointer-events: none; }
+.mascot .m-sv, .mascot .m-curl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; filter: drop-shadow(0 1.5px 1.5px rgba(40,20,10,.22)); }
+.mascot .m-sv.cur { opacity: 1; }
+html.m-sleeping .mascot .m-asleep { opacity: 1; }
 html.m-sleeping .mascot .m-awake { opacity: 0; }
-html.m-sleeping .mascot .m-asleep { opacity: 1; animation: m-breath 2.6s ease-in-out infinite; }
-.m-zzz { position: absolute; right: -.55em; top: -.35em; width: .75em; height: .75em; overflow: visible; }
+/* Video yoksa: sabit kıvrılmış kedi, yumuşak geçişle */
+html.m-static .mascot .m-asleep, html.m-static .mascot .m-awake { transition: opacity .5s ease; }
+html.m-static .mascot .m-curl { opacity: 1; transform-origin: 50% 80%; animation: m-breath 2.6s ease-in-out infinite; }
+.m-zzz { position: absolute; left: 4%; top: 38%; width: 22%; height: auto; overflow: visible; }
 .m-zzz text { opacity: 0; transform-box: fill-box; }
-html.m-sleeping .m-zzz text { animation: m-z 2.4s ease-in-out infinite; }
-html.m-sleeping .m-zzz .z2 { animation-delay: .8s; } html.m-sleeping .m-zzz .z3 { animation-delay: 1.6s; }
+html.m-zz .m-zzz text { animation: m-z 2.4s ease-in-out infinite; }
+html.m-zz .m-zzz .z2 { animation-delay: .8s; } html.m-zz .m-zzz .z3 { animation-delay: 1.6s; }
 html.m-waking .mascot .m-awake { animation: m-stretch .7s ease-out; }
 @keyframes m-breath { 50% { transform: scaleY(1.04); } }
-@keyframes m-z { 0% { opacity: 0; transform: translate(0, 3px) scale(.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(4px, -6px) scale(1.1); } }
+@keyframes m-z { 0% { opacity: 0; transform: translate(0, 3px) scale(.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(-4px, -6px) scale(1.1); } }
 @keyframes m-stretch { 0% { transform: scaleX(1.1) scaleY(.88); } 45% { transform: scaleY(1.08) translateY(-6%); } 100% { transform: none; } }
-@media (prefers-reduced-motion: reduce) { .mascot *, .mascot .m-awake { animation: none !important; } html.m-sleeping .m-zzz text { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .mascot *, .mascot .m-awake { animation: none !important; } html.m-zz .m-zzz text { opacity: 1; } }
 
 /* Rehberli tur */
 .tour { position: fixed; inset: 0; z-index: 90; animation: tour-in .25s ease both; }
