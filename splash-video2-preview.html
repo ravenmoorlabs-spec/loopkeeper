@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Loopkeeper açılış önizleme (iple yazı)</title>
+<style>
+@font-face { font-family: "Inter"; font-weight: 700; src: url("fonts/inter-Bold.woff") format("woff"); }
+body { margin: 0; background: #1d2029; }
+/* Açılış videosu ekran genişliğine sığar (yazı kenarlardan kesilmez); üstte ve altta kalan boşluk videonun kenar renkleriyle dolar */
+#splash { position: fixed; inset: 0; z-index: 100; overflow: hidden; background: linear-gradient(#1c2029 0%, #252a35 45%, #434a5a 100%);
+  transition: opacity .45s ease, transform .45s ease; }
+#splash.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+.sv-stage { position: absolute; left: 50%; top: 50%; width: min(100vw, 100vh * 9 / 16); aspect-ratio: 9 / 16; transform: translate(-50%, -50%); }
+.sv-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(transparent, #000 4%, #000 96%, transparent); }
+#replay { position: fixed; z-index: 200; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); border: 0; border-radius: 999px; padding: 10px 18px;
+  font: 700 14px Inter, system-ui, sans-serif; background: rgba(255,255,255,.16); color: #fff; }
+</style></head><body>
+<div id="splash" aria-hidden="true">
+  <div class="sv-stage"><video class="sv-video" src="img/splash/intro2.mp4" poster="img/splash/intro2.jpg" muted playsinline autoplay preload="auto"></video></div>
+</div>
+<button id="replay">↻ Tekrar oynat</button>
+<script>
+document.getElementById('replay').onclick = () => { const v = document.querySelector('video'); v.currentTime = 0; v.play().catch(() => {}); };
+</script>
+</body></html>
