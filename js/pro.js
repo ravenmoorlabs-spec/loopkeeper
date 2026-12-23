@@ -135,6 +135,11 @@ export const canAddCounter = p => isPro() || (p.counters || []).length < FREE.co
 export const canAddReminder = p => isPro() || (p.reminders || []).length < FREE.reminders;
 
 // Tanılama: Ayarlar'da sürüm satırına 5 kez dokununca gösterilir (destek için)
+// Tanılama: tam satın alma kodlarını kopyalamak için (yalnızca kullanıcı isterse, kendi satın almaları)
+export async function purchaseTokens() {
+  try { const s = await window.getDigitalGoodsService(BILLING); return (await s.listPurchases()).map(x => ({ itemId: x.itemId, token: x.purchaseToken })); }
+  catch (e) { return []; }
+}
 export async function billingDebug() {
   const out = { ua: navigator.userAgent, hasDGAPI: 'getDigitalGoodsService' in window, hasPR: 'PaymentRequest' in window, ack: !!ACK_URL };
   try {

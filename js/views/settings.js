@@ -11,7 +11,7 @@ import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.4';
-export const WEB_BUILD = 93;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 94;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -211,7 +211,14 @@ export async function renderSettings(root) {
       if (++taps < 5) return; taps = 0;
       const { billingDebug } = await import('../pro.js');
       const info = JSON.stringify(await billingDebug(), null, 1);
-      sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:60vh;overflow:auto;user-select:text">${esc(info)}</pre>`, { label: 'Diagnostics' });
+      const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:55vh;overflow:auto;user-select:text">${esc(info)}</pre>
+        <button class="btn btn-soft btn-block" id="cpTok" translate="no">Copy purchase tokens</button>`, { label: 'Diagnostics' });
+      $('#cpTok', d.el).onclick = async () => {
+        const { purchaseTokens } = await import('../pro.js');
+        const txt = JSON.stringify(await purchaseTokens());
+        try { await navigator.clipboard.writeText(txt); toast('Copied'); }
+        catch (e) { $('pre', d.el).textContent = txt; }
+      };
       return;
     }
     if (++taps < 7) return;
