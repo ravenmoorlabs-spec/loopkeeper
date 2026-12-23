@@ -1,5 +1,6 @@
 import { maybeTour } from '../tour.js';
 // SEKME: SAYAÇ — ana sıra sayacı, hatırlatmalar, ek sayaçlar, ilmek sayacı, çalışma süresi.
+import { pop, confetti } from '../fx.js';
 import { prefs } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, fmtDuration, fmtClock, toast, sheet, confirmSheet, actionMenu, buzz, tip, NEXT_KEYS, BACK_KEYS } from '../ui.js';
@@ -33,7 +34,9 @@ export function paneCounter(pane, p, save) {
       </div>
       <div class="ring-wrap">
         <svg class="ring-svg" viewBox="0 0 240 240" aria-hidden="true">
+          <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="rg-a"/><stop offset="1" class="rg-b"/></linearGradient></defs>
           <circle cx="120" cy="120" r="108" class="ring-track"/>
+          <circle cx="120" cy="120" r="108" class="ring-glow" id="ringGlow"/>
           <circle cx="120" cy="120" r="108" class="ring-fill" id="ringFill"/>
         </svg>
         <div class="ring-center">
@@ -150,9 +153,14 @@ export function paneCounter(pane, p, save) {
   /* ---------- Ana sıra sayacı ---------- */
   const pushHistory = () => { c.history.push(snapshot(p)); if (c.history.length > 100) c.history.shift(); };
   const moveRows = (dir) => {
+    const before = c.rows;
     const { hits, started } = advanceRows(p, dir);
     if (started) toast('Marked as in progress');
     save(); drawMain(); drawCounters();
+    // Canlı geri bildirim: sayı zıplar, halka parlar; hedefe ulaşınca konfeti
+    pop($('#rows', pane), dir > 0 ? 'bump' : 'bump-down');
+    if (dir > 0) pop($('#ringGlow', pane), 'glow');
+    if (dir > 0 && c.goal && before < c.goal && c.rows >= c.goal) confetti($('.ring-wrap', pane), { count: 36 });
     buzz(hits.length ? [60, 80, 60] : dir > 0 ? 12 : 30);
   };
   const setRows = n => {

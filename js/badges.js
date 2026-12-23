@@ -1,4 +1,5 @@
 // Günlük hedef ve rozetler: tüm veriler cihazda hesaplanır, kazanılan rozet bir kez kutlanır.
+import { confetti } from './fx.js';
 import { allProjects, allYarns, prefs } from './db.js';
 import { dayKey, longestStreak } from './stats.js';
 import { td, fmtNum } from './i18n.js';
@@ -52,6 +53,7 @@ function celebrate(title, sub, ic) {
   const bits = Array.from({ length: 18 }, (_, i) => `<i style="--a:${i * 20}deg;--d:${(i % 3) * 60}ms;--c:${['#ff7a59', '#ffc857', '#7fc8a9', '#8ab6ff', '#c792ea'][i % 5]}"></i>`).join('');
   el.innerHTML = `<div class="cele-card"><div class="cele-medal">${icon(ic)}${bits}</div><b>${td(title)}</b><span>${sub}</span></div>`;
   document.body.appendChild(el);
+  confetti(el.querySelector('.cele-medal'), { count: 32 });
   buzz?.([30, 60, 30]);
   const close = () => { el.classList.add('out'); setTimeout(() => el.remove(), 300); };
   el.onclick = close; setTimeout(close, 3600);

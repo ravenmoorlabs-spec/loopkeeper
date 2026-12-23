@@ -1,4 +1,5 @@
 import { yearStats, wrappedYear } from './wrapped.js';
+import { pcClass } from '../fx.js';
 import { maybeTour } from '../tour.js';
 import { mascot } from '../mascot.js';
 import { themeButton, bindThemeButton } from '../themeMenu.js';
@@ -168,7 +169,7 @@ function continueCard(p) {
   const nx = nextAfter(p, p.counter.rows);
   const hit = hitsAt(p, p.counter.rows)[0];
   return `
-  <section class="cont">
+  <section class="cont ${pcClass(p)}">
     <a class="cont-media" href="#/project/${esc(p.id)}" ${p.coverId ? `data-cover="${esc(p.coverId)}" data-size="full"` : ''} aria-label="Open ${esc(p.name)}">
       ${p.coverId ? '' : coverArt(p.name, p.craft)}
       <div class="cont-shade"></div>
@@ -189,7 +190,7 @@ function continueCard(p) {
 
 function railCard(p) {
   const pct = progress(p);
-  return `<a class="rcard" href="#/project/${esc(p.id)}">
+  return `<a class="rcard ${pcClass(p)}" href="#/project/${esc(p.id)}">
     <div class="rcard-img" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${p.coverId ? '' : coverArt(p.name, p.craft)}</div>
     <b>${esc(p.name)}</b>
     <span class="tiny">${p.status === 'done' ? `Finished ${fmtDate(p.finishDate)}` : pct !== null ? `${pct}% · row ${p.counter.rows}` : `Row ${p.counter.rows}`}</span>

@@ -1,5 +1,6 @@
 import { maybeTour } from '../tour.js';
 // EKRAN: Proje detayı — sayaç, çalışma süresi, fotoğraflar, notlar ve bilgiler.
+import { pcClass, confetti } from '../fx.js';
 import { getProject, putProject, deleteProject, addPhoto, deletePhoto, photoUrl, uid } from '../db.js';
 import { prefs as P2 } from '../db.js';
 import { icon } from '../icons.js';
@@ -27,7 +28,7 @@ export async function renderDetail(root, id, tab) {
   const save = () => (chain = chain.then(() => putProject(p)).catch(() => toast('Could not save')));
 
   root.innerHTML = `
-  <div class="detail">
+  <div class="detail ${pcClass(p)}">
     <div class="hero" id="hero">${coverArt(p.name, p.craft)}
       <div class="hero-bar">
         <a class="icon-btn on-photo" href="#/projects" aria-label="Back to projects">${icon('back')}</a>
@@ -299,6 +300,7 @@ export async function duplicateProject(p) {
 }
 
 export async function finishedSheet(p, save) {
+  setTimeout(() => confetti(null, { count: 44, spread: 1.3 }), 120);   // bitirdin! kutlama
   const ys = await allYarns();
   const mine = ys.map(y => ({ y, a: (y.allocations || []).find(a => a.projectId === p.id) })).filter(x => x.a && x.a.skeins > 0);
   return new Promise(resolve => {

@@ -1,4 +1,5 @@
 // EKRAN: Yeni proje oluşturma ve projeyi düzenleme formu.
+import { PROJECT_COLORS } from '../fx.js';
 import { getProject, putProject, addPhoto, deletePhoto, photoUrl } from '../db.js';
 import { icon } from '../icons.js';
 import { esc, $, $$, STATUS, CRAFT, today, toast, coverArt } from '../ui.js';
@@ -37,6 +38,10 @@ export async function renderForm(root, id) {
         <div class="seg" id="craft">${Object.entries(CRAFT).map(([k, c]) =>
           `<button type="button" data-v="${k}" class="${p.craft === k ? 'on' : ''}">${c.label}</button>`).join('')}</div></div>
 
+      <div class="field"><span>Colour</span>
+        <div class="swatches" id="pcolor">${['', ...Object.keys(PROJECT_COLORS)].map(k =>
+          `<button type="button" data-c="${k}" class="sw ${k ? 'pc-' + k : 'sw-none'} ${(p.color || '') === k ? 'on' : ''}" aria-pressed="${(p.color || '') === k}" aria-label="${k ? 'Colour' : 'None'}"></button>`).join('')}</div></div>
+
       <div class="field"><span>Status</span>
         <div class="seg seg-4" id="status">${Object.entries(STATUS).map(([k, s]) =>
           `<button type="button" data-v="${k}" class="${p.status === k ? 'on' : ''}">${s.label.replace('In progress', 'Active')}</button>`).join('')}</div></div>
@@ -72,6 +77,11 @@ export async function renderForm(root, id) {
 
   const f = $('#f', root);
   // Segment seçiciler (el işi türü ve durum)
+  $('#pcolor', root).onclick = e => {
+    const b = e.target.closest('[data-c]'); if (!b) return;
+    p.color = b.dataset.c;
+    $$('#pcolor .sw', root).forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+  };
   for (const segId of ['craft', 'status']) {
     $('#' + segId, root).onclick = e => {
       const b = e.target.closest('[data-v]'); if (!b) return;

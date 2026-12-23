@@ -46,6 +46,7 @@ export function cleanProject(p) {
     status: oneOf(p.status, ['active', 'planned', 'paused', 'done'], 'planned'),
     tool: str(p.tool, 40), yarn: str(p.yarn, 80), pattern: str(p.pattern, 120),
     tags: list(p.tags, 12, t => str(t, 30).trim()),
+    color: oneOf(p.color, ['', 'coral', 'rose', 'plum', 'blue', 'teal', 'sage', 'sun', 'clay'], ''),
     startDate: date(p.startDate), dueDate: date(p.dueDate), finishDate: date(p.finishDate),
     notes: str(p.notes, 20000),
     coverId: idOrNull(p.coverId), photoIds: ids(p.photoIds, 500),

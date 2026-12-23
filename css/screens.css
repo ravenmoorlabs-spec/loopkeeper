@@ -435,7 +435,7 @@ body.scrolled .page-head { box-shadow: 0 1px 0 var(--line); }
 .sdot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-inline-end: 6px; vertical-align: 1px; }
 .sdot.active { background: var(--coral); } .sdot.planned { background: var(--sky); } .sdot.paused { background: var(--sun); } .sdot.done { background: var(--sage); }
 .ring { --p: 0; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; flex: none;
-  background: radial-gradient(closest-side, var(--surface) 76%, transparent 78% 100%), conic-gradient(var(--coral) calc(var(--p) * 1%), var(--surface-2) 0); }
+  background: radial-gradient(closest-side, var(--surface) 76%, transparent 78% 100%), conic-gradient(var(--ring-c, var(--coral)) calc(var(--p) * 1%), var(--surface-2) 0); }
 .ring span { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
 
 /* Alt menü: seçili sekme belirgin */
@@ -1076,3 +1076,65 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 #app a.lp-press { transform: scale(.97); transition: transform .45s ease-out; }
 .lp-head { display: flex; flex-direction: column; gap: 2px; padding: 2px 4px 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line, rgba(0,0,0,.08)); }
 .lp-head b { font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ================= Canlılık: proje renkleri, sayaç animasyonları, konfeti ================= */
+:root { --pc: var(--coral); }
+.pc-coral { --pc: #ef5a3c; } .pc-rose { --pc: #e0527a; } .pc-plum { --pc: #9b5de5; } .pc-blue { --pc: #3a86e0; }
+.pc-teal { --pc: #1f9e93; } .pc-sage { --pc: #3f9e5a; } .pc-sun { --pc: #e8a317; } .pc-clay { --pc: #b06a43; }
+
+/* Renk seçici */
+.swatches { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 0; }
+.sw { width: 30px; height: 30px; border-radius: 50%; background: var(--pc); border: 0; padding: 0; box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px transparent; transition: transform .15s, box-shadow .15s; }
+.sw.sw-none { background: conic-gradient(var(--coral), var(--sun), var(--sage), #3a86e0, #9b5de5, var(--coral)); opacity: .85; }
+.sw.on { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--ink); transform: scale(1.06); }
+.sw:active { transform: scale(.9); }
+
+/* Renkli kartlar: ince renk şeridi + ilerleme rengi */
+.pcard[class*="pc-"], .cont[class*="pc-"] { position: relative; }
+.pcard[class*="pc-"]::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--pc); border-radius: 4px 0 0 4px; }
+.pcard.g[class*="pc-"]::after { right: 0; bottom: auto; width: auto; height: 4px; z-index: 3; border-radius: 0; }
+.pcard[class*="pc-"] .meter i, .cont[class*="pc-"] .meter i, .rcard[class*="pc-"] .meter i { background: var(--pc); }
+.pcard[class*="pc-"] .ring { --ring-c: var(--pc); }
+.cont[class*="pc-"] .cont-plus { background: var(--pc); border-color: var(--pc); }
+.rcard[class*="pc-"] .rcard-img { box-shadow: inset 0 -4px 0 var(--pc); }
+.cont .cont-body { background: linear-gradient(180deg, color-mix(in srgb, var(--pc) 8%, var(--surface)), var(--surface) 70%); }
+
+/* Proje sayfası rengi: büyük buton, sekme çizgisi, halka */
+.detail[class*="pc-"] .tap { background: var(--pc); box-shadow: 0 10px 24px -14px var(--pc); }
+.detail[class*="pc-"] .tabs button.on { border-color: var(--pc); }
+.rg-a { stop-color: color-mix(in srgb, var(--pc) 55%, #ffc857); }
+.rg-b { stop-color: var(--pc); }
+.ring-fill { stroke: url(#ringGrad); }
+.ring-fill.done { stroke: var(--sage); }
+.ring-glow { fill: none; stroke: var(--pc); stroke-width: 26; opacity: 0; }
+.ring-glow.glow { animation: ringGlow .55s ease-out; }
+@keyframes ringGlow { 0% { opacity: 0; } 25% { opacity: .22; } 100% { opacity: 0; } }
+
+/* Sayı zıplaması */
+#rows.bump { animation: numBump .32s cubic-bezier(.3,1.6,.5,1); }
+#rows.bump-down { animation: numDown .26s ease-out; }
+@keyframes numBump { 0% { transform: scale(1); } 40% { transform: scale(1.16) translateY(-3px); } 100% { transform: scale(1); } }
+@keyframes numDown { 0% { transform: scale(1); } 40% { transform: scale(.9) translateY(2px); } 100% { transform: scale(1); } }
+
+/* Konfeti */
+.fx-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 200; overflow: hidden; }
+.fx-confetti i { position: absolute; display: block; opacity: 0; will-change: transform, opacity; animation: cf 1.15s cubic-bezier(.15,.7,.3,1) forwards; }
+@keyframes cf {
+  0% { opacity: 1; transform: translate(-50%, -50%) rotate(0) scale(.6); }
+  70% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy) + 120px)) rotate(var(--r)) scale(1); }
+}
+
+/* Butonlara basınca hafif yaylanma */
+.btn, .round, .mbtn { transition: transform .14s cubic-bezier(.3,1.5,.5,1); }
+.btn:active, .round:active, .mbtn:active { transform: scale(.95); }
+
+/* Ana sayfa özet kartlarında yumuşak renk */
+.kpis .kpi:nth-child(1) { background: linear-gradient(160deg, color-mix(in srgb, var(--coral) 10%, var(--surface)), var(--surface) 65%); }
+.kpis .kpi:nth-child(2) { background: linear-gradient(160deg, color-mix(in srgb, #3a86e0 10%, var(--surface)), var(--surface) 65%); }
+.kpis .kpi:nth-child(3) { background: linear-gradient(160deg, color-mix(in srgb, var(--sun) 14%, var(--surface)), var(--surface) 65%); }
+
+@media (prefers-reduced-motion: reduce) {
+  #rows.bump, #rows.bump-down, .ring-glow.glow { animation: none; }
+  .btn:active, .round:active, .mbtn:active { transform: none; }
+}

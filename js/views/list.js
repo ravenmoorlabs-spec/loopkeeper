@@ -1,4 +1,5 @@
 import { maybeTour } from '../tour.js';
+import { pcClass } from '../fx.js';
 import { mascot } from '../mascot.js';
 // EKRAN: Projeler listesi — arama, durum filtresi, sıralama ve proje kartları.
 import { td, fmtPct } from '../i18n.js';
@@ -88,7 +89,7 @@ export async function renderList(root) {
 function gridCard(p) {
   const pct = progress(p);
   return `
-  <a class="pcard g" href="#/project/${esc(p.id)}">
+  <a class="pcard g ${pcClass(p)}" href="#/project/${esc(p.id)}">
     <div class="pcard-cover" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${coverArt(p.name, p.craft)}
       <span class="glass-pill ${p.status}">${STATUS[p.status]?.label || ''}</span>
       ${p.timerStart ? '<span class="live-dot" aria-label="Timer running"></span>' : ''}
@@ -106,7 +107,7 @@ function gridCard(p) {
 function rowCard(p) {
   const pct = progress(p);
   return `
-  <a class="pcard l" href="#/project/${esc(p.id)}">
+  <a class="pcard l ${pcClass(p)}" href="#/project/${esc(p.id)}">
     <div class="pcard-cover" ${p.coverId ? `data-cover="${esc(p.coverId)}"` : ''}>${coverArt(p.name, p.craft)}</div>
     <div class="pcard-body">
       <h3>${esc(p.name)}</h3>
