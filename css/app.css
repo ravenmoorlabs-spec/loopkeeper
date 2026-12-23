@@ -106,8 +106,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ---------- 3. Yerleşim ---------- */
 #app { min-height: 100dvh; padding-bottom: calc(var(--nav-h) + var(--safe-b)); }
-.page { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; animation: pageIn .22s ease-out; }
-@keyframes pageIn { from { opacity: 0; transform: translateY(6px); } }
+.page { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; animation: pageIn .14s ease-out; }
+@keyframes pageIn { from { opacity: .45; transform: translateY(4px); } }
 .page-head { display: flex; align-items: center; gap: 12px; padding: 22px 0 14px; }
 .page-head h1 { font-size: 30px; flex: 1; }
 .stack { display: grid; gap: 12px; }

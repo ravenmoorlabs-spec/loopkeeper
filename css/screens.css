@@ -398,7 +398,7 @@ body.scrolled .page-head { box-shadow: 0 1px 0 var(--line); }
 
 /* Görseller yumuşakça belirir */
 @keyframes imgIn { from { opacity: 0; } }
-.pcard-cover img, .hero > img, .cont-media img, .rcard-img img, .ycard-img img, .pat-thumb img, .ph img, .cover-prev img { animation: imgIn .4s ease-out; }
+.pcard-cover img, .hero > img, .cont-media img, .rcard-img img, .ycard-img img, .pat-thumb img, .ph img, .cover-prev img { animation: imgIn .2s ease-out; }
 
 /* Proje sayfası: başlık fotoğrafın üstünde */
 .hero-title { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 20px 20px; max-width: 720px; margin: 0 auto; color: #fff; display: grid; gap: 10px; }

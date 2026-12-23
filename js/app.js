@@ -189,7 +189,17 @@ async function clearSamplesOnce() {
 
 // İnternetsiz çalışma (service worker)
 if ('serviceWorker' in navigator) {
-  // Yenileme gerekmez: service worker dosyaları her açılışta ağdan en güncel haliyle getirir.
-  // (Eskiden yeni sürüm gelince sayfa yenileniyordu; bu, açılış animasyonunun ikinci kez görünmesine yol açıyordu.)
-  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+  // Dosyalar telefondaki önbellekten anında gelir. Yeni sürüm yayınlanınca arka planda iner;
+  // uygulama kullanılırken sayfa yenilenmez, kullanıcı uygulamadan çıkıp geri döndüğünde sessizce yeni sürüme geçilir.
+  const hadController = !!navigator.serviceWorker.controller;
+  let pendingReload = false, wasHidden = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) pendingReload = true; });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {
+    r.update().catch(() => {});
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { wasHidden = true; return; }
+      if (pendingReload && wasHidden) { try { sessionStorage.setItem('lks-skip-splash', '1'); } catch (e) {}; location.reload(); return; }
+      r.update().catch(() => {});
+    });
+  }).catch(() => {});
 }

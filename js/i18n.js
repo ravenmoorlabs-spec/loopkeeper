@@ -71,13 +71,13 @@ export const td = s => tr(s) ?? s;
    - Kalıp: "Page {a} of {b}" → "Sayfa {a} / {b}" (sayılar ve adlar korunur)
    - Biçimli cümle: <b>…</b> içeren paragraflar bütün olarak çevrilir (dil bilgisi bozulmasın)
    Kullanıcının yazdıkları (proje adı, notlar) translate="no" ile işaretli alanlarda hiç dokunulmaz. */
-let exact = null, templates = [], collect = null, observer = null, samples = new Map(), already = new Set();
+let exact = null, trCache = new Map(), templates = [], collect = null, observer = null, samples = new Map(), already = new Set();
 const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
 const INLINE = new Set(['B', 'STRONG', 'I', 'EM', 'BR', 'SPAN']);
 const norm = s => s.replace(/\s+/g, ' ').trim();
 
 function compile() {
-  exact = new Map(); templates = []; already = new Set();
+  exact = new Map(); trCache = new Map(); templates = []; already = new Set();
   // Örnek projelerin/ipliklerin metinleri: form alanlarında da çevrilir (kullanıcı düzenlemediyse)
   samples = new Map((dict.__sample || []).map(k => [norm(k), dict[k]]));
   for (const [k, v] of Object.entries(dict)) {
@@ -98,11 +98,17 @@ export function tr(s) {
   const key = norm(s); if (!key || !/[A-Za-z]/.test(key)) return null;
   const hit = exact.get(key);
   if (hit != null) return hit;
+  // Aynı metin tekrar tekrar geliyor (her ekran açılışında): sonucu hatırla, yüzlerce kalıbı yeniden deneme
+  if (trCache.has(key)) return trCache.get(key);
   for (const tp of templates) {
     const m = key.match(tp.re); if (!m) continue;
     const vals = Object.fromEntries(tp.names.map((n, i) => [n, m[i + 1]]));
-    return tp.v.replace(/\{(\w+)\}/g, (x, n) => vals[n] != null ? (tr(vals[n]) ?? vals[n]) : x);
+    const out = tp.v.replace(/\{(\w+)\}/g, (x, n) => vals[n] != null ? (tr(vals[n]) ?? vals[n]) : x);
+    if (trCache.size > 5000) trCache.clear();
+    trCache.set(key, out); return out;
   }
+  if (trCache.size > 5000) trCache.clear();
+  trCache.set(key, null);
   if (collect && !collect.has(key)) { collect.add(key); console.debug('I18NMISS ' + key); }
   return null;
 }
@@ -125,13 +131,15 @@ function translateTree(root) {
   if (root.nodeType !== 1) return;
   const els = [root, ...root.querySelectorAll('*')];
   const done = new Set();
+  // Bir düğüm, zaten bütün olarak çevrilmiş bir öğenin içinde mi? (yukarı doğru bakmak, tüm listeyi taramaktan çok daha hızlı)
+  const inDone = n => { if (!done.size) return false; for (let p = n; p; p = p.parentNode) { if (done.has(p)) return true; if (p === root) break; } return false; };
   for (const el of els) {
     if (skip(el)) continue;
     for (const a of ATTRS) { const v0 = el.getAttribute(a); if (v0) { const v = trDom(v0); if (v != null) el.setAttribute(a, v); } }
     if ((el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') && el.value && samples.size) {
       const v = samples.get(norm(el.value)); if (v != null) el.value = v;
     }
-    if (!el.closest('svg') && /^(P|H1|H2|H3|LI|LABEL|DIV|SPAN|BUTTON)$/.test(el.tagName) && ![...done].some(d => d.contains(el))) {
+    if (!el.closest('svg') && /^(P|H1|H2|H3|LI|LABEL|DIV|SPAN|BUTTON)$/.test(el.tagName) && !inDone(el)) {
       const k = richKey(el);
       if (k && already.has(k)) { done.add(el); continue; }
       if (k) { const v = exact.get(k); if (v != null) { el.innerHTML = v; done.add(el); continue; } if (collect && /[A-Za-z]{3}/.test(el.textContent) && !collect.has('§' + k)) { collect.add('§' + k); console.debug('I18NMISS §' + k); } }
@@ -140,7 +148,7 @@ function translateTree(root) {
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const texts = []; while (w.nextNode()) texts.push(w.currentNode);
   for (const n of texts) {
-    if ([...done].some(d => d.contains(n)) || skipText(n.parentElement)) continue;
+    if (inDone(n) || skipText(n.parentElement)) continue;
     const v = trDom(n.nodeValue); if (v != null) setText(n, v);
   }
 }

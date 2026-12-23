@@ -1,10 +1,10 @@
 // SERVICE WORKER: uygulamanın internetsiz çalışmasını sağlar.
 // Strateji:
-//   - Uygulamanın kendi dosyaları: önce internetten en güncelini dene, olmazsa telefondaki kopyayı aç.
-//     (Böylece güncellemeler hemen gelir, internet yokken de uygulama açılır.)
+//   - Uygulamanın kendi dosyaları: telefondaki kopyadan anında açılır (dokunuşlarda ağ beklenmez).
+//     Yeni sürüm arka planda indirilir, uygulama bir sonraki öne gelişte ona geçer.
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v87';
+const CACHE = 'loopkeeper-v88';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -61,10 +61,20 @@ self.addEventListener('fetch', e => {
   }
   if (url.origin !== location.origin) return;
 
-  // Kendi dosyalarımız: ağ öncelikli, olmazsa önbellek
-  // no-cache: sunucuya her seferinde 'değişti mi?' diye sorulur, eski sürüm tarayıcı önbelleğinde takılı kalmaz
-  e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
-    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
-    return res;
-  }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));
+  // Kendi dosyalarımız: ÖNBELLEK ÖNCELİKLİ (anında açılır, her dokunuşta internet beklenmez).
+  // Güncellemeler: yeni sürüm yayınlanınca sw.js değişir, yeni service worker tüm dosyaları arka planda
+  // indirir (CORE) ve devreye girer; uygulama bir sonraki öne gelişte yeni sürüme geçer.
+  // Listede olmayan dosyalar (örn. diğer dil dosyaları) ilk kullanımda indirilip bu sürümün önbelleğine eklenir.
+  e.respondWith((async () => {
+    const c = await caches.open(CACHE);
+    const hit = await c.match(req, { ignoreSearch: req.mode === 'navigate' });
+    if (hit) return hit;
+    try {
+      const res = await fetch(req);
+      if (res.ok && res.type === 'basic') c.put(req, res.clone());
+      return res;
+    } catch (err) {
+      return (await c.match('./index.html')) || Response.error();
+    }
+  })());
 });
