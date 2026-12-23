@@ -27,7 +27,7 @@
 <link rel="preload" href="fonts/inter-SemiBold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/inter-Bold.woff" as="font" type="font/woff" crossorigin>
 <!-- Açılış ekranı stil dosyası gelmeden de koyu zeminle başlasın (beyaz parlama olmasın) -->
-<style>#splash { position: fixed; inset: 0; z-index: 100; background: #1c2029; }</style>
+<style>#splash { position: fixed; inset: 0; z-index: 100; background: #1c2029; } html:has(#splash), html:has(#splash) body { background: #1c2029; }</style>
 <script src="js/boot.js"></script>
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/screens.css">
