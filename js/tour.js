@@ -114,7 +114,7 @@ export async function startGrandTour() {
   const { dayKey } = await import('./stats.js');
   // Turun gösterebilmesi için geçici bir örnek proje; tur bitince silinir
   const p = newProject({ name: 'Granny square blanket', craft: 'crochet', status: 'active', sample: true, startDate: dayKey(new Date()),
-    dueDate: dayKey(new Date(Date.now() + 30 * 864e5)), counter: { rows: 12, stitches: 0, goal: 48, history: [] } });
+    dueDate: dayKey(new Date(Date.now() + 30 * 864e5)), counter: { rows: 10, stitches: 0, goal: 48, history: [] } });   // 10: gösterilen +1 ile hatırlatma kartı belirip kaybolmasın (ekran zıplamasın)
   p.reminders = [newReminder({ text: 'Change colour', every: 4, from: 4 })];
   p.log = {}; for (let d = 1; d <= 6; d++) p.log[dayKey(new Date(Date.now() - d * 864e5))] = { r: 2, m: 20 * 60000 };
   const old = prefs.get('tour-temp', null); if (old) { try { await deleteProject(old); } catch (e) {} }
@@ -231,11 +231,12 @@ function run(name, root, chain = null) {
   async function show(dir = 1) {
     const my = ++token; clearTimeout(demoT);
     const s = steps[i], last = i === steps.length - 1;
+    let jumped = false;
     if (chain) {
       const nav = s.go && norm(location.hash) !== norm(s.go);
       const present = !nav && (!s.sel || find(s.sel, root, true)) && !s.act;
       if (!present) {
-        busy = true; ov.classList.add('busy'); collapse();
+        busy = true; jumped = true; ov.classList.add('busy'); collapse();
         if (nav) location.hash = s.go;
         if (s.act) { await waitFor(s.ready || 'main', true, 3000); if (my !== token) return; s.act(); }
         const el = s.sel ? await waitFor(s.sel, true, nav || s.act ? 3000 : 300) : true;
@@ -245,7 +246,15 @@ function run(name, root, chain = null) {
           const n = i + dir; if (n < 0 || n >= steps.length) return finish();
           i = n; return show(dir);
         }
-        await sleep(120);   // sayfanın açılış animasyonu otursun
+        // Sayfa yerine oturana kadar bekle (öğe iki karede aynı yerdeyse), kart sonradan zıplamasın
+        if (el && el !== true) {
+          let prev = '', same = 0; const t0 = performance.now();
+          while (same < 2 && performance.now() - t0 < 600) {
+            await new Promise(r => requestAnimationFrame(r));
+            const r = el.getBoundingClientRect(), k = `${Math.round(r.top)},${Math.round(r.height)},${scrollY}`;
+            same = k === prev ? same + 1 : 0; prev = k;
+          }
+        } else await sleep(120);
         if (my !== token) return;
       }
       busy = false; ov.classList.remove('busy');
@@ -264,16 +273,18 @@ function run(name, root, chain = null) {
         <button class="btn btn-accent small" data-t="next">${td(last ? 'Done' : 'Next')}</button>
       </div>`;
     const el = s.sel && find(s.sel, root, s.global || !!chain);
+    // Öğeyi kart görünmeden ÖNCE tek seferde doğru yere kaydır, sonra kartı bir kez yerleştir
+    // (eskiden yumuşak kaydırma + iki ayrı düzeltme kartı ekranda zıplatıyordu)
     if (el) {
-      const r = el.getBoundingClientRect();
-      if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); follow(600); }
+      let r = el.getBoundingClientRect();
+      if (r.top < 70 || r.bottom > innerHeight - 220) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); r = el.getBoundingClientRect(); }
+      const ch = card.offsetHeight;
+      // Kart öğenin ne altına ne üstüne sığıyorsa öğeyi ekranın üstüne al
+      if (r.bottom + ch + 40 > innerHeight && r.top - ch - 40 < 0 && r.top > 100) scrollBy({ top: r.top - 90, behavior: 'instant' });
     }
-    requestAnimationFrame(place);
-    // Kart çok uzunsa ve öğenin altına da üstüne de sığmıyorsa öğeyi ekranın üstüne kaydır
-    if (el) requestAnimationFrame(() => {
-      const ch = card.offsetHeight, r = el.getBoundingClientRect();
-      if (r.bottom + ch + 40 > innerHeight && r.top - ch - 40 < 0 && r.top > 100) { scrollBy({ top: r.top - 90, behavior: 'smooth' }); follow(700); }
-    });
+    // Yeni sayfaya geçildiyse kart eski yerinden kayarak gelmesin: doğrudan yerinde belirsin
+    if (jumped) { card.style.transition = 'opacity .2s ease'; place(); void card.offsetHeight; requestAnimationFrame(() => { card.style.transition = ''; }); }
+    else place();
     // Gösterek anlat: kısa bir bekleyişten sonra düğmeye kendisi basar
     if (s.demo) demoT = setTimeout(() => { if (my === token) { s.demo(); follow(400); } }, 900);
   }
