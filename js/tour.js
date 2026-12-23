@@ -255,7 +255,7 @@ function run(name, root, chain = null) {
       ${prog}
       <div class="tour-head">${mascot()}<b>${td(s.title)}</b></div>
       <p>${[].concat(s.text).map(td).join(/^(ja|zh)/.test(locale()) ? '' : ' ')}</p>
-      ${s.list ? `<ul class="tour-list">${s.list.map(([ic, t, x]) => `<li>${icon(ic)}<span><b>${td(t)}</b>${td(x)}</span></li>`).join('')}</ul>` : ''}
+      ${s.list ? `<ul class="tour-list">${s.list.map(([ic, t, x]) => `<li>${icon(ic)}<span><b>${td(t)}</b><small class="tl-d">${td(x)}</small></span></li>`).join('')}</ul>` : ''}
       ${chain ? '' : `<div class="tour-dots">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>`}
       <div class="tour-btns">
         ${last ? '<span></span>' : `<button class="link" data-t="skip">${td('Skip')}</button>`}

@@ -384,3 +384,17 @@ html.m-waking .mascot .m-awake { animation: m-stretch .7s ease-out; }
 .tour-list b { display: block; font-size: 13.5px; }
 .tour-list span { color: var(--ink-2); }
 .tour-card { max-height: calc(100vh - 24px); overflow-y: auto; }
+/* Tur kartları kısa: arkadaki ekranı mümkün olduğunca az kapatsın (özellik listesi iki sütun, açıklamasız) */
+.tour-card { padding: 12px 14px 8px; border-radius: 18px; }
+.tour-head .mascot { font-size: 24px; }
+.tour-head b { font-size: 16.5px; }
+.tour-card p { margin-top: 6px; font-size: 14px; line-height: 1.4; }
+.tour-ch { margin-bottom: 4px; }
+.tour-bar { margin-bottom: 8px; }
+.tour-list { grid-template-columns: 1fr 1fr; gap: 6px 10px; margin: 8px 0 2px; }
+.tour-list li { align-items: center; gap: 7px; font-size: 13px; line-height: 1.25; min-width: 0; }
+.tour-list .tl-d { display: none; }
+.tour-list b { font-size: 13px; font-weight: 650; overflow-wrap: anywhere; }
+.tour-list svg { width: 15px; height: 15px; padding: 4px; border-radius: 8px; }
+.tour-dots { margin: 8px 0 4px; }
+.tour-btns .btn { min-height: 40px; }
