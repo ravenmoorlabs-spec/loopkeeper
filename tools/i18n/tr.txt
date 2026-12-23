@@ -1416,3 +1416,5 @@ Kısa bir yorum, başka örgücülerin bizi bulmasına yardım eder
 Sayacı aç
 {a} çile
 İpucu: Daha fazla seçenek için bir projeye ya da ipliğe basılı tutun
+Yıllık abone ol
+Yıllık {price}. Google Play’den iptal edene kadar her yıl otomatik yenilenir.

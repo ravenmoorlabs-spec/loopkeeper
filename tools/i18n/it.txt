@@ -1416,3 +1416,5 @@ Una breve recensione aiuta altre persone a trovarci
 Apri contatore
 {a} gomitolo
 Suggerimento: tieni premuto un progetto o un filato per altre opzioni
+Abbonati annualmente
+{price} all’anno. Si rinnova automaticamente ogni anno finché non annulli su Google Play.

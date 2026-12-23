@@ -1416,3 +1416,5 @@ Rýchle hodnotenie pomôže ďalším pletačkám nás nájsť
 Otvoriť počítadlo
 {a} klbko
 Tip: podržte projekt alebo priadzu pre ďalšie možnosti
+Predplatiť ročne
+{price} ročne. Automaticky sa obnovuje každý rok, kým ho nezrušíte v Google Play.

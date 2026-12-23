@@ -30,9 +30,12 @@ export async function renderPaywall(root, reason) {
   }
   const plans = await loadPrices();
   let sel = 'pro_yearly';
-  const ctaText = sku => sku === 'pro_yearly' ? 'Start 7-day free trial' : sku === 'pro_monthly' ? 'Subscribe monthly' : 'Buy lifetime access';
+  // Deneme yalnızca Google kullanıcının hak kazandığını söylediyse (ya da bilinmiyorsa) gösterilir
+  const trialOK = () => plans.find(x => x.sku === 'pro_yearly')?.trial !== false;
+  const ctaText = sku => sku === 'pro_yearly' ? (trialOK() ? 'Start 7-day free trial' : 'Subscribe yearly') : sku === 'pro_monthly' ? 'Subscribe monthly' : 'Buy lifetime access';
   const fine = sku => {
     const p = plans.find(x => x.sku === sku);
+    if (sku === 'pro_yearly' && !trialOK()) return `${p.price} per year. Renews automatically every year until you cancel in Google Play.`;
     return sku === 'pro_yearly' ? `Free for 7 days for new subscribers, then ${p.price} per year. Renews automatically every year until you cancel in Google Play. Cancel before the trial ends and you won’t be charged.`
       : sku === 'pro_monthly' ? `${p.price} per month. Renews automatically until you cancel in Google Play.`
       : `${p.price} once. No subscription — Pro is yours to keep.`;

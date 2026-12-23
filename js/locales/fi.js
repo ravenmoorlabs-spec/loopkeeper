@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Avaa laskuri",
  "{a} skein": "{a} kerä",
  "Tip: press and hold a project or yarn for more options": "Vinkki: paina pitkään projektia tai lankaa nähdäksesi lisää vaihtoehtoja",
+ "Subscribe yearly": "Tilaa vuodeksi",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} vuodessa. Uusiutuu automaattisesti joka vuosi, kunnes perut tilauksen Google Playssa.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

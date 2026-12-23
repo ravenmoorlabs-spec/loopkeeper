@@ -1416,3 +1416,5 @@ Novērtējiet Loopkeeper
 Atvērt skaitītāju
 {a} kamols
 Padoms: turiet nospiestu projektu vai dziju, lai redzētu vairāk iespēju
+Abonēt uz gadu
+{price} gadā. Automātiski atjaunojas katru gadu, līdz atceļat Google Play.

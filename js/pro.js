@@ -33,6 +33,8 @@ export const FREE = { projects: 3, counters: 1, reminders: 1 };
 //  - Geliştirici önizlemesi sadece bilgisayardaki test sunucusunda (localhost) çalışır.
 const devHost = () => ['localhost', '127.0.0.1'].includes(location.hostname);
 export const inPlayApp = () => 'getDigitalGoodsService' in window;
+// Google'a göre bu kullanıcının yıllık planda deneme hakkı kalmadı mı? (son bilinen fiyat bilgisinden)
+export const noTrial = () => { try { return (prefs.get('lastPrices', []) || []).find(x => x.itemId === 'pro_yearly')?.freeTrial === false; } catch (e) { return false; } };
 export const isPro = () => (inPlayApp() && !!prefs.get('pro', null)) || (devHost() && prefs.get('proPreview', false));
 export const proPlan = () => (inPlayApp() && prefs.get('pro', null)?.sku) || (devHost() && prefs.get('proPreview', false) ? 'preview' : null);
 
@@ -65,11 +67,12 @@ export async function loadPrices() {
     const price = fmt(d.price.value, d.price.currency);
     let monthly = p.monthly;
     if (p.sku === 'pro_yearly') monthly = fmt(d.price.value / 12, d.price.currency) + ' / month';
-    return { ...p, price, monthly };
+    // trial: false → bu kullanıcının deneme hakkı yok (Google söyledi); undefined → bilinmiyor (eski sürüm)
+    return { ...p, price, monthly, trial: d.freeTrial };
   });
   try {
     const details = await retry(() => s.getDetails(PLANS.map(p => p.sku)));
-    const plain = details.map(d => ({ itemId: d.itemId, price: d.price && { value: d.price.value, currency: d.price.currency } }));
+    const plain = details.map(d => ({ itemId: d.itemId, price: d.price && { value: d.price.value, currency: d.price.currency }, freeTrial: typeof d.freeTrial === 'boolean' ? d.freeTrial : undefined }));
     prefs.set('lastPrices', plain); pricesLive = true;
     return build(plain);
   } catch (e) {

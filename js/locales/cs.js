@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Otevřít počítadlo",
  "{a} skein": "{a} klubko",
  "Tip: press and hold a project or yarn for more options": "Tip: podržte projekt nebo přízi pro další možnosti",
+ "Subscribe yearly": "Předplatit ročně",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} ročně. Automaticky se obnovuje každý rok, dokud jej nezrušíte v Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

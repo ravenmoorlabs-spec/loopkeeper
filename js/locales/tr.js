@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Sayacı aç",
  "{a} skein": "{a} çile",
  "Tip: press and hold a project or yarn for more options": "İpucu: Daha fazla seçenek için bir projeye ya da ipliğe basılı tutun",
+ "Subscribe yearly": "Yıllık abone ol",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "Yıllık {price}. Google Play’den iptal edene kadar her yıl otomatik yenilenir.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

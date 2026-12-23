@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Відкрити лічильник",
  "{a} skein": "{a} моток",
  "Tip: press and hold a project or yarn for more options": "Порада: утримуйте проєкт або пряжу, щоб побачити більше дій",
+ "Subscribe yearly": "Оформити річну підписку",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} на рік. Поновлюється автоматично щороку, доки ви не скасуєте її в Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

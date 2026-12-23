@@ -1416,3 +1416,5 @@ Ulasan singkat membantu perajut lain menemukan kami
 Buka penghitung
 {a} gulungan
 Tips: tekan lama proyek atau benang untuk pilihan lainnya
+Berlangganan tahunan
+{price} per tahun. Diperpanjang otomatis setiap tahun sampai kamu membatalkannya di Google Play.

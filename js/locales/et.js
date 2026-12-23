@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Ava loendur",
  "{a} skein": "{a} tokk",
  "Tip: press and hold a project or yarn for more options": "Vihje: hoia projekti või lõnga all, et näha rohkem valikuid",
+ "Subscribe yearly": "Telli aastaks",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} aastas. Uueneb automaatselt igal aastal, kuni tühistad Google Plays.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

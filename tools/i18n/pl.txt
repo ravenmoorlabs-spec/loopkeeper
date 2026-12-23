@@ -1416,3 +1416,5 @@ Krótka opinia pomoże innym nas znaleźć
 Otwórz licznik
 {a} motek
 Wskazówka: przytrzymaj projekt lub włóczkę, aby zobaczyć więcej opcji
+Subskrybuj rocznie
+{price} rocznie. Odnawia się automatycznie co roku, dopóki nie anulujesz w Google Play.

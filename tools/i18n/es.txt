@@ -1416,3 +1416,5 @@ Una reseña rápida ayuda a otras tejedoras a encontrarnos
 Abrir contador
 {a} ovillo
 Consejo: mantén pulsado un proyecto o hilo para ver más opciones
+Suscribirse al plan anual
+{price} al año. Se renueva automáticamente cada año hasta que lo canceles en Google Play.

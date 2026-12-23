@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Apri contatore",
  "{a} skein": "{a} gomitolo",
  "Tip: press and hold a project or yarn for more options": "Suggerimento: tieni premuto un progetto o un filato per altre opzioni",
+ "Subscribe yearly": "Abbonati annualmente",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} all’anno. Si rinnova automaticamente ogni anno finché non annulli su Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

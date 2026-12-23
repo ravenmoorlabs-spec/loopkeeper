@@ -1416,3 +1416,5 @@ Một đánh giá nhanh giúp những người đan móc khác tìm thấy chún
 Mở bộ đếm
 {a} cuộn
 Mẹo: nhấn giữ một dự án hoặc cuộn len để xem thêm tùy chọn
+Đăng ký theo năm
+{price} mỗi năm. Tự động gia hạn hằng năm cho đến khi bạn hủy trên Google Play.

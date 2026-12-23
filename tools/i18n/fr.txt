@@ -1416,3 +1416,5 @@ Un petit avis aide d’autres tricoteuses à nous trouver
 Ouvrir le compteur
 {a} pelote
 Astuce : appuyez longuement sur un projet ou un fil pour plus d’options
+S’abonner à l’année
+{price} par an. Renouvelé automatiquement chaque année jusqu’à résiliation dans Google Play.

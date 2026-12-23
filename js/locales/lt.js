@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Atidaryti skaitiklį",
  "{a} skein": "{a} kamuolys",
  "Tip: press and hold a project or yarn for more options": "Patarimas: palaikykite paspaudę projektą ar siūlus, kad pamatytumėte daugiau parinkčių",
+ "Subscribe yearly": "Prenumeruoti metams",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} per metus. Automatiškai atnaujinama kasmet, kol atšauksite „Google Play“.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

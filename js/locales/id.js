@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Buka penghitung",
  "{a} skein": "{a} gulungan",
  "Tip: press and hold a project or yarn for more options": "Tips: tekan lama proyek atau benang untuk pilihan lainnya",
+ "Subscribe yearly": "Berlangganan tahunan",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} per tahun. Diperpanjang otomatis setiap tahun sampai kamu membatalkannya di Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

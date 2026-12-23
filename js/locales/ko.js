@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "카운터 열기",
  "{a} skein": "{a}타래",
  "Tip: press and hold a project or yarn for more options": "팁: 프로젝트나 실을 길게 누르면 더 많은 옵션이 나타나요",
+ "Subscribe yearly": "연간 구독하기",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "연 {price}. Google Play에서 해지할 때까지 매년 자동 갱신됩니다.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

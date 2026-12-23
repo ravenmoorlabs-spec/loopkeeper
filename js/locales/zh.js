@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "打开计数器",
  "{a} skein": "{a} 团",
  "Tip: press and hold a project or yarn for more options": "提示：长按项目或毛线可查看更多选项",
+ "Subscribe yearly": "订阅年度计划",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "每年 {price}。在 Google Play 中取消前每年自动续订。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

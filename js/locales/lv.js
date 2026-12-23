@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Atvērt skaitītāju",
  "{a} skein": "{a} kamols",
  "Tip: press and hold a project or yarn for more options": "Padoms: turiet nospiestu projektu vai dziju, lai redzētu vairāk iespēju",
+ "Subscribe yearly": "Abonēt uz gadu",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} gadā. Automātiski atjaunojas katru gadu, līdz atceļat Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

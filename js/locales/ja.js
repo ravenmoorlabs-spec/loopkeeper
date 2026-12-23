@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "カウンターを開く",
  "{a} skein": "{a}玉",
  "Tip: press and hold a project or yarn for more options": "ヒント：プロジェクトや毛糸を長押しすると、その他の操作が表示されます",
+ "Subscribe yearly": "年額プランに登録",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "年額{price}。Google Playで解約するまで毎年自動更新されます。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

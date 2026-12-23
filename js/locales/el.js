@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Άνοιγμα μετρητή",
  "{a} skein": "{a} κουβάρι",
  "Tip: press and hold a project or yarn for more options": "Συμβουλή: πάτησε παρατεταμένα ένα έργο ή νήμα για περισσότερες επιλογές",
+ "Subscribe yearly": "Ετήσια συνδρομή",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} τον χρόνο. Ανανεώνεται αυτόματα κάθε χρόνο μέχρι να την ακυρώσεις στο Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

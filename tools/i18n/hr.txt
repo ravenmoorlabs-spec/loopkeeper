@@ -1416,3 +1416,5 @@ Brza recenzija pomaže drugim pleteljama da nas pronađu
 Otvori brojač
 {a} klupko
 Savjet: zadržite prst na projektu ili pređi za više opcija
+Pretplati se godišnje
+{price} godišnje. Automatski se obnavlja svake godine dok ne otkažete u Google Playu.

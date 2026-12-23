@@ -1416,3 +1416,5 @@ Greitas įvertinimas padeda kitoms mezgėjoms mus rasti
 Atidaryti skaitiklį
 {a} kamuolys
 Patarimas: palaikykite paspaudę projektą ar siūlus, kad pamatytumėte daugiau parinkčių
+Prenumeruoti metams
+{price} per metus. Automatiškai atnaujinama kasmet, kol atšauksite „Google Play“.

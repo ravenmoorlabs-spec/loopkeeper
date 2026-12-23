@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Deschide contorul",
  "{a} skein": "{a} ghem",
  "Tip: press and hold a project or yarn for more options": "Sfat: ține apăsat pe un proiect sau un fir pentru mai multe opțiuni",
+ "Subscribe yearly": "Abonează-te anual",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} pe an. Se reînnoiește automat în fiecare an până când anulezi în Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

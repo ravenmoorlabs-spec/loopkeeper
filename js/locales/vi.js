@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Mở bộ đếm",
  "{a} skein": "{a} cuộn",
  "Tip: press and hold a project or yarn for more options": "Mẹo: nhấn giữ một dự án hoặc cuộn len để xem thêm tùy chọn",
+ "Subscribe yearly": "Đăng ký theo năm",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} mỗi năm. Tự động gia hạn hằng năm cho đến khi bạn hủy trên Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

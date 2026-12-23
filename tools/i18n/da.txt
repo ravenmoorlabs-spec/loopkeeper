@@ -1416,3 +1416,5 @@ En hurtig anmeldelse hjælper andre strikkere med at finde os
 Åbn tælleren
 {a} nøgle
 Tip: hold fingeren på et projekt eller garn for flere muligheder
+Abonner årligt
+{price} om året. Fornyes automatisk hvert år, indtil du opsiger i Google Play.

@@ -1416,3 +1416,5 @@ Uma avaliação rápida ajuda outras pessoas a nos encontrar
 Abrir contador
 {a} novelo
 Dica: toque e segure um projeto ou fio para ver mais opções
+Assinar plano anual
+{price} por ano. Renova automaticamente todo ano até você cancelar no Google Play.

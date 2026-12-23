@@ -11,7 +11,7 @@ import { esc, $, $$, coverArt, fmtDuration, fmtHours, fmtDate, timeAgo, toast, b
 import { progress, touch } from '../model.js';
 import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
 import { weekSummary, streak, delta, logActivity } from '../stats.js';
-import { isPro } from '../pro.js';
+import { isPro, noTrial } from '../pro.js';
 import { advanceRows } from '../rows.js';
 import { goalCard, bindGoal } from '../goal.js';
 
@@ -93,7 +93,7 @@ export async function renderHome(root) {
     ${isPro() ? '' : `
     <a class="pro-card home-pro" href="#/pro">
       <span class="pro-card-ic">${icon('star')}</span>
-      <span class="grow"><b>Try Loopkeeper Pro free for 7 days</b><br><span>Unlimited projects, pattern reader, yarn stash and more</span></span>${icon('chev', 'class="ic-more"')}
+      <span class="grow"><b>${noTrial() ? 'Upgrade to Loopkeeper Pro' : 'Try Loopkeeper Pro free for 7 days'}</b><br><span>Unlimited projects, pattern reader, yarn stash and more</span></span>${icon('chev', 'class="ic-more"')}
     </a>`}
   </div>`;
 

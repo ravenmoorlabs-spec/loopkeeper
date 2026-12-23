@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Odpri števec",
  "{a} skein": "{a} klobčič",
  "Tip: press and hold a project or yarn for more options": "Namig: pridržite projekt ali prejo za več možnosti",
+ "Subscribe yearly": "Naroči se letno",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} na leto. Samodejno se podaljša vsako leto, dokler ga ne prekličete v Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

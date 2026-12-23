@@ -1416,3 +1416,5 @@ Hitra ocena pomaga drugim pletiljam, da nas najdejo
 Odpri števec
 {a} klobčič
 Namig: pridržite projekt ali prejo za več možnosti
+Naroči se letno
+{price} na leto. Samodejno se podaljša vsako leto, dokler ga ne prekličete v Google Play.

@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Åbn tælleren",
  "{a} skein": "{a} nøgle",
  "Tip: press and hold a project or yarn for more options": "Tip: hold fingeren på et projekt eller garn for flere muligheder",
+ "Subscribe yearly": "Abonner årligt",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "{price} om året. Fornyes automatisk hvert år, indtil du opsiger i Google Play.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

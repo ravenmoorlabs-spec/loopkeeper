@@ -1416,3 +1416,5 @@ En snabb recension hjälper andra stickare att hitta oss
 Öppna räknaren
 {a} nystan
 Tips: håll in ett projekt eller garn för fler alternativ
+Prenumerera årsvis
+{price} per år. Förnyas automatiskt varje år tills du avslutar i Google Play.

@@ -1416,3 +1416,5 @@ Eine kurze Bewertung hilft anderen, uns zu finden
 Zähler öffnen
 {a} Knäuel
 Tipp: Halte ein Projekt oder Garn gedrückt, um mehr Optionen zu sehen
+Jährlich abonnieren
+{price} pro Jahr. Verlängert sich jedes Jahr automatisch, bis du in Google Play kündigst.

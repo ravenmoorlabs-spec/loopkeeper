@@ -1416,3 +1416,5 @@ A quick review helps other knitters find us
 Open counter
 {a} skein
 Tip: press and hold a project or yarn for more options
+Subscribe yearly
+{price} per year. Renews automatically every year until you cancel in Google Play.

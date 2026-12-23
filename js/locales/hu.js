@@ -1416,6 +1416,8 @@ export default {
  "Open counter": "Számláló megnyitása",
  "{a} skein": "{a} gombolyag",
  "Tip: press and hold a project or yarn for more options": "Tipp: tartsd lenyomva a projektet vagy a fonalat a további lehetőségekért",
+ "Subscribe yearly": "Éves előfizetés",
+ "{price} per year. Renews automatically every year until you cancel in Google Play.": "Évi {price}. Minden évben automatikusan megújul, amíg le nem mondod a Google Playen.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

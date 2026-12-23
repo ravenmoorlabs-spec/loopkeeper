@@ -1416,3 +1416,5 @@ Kiire hinnang aitab teistel kudujatel meid leida
 Ava loendur
 {a} tokk
 Vihje: hoia projekti või lõnga all, et näha rohkem valikuid
+Telli aastaks
+{price} aastas. Uueneb automaatselt igal aastal, kuni tühistad Google Plays.

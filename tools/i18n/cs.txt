@@ -1416,3 +1416,5 @@ Krátké hodnocení pomůže ostatním pletařkám nás najít
 Otevřít počítadlo
 {a} klubko
 Tip: podržte projekt nebo přízi pro další možnosti
+Předplatit ročně
+{price} ročně. Automaticky se obnovuje každý rok, dokud jej nezrušíte v Google Play.
