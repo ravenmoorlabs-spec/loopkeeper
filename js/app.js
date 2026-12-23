@@ -37,7 +37,7 @@ import { renderWrapped } from './views/wrapped.js';
 import { addSamplePattern } from './patterns.js';
 import { canAddProject, refreshEntitlement } from './pro.js';
 
-import { NAV_ICONS } from './navicons.js';
+import { NAV_ICONS, NAV_PEEK } from './navicons.js';
 import './swipe.js';
 import './longpress.js';
 // Açılış videosu: her açılışta baştan sona (4 sn) oynar.
@@ -98,7 +98,7 @@ let cleanup = null;
 
 function drawNav(active) {
   $('#nav').innerHTML = NAV.map(([k, l]) =>
-    `<a href="#/${k}" class="${k === active ? 'on' : ''}" ${k === active ? 'aria-current="page"' : ''}>${NAV_ICONS[k] || icon(k)}<span>${l}</span></a>`).join('');
+    `<a href="#/${k}" class="${k === active ? 'on' : ''}" ${k === active ? 'aria-current="page"' : ''}>${k === active ? NAV_PEEK : ''}${NAV_ICONS[k] || icon(k)}<span>${l}</span></a>`).join('');
 }
 
 // Adresteki parçaları güvenle çözer (bozuk adres uygulamayı çökertmesin)

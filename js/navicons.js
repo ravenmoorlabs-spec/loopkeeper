@@ -53,3 +53,8 @@ export const NAV_ICONS = {
     <path d="M8.5 31h6M8.5 35h6M21 22h6M21 26h6M21 30h6M33.5 13h6M33.5 17h6M33.5 21h6" stroke="#fff" stroke-width="1.4" opacity=".9"/>
     <path d="M40 6.5c-.9-1.8-3.6-.8-3 1.2l3 2.6 3-2.6c.6-2-2.1-3-3-1.2z" fill="#ff6f91" stroke-width="1.2" transform="translate(-4 -3)"/>`)
 };
+
+// 3D simgeler (Pixar tarzı görseller); seçili sekmede arkasından yavru kedi başını uzatır
+const img3d = n => `<span class="nicon nimg" aria-hidden="true"><img src="img/nav/${n}.webp" alt="" draggable="false" decoding="async"></span>`;
+for (const k of ['home', 'projects', 'stash', 'stats']) NAV_ICONS[k] = img3d(k);
+export const NAV_PEEK = '<img class="npeek" src="img/nav/peek.webp" alt="" aria-hidden="true" draggable="false" decoding="async">';
