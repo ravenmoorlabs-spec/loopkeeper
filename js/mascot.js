@@ -2,7 +2,7 @@
 // Canlı hali: arka planı şeffaf, döngüde oynayan kısa videolar.
 //  - Uyanıkken: etrafına bakar, göz kırpar, kuyruk sallar (Stok sayfasında pati sallar).
 //  - 10 sn dokunulmazsa: esner, bir tur döner, kıvrılıp yatar ve uyur; arada bir yuvarlanıp gerinir.
-//  - Dokununca: kalkıp tekrar oturur.
+//  - Dokununca: hemen uyanıp oturur (kısa bir gerinme ile).
 // Video oynayamazsa ya da telefon şeffaflığı desteklemezse aynı karelerin görselleri gösterilir.
 // v: 'sit' (oturan) veya 'paw' (pati sallayan, Stok sayfası)
 export function mascot(v = 'sit') {
@@ -12,7 +12,7 @@ export function mascot(v = 'sit') {
   const sleepVids = live ? SLEEP.map(n => `<video class="m-sv" data-n="${n}" src="img/cat/${n}.webm" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback${n === 'sleep' ? ' loop' : ''}></video>`).join('') : '';
   return `<span class="mascot m-${v}" aria-hidden="true"><span class="m-awake"><img class="m-img" src="img/cat/${pose}.webp" alt="" draggable="false" decoding="async">${pose === 'sit' ? '<img class="m-blinkimg" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">' : ''}${awakeVid}</span><span class="m-asleep"><img class="m-curl" src="img/cat/curl.webp" alt="" draggable="false" decoding="async">${sleepVids}${ZZZ}</span></span>`;
 }
-const SLEEP = ['lie', 'sleep', 'roll', 'up'];   // yatma, uyuma döngüsü, yuvarlanıp gerinme, kalkma
+const SLEEP = ['lie', 'sleep', 'roll'];   // yatma, uyuma döngüsü, yuvarlanıp gerinme
 const ZZZ = `<svg class="m-zzz" viewBox="0 0 24 24"><g fill="#9b8bd6" font-family="Inter, system-ui, sans-serif" font-weight="800">
   <text class="z1" x="2" y="22" font-size="7">z</text><text class="z2" x="8" y="15" font-size="9">z</text><text class="z3" x="15" y="8" font-size="11">z</text></g></svg>`;
 
@@ -47,10 +47,15 @@ function go(n, { onStart, onEnd } = {}) {
   vs.forEach((v, i) => {
     try { v.currentTime = 0; } catch (e) {}
     v.onended = i === 0 && onEnd ? () => { if (my === seq) onEnd(); } : null;
-    v.addEventListener('playing', () => {
+    // Yeni sahne ancak ilk karesi gerçekten ekrana çizilince gösterilir (arada boş kare kalmasın)
+    const reveal = () => {
       if (my !== seq || shown) return; shown = true;
       document.querySelectorAll('.mascot .m-sv').forEach(x => { const on = x.dataset.n === n; x.classList.toggle('cur', on); if (!on) x.pause(); });
       onStart?.();
+    };
+    v.addEventListener('playing', () => {
+      if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(() => requestAnimationFrame(reveal));
+      else setTimeout(reveal, 80);
     }, { once: true });
     const p = v.play(); if (p && p.catch) p.catch(() => { if (my === seq && !shown) { shown = true; onStart?.(); onEnd?.(); } });
   });
@@ -74,18 +79,16 @@ function fallAsleep() {
 function awake() {
   state = 'awake'; seq++; clearTimeout(rollT);
   H.classList.remove('m-sleeping', 'm-static', 'm-zz');
-  document.querySelectorAll('.mascot .m-sv').forEach(v => { v.classList.remove('cur'); v.pause(); });
+  const my = seq;   // uyku karesi, yumuşak geçiş bitene kadar görünür kalsın
+  setTimeout(() => { if (state === 'awake' && my === seq) document.querySelectorAll('.mascot .m-sv').forEach(v => { v.classList.remove('cur'); v.pause(); }); }, 400);
   awakeVids().forEach(v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); });
 }
 function wakeUp(instant) {
   clearTimeout(rollT);
-  if (state === 'awake' || state === 'waking') return;
-  if (instant || state === 'lying' || H.classList.contains('m-static') || !canAnimate()) {
-    if (H.classList.contains('m-static') && !instant) { H.classList.add('m-waking'); setTimeout(() => H.classList.remove('m-waking'), 700); }
-    awake(); return;
-  }
-  state = 'waking'; H.classList.remove('m-zz');
-  go('up', { onEnd: () => { if (state === 'waking') awake(); } });
+  if (state === 'awake') return;
+  // Uyanınca doğrudan oturan haline geçer: yumuşak geçiş + küçük bir gerinme
+  if (!instant) { H.classList.add('m-waking'); setTimeout(() => H.classList.remove('m-waking'), 700); }
+  awake();
 }
 // 10 saniye dokunulmazsa kedi uyur; dokununca kalkar
 const IDLE_MS = 10000;

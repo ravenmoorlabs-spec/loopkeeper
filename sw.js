@@ -4,7 +4,7 @@
 //     Yeni sürüm arka planda indirilir, uygulama bir sonraki öne gelişte ona geçer.
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v105';
+const CACHE = 'loopkeeper-v106';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -17,7 +17,7 @@ const CORE = [
   './img/splash/intro2.mp4', './img/splash/intro2.jpg', './img/splash/intro2-end.jpg',
   './img/cat/sit.webp', './img/cat/wave.webp', './img/cat/nap.webp',
   './img/cat/sit.webm', './img/cat/wave.webm', './img/cat/curl.webp',
-  './img/cat/lie.webm', './img/cat/sleep.webm', './img/cat/roll.webm', './img/cat/up.webm'
+  './img/cat/lie.webm', './img/cat/sleep.webm', './img/cat/roll.webm'
 ];
 
 self.addEventListener('install', e => {
