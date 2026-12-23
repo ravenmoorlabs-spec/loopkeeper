@@ -1413,3 +1413,6 @@ da nastane obroček
 obroček
 Ocenite Loopkeeper
 Hitra ocena pomaga drugim pletiljam, da nas najdejo
+Odpri števec
+{a} klobčič
+Namig: pridržite projekt ali prejo za več možnosti

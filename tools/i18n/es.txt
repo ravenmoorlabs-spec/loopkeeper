@@ -1413,3 +1413,6 @@ anillo mágico
 el anillo
 Valora Loopkeeper
 Una reseña rápida ayuda a otras tejedoras a encontrarnos
+Abrir contador
+{a} ovillo
+Consejo: mantén pulsado un proyecto o hilo para ver más opciones

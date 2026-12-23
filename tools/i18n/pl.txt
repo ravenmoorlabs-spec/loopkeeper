@@ -1413,3 +1413,6 @@ magiczne kółko
 kółko
 Oceń Loopkeeper
 Krótka opinia pomoże innym nas znaleźć
+Otwórz licznik
+{a} motek
+Wskazówka: przytrzymaj projekt lub włóczkę, aby zobaczyć więcej opcji

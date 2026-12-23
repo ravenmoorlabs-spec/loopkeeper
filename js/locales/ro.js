@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "inel",
  "Rate Loopkeeper": "Evaluează Loopkeeper",
  "A quick review helps other knitters find us": "O recenzie rapidă îi ajută pe alți pasionați de tricotat să ne găsească",
+ "Open counter": "Deschide contorul",
+ "{a} skein": "{a} ghem",
+ "Tip: press and hold a project or yarn for more options": "Sfat: ține apăsat pe un proiect sau un fir pentru mai multe opțiuni",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

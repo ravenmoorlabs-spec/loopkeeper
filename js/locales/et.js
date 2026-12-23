@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "ring",
  "Rate Loopkeeper": "Hinda Loopkeeperit",
  "A quick review helps other knitters find us": "Kiire hinnang aitab teistel kudujatel meid leida",
+ "Open counter": "Ava loendur",
+ "{a} skein": "{a} tokk",
+ "Tip: press and hold a project or yarn for more options": "Vihje: hoia projekti või lõnga all, et näha rohkem valikuid",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

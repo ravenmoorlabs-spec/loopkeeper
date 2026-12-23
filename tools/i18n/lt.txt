@@ -1413,3 +1413,6 @@ magiškas žiedas
 žiedas
 Įvertinkite Loopkeeper
 Greitas įvertinimas padeda kitoms mezgėjoms mus rasti
+Atidaryti skaitiklį
+{a} kamuolys
+Patarimas: palaikykite paspaudę projektą ar siūlus, kad pamatytumėte daugiau parinkčių

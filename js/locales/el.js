@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "κύκλος",
  "Rate Loopkeeper": "Βαθμολόγησε το Loopkeeper",
  "A quick review helps other knitters find us": "Μια γρήγορη κριτική βοηθά κι άλλους πλέκτες να μας βρουν",
+ "Open counter": "Άνοιγμα μετρητή",
+ "{a} skein": "{a} κουβάρι",
+ "Tip: press and hold a project or yarn for more options": "Συμβουλή: πάτησε παρατεταμένα ένα έργο ή νήμα για περισσότερες επιλογές",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

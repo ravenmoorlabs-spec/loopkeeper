@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "gyűrű",
  "Rate Loopkeeper": "Értékeld a Loopkeepert",
  "A quick review helps other knitters find us": "Egy gyors értékelés segít más kötőknek megtalálni minket",
+ "Open counter": "Számláló megnyitása",
+ "{a} skein": "{a} gombolyag",
+ "Tip: press and hold a project or yarn for more options": "Tipp: tartsd lenyomva a projektet vagy a fonalat a további lehetőségekért",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

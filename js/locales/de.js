@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "den Ring",
  "Rate Loopkeeper": "Loopkeeper bewerten",
  "A quick review helps other knitters find us": "Eine kurze Bewertung hilft anderen, uns zu finden",
+ "Open counter": "Zähler öffnen",
+ "{a} skein": "{a} Knäuel",
+ "Tip: press and hold a project or yarn for more options": "Tipp: Halte ein Projekt oder Garn gedrückt, um mehr Optionen zu sehen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

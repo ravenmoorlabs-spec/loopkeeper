@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "lingkaran",
  "Rate Loopkeeper": "Beri nilai Loopkeeper",
  "A quick review helps other knitters find us": "Ulasan singkat membantu perajut lain menemukan kami",
+ "Open counter": "Buka penghitung",
+ "{a} skein": "{a} gulungan",
+ "Tip: press and hold a project or yarn for more options": "Tips: tekan lama proyek atau benang untuk pilihan lainnya",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

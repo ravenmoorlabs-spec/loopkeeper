@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "пръстен",
  "Rate Loopkeeper": "Оценете Loopkeeper",
  "A quick review helps other knitters find us": "Бърза оценка помага на други плетачки да ни намерят",
+ "Open counter": "Отвори брояча",
+ "{a} skein": "{a} кълбо",
+ "Tip: press and hold a project or yarn for more options": "Съвет: задръжте върху проект или прежда за още опции",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

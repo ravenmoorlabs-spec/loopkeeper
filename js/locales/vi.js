@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "vòng",
  "Rate Loopkeeper": "Đánh giá Loopkeeper",
  "A quick review helps other knitters find us": "Một đánh giá nhanh giúp những người đan móc khác tìm thấy chúng tôi",
+ "Open counter": "Mở bộ đếm",
+ "{a} skein": "{a} cuộn",
+ "Tip: press and hold a project or yarn for more options": "Mẹo: nhấn giữ một dự án hoặc cuộn len để xem thêm tùy chọn",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

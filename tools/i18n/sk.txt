@@ -1413,3 +1413,6 @@ magický krúžok
 krúžok
 Ohodnoťte Loopkeeper
 Rýchle hodnotenie pomôže ďalším pletačkám nás nájsť
+Otvoriť počítadlo
+{a} klbko
+Tip: podržte projekt alebo priadzu pre ďalšie možnosti

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "halka",
  "Rate Loopkeeper": "Loopkeeper’ı puanla",
  "A quick review helps other knitters find us": "Kısa bir yorum, başka örgücülerin bizi bulmasına yardım eder",
+ "Open counter": "Sayacı aç",
+ "{a} skein": "{a} çile",
+ "Tip: press and hold a project or yarn for more options": "İpucu: Daha fazla seçenek için bir projeye ya da ipliğe basılı tutun",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

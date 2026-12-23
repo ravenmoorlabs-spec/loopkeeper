@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "кільце",
  "Rate Loopkeeper": "Оцінити Loopkeeper",
  "A quick review helps other knitters find us": "Короткий відгук допоможе іншим майстриням знайти нас",
+ "Open counter": "Відкрити лічильник",
+ "{a} skein": "{a} моток",
+ "Tip: press and hold a project or yarn for more options": "Порада: утримуйте проєкт або пряжу, щоб побачити більше дій",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

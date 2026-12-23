@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "고리",
  "Rate Loopkeeper": "Loopkeeper 평가하기",
  "A quick review helps other knitters find us": "짧은 리뷰가 다른 뜨개인들이 우리를 찾는 데 도움이 돼요",
+ "Open counter": "카운터 열기",
+ "{a} skein": "{a}타래",
+ "Tip: press and hold a project or yarn for more options": "팁: 프로젝트나 실을 길게 누르면 더 많은 옵션이 나타나요",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

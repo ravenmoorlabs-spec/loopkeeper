@@ -1413,3 +1413,6 @@ burvju aplis
 aplis
 Novērtējiet Loopkeeper
 Ātrs novērtējums palīdz citām adītājām mūs atrast
+Atvērt skaitītāju
+{a} kamols
+Padoms: turiet nospiestu projektu vai dziju, lai redzētu vairāk iespēju

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "วงแหวน",
  "Rate Loopkeeper": "ให้คะแนน Loopkeeper",
  "A quick review helps other knitters find us": "รีวิวสั้นๆ ช่วยให้คนถักไหมคนอื่นเจอเรา",
+ "Open counter": "เปิดตัวนับ",
+ "{a} skein": "{a} ก้อน",
+ "Tip: press and hold a project or yarn for more options": "เคล็ดลับ: กดค้างที่โปรเจกต์หรือไหมพรมเพื่อดูตัวเลือกเพิ่มเติม",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "حلقة",
  "Rate Loopkeeper": "قيّم Loopkeeper",
  "A quick review helps other knitters find us": "تقييم سريع يساعد هواة الحياكة الآخرين على إيجادنا",
+ "Open counter": "افتحي العداد",
+ "{a} skein": "{a} كبّة",
+ "Tip: press and hold a project or yarn for more options": "نصيحة: اضغطي مطولًا على مشروع أو خيط لمزيد من الخيارات",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

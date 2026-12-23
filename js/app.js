@@ -39,6 +39,7 @@ import { canAddProject, refreshEntitlement } from './pro.js';
 
 import { NAV_ICONS } from './navicons.js';
 import './swipe.js';
+import './longpress.js';
 // Açılış animasyonu: en az ~2 sn görünür, dokununca hemen kapanır; testlerde gösterilmez
 const SPLASH_AT = performance.now();
 (() => {

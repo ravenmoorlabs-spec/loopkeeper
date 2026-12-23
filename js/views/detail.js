@@ -95,16 +95,7 @@ export async function renderDetail(root, id, tab) {
       p.status = 'active'; p.finishDate = ''; await save(); window.dispatchEvent(new Event('hashchange'));
     } }]),
     { label: 'Share project card', icon: 'share', run: () => shareCard(p) },
-    { label: 'Duplicate', icon: 'copy', run: async () => {
-      if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
-      const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
-        status: 'planned', timeSpent: 0, timerStart: null, lastWorkedAt: null, createdAt: Date.now(), finishDate: '',
-        counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] },
-        counters: (p.counters || []).map(k => ({ ...k, id: uid(), value: 0, reps: 0 })), reminders: (p.reminders || []).map(r => ({ ...r, id: uid() })),
-        // Kopya her zaman kullanıcının kendi projesidir; kalıp dosyaları ve geçmiş aktivite kopyalanmaz
-        sample: false, patterns: [], log: {}, startDate: '', dueDate: '' });
-      await putProject(copy); toast('Project duplicated'); location.hash = `#/project/${copy.id}`;
-    } },
+    { label: 'Duplicate', icon: 'copy', run: () => duplicateProject(p) },
     { label: 'Delete project', icon: 'trash', danger: true, run: async () => {
       const ok = await confirmSheet({ title: 'Delete this project?', text: `“${p.name}”, its counter, photos and notes will be removed for good.`, ok: 'Delete', danger: true });
       if (!ok) return;
@@ -295,7 +286,19 @@ function paneDetails(pane, p) {
 
 
 /* ============ PROJE BİTİNCE: kullanılan ipliği stoktan düş + kartı paylaş ============ */
-async function finishedSheet(p, save) {
+// Projeyi kopyalar (sayaç sıfırdan, fotoğraf ve kalıp dosyaları olmadan) ve kopyayı açar
+export async function duplicateProject(p) {
+  if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
+  const copy = newProject({ ...structuredClone({ ...p, coverId: null, photoIds: [] }), id: uid(), name: p.name + ' (copy)',
+    status: 'planned', timeSpent: 0, timerStart: null, lastWorkedAt: null, createdAt: Date.now(), finishDate: '',
+    counter: { rows: 0, stitches: 0, goal: p.counter.goal, history: [] },
+    counters: (p.counters || []).map(k => ({ ...k, id: uid(), value: 0, reps: 0 })), reminders: (p.reminders || []).map(r => ({ ...r, id: uid() })),
+    // Kopya her zaman kullanıcının kendi projesidir; kalıp dosyaları ve geçmiş aktivite kopyalanmaz
+    sample: false, patterns: [], log: {}, startDate: '', dueDate: '' });
+  await putProject(copy); toast('Project duplicated'); location.hash = `#/project/${copy.id}`;
+}
+
+export async function finishedSheet(p, save) {
   const ys = await allYarns();
   const mine = ys.map(y => ({ y, a: (y.allocations || []).find(a => a.projectId === p.id) })).filter(x => x.a && x.a.skeins > 0);
   return new Promise(resolve => {

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "žiedas",
  "Rate Loopkeeper": "Įvertinkite Loopkeeper",
  "A quick review helps other knitters find us": "Greitas įvertinimas padeda kitoms mezgėjoms mus rasti",
+ "Open counter": "Atidaryti skaitiklį",
+ "{a} skein": "{a} kamuolys",
+ "Tip: press and hold a project or yarn for more options": "Patarimas: palaikykite paspaudę projektą ar siūlus, kad pamatytumėte daugiau parinkčių",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

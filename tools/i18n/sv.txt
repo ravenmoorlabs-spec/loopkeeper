@@ -1413,3 +1413,6 @@ magisk ring
 ringen
 Betygsätt Loopkeeper
 En snabb recension hjälper andra stickare att hitta oss
+Öppna räknaren
+{a} nystan
+Tips: håll in ett projekt eller garn för fler alternativ

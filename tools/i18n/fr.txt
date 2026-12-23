@@ -1413,3 +1413,6 @@ cercle magique
 le cercle
 Noter Loopkeeper
 Un petit avis aide d’autres tricoteuses à nous trouver
+Ouvrir le compteur
+{a} pelote
+Astuce : appuyez longuement sur un projet ou un fil pour plus d’options

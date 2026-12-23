@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "krug",
  "Rate Loopkeeper": "Ocijenite Loopkeeper",
  "A quick review helps other knitters find us": "Brza recenzija pomaže drugim pleteljama da nas pronađu",
+ "Open counter": "Otvori brojač",
+ "{a} skein": "{a} klupko",
+ "Tip: press and hold a project or yarn for more options": "Savjet: zadržite prst na projektu ili pređi za više opcija",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

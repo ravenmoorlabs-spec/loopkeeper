@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "ringen",
  "Rate Loopkeeper": "Bedøm Loopkeeper",
  "A quick review helps other knitters find us": "En hurtig anmeldelse hjælper andre strikkere med at finde os",
+ "Open counter": "Åbn tælleren",
+ "{a} skein": "{a} nøgle",
+ "Tip: press and hold a project or yarn for more options": "Tip: hold fingeren på et projekt eller garn for flere muligheder",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1413,3 +1413,6 @@ inel magic
 inel
 Evaluează Loopkeeper
 O recenzie rapidă îi ajută pe alți pasionați de tricotat să ne găsească
+Deschide contorul
+{a} ghem
+Sfat: ține apăsat pe un proiect sau un fir pentru mai multe opțiuni

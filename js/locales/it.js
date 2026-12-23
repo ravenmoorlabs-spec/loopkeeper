@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "l’anello",
  "Rate Loopkeeper": "Valuta Loopkeeper",
  "A quick review helps other knitters find us": "Una breve recensione aiuta altre persone a trovarci",
+ "Open counter": "Apri contatore",
+ "{a} skein": "{a} gomitolo",
+ "Tip: press and hold a project or yarn for more options": "Suggerimento: tieni premuto un progetto o un filato per altre opzioni",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

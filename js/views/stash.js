@@ -138,25 +138,7 @@ export async function renderYarn(root, id) {
     $('#inc', root).onclick = () => setSkeins(y.skeins + 1);
     $('#dec', root).onclick = () => setSkeins(y.skeins - (y.skeins % 1 ? y.skeins % 1 : y.skeins >= 1 ? .5 : y.skeins));
     $$('[data-rm]', root).forEach(b => b.onclick = async () => { y.allocations.splice(+b.dataset.rm, 1); await putYarn(y); toast('Released back to stash'); draw(); });
-    const use = () => {
-      const open = projects.filter(p => p.status !== 'done');
-      if (!open.length) { toast('Create a project first'); return; }
-      const s = sheet(`<h2>Use in a project</h2>
-        <div class="stack">
-          <label class="field"><span>Project</span><select class="input select" id="pp">${open.map(p => `<option value="${esc(p.id)}">${esc(td(p.name))}</option>`).join('')}</select></label>
-          <label class="field"><span>Skeins</span><input class="input" id="sk" type="number" inputmode="decimal" min="0.25" step="0.25" value="${Math.min(1, available(y)) || 1}"></label>
-          <p class="tiny">${available(y)} skeins free in your stash</p>
-        </div>
-        <div class="acts"><button class="btn btn-primary" data-ok>Set aside</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: 'Use in project' });
-      $('[data-no]', s.el).onclick = s.close;
-      $('[data-ok]', s.el).onclick = async () => {
-        const pid = $('#pp', s.el).value, n = Math.max(0, parseFloat($('#sk', s.el).value) || 0);
-        if (!n) return;
-        const ex = y.allocations.find(a => a.projectId === pid);
-        if (ex) ex.skeins = Math.round((ex.skeins + n) * 100) / 100; else y.allocations.push({ projectId: pid, skeins: n });
-        await putYarn(y); s.close(); toast(allocated(y) > y.skeins ? 'Set aside — that’s more than you have in stash' : 'Set aside for project'); draw();
-      };
-    };
+    const use = () => useInProject(y, projects, draw);
     $('#use', root).onclick = use; $('#use2', root)?.addEventListener('click', use);
     $('#more', root).onclick = () => actionMenu('Yarn', [
       { label: 'Edit yarn', icon: 'edit', run: () => location.hash = `#/stash/${y.id}/edit` },
@@ -169,6 +151,27 @@ export async function renderYarn(root, id) {
     ]);
   };
   draw();
+}
+
+// "Projede kullan" penceresi (iplik ekranı ve basılı tutma menüsü kullanır)
+export function useInProject(y, projects, onDone = () => {}) {
+  const open = projects.filter(p => p.status !== 'done');
+  if (!open.length) { toast('Create a project first'); return; }
+  const s = sheet(`<h2>Use in a project</h2>
+    <div class="stack">
+      <label class="field"><span>Project</span><select class="input select" id="pp">${open.map(p => `<option value="${esc(p.id)}">${esc(td(p.name))}</option>`).join('')}</select></label>
+      <label class="field"><span>Skeins</span><input class="input" id="sk" type="number" inputmode="decimal" min="0.25" step="0.25" value="${Math.min(1, available(y)) || 1}"></label>
+      <p class="tiny">${available(y)} skeins free in your stash</p>
+    </div>
+    <div class="acts"><button class="btn btn-primary" data-ok>Set aside</button><button class="btn btn-soft" data-no>Cancel</button></div>`, { label: 'Use in project' });
+  $('[data-no]', s.el).onclick = s.close;
+  $('[data-ok]', s.el).onclick = async () => {
+    const pid = $('#pp', s.el).value, n = Math.max(0, parseFloat($('#sk', s.el).value) || 0);
+    if (!n) return;
+    const ex = y.allocations.find(a => a.projectId === pid);
+    if (ex) ex.skeins = Math.round((ex.skeins + n) * 100) / 100; else y.allocations.push({ projectId: pid, skeins: n });
+    await putYarn(y); s.close(); toast(allocated(y) > y.skeins ? 'Set aside — that’s more than you have in stash' : 'Set aside for project'); onDone();
+  };
 }
 
 /* ================= FORM ================= */

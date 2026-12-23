@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "aplis",
  "Rate Loopkeeper": "Novērtējiet Loopkeeper",
  "A quick review helps other knitters find us": "Ātrs novērtējums palīdz citām adītājām mūs atrast",
+ "Open counter": "Atvērt skaitītāju",
+ "{a} skein": "{a} kamols",
+ "Tip: press and hold a project or yarn for more options": "Padoms: turiet nospiestu projektu vai dziju, lai redzētu vairāk iespēju",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1413,3 +1413,6 @@ taikalenkki
 renkaaseen
 Arvioi Loopkeeper
 Lyhyt arvio auttaa muita neulojia löytämään meidät
+Avaa laskuri
+{a} kerä
+Vinkki: paina pitkään projektia tai lankaa nähdäksesi lisää vaihtoehtoja

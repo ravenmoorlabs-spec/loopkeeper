@@ -1413,3 +1413,6 @@ lingkaran ajaib
 lingkaran
 Beri nilai Loopkeeper
 Ulasan singkat membantu perajut lain menemukan kami
+Buka penghitung
+{a} gulungan
+Tips: tekan lama proyek atau benang untuk pilihan lainnya

@@ -1413,3 +1413,6 @@ vòng tròn ma thuật
 vòng
 Đánh giá Loopkeeper
 Một đánh giá nhanh giúp những người đan móc khác tìm thấy chúng tôi
+Mở bộ đếm
+{a} cuộn
+Mẹo: nhấn giữ một dự án hoặc cuộn len để xem thêm tùy chọn

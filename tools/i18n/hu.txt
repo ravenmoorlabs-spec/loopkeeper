@@ -1413,3 +1413,6 @@ varázsgyűrű
 gyűrű
 Értékeld a Loopkeepert
 Egy gyors értékelés segít más kötőknek megtalálni minket
+Számláló megnyitása
+{a} gombolyag
+Tipp: tartsd lenyomva a projektet vagy a fonalat a további lehetőségekért

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "renkaaseen",
  "Rate Loopkeeper": "Arvioi Loopkeeper",
  "A quick review helps other knitters find us": "Lyhyt arvio auttaa muita neulojia löytämään meidät",
+ "Open counter": "Avaa laskuri",
+ "{a} skein": "{a} kerä",
+ "Tip: press and hold a project or yarn for more options": "Vinkki: paina pitkään projektia tai lankaa nähdäksesi lisää vaihtoehtoja",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

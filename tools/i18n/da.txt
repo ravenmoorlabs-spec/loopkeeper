@@ -1413,3 +1413,6 @@ magisk ring
 ringen
 Bedøm Loopkeeper
 En hurtig anmeldelse hjælper andre strikkere med at finde os
+Åbn tælleren
+{a} nøgle
+Tip: hold fingeren på et projekt eller garn for flere muligheder

@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "krúžok",
  "Rate Loopkeeper": "Ohodnoťte Loopkeeper",
  "A quick review helps other knitters find us": "Rýchle hodnotenie pomôže ďalším pletačkám nás nájsť",
+ "Open counter": "Otvoriť počítadlo",
+ "{a} skein": "{a} klbko",
+ "Tip: press and hold a project or yarn for more options": "Tip: podržte projekt alebo priadzu pre ďalšie možnosti",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

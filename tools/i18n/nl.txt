@@ -1413,3 +1413,6 @@ magische ring
 de ring
 Beoordeel Loopkeeper
 Een korte review helpt andere breiers ons te vinden
+Teller openen
+{a} bol
+Tip: houd een project of garen ingedrukt voor meer opties

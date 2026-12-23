@@ -1071,3 +1071,8 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 [dir=rtl] .slides { direction: ltr; }
 [dir=rtl] .slide { direction: rtl; }
 .btn.busy { opacity: .85; } .btn.busy svg { animation: spin .8s linear infinite; }
+/* Basılı tutma menüsü */
+#app a.pcard, #app a.ycard, #app a.rcard, #app a.due-row, #app a.cont-media, #app a.hbar { -webkit-user-drag: none; transition: transform .18s ease; }
+#app a.lp-press { transform: scale(.97); transition: transform .45s ease-out; }
+.lp-head { display: flex; flex-direction: column; gap: 2px; padding: 2px 4px 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line, rgba(0,0,0,.08)); }
+.lp-head b { font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

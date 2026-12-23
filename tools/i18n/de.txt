@@ -1413,3 +1413,6 @@ Fadenring
 den Ring
 Loopkeeper bewerten
 Eine kurze Bewertung hilft anderen, uns zu finden
+Zähler öffnen
+{a} Knäuel
+Tipp: Halte ein Projekt oder Garn gedrückt, um mehr Optionen zu sehen

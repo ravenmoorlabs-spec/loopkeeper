@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "輪",
  "Rate Loopkeeper": "Loopkeeperを評価",
  "A quick review helps other knitters find us": "短いレビューが、ほかの編み物好きの方の目にとまる助けになります",
+ "Open counter": "カウンターを開く",
+ "{a} skein": "{a}玉",
+ "Tip: press and hold a project or yarn for more options": "ヒント：プロジェクトや毛糸を長押しすると、その他の操作が表示されます",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

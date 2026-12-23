@@ -1413,6 +1413,9 @@ export default {
  "pt:ring": "le cercle",
  "Rate Loopkeeper": "Noter Loopkeeper",
  "A quick review helps other knitters find us": "Un petit avis aide d’autres tricoteuses à nous trouver",
+ "Open counter": "Ouvrir le compteur",
+ "{a} skein": "{a} pelote",
+ "Tip: press and hold a project or yarn for more options": "Astuce : appuyez longuement sur un projet ou un fil pour plus d’options",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
