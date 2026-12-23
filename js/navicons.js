@@ -56,5 +56,5 @@ export const NAV_ICONS = {
 
 // 3D simgeler (Pixar tarzı görseller); seçili sekmede arkasından yavru kedi başını uzatır
 const img3d = n => `<span class="nicon nimg" aria-hidden="true"><img src="img/nav/${n}.webp" alt="" draggable="false" decoding="async"></span>`;
-for (const k of ['home', 'projects', 'stash', 'stats']) NAV_ICONS[k] = img3d(k);
+for (const k of ['home', 'projects', 'stash', 'tools', 'stats']) NAV_ICONS[k] = img3d(k);
 export const NAV_PEEK = '<img class="npeek" src="img/nav/peek.webp" alt="" aria-hidden="true" draggable="false" decoding="async">';
