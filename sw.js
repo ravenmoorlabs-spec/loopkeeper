@@ -4,7 +4,7 @@
 //     Yeni sürüm arka planda indirilir, uygulama bir sonraki öne gelişte ona geçer.
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v97';
+const CACHE = 'loopkeeper-v98';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -66,6 +66,25 @@ self.addEventListener('fetch', e => {
   // Güncellemeler: yeni sürüm yayınlanınca sw.js değişir, yeni service worker tüm dosyaları arka planda
   // indirir (CORE) ve devreye girer; uygulama bir sonraki öne gelişte yeni sürüme geçer.
   // Listede olmayan dosyalar (örn. diğer dil dosyaları) ilk kullanımda indirilip bu sürümün önbelleğine eklenir.
+  // Video: oynatıcı dosyayı parça parça (Range) ister; önbellekteki dosyadan istenen parçayı ver
+  const range = req.headers.get('range');
+  if (range && url.pathname.endsWith('.mp4')) {
+    e.respondWith((async () => {
+      const c = await caches.open(CACHE);
+      let res = await c.match(req.url);
+      if (!res) { try { const full = await fetch(req.url); if (full.ok) { c.put(req.url, full.clone()); res = full; } } catch (err) {} }
+      if (!res) return fetch(req);
+      const buf = await res.arrayBuffer(); const size = buf.byteLength;
+      const m = /bytes=(\d*)-(\d*)/.exec(range) || [];
+      let s = m[1] ? parseInt(m[1], 10) : 0, en = m[2] ? parseInt(m[2], 10) : size - 1;
+      if (!m[1] && m[2]) { s = Math.max(0, size - parseInt(m[2], 10)); en = size - 1; }
+      en = Math.min(en, size - 1);
+      if (s >= size || s > en) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+      return new Response(buf.slice(s, en + 1), { status: 206, headers: {
+        'Content-Type': 'video/mp4', 'Content-Range': `bytes ${s}-${en}/${size}`, 'Content-Length': String(en - s + 1), 'Accept-Ranges': 'bytes' } });
+    })());
+    return;
+  }
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
     const hit = await c.match(req, { ignoreSearch: req.mode === 'navigate' });

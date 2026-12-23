@@ -16,7 +16,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="google" content="notranslate">
 <!-- Güvenlik politikası: sadece uygulamanın kendi dosyaları çalışabilir, dışarıya bağlantı yok -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' blob: data: https://play.google.com https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' blob: data: https://play.google.com https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Loopkeeper</title>
 <meta name="description" content="Knitting and crochet project studio: row counters, work timer, photos and notes.">
@@ -26,6 +26,8 @@
 <link rel="icon" href="icon-192.png">
 <link rel="preload" href="fonts/inter-SemiBold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/inter-Bold.woff" as="font" type="font/woff" crossorigin>
+<!-- Açılış ekranı stil dosyası gelmeden de koyu zeminle başlasın (beyaz parlama olmasın) -->
+<style>#splash { position: fixed; inset: 0; z-index: 100; background: #1c2029; }</style>
 <script src="js/boot.js"></script>
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/screens.css">

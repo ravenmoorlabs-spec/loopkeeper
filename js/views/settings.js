@@ -11,7 +11,7 @@ import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.5';
-export const WEB_BUILD = 97;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 98;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -210,7 +210,8 @@ export async function renderSettings(root) {
       // Canlı sürümde 5 dokunuş: ödeme sistemi tanılama bilgisi (yalnızca okur, hiçbir şeyi değiştirmez)
       if (++taps < 5) return; taps = 0;
       const { billingDebug } = await import('../pro.js');
-      const info = JSON.stringify(await billingDebug(), null, 1);
+      let info = JSON.stringify(await billingDebug(), null, 1);
+      try { info += '\n\nSplash:\n' + (localStorage.getItem('lk-splash-log') || '-'); } catch (e) {}
       const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:55vh;overflow:auto;user-select:text">${esc(info)}</pre>
         <button class="btn btn-soft btn-block" id="cpTok" translate="no">Copy purchase tokens</button>`, { label: 'Diagnostics' });
       $('#cpTok', d.el).onclick = async () => {

@@ -85,7 +85,7 @@
 
 /* ---------- 2. Temel kurallar ---------- */
 * { box-sizing: border-box; min-width: 0; }
-html { -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
+html { -webkit-text-size-adjust: 100%; overscroll-behavior: none; background: var(--bg); }
 body { overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
