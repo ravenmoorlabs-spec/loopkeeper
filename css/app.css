@@ -289,6 +289,8 @@ html.m-sleeping .mascot .m-asleep { opacity: 1; }
 html.m-sleeping .mascot .m-awake { opacity: 0; }
 /* Video yoksa: sabit kıvrılmış kedi, yumuşak geçişle */
 html.m-static .mascot .m-asleep, html.m-static .mascot .m-awake, html.m-waking .mascot .m-asleep, html.m-waking .mascot .m-awake { transition: opacity .35s ease; }
+/* Stok sayfasındaki pati sallayan kedi: yatma sahnesi oturan pozdan başladığı için yumuşak geçişle */
+.mascot.m-paw .m-asleep, .mascot.m-paw .m-awake { transition: opacity .45s ease; }
 html.m-static .mascot .m-curl { opacity: 1; transform-origin: 50% 80%; animation: m-breath 2.6s ease-in-out infinite; }
 .m-zzz { position: absolute; left: 4%; top: 38%; width: 22%; height: auto; overflow: visible; }
 .m-zzz text { opacity: 0; transform-box: fill-box; }

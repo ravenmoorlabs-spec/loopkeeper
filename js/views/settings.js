@@ -10,8 +10,8 @@ import { PLAY_URL } from '../rate.js';
 import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.2.5';
-export const WEB_BUILD = 112;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const VERSION = '1.2.8';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
+export const WEB_BUILD = 113;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -149,7 +149,7 @@ export async function renderSettings(root) {
       <a class="set-row link-row" href="${PLAY_URL}" target="_blank" rel="noopener">${icon('star')}<span class="grow"><b>Rate Loopkeeper</b><br><span class="tiny">A quick review helps other knitters find us</span></span>${icon('chev', 'class="ic-more"')}</a>
       <a class="set-row link-row" href="privacy.html">${icon('shield')}<span class="grow"><b>Privacy policy</b><br><span class="tiny">No accounts, no tracking, no ads</span></span>${icon('chev', 'class="ic-more"')}</a>
       <div class="set-row">${icon('mail')}<span class="grow"><b>Contact</b><br><span class="tiny">ravenmoorlabs@gmail.com</span></span></div>
-      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b>Loopkeeper ${VERSION}</b> <span class="tiny" translate="no">(${WEB_BUILD})</span><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
+      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b id="ver-name">Loopkeeper ${VERSION}</b> <span class="tiny" translate="no">(${WEB_BUILD})</span><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
     </div>
     <button class="btn btn-ghost btn-block" id="replay" style="margin-top:8px">Show welcome screens again</button>
     <button class="btn btn-ghost btn-block" id="replayTour">Show the tour again</button>
@@ -165,6 +165,13 @@ export async function renderSettings(root) {
     const b = e.target.closest('[data-v]'); if (!b) return;
     prefs.set('units', b.dataset.v); $$('#units button', root).forEach(x => x.classList.toggle('on', x === b));
   };
+  // Uygulamada gerçek sürüm adını telefondan oku (Capacitor App eklentisi)
+  if (isNative) {
+    try {
+      const A = window.Capacitor?.Plugins?.App;
+      A?.getInfo?.().then(i => { const el = $('#ver-name', root); if (el && i?.version) el.textContent = 'Loopkeeper ' + i.version; }).catch(() => {});
+    } catch (e) {}
+  }
   $('#goalRow', root).onclick = async () => (await import('../goal.js')).goalSheet();
   $('#haptics', root).onchange = e => prefs.set('haptics', e.target.checked);
   $('#awake', root).onchange = e => prefs.set('keepAwake', e.target.checked);
