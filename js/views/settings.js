@@ -11,7 +11,7 @@ import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.8';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 113;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 114;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -217,15 +217,25 @@ export async function renderSettings(root) {
       // Canlı sürümde 5 dokunuş: ödeme sistemi tanılama bilgisi (yalnızca okur, hiçbir şeyi değiştirmez)
       if (++taps < 5) return; taps = 0;
       const { billingDebug } = await import('../pro.js');
-      let info = JSON.stringify(await billingDebug(), null, 1);
+      let info = `${$('#ver-name', root)?.textContent || 'Loopkeeper ' + VERSION} (${WEB_BUILD})\n${new Date().toISOString()}\n\n` + JSON.stringify(await billingDebug(), null, 1);
       try { info += '\n\nSplash:\n' + (localStorage.getItem('lk-splash-log') || '-'); } catch (e) {}
-      const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:55vh;overflow:auto;user-select:text">${esc(info)}</pre>
-        <button class="btn btn-soft btn-block" id="cpTok" translate="no">Copy purchase tokens</button>`, { label: 'Diagnostics' });
+      const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto;user-select:text">${esc(info)}</pre>
+        <button class="btn btn-primary btn-block" id="cpAll" translate="no">Copy all</button>
+        <button class="btn btn-soft btn-block" id="cpTok" translate="no" style="margin-top:8px">Copy purchase tokens</button>`, { label: 'Diagnostics' });
+      // Panodaki metni kopyala; izin yoksa eski yöntemle (seçip kopyala) dene
+      const copy = async txt => {
+        try { await navigator.clipboard.writeText(txt); toast('Copied'); return; } catch (e) {}
+        try {
+          const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;left:0;top:0';
+          document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove();
+          if (ok) { toast('Copied'); return; }
+        } catch (e) {}
+        $('pre', d.el).textContent = txt; toast('Select the text and copy it');
+      };
+      $('#cpAll', d.el).onclick = () => copy(info);
       $('#cpTok', d.el).onclick = async () => {
         const { purchaseTokens } = await import('../pro.js');
-        const txt = JSON.stringify(await purchaseTokens());
-        try { await navigator.clipboard.writeText(txt); toast('Copied'); }
-        catch (e) { $('pre', d.el).textContent = txt; }
+        copy(JSON.stringify(await purchaseTokens()));
       };
       return;
     }
