@@ -30,7 +30,11 @@
     later();
   }
   // Sayfa yolundaki kimlikleri gizle (#/project/abc123 -> #/project/:id)
-  function route(h) { return String(h || '#/').replace(/\/[A-Za-z0-9_-]{8,}/g, '/:id'); }
+  function route(h) {
+    return String(h || '#/').replace(/\/([A-Za-z0-9_-]+)/g, function (m, seg) {
+      return (seg.length >= 8 && /\d/.test(seg)) || seg.length >= 20 ? '/:id' : m;   // sadece rastgele kimlikleri gizle
+    });
+  }
   // Dokunulan öğeyi tarif et: etiket, id, ilk sınıf ve data- adları (yazısı değil)
   function who(el) {
     if (!el || !el.tagName) return '?';

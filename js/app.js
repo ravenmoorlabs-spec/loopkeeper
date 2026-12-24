@@ -55,7 +55,7 @@ function slog(m) { try { window.LKLOG?.log('splash', m); } catch (e) {} splog.pu
   let skip = false; try { skip = sessionStorage.getItem('lks-skip-splash') === '1'; sessionStorage.removeItem('lks-skip-splash'); } catch (e) {}
   if (navigator.webdriver || skip) { sp.remove(); return; }
   sp.addEventListener('click', () => { slog('tap'); closeSplash(sp); });
-  setTimeout(() => { slog('safety-close'); closeSplash(sp); }, 10000);   // açılışta bir sorun olsa bile ekranı kapatmasın
+  setTimeout(() => { if (sp.isConnected && !sp.classList.contains('out')) { slog('safety-close'); closeSplash(sp); } }, 10000);   // açılışta bir sorun olsa bile ekranı kapatmasın
   const v = sp.querySelector('video');
   const finish = why => { if (introDone) return; slog('done ' + why); introDone = true; tryCloseSplash(); };
   if (!v) { setTimeout(() => finish('novideo'), 2350); return; }
