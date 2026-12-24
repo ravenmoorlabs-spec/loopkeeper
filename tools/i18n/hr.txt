@@ -414,14 +414,14 @@ klupka u zalihi
 m potrebno ukupno
 yd potrebno ukupno
 ukupno
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Vrlo tanka (Lace)
+Tanka (Fingering)
+Srednje tanka (Sport)
+Srednja (DK)
+Srednje debela (Worsted)
+Debela (Aran)
+Vrlo debela (Bulky)
+Ekstra debela (Super bulky)
 Popis za kupnju
 Dodaj na popis za kupnju
 Dodano na popis za kupnju
@@ -493,23 +493,23 @@ Jedinice
 Metričke
 Imperijalne
 Ista očica može imati različita imena. Provjerite koje pojmove uzorak koristi — obično piše na početku.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+čvrsti bod
+stupić
+polustupić
+dvostruki stupić
+trostruki stupić
+dvostruki stupić (trostruki)
+četverostruki stupić
+pola dvostrukog stupića
+klizni bod
+omotaj nit
+omotaj nit oko kukice
+preskoči
+preskoči
+napetost niti
+uzorak gustoće
+zatvaranje očica
+zatvaranje očica
 Simboli shema za kukičanje
 Nema rezultata
 Odaberite fotografiju
@@ -529,7 +529,7 @@ Nastavite
 Double crochet (US) · treble u britanskim pojmovima
 Oduzimanje — sužava red
 Igle s dva vrha
-Double treble (US)
+Dvostruki stupić (US)
 Samo prednja petlja
 Samo stražnja petlja
 Sljedeći
@@ -892,8 +892,8 @@ Podsjetnici u uzorku
 Dodajte podsjetnike poput „oduzmi svaki 6. red” i dodatne brojače za ponavljanja.
 Ponovno prikaži obilazak
 Uhvatite {a} lančića, zatim radite u 3. lančić od kukice.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Čvrsti bod
+Stupić
 Za nove pretplatnike 7 dana besplatno, zatim {price} godišnje. Automatski se obnavlja svake godine dok ne otkažete u Google Playu. Otkažite prije kraja probe i ništa nećete platiti.
 Bez Pro i dalje možete koristiti do 3 projekta, 1 PDF uzorak i 5 pređa, uz brojač redova, mjerač vremena i osnovne alate.
 Neograničeni PDF uzorci
@@ -921,7 +921,7 @@ Uredi pisani uzorak
 Pisani uzorak
 Zalijepite tekst uzorka. Svaki redak postaje korak koji možete označiti.
 Naziv uzorka
-Row 1: ch 21, sc in 2nd ch from hook…
+1. red: 21 lančić, čvrsti bod u 2. lančić od kukice…
 Uzmi tekst iz mog PDF-a
 Čitanje PDF-a…
 U ovom PDF-u nema teksta. Možda je skeniran; pokušajte upisati ili zalijepiti tekst.

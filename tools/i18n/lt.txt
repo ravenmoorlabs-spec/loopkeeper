@@ -414,14 +414,14 @@ Naudojama {a} iš {b} kamuolių
 m reikia iš viso
 yd reikia iš viso
 iš viso
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Labai plona (Lace)
+Plona (Fingering)
+Vidutiniškai plona (Sport)
+Vidutinė (DK)
+Vidutiniškai stora (Worsted)
+Stora (Aran)
+Labai stora (Bulky)
+Itin stora (Super bulky)
 Pirkinių sąrašas
 Įtraukti į pirkinių sąrašą
 Įtraukta į pirkinių sąrašą
@@ -493,23 +493,23 @@ Vienetai
 Metriniai
 Imperiniai
 Ta pati akis gali turėti skirtingus pavadinimus. Patikrinkite, kokius terminus naudoja raštas — paprastai nurodyta pradžioje.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+trumpasis stulpelis
+stulpelis
+pusstulpelis
+stulpelis su 2 apvijimais
+stulpelis su 3 apvijimais
+stulpelis su 2 apvijimais (trigubas)
+stulpelis su 4 apvijimais
+pusstulpelis su 2 apvijimais
+jungiamoji akis
+apvijimas
+apvijimas ant vąšelio
+praleisti
+praleisti
+siūlo įtempimas
+mezgimo tankis
+akių uždarymas
+akių uždarymas
 Nėrimo schemų simboliai
 Nieko nerasta
 Pasirinkite nuotrauką
@@ -529,7 +529,7 @@ Tęskite
 Double crochet (US) · treble britų terminais
 Nuėmimas — susiaurina eilę
 Dvigaliai virbalai
-Double treble (US)
+Stulpelis su 2 apvijimais (US)
 Tik priekinė kilpa
 Tik galinė kilpa
 Kitas
@@ -892,8 +892,8 @@ Rašto priminimai
 Pridėkite priminimus, pvz., „nuimti kas 6 eiles“, ir papildomus pakartojimų skaitiklius.
 Rodyti apžvalgą dar kartą
 Nunerkite {a} grandinėlės akis, tada nerkite į 3-ią akį nuo vąšelio.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Trumpasis stulpelis
+Stulpelis
 Naujiems prenumeratoriams 7 d. nemokamai, vėliau {price} per metus. Kasmet atnaujinama automatiškai, kol atšauksite „Google Play“. Atšaukite iki bandymo pabaigos ir nieko nemokėsite.
 Be Pro vis tiek galite naudoti iki 3 projektų, 1 PDF raštą ir 5 siūlus su eilių skaitikliu, laikmačiu ir pagrindiniais įrankiais.
 Neriboti PDF raštai
@@ -921,7 +921,7 @@ Redaguoti rašytinį raštą
 Rašytinis raštas
 Įklijuokite rašto tekstą. Kiekviena eilutė tampa žingsniu, kurį galite pažymėti.
 Rašto pavadinimas
-Row 1: ch 21, sc in 2nd ch from hook…
+1 eilė: 21 grandinėlės akis, trumpasis stulpelis į 2-ą akį nuo vąšelio…
 Gauti tekstą iš mano PDF
 Skaitomas PDF…
 Šiame PDF nerasta teksto. Galbūt tai skenuotas failas; bandykite įvesti arba įklijuoti tekstą.

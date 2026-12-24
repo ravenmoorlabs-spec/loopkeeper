@@ -414,14 +414,14 @@ Izmantoti {a} no {b} kamoliem
 m vajag kopā
 yd vajag kopā
 kopā
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Ļoti smalka (Lace)
+Smalka (Fingering)
+Vidēji smalka (Sport)
+Vidēja (DK)
+Vidēji bieza (Worsted)
+Bieza (Aran)
+Ļoti bieza (Bulky)
+Īpaši bieza (Super bulky)
 Iepirkumu saraksts
 Pievienot iepirkumu sarakstam
 Pievienots iepirkumu sarakstam
@@ -493,23 +493,23 @@ Mērvienības
 Metriskās
 Imperiālās
 Vienam valdziņam var būt dažādi nosaukumi. Pārbaudiet, kādus terminus izmanto raksts — parasti tas norādīts sākumā.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+īsais stabiņš
+stabiņš
+pusstabiņš
+stabiņš ar 2 apmetumiem
+stabiņš ar 3 apmetumiem
+stabiņš ar 2 apmetumiem (trīskāršs)
+stabiņš ar 4 apmetumiem
+pusstabiņš ar 2 apmetumiem
+ievilktais valdziņš
+apmetums
+apmetums uz tamboradatas
+izlaist
+izlaist
+diega nostiepums
+adījuma blīvums
+valdziņu nobeigšana
+valdziņu nobeigšana
 Tamborēšanas shēmu simboli
 Nav rezultātu
 Izvēlieties fotoattēlu
@@ -529,7 +529,7 @@ Turpiniet
 Double crochet (US) · treble britu terminos
 Noņemšana — sašaurina rindu
 Zeķu adatas
-Double treble (US)
+Stabiņš ar 2 apmetumiem (US)
 Tikai priekšējā cilpa
 Tikai aizmugurējā cilpa
 Nākamais
@@ -799,8 +799,8 @@ Valdziņš
 Es zinu savu blīvumu
 Ripsis (labiski katrā rindā)
 Gludais adījums (viena rinda labiski, viena kreiliski)
-Single crochet (gaisa stabiņš bez apmetuma)
-Double crochet (stabiņš ar apmetumu)
+Īsais stabiņš
+Stabiņš
 valdziņi sākumā
 dzijas
 Uzmetiet {a} valdziņus.
@@ -892,8 +892,8 @@ Raksta atgādinājumi
 Pievienojiet atgādinājumus, piem., “noņemt ik pēc 6 rindām”, un papildu skaitītājus atkārtojumiem.
 Rādīt apskatu vēlreiz
 Tamborējiet {a} gaisa valdziņus, tad sāciet ar 3. gaisa valdziņu no tamboradatas.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Īsais stabiņš
+Stabiņš
 Jauniem abonentiem 7 dienas bez maksas, pēc tam {price} gadā. Atjaunojas automātiski katru gadu, līdz atceļat Google Play. Atceliet pirms izmēģinājuma beigām, un jums nebūs jāmaksā.
 Bez Pro joprojām varat izmantot līdz 3 projektiem, 1 PDF rakstu un 5 dzijām ar rindu skaitītāju, taimeri un pamata rīkiem.
 Neierobežoti PDF raksti
@@ -921,7 +921,7 @@ Rediģēt rakstisko rakstu
 Rakstisks raksts
 Ielīmējiet raksta tekstu. Katra rinda kļūst par soli, ko varat atzīmēt.
 Raksta nosaukums
-Row 1: ch 21, sc in 2nd ch from hook…
+1. rinda: 21 gaisa valdziņš, īsais stabiņš 2. valdziņā no tamboradatas…
 Iegūt tekstu no mana PDF
 Nolasa PDF…
 Šajā PDF teksts netika atrasts. Iespējams, tas ir skenējums; mēģiniet tekstu ierakstīt vai ielīmēt.
@@ -980,9 +980,9 @@ Nošana
 Slīdošais mezgls
 Gaisa valdziņš (ch)
 Ievilktais valdziņš (sl st)
-Single crochet (sc)
-Half double crochet (hdc)
-Double crochet (dc)
+Īsais stabiņš (sc)
+Pusstabiņš (hdc)
+Stabiņš (dc)
 Burvju aplis
 Single crochet noņemšana (sc2tog)
 Uzlieciet uz adatas slīdošo mezglu, atstājot galu apmēram 3 reizes garāku par darba platumu.

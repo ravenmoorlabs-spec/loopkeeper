@@ -414,14 +414,14 @@ gheme în stoc
 m necesari în total
 yd necesari în total
 în total
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Foarte subțire (Lace)
+Subțire (Fingering)
+Mediu-subțire (Sport)
+Mediu (DK)
+Mediu-gros (Worsted)
+Gros (Aran)
+Foarte gros (Bulky)
+Extra gros (Super bulky)
 Listă de cumpărături
 Adaugă în lista de cumpărături
 Adăugat în lista de cumpărături
@@ -493,23 +493,23 @@ Unități
 Metric
 Imperial
 Același ochi poate avea nume diferite. Verifică ce termeni folosește modelul tău — de obicei sunt indicați la început.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+punct nedesfăcut
+punct înalt
+jumătate de punct înalt
+punct dublu înalt
+punct triplu înalt
+punct dublu înalt (triplu)
+punct cvadruplu înalt
+jumătate de punct dublu înalt
+punct glisat
+jeté
+jeté pe croșetă
+sari peste
+sari peste
+tensiunea firului
+eșantion
+închiderea ochiurilor
+închiderea ochiurilor
 Simboluri de schemă croșetat
 Niciun rezultat
 Alege o fotografie
@@ -529,7 +529,7 @@ Continuă
 Double crochet (US) · treble în termeni UK
 Scădere — îngustează rândul
 Andrele cu două capete
-Double treble (US)
+Punct dublu înalt (US)
 Doar bucla din față
 Doar bucla din spate
 Următorul
@@ -799,8 +799,8 @@ Ochi
 Îmi știu densitatea
 Ochi pe față (fiecare rând pe față)
 Jerseu (un rând pe față, un rând pe dos)
-Single crochet
-Double crochet
+Punct nedesfăcut
+Punct înalt
 ochiuri pentru început
 de fir
 Montează {a} ochiuri.
@@ -892,8 +892,8 @@ Mementouri pentru model
 Adaugă mementouri ca „scade la fiecare 6 rânduri” și contoare suplimentare pentru repetări.
 Arată turul din nou
 Fă {a} lănțișoare, apoi lucrează în al 3-lea lănțișor de la croșetă.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Punct nedesfăcut
+Punct înalt
 Gratuit 7 zile pentru abonații noi, apoi {price} pe an. Se reînnoiește automat în fiecare an până anulezi în Google Play. Anulează înainte de sfârșitul perioadei de probă și nu vei plăti nimic.
 Fără Pro poți folosi în continuare până la 3 proiecte, 1 model PDF și 5 fire, cu contorul de rânduri, cronometrul și uneltele de bază.
 Modele PDF nelimitate
@@ -921,7 +921,7 @@ Editează modelul scris
 Model scris
 Lipește textul modelului. Fiecare linie devine un pas pe care îl poți bifa.
 Numele modelului
-Row 1: ch 21, sc in 2nd ch from hook…
+Rândul 1: 21 lănțișoare, punct nedesfăcut în al 2-lea lănțișor de la croșetă…
 Ia textul din PDF-ul meu
 Se citește PDF-ul…
 Nu am găsit text în acest PDF. Poate fi o scanare; încearcă să tastezi sau să lipești textul.
@@ -980,9 +980,9 @@ Jeté (yo)
 Nod glisant
 Lănțișor (ch)
 Ochi glisat (sl st)
-Single crochet (sc)
-Half double crochet (hdc)
-Double crochet (dc)
+Punct nedesfăcut (sc)
+Jumătate de punct înalt (hdc)
+Punct înalt (dc)
 Inel magic
 Scădere single crochet (sc2tog)
 Fă un nod glisant pe andrea, lăsând o coadă de aproximativ 3 ori lățimea piesei.

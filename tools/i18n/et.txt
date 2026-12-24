@@ -414,14 +414,14 @@ Kasutatud {a} / {b} tokist
 m vaja kokku
 yd vaja kokku
 kokku
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Väga peen (Lace)
+Peen (Fingering)
+Keskpeen (Sport)
+Keskmine (DK)
+Keskjäme (Worsted)
+Jäme (Aran)
+Väga jäme (Bulky)
+Eriti jäme (Super bulky)
 Ostunimekiri
 Lisa ostunimekirja
 Lisatud ostunimekirja
@@ -493,23 +493,23 @@ Pikkus
 Meetrilised
 Imperiaalsed
 Ühel silmusel võib olla mitu nime. Kontrolli, milliseid termineid muster kasutab — tavaliselt on see kirjas alguses.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+kinnissilmus
+sammas
+poolsammas
+topeltsammas
+kolmiksammas
+topeltsammas (kolmik)
+neljaksammas
+pooltopeltsammas
+aassilmus
+lõng ümber
+lõng ümber heegelnõela
+jäta vahele
+jäta vahele
+pinge
+koetihedus
+silmuste mahakudumine
+silmuste mahakudumine
 Heegeldusskeemide sümbolid
 Tulemusi pole
 Vali foto
@@ -529,7 +529,7 @@ Jätka
 Double crochet (US) · treble Briti terminites
 Kahandamine — kitsendab rida
 Sukavardad
-Double treble (US)
+Topeltsammas (US)
 Ainult eesmine aas
 Ainult tagumine aas
 Järgmine
@@ -539,7 +539,7 @@ Parempidine silmus
 Kaks parempidi kokku — paremale kalduv kahandus
 Koo sama silmuse eesmisest ja tagumisest aasast — kasvatamine
 Vasak (varras)
-Marker
+Silmusemärkija
 Kasvata silmus — tõsta silmuste vaheline lõng üles ja koo
 Vasakule kalduv kasvatus
 Paremale kalduv kasvatus
@@ -799,8 +799,8 @@ Silmus
 Tean oma koetihedust
 Ripskude (iga rida parempidi)
 Parempidine kude (üks rida parempidi, üks pahempidi)
-Single crochet (kinnissilmus)
-Double crochet (sammas)
+Kinnissilmus
+Sammas
 silmust alustuseks
 lõnga
 Loo {a} silmust.
@@ -892,8 +892,8 @@ Mustri meeldetuletused
 Lisa meeldetuletusi nagu „kahanda iga 6 rea järel“ ja lisaloendureid korduste jaoks.
 Näita tutvustust uuesti
 Heegelda {a} ahelsilmust, seejärel alusta 3. ahelsilmusest nõelast.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Kinnissilmus
+Sammas
 Uutele tellijatele 7 päeva tasuta, seejärel {price} aastas. Uueneb automaatselt igal aastal, kuni tühistad Google Plays. Tühista enne prooviperioodi lõppu ja sinult tasu ei võeta.
 Ilma Pro'ta saad ikka kasutada kuni 3 projekti, 1 PDF-mustrit ja 5 lõnga koos ridade loenduri, taimeri ja põhitööriistadega.
 Piiramatult PDF-mustreid
@@ -921,7 +921,7 @@ Muuda kirjalikku mustrit
 Kirjalik muster
 Kleebi mustri tekst. Igast reast saab samm, mille saad tehtuks märkida.
 Mustri nimi
-Row 1: ch 21, sc in 2nd ch from hook…
+1. rida: 21 ahelsilmust, kinnissilmus nõelast 2. ahelsilmusesse…
 Võta tekst minu PDF-ist
 Loen PDF-i…
 Selles PDF-is teksti ei leitud. See võib olla skaneering; proovi tekst sisestada või kleepida.
@@ -980,9 +980,9 @@ Mahakudumine
 Libisev sõlm
 Ahelsilmus (ch)
 Aassilmus (sl st)
-Single crochet (sc)
-Half double crochet (hdc)
-Double crochet (dc)
+Kinnissilmus (sc)
+Poolsammas (hdc)
+Sammas (dc)
 Võluring
 Single crochet'i kahandus (sc2tog)
 Tee vardale libisev sõlm, jättes otsa umbes 3 korda töö laiuse pikkuseks.

@@ -414,14 +414,14 @@ Còn trống {a} yd
 m cần tổng cộng
 yd cần tổng cộng
 tổng cộng
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Rất mảnh (Lace)
+Mảnh (Fingering)
+Hơi mảnh (Sport)
+Trung bình (DK)
+Hơi dày (Worsted)
+Dày (Aran)
+Rất dày (Bulky)
+Siêu dày (Super bulky)
 Danh sách mua sắm
 Thêm vào danh sách mua sắm
 Đã thêm vào danh sách mua sắm
@@ -493,23 +493,23 @@ Chiều dài
 Hệ mét
 Hệ Anh-Mỹ
 Cùng một mũi có thể có tên khác nhau. Hãy xem chart dùng thuật ngữ nào — thường ghi ở gần đầu.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+mũi đơn
+mũi kép
+mũi nửa kép
+mũi kép đôi
+mũi kép ba
+mũi kép đôi (ba)
+mũi kép bốn
+mũi nửa kép đôi
+mũi trượt
+quấn len
+quấn len lên kim
+bỏ qua
+bỏ qua
+độ căng sợi
+mẫu thử mật độ
+chốt mũi
+chốt mũi
 Ký hiệu chart móc
 Không có kết quả
 Chọn ảnh
@@ -892,7 +892,7 @@ Lời nhắc chart
 Thêm lời nhắc như “giảm mũi mỗi 6 hàng” và bộ đếm thêm cho phần lặp.
 Xem lại hướng dẫn
 Móc {a} mũi bính, rồi móc vào mũi bính thứ 3 tính từ kim.
-Mũi đơn (Mỹ) · double crochet (Anh)
+Mũi đơn
 Mũi kép (Mỹ) · treble (Anh)
 Miễn phí 7 ngày cho người đăng ký mới, sau đó {price} mỗi năm. Tự động gia hạn mỗi năm cho đến khi bạn hủy trong Google Play. Hủy trước khi hết thời gian dùng thử để không bị tính phí.
 Không có Pro, bạn vẫn dùng được tối đa 3 dự án, 1 chart PDF và 5 loại len, cùng bộ đếm hàng, hẹn giờ và công cụ cơ bản.
@@ -921,7 +921,7 @@ Sửa chart dạng chữ
 Chart dạng chữ
 Dán văn bản chart. Mỗi dòng thành một bước bạn có thể đánh dấu.
 Tên chart
-Row 1: ch 21, sc in 2nd ch from hook…
+Hàng 1: 21 mũi bính, mũi đơn vào mũi bính thứ 2 tính từ kim…
 Lấy văn bản từ PDF của tôi
 Đang đọc PDF…
 Không tìm thấy chữ trong PDF này. Có thể là bản quét; hãy thử gõ hoặc dán văn bản.

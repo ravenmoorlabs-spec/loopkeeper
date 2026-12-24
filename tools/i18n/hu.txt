@@ -414,14 +414,14 @@ gombolyag a készletben
 m szükséges összesen
 yd szükséges összesen
 összesen
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Nagyon vékony (Lace)
+Vékony (Fingering)
+Közepesen vékony (Sport)
+Közepes (DK)
+Közepesen vastag (Worsted)
+Vastag (Aran)
+Nagyon vastag (Bulky)
+Extra vastag (Super bulky)
 Bevásárlólista
 Hozzáadás a bevásárlólistához
 Hozzáadva a bevásárlólistához
@@ -493,23 +493,23 @@ Mértékegységek
 Metrikus
 Angolszász
 Ugyanannak a szemnek több neve lehet. Nézd meg, milyen kifejezéseket használ a mintád — általában az elején szerepel.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+rövidpálca
+egyráhajtásos pálca
+félpálca
+kétráhajtásos pálca
+háromráhajtásos pálca
+kétráhajtásos pálca (hármas)
+négyráhajtásos pálca
+fél kétráhajtásos pálca
+kúszószem
+ráhajtás
+ráhajtás a horgolótűre
+kihagyás
+kihagyás
+szálfeszesség
+mintadarab
+láncolás
+láncolás
 Horgolásminta-jelek
 Nincs találat
 Válassz fotót
@@ -529,7 +529,7 @@ Folytatás
 Double crochet (US) · treble az angol kifejezésekben
 Fogyasztás — keskenyebbé teszi a sort
 Zoknikötőtűk
-Double treble (US)
+Kétráhajtásos pálca (US)
 Csak az elülső hurok
 Csak a hátsó hurok
 Következő
@@ -892,8 +892,8 @@ Mintaemlékeztetők
 Adj hozzá emlékeztetőket, pl. „fogyassz minden 6. sorban”, és extra számlálókat az ismétlésekhez.
 Bemutató újra
 Horgolj {a} láncszemet, majd a horgolótűtől számított 3. láncszembe dolgozz.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Rövidpálca
+Egyráhajtásos pálca
 Új előfizetőknek 7 napig ingyenes, utána évi {price}. Minden évben automatikusan megújul, amíg le nem mondod a Google Playen. Ha a próbaidő vége előtt lemondod, nem kell fizetned.
 Pro nélkül is használhatsz legfeljebb 3 projektet, 1 PDF-mintát és 5 fonalat a sorszámlálóval, az időmérővel és az alapeszközökkel.
 Korlátlan PDF-minta
@@ -921,7 +921,7 @@ Minden lépés kész!
 Írott minta
 Illeszd be a minta szövegét. Minden sor egy kipipálható lépés lesz.
 Minta neve
-Row 1: ch 21, sc in 2nd ch from hook…
+1. sor: 21 láncszem, rövidpálca a tűtől számított 2. láncszembe…
 Szöveg kinyerése a PDF-emből
 PDF beolvasása…
 Nem található szöveg ebben a PDF-ben. Lehet, hogy szkennelt; próbáld begépelni vagy beilleszteni a szöveget.

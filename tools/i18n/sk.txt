@@ -414,14 +414,14 @@ klbiek v zásobách
 m potrebných celkom
 yd potrebných celkom
 celkom
-Lace
-Fingering
-Sport
-DK
-Worsted
-Aran
-Bulky
-Super bulky
+Veľmi tenká (Lace)
+Tenká (Fingering)
+Stredne tenká (Sport)
+Stredná (DK)
+Stredne hrubá (Worsted)
+Hrubá (Aran)
+Veľmi hrubá (Bulky)
+Extra hrubá (Super bulky)
 Nákupný zoznam
 Pridať do nákupného zoznamu
 Pridané do nákupného zoznamu
@@ -493,23 +493,23 @@ Jednotky
 Metrické
 Imperiálne
 To isté očko môže mať rôzne názvy. Overte si, aké termíny návod používa — zvyčajne sú uvedené na začiatku.
-single crochet
-double crochet
-half double crochet
-treble
-double treble
-treble (triple)
-triple treble
-half treble
-slip stitch
-yarn over
-yarn over hook
-miss
-skip
-tension
-gauge
-bind off
-cast off
+krátky stĺpik
+dlhý stĺpik
+polodlhý stĺpik
+dvojitý dlhý stĺpik
+trojitý dlhý stĺpik
+dvojitý dlhý stĺpik (trojitý)
+štvornásobný dlhý stĺpik
+polodvojitý dlhý stĺpik
+pevné očko
+nahodenie
+nahodenie na háčik
+preskočiť
+preskočiť
+napätie priadze
+vzorka hustoty
+uzatváranie očiek
+uzatváranie očiek
 Symboly háčkovaných schém
 Žiadne výsledky
 Vyberte fotku
@@ -529,7 +529,7 @@ Pokračujte
 Double crochet (US) · treble v britských termínoch
 Ubratie — zúži rad
 Obojstranné ihlice
-Double treble (US)
+Dvojitý dlhý stĺpik (US)
 Len predná slučka
 Len zadná slučka
 Nasledujúci
@@ -892,8 +892,8 @@ Pripomienky v návode
 Pridajte pripomienky ako „uberať každý 6. rad“ a ďalšie počítadlá opakovaní.
 Zobraziť prehliadku znova
 Uháčkujte {a} retiazkových očiek a pokračujte do 3. očka od háčika.
-Single crochet (US) · double crochet (UK)
-Double crochet (US) · treble (UK)
+Krátky stĺpik
+Dlhý stĺpik
 Pre nových predplatiteľov 7 dní zadarmo, potom {price} ročne. Každý rok sa obnovuje automaticky, kým nezrušíte v Google Play. Zrušte pred koncom skúšobnej doby a nič nezaplatíte.
 Bez Pro môžete stále používať až 3 projekty, 1 PDF návod a 5 priadzí s počítadlom radov, časovačom a základnými nástrojmi.
 Neobmedzené PDF návody
@@ -921,7 +921,7 @@ Upraviť písaný návod
 Písaný návod
 Vložte text návodu. Každý riadok bude krok, ktorý môžete odškrtnúť.
 Názov návodu
-Row 1: ch 21, sc in 2nd ch from hook…
+1. rad: 21 retiazkových očiek, krátky stĺpik do 2. očka od háčika…
 Získať text z môjho PDF
 Číta sa PDF…
 V tomto PDF sa nenašiel text. Môže ísť o sken; skúste text napísať alebo vložiť.
