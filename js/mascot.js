@@ -10,7 +10,7 @@ export function mascot(v = 'sit') {
   const live = VIDEO_OK !== false;
   const awakeVid = live ? `<video class="m-vid" src="img/cat/${pose}.webm" muted loop playsinline autoplay preload="auto" disablepictureinpicture disableremoteplayback></video>` : '';
   const sleepVids = live ? SLEEP.map(n => `<video class="m-sv" data-n="${n}" src="img/cat/${n}.webm" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback${n === 'sleep' ? ' loop' : ''}></video>`).join('') : '';
-  return `<span class="mascot m-${v}" aria-hidden="true"><span class="m-awake"><img class="m-img" src="img/cat/${pose}.webp" alt="" draggable="false" decoding="async">${pose === 'sit' ? '<img class="m-blinkimg" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">' : ''}${awakeVid}</span><span class="m-asleep"><img class="m-curl" src="img/cat/curl.webp" alt="" draggable="false" decoding="async">${sleepVids}${ZZZ}</span></span>`;
+  return `<span class="mascot m-${v}" aria-hidden="true"><span class="m-awake"><img class="m-img" src="img/cat/${pose}.webp" alt="" draggable="false" decoding="async">${pose === 'sit' ? '<img class="m-blinkimg" src="img/cat/nap.webp" alt="" draggable="false" decoding="async">' : ''}${awakeVid}${live ? '<canvas class="m-cv"></canvas>' : ''}</span><span class="m-asleep"><img class="m-curl" src="img/cat/curl.webp" alt="" draggable="false" decoding="async">${sleepVids}${live ? '<canvas class="m-cv"></canvas>' : ''}${ZZZ}</span></span>`;
 }
 const SLEEP = ['lie', 'sleep', 'roll'];   // yatma, uyuma döngüsü, yuvarlanıp gerinme
 const ZZZ = `<svg class="m-zzz" viewBox="0 0 24 24"><g fill="#9b8bd6" font-family="Inter, system-ui, sans-serif" font-weight="800">
@@ -29,8 +29,29 @@ function dropVideos() { document.querySelectorAll('.mascot video').forEach(x => 
 document.addEventListener('playing', e => {
   const v = e.target; if (!(v instanceof HTMLVideoElement) || !v.classList.contains('m-vid')) return;
   if (VIDEO_OK === null) VIDEO_OK = alphaWorks(v);
-  if (VIDEO_OK) v.closest('.m-awake')?.classList.add('live'); else dropVideos();
+  if (VIDEO_OK) startDraw(); else dropVideos();
 }, true);
+
+// ---------- Tuvale çizim ----------
+// Videolar görünmez; her katmanın tuvaline o an oynayan videonun karesi çizilir. Tuval son kareyi tuttuğu için
+// döngü başa dönerken ya da bir sahneden diğerine geçerken araya boş/eski kare girmez (yanıp sönme olmaz).
+let drawing = false, pendingStart = null;
+function target(layer) {
+  return layer.classList.contains('m-awake') ? layer.querySelector('.m-vid') : layer.querySelector('.m-sv.cur');
+}
+function drawFrame() {
+  if (!document.querySelector('.mascot video')) { drawing = false; return; }
+  document.querySelectorAll('.mascot .m-awake, .mascot .m-asleep').forEach(layer => {
+    const cv = layer.querySelector('.m-cv'), v = target(layer);
+    if (!cv || !v || v.readyState < 2 || v.seeking || !v.videoWidth) return;
+    if (cv.width !== v.videoWidth || cv.height !== v.videoHeight) { cv.width = v.videoWidth; cv.height = v.videoHeight; }
+    const x = cv.getContext('2d'); x.clearRect(0, 0, cv.width, cv.height); x.drawImage(v, 0, 0);
+    if (!layer.classList.contains('live')) layer.classList.add('live');
+    if (pendingStart && layer.classList.contains('m-asleep') && v.dataset.n === pendingStart.n) { const f = pendingStart.fn; pendingStart = null; f?.(); }
+  });
+  requestAnimationFrame(drawFrame);
+}
+function startDraw() { if (!drawing && VIDEO_OK) { drawing = true; requestAnimationFrame(drawFrame); } }
 document.addEventListener('error', e => { const v = e.target; if (v instanceof HTMLVideoElement && v.closest?.('.mascot')) v.remove(); }, true);
 
 // ---------- Uyku sahnesi ----------
@@ -39,26 +60,18 @@ let state = 'awake', rollT = 0, seq = 0;
 const vids = n => [...document.querySelectorAll(`.mascot .m-sv[data-n="${n}"]`)];
 const awakeVids = () => [...document.querySelectorAll('.mascot .m-vid')];
 const canAnimate = () => VIDEO_OK === true && vids('lie').length > 0;
-// Bir sahneyi baştan oynat; ilk karesi ekrana gelince göster, bitince onEnd
+// Bir sahneyi baştan oynat. Tuval, yeni sahnenin ilk karesi hazır olana kadar önceki kareyi gösterir; bitince onEnd
 function go(n, { onStart, onEnd } = {}) {
   const my = ++seq, vs = vids(n);
   if (!vs.length) { onStart?.(); onEnd?.(); return; }
-  let shown = false;
+  pendingStart = onStart ? { n, fn: onStart } : null;
+  document.querySelectorAll('.mascot .m-sv').forEach(x => { const on = x.dataset.n === n; x.classList.toggle('cur', on); if (!on) x.pause(); });
   vs.forEach((v, i) => {
     try { v.currentTime = 0; } catch (e) {}
     v.onended = i === 0 && onEnd ? () => { if (my === seq) onEnd(); } : null;
-    // Yeni sahne ancak ilk karesi gerçekten ekrana çizilince gösterilir (arada boş kare kalmasın)
-    const reveal = () => {
-      if (my !== seq || shown) return; shown = true;
-      document.querySelectorAll('.mascot .m-sv').forEach(x => { const on = x.dataset.n === n; x.classList.toggle('cur', on); if (!on) x.pause(); });
-      onStart?.();
-    };
-    v.addEventListener('playing', () => {
-      if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(() => requestAnimationFrame(reveal));
-      else setTimeout(reveal, 80);
-    }, { once: true });
-    const p = v.play(); if (p && p.catch) p.catch(() => { if (my === seq && !shown) { shown = true; onStart?.(); onEnd?.(); } });
+    const p = v.play(); if (p && p.catch) p.catch(() => { if (my === seq) { pendingStart = null; onStart?.(); onEnd?.(); } });
   });
+  startDraw();
 }
 function scheduleRoll() {
   clearTimeout(rollT);
