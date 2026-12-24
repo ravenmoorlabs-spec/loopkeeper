@@ -11,7 +11,7 @@ import { knockSupported, knockTest, knockAlive } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.8';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 114;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 115;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -219,8 +219,9 @@ export async function renderSettings(root) {
       const { billingDebug } = await import('../pro.js');
       let info = `${$('#ver-name', root)?.textContent || 'Loopkeeper ' + VERSION} (${WEB_BUILD})\n${new Date().toISOString()}\n\n` + JSON.stringify(await billingDebug(), null, 1);
       try { info += '\n\nSplash:\n' + (localStorage.getItem('lk-splash-log') || '-'); } catch (e) {}
+      const full = info + '\n\nApp log:\n' + (window.LKLOG ? window.LKLOG.dump() : '-');
       const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto;user-select:text">${esc(info)}</pre>
-        <button class="btn btn-primary btn-block" id="cpAll" translate="no">Copy all</button>
+        <button class="btn btn-primary btn-block" id="cpAll" translate="no">Copy all (with app log)</button>
         <button class="btn btn-soft btn-block" id="cpTok" translate="no" style="margin-top:8px">Copy purchase tokens</button>`, { label: 'Diagnostics' });
       // Panodaki metni kopyala; izin yoksa eski yöntemle (seçip kopyala) dene
       const copy = async txt => {
@@ -232,7 +233,7 @@ export async function renderSettings(root) {
         } catch (e) {}
         $('pre', d.el).textContent = txt; toast('Select the text and copy it');
       };
-      $('#cpAll', d.el).onclick = () => copy(info);
+      $('#cpAll', d.el).onclick = () => copy(full);
       $('#cpTok', d.el).onclick = async () => {
         const { purchaseTokens } = await import('../pro.js');
         copy(JSON.stringify(await purchaseTokens()));

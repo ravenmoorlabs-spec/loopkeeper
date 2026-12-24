@@ -48,7 +48,7 @@ const INTRO = 'img/splash/intro2.mp4', INTRO_END = 'img/splash/intro2-end.jpg';
 let appReady = false, introDone = false, startIntro = () => {};
 // Açılış videosunun ne yaptığını kısa bir kayıtta tutar (Ayarlar > sürüme 5 dokunuş > tanılama ekranında görünür)
 const splog = [];
-function slog(m) { splog.push(Math.round(performance.now() - SPLASH_AT) + 'ms ' + m); try { localStorage.setItem('lk-splash-log', splog.slice(-30).join('\n')); } catch (e) {} }
+function slog(m) { try { window.LKLOG?.log('splash', m); } catch (e) {} splog.push(Math.round(performance.now() - SPLASH_AT) + 'ms ' + m); try { localStorage.setItem('lk-splash-log', splog.slice(-30).join('\n')); } catch (e) {} }
 (() => {
   const sp = document.getElementById('splash'); if (!sp) return;
   // Uygulama kendini yenilediyse (ör. dil değişimi) animasyonu ikinci kez gösterme
@@ -231,7 +231,7 @@ if ('serviceWorker' in navigator) {
   // uygulama kullanılırken sayfa yenilenmez, kullanıcı uygulamadan çıkıp geri döndüğünde sessizce yeni sürüme geçilir.
   const hadController = !!navigator.serviceWorker.controller;
   let pendingReload = false, wasHidden = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) pendingReload = true; });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { window.LKLOG?.log('sw', 'controllerchange (new version ready)'); if (hadController) pendingReload = true; });
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {
     r.update().catch(() => {});
     document.addEventListener('visibilitychange', () => {
