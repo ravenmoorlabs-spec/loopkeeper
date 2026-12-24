@@ -44,7 +44,7 @@ export async function renderPaywall(root, reason) {
   root.innerHTML = `
   <div class="paywall">
     <div class="pw-hero">
-      <img src="samples/granny-2.jpg" alt="">
+      <img src="img/pro-kedi.webp" srcset="img/pro-kedi-s.webp 672w, img/pro-kedi.webp 1344w" sizes="100vw" alt="" decoding="async">
       <a class="icon-btn on-photo pw-close" href="#/home" aria-label="Close">${icon('close')}</a>
     </div>
     <div class="page pw-body">
