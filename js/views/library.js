@@ -110,7 +110,16 @@ const ALL = () => [
   ...GRANNIES.map(g => ({ id: g.id, kind: 'granny', craft: 'crochet', level: g.level, free: g.free, title: grannyTitle(g), g })),
 ];
 // Benzer görünenler yan yana gelmesin: her adımda son seçilenlerden farklı türde olan ilk kalıbı al
-const looks = it => it.kind === 'granny' ? [it.g.name, it.g.palName] : it.shape ? [it.t.parts.length > 1 ? 'combo' : it.t.parts[0][1], it.t.hue]
+// Gerçek fotoğraflar (Unsplash lisansı): uygun fotoğrafı olan kalıplar; olmayanlar çizimle kalır
+const MADE_PHOTOS = new Set(['a06', 'a07', 'a08', 'a10', 'a11', 'a12', 'a16', 'a17', 'a18', 'a20', 'a21', 'a23', 'a24', 'c01', 'c02', 'h01', 'h02', 'h03', 'h04', 'h05', 't01', 't03', 't04', 't05', 't06', 't07', 't08', 't09', 't11', 't12', 't14', 't16']);
+const GR_PHOTOS = (() => {        // granny fotoğrafları: aynı kaynaktan gelenler art arda düşmesin diye gruplar arasında sırayla dağıtılır
+  const groups = {}; ['g000', 'g001', 'g002', 'g003', 'g010', 'g011', 'g012', 'g013', 'g020', 'g021', 'g022', 'g023', 'g030', 'g031', 'g032', 'g033', 'g040', 'g041', 'g042', 'g050', 'g051', 'g052', 'g060', 'g061', 'g062', 'g070', 'g071', 'g072', 'g073', 'g080', 'g081', 'g082', 'g083', 'g090', 'g091', 'g100', 'g101', 'g110', 'g111', 'g112'].forEach(f => (groups[f.slice(0, 3)] ||= []).push(f));
+  const keys = Object.keys(groups).sort(), out = [];
+  for (let r = 0; out.length < 40; r++) keys.forEach(k => groups[k][r] && out.push(groups[k][r]));
+  return out;
+})();
+const photoOf = it => it.kind === 'granny' ? GR_PHOTOS[GRANNIES.indexOf(it.g) % GR_PHOTOS.length] : it.kind === 'made' && MADE_PHOTOS.has(it.id) ? it.id : null;
+const looks = it => it.kind === 'granny' ? [it.g.name, photoOf(it).slice(0, 3)] : it.shape ? [it.t.parts.length > 1 ? 'combo' : it.t.parts[0][1], it.t.hue]
   : it.round ? [it.t.kind, it.t.hue] : it.kind === 'made' ? [it.t.st, it.t.hue] : [it.craft, it.id];
 function spread(list) {
   const rest = [...list], out = [];
@@ -139,7 +148,19 @@ function grannyThumb(g, pos = 0) {
   } else inner = `<g transform="translate(8 8) scale(.9)">${drawSquare(g.seq, pal, 160, mix(dark, .35))}</g>`;
   return `<svg viewBox="0 0 160 160" width="160" height="160" aria-hidden="true"><rect width="160" height="160" fill="${bg}"/>${inner}</svg>`;
 }
-const thumb = (it, pos) => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)}</span>`
+// Çizimli kalıplar fotoğrafların arasına eşit dağılsın: iki çizim ne yan yana ne alt alta gelsin
+function interleave(list, cols) {
+  const P = spread(list.filter(photoOf)), D = spread(list.filter(x => !photoOf(x))), n = list.length, isD = [], out = [];
+  const rate = D.length / Math.max(1, n);
+  for (let i = 0; i < n; i++) {
+    const free = !(i % cols && isD[i - 1]) && !isD[i - cols];
+    const behind = D.length / (n - i) >= rate - 1e-9;
+    const takeD = D.length && (!P.length || (free && behind));
+    isD[i] = !!takeD; out.push(takeD ? D.shift() : P.shift());
+  }
+  return out;
+}
+const thumb = (it, pos) => photoOf(it) ? `<span class="lib-img lib-photo"><img src="img/patterns/u/${photoOf(it)}.jpg" alt="" loading="lazy" decoding="async"></span>` : it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${(it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)).replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" ')}</span>`
   : it.kind === 'granny' ? `<span class="lib-img lib-svg lib-made">${grannyThumb(it.g, pos)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
 const card = (it, pos) => `<a class="lib-card" href="#/library/${it.id}">${thumb(it, pos)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
   <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
@@ -169,7 +190,7 @@ export function renderLibrary(root, id) {
       && (!f.access || (f.access === 'free') === it.free) && (!q || (it.title + ' ' + td(it.level) + ' ' + td(it.craft === 'knit' ? 'Knitting' : 'Crochet')).toLocaleLowerCase().includes(q)));
     const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
     const basics = items.filter(i => i.kind === 'made' && !i.shape && !i.round), shapes = items.filter(i => i.kind === 'made' && i.shape), rounds = items.filter(i => i.kind === 'made' && i.round);
-    const sec = (h, list0, cls = '') => { const list = spread(list0); return list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : ''; };
+    const sec = (h, list0, cls = '') => { const list = interleave(list0, cls.includes('grid3') ? 3 : 2); return list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : ''; };
     $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
       ${sec('Projects', photos)}${sec('Hats and cowls', rounds)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
   };
@@ -249,7 +270,7 @@ function renderMade(root, t, type) {
   root.innerHTML = `
   <div class="page lib-one">
     <header class="page-head"><a class="icon-btn" href="#/library" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">${esc(t.title)}</h1></header>
-    <div class="gr-art made-art">${shape ? drawShape(t, 260) : type === 'round' ? drawRound(t, 260) : drawTexture(t, 260)}</div>
+    <div class="gr-art made-art">${MADE_PHOTOS.has(t.id) ? `<img class="made-photo" src="img/patterns/u/${t.id}.jpg" alt="">` : shape ? drawShape(t, 260) : type === 'round' ? drawRound(t, 260) : drawTexture(t, 260)}</div>
     <div class="lib-facts2" id="facts"></div>
     <div class="seg lib-w" id="wsel">${opts.map(x => `<button data-w="${x}" class="${x === w ? 'on' : ''}">${weightLabel(x)}</button>`).join('')}</div>
     <p class="tiny lib-wnote">Stitch counts are worked out for the yarn you pick, so the size stays the same.</p>
