@@ -1348,7 +1348,7 @@ Circa {a} cm di circonferenza, {b} cm di altezza
 Circa {a} cm di diametro
 Sciarpa a punto legaccio
 Solo maglie diritte. Il primo progetto perfetto.
-Strofinaccio a punto riso
+Strofinaccio a grana di riso
 Una texture morbida e granulosa con diritto e rovescio.
 Berretto a coste
 Lavorato in tondo con una cima semplice.
@@ -1481,3 +1481,81 @@ Sblocca lo schema completo con Loopkeeper Pro
 {a} colori
 Colore {x}
 Pro sblocca tutti gli schemi della libreria, compresi tutti i granny square.
+Lavora 6 ferri a legaccio per il bordo inferiore.
+Lavora 6 ferri a legaccio per il bordo superiore.
+Lavora tutti i ferri a diritto finché il pezzo misura circa {a} cm.
+Ferro 1: 4 dir, *1 dir, 1 rov* rip fino alle ultime 5 m, 5 dir.
+Ripeti il ferro 1 finché il pezzo misura circa {a} cm.
+Ferri 1–2: *2 dir, 2 rov* rip fino alla fine.
+Ferri 3–4: *2 rov, 2 dir* rip fino alla fine.
+Ripeti i ferri 1–4 finché il pezzo misura circa {a} cm.
+Ferro 1: *1 dir, 1 rov* rip fino alla fine.
+Ferro 1 (diritto): 2 dir, *2 rov, 2 dir* rip fino alla fine.
+Ferro 2 (rovescio): 2 rov, *2 dir, 2 rov* rip fino alla fine.
+Ripeti i ferri 1–2 finché il pezzo misura circa {a} cm.
+Ferri 1–4: 4 dir, *4 dir, 4 rov* rip fino alle ultime 4 m, 4 dir.
+Ferri 5–8: 4 dir, *4 rov, 4 dir* rip fino alle ultime 4 m, 4 dir.
+Ripeti i ferri 1–8 finché il pezzo misura circa {a} cm, terminando dopo il ferro 4 o 8.
+Intreccia tutte le maglie a diritto e nascondi i fili.
+Giro 1: 1 mb nella 2ª catenella dall'uncinetto, 1 ma nella catenella successiva, *1 mb nella catenella successiva, 1 ma nella catenella successiva* rip fino alla fine ({a} m).
+Giro 2: 1 cat, gira, *1 mb nella ma successiva, 1 ma nella mb successiva* rip fino alla fine ({a} m).
+Giro 2: 2 cat (non contano come maglia), gira, 1 mma in ogni m ({a} mma).
+Giro 1: 1 ma nella 4ª catenella dall'uncinetto e in ogni catenella ({a} ma).
+Giro 2: 3 cat (non contano come maglia), gira, 1 ma in ogni m ({a} ma).
+Giro 2: 1 cat, gira, 1 mb nel filo posteriore di ogni m ({a} mb).
+Ripeti il giro 2 finché il pezzo misura circa {a} cm.
+Lavora {a} pezzi uguali.
+Sovrapponi i due pezzi, cuci tre lati, inserisci il cuscino e cuci l'ultimo lato.
+Imbottisci bene.
+Taglia il filo, chiudi il foro e nascondi il filo.
+Taglia il filo lasciando una coda lunga per cucire.
+Perline (quante ne vuoi)
+Corpo
+Palline (fanne 5)
+Orecchie (fanne 2)
+Braccia (fanne 2)
+Gambe (fanne 2)
+Infila le perline su un filo robusto per fare una ghirlanda.
+Cuci la testa sopra il corpo.
+Ricama occhi e naso con un filo scuro.
+Cuci le palline una accanto all'altra, in fila.
+Usa filato di cotone: resiste al calore meglio dell'acrilico.
+Metti dentro un barattolo o un tubo di cartone perché il portapenne stia dritto.
+Infila il copri vaso su un vaso o un barattolo.
+Appiattisci le orecchie senza imbottitura e cucile in cima alla testa.
+Cuci le orecchie in cima alla testa.
+Imbottisci poco braccia e gambe e cucile al corpo.
+Sottobicchieri a grana di riso
+Copertina per neonato a grana di riso
+Sciarpa a grana di riso doppia
+Sciarpa a coste
+Sciarpa grossa a coste
+Copertina per neonato a legaccio
+Strofinaccio a punto cesto
+Copertina per neonato a punto cesto
+Copricuscino a punto cesto
+Strofinaccio a punto griglia
+Coperta a punto griglia
+Tovagliette a punto griglia
+Sciarpa a mezze maglie alte
+Copricuscino a mezze maglie alte
+Coperta a maglie alte
+Runner a maglie alte
+Sciarpa all'uncinetto a coste
+Panno da bagno all'uncinetto a coste
+Sottobicchieri a maglia bassa
+Mini pallina antistress
+Palla morbida
+Ghirlanda di perline
+Pupazzetto di neve
+Bruco di palline
+Sottobicchiere rotondo
+Sottopentola rotondo
+Tovaglietta rotonda
+Portapenne
+Copri vaso
+Coniglietto
+Orsetto
+Basi di tutti i giorni
+Amigurumi e cerchi
+Le maglie sono calcolate per il filato che scegli: la misura resta uguale.

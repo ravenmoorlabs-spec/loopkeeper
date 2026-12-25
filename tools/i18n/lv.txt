@@ -1348,7 +1348,7 @@ Apkārtmērs apmēram {a} cm, augstums {b} cm
 Diametrs apmēram {a} cm
 Ripša šalle
 Tikai labiskie valdziņi. Lielisks pirmais projekts.
-Rīsu raksta lupatiņa
+Trauku lupatiņa rīsu rakstā
 Mīksta, graudaina tekstūra no labiskajiem un kreiliskajiem valdziņiem.
 Rievota cepure
 Adīta aplī ar vienkāršu virsu.
@@ -1481,3 +1481,81 @@ Apļi: {a}
 Krāsas: {a}
 Krāsa {x}
 Pro atbloķē visus bibliotēkas rakstus, arī visus granny kvadrātus.
+Apakšējai malai noadiet 6 rindas bikšu adījumā.
+Augšējai malai noadiet 6 rindas bikšu adījumā.
+Adiet visas rindas labiski, līdz adījums ir apm. {a} cm.
+1. rinda: 4 lab, *1 lab, 1 kr* atk līdz pēdējiem 5 v, 5 lab.
+Atkārtojiet 1. rindu, līdz adījums ir apm. {a} cm.
+1.–2. rinda: *2 lab, 2 kr* atk līdz beigām.
+3.–4. rinda: *2 kr, 2 lab* atk līdz beigām.
+Atkārtojiet 1.–4. rindu, līdz adījums ir apm. {a} cm.
+1. rinda: *1 lab, 1 kr* atk līdz beigām.
+1. rinda (labā puse): 2 lab, *2 kr, 2 lab* atk līdz beigām.
+2. rinda (kreisā puse): 2 kr, *2 lab, 2 kr* atk līdz beigām.
+Atkārtojiet 1.–2. rindu, līdz adījums ir apm. {a} cm.
+1.–4. rinda: 4 lab, *4 lab, 4 kr* atk līdz pēdējiem 4 v, 4 lab.
+5.–8. rinda: 4 lab, *4 kr, 4 lab* atk līdz pēdējiem 4 v, 4 lab.
+Atkārtojiet 1.–8. rindu, līdz adījums ir apm. {a} cm; beidziet pēc 4. vai 8. rindas.
+Nolaidiet visus valdziņus labiski un nošujiet diegu galus.
+1. rinda: 1 īsais stabiņš 2. ķēdītes valdziņā no tamboradatas, 1 garais stabiņš nākamajā valdziņā, *1 īsais stabiņš nākamajā valdziņā, 1 garais stabiņš nākamajā valdziņā* atk līdz beigām ({a} v).
+2. rinda: 1 gaisa valdziņš, apgrieziet, *1 īsais stabiņš nākamajā garajā stabiņā, 1 garais stabiņš nākamajā īsajā stabiņā* atk līdz beigām ({a} v).
+2. rinda: 2 gaisa valdziņi (neskaitās kā valdziņš), apgrieziet, 1 pusgarais stabiņš katrā valdziņā ({a} pusgarie stabiņi).
+1. rinda: 1 garais stabiņš 4. ķēdītes valdziņā no tamboradatas un katrā valdziņā ({a} garie stabiņi).
+2. rinda: 3 gaisa valdziņi (neskaitās kā valdziņš), apgrieziet, 1 garais stabiņš katrā valdziņā ({a} garie stabiņi).
+2. rinda: 1 gaisa valdziņš, apgrieziet, 1 īsais stabiņš katra valdziņa aizmugurējā cilpā ({a} īsie stabiņi).
+Atkārtojiet 2. rindu, līdz adījums ir apm. {a} cm.
+Izgatavojiet {a} vienādas daļas.
+Salieciet abas daļas kopā, sašujiet trīs malas, ielieciet spilvenu un sašujiet pēdējo malu.
+Cieši pildiet.
+Nogrieziet diegu, savelciet atveri un nošujiet galu.
+Nogrieziet diegu, atstājot garu galu piešūšanai.
+Pērlītes (cik vēlaties)
+Ķermenis
+Bumbiņas (5 gab.)
+Ausis (2 gab.)
+Rokas (2 gab.)
+Kājas (2 gab.)
+Uzveriet pērlītes uz stipra diega, un iznāks virtene.
+Piešujiet galvu ķermeņa augšpusē.
+Izšujiet acis un degunu ar tumšu diegu.
+Sašujiet bumbiņas kopā rindā.
+Izmantojiet kokvilnas dziju: tā labāk iztur karstumu nekā akrils.
+Ielieciet iekšā burciņu vai kartona rullīti, lai krūzīte stāvētu taisni.
+Uzvelciet apvalku uz puķu poda vai burkas.
+Saplaciniet ausis bez pildījuma un piešujiet tās galvas augšpusē.
+Piešujiet ausis galvas augšpusē.
+Rokas un kājas viegli piepildiet un piešujiet pie ķermeņa.
+Glāžu paliktņi rīsu rakstā
+Bērnu sedziņa rīsu rakstā
+Šalle dubultā rīsu rakstā
+Ribota šalle
+Bieza ribota šalle
+Bērnu sedziņa bikšu adījumā
+Trauku lupatiņa groziņa rakstā
+Bērnu sedziņa groziņa rakstā
+Spilvendrāna groziņa rakstā
+Trauku lupatiņa režģa rakstā
+Sega režģa rakstā
+Galda paliktņi režģa rakstā
+Šalle no pusgarajiem stabiņiem
+Spilvendrāna no pusgarajiem stabiņiem
+Sega no garajiem stabiņiem
+Galda celiņš no garajiem stabiņiem
+Tamborēta ribota šalle
+Tamborēta ribota sejas lupatiņa
+Glāžu paliktņi no īsajiem stabiņiem
+Mini antistresa bumbiņa
+Mīksta rotaļu bumba
+Pērlīšu virtene
+Mazs sniegavīrs
+Bumbiņu kāpurs
+Apaļš glāžu paliktnis
+Apaļš katla paliktnis
+Apaļš galda paliktnis
+Zīmuļu krūzīte
+Puķu poda apvalks
+Mazs zaķītis
+Mazs lācītis
+Ikdienas pamati
+Amigurumi un apļi
+Valdziņu skaits tiek aprēķināts izvēlētajai dzijai, tāpēc izmērs paliek tas pats.

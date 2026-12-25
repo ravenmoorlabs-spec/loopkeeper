@@ -1348,7 +1348,7 @@ Circumferință aproximativă {a} cm, înălțime {b} cm
 Diametru aproximativ {a} cm
 Fular în ochi pe față
 Doar ochiuri pe față. Primul proiect perfect.
-Lavetă în punct de orez
+Lavetă în punct orez
 O textură moale, în relief, făcută din ochiuri pe față și pe dos.
 Căciulă cu patent
 Tricotată în cerc, cu creștet simplu.
@@ -1481,3 +1481,81 @@ Deblochează tot modelul cu Loopkeeper Pro
 {a} culori
 Culoarea {x}
 Pro deblochează toate modelele din bibliotecă, inclusiv toate pătratele granny.
+Tricotează 6 rânduri în punct jartieră pentru marginea de jos.
+Tricotează 6 rânduri în punct jartieră pentru marginea de sus.
+Tricotează toate rândurile pe față până când piesa are cam {a} cm.
+Rândul 1: 4 f, *1 f, 1 d* rep până la ultimele 5 o, 5 f.
+Repetă rândul 1 până când piesa are cam {a} cm.
+Rândurile 1–2: *2 f, 2 d* rep până la capăt.
+Rândurile 3–4: *2 d, 2 f* rep până la capăt.
+Repetă rândurile 1–4 până când piesa are cam {a} cm.
+Rândul 1: *1 f, 1 d* rep până la capăt.
+Rândul 1 (fața): 2 f, *2 d, 2 f* rep până la capăt.
+Rândul 2 (dosul): 2 d, *2 f, 2 d* rep până la capăt.
+Repetă rândurile 1–2 până când piesa are cam {a} cm.
+Rândurile 1–4: 4 f, *4 f, 4 d* rep până la ultimele 4 o, 4 f.
+Rândurile 5–8: 4 f, *4 d, 4 f* rep până la ultimele 4 o, 4 f.
+Repetă rândurile 1–8 până când piesa are cam {a} cm, terminând după rândul 4 sau 8.
+Închide toate ochiurile pe față și ascunde capetele.
+Rândul 1: 1 pc în al 2-lea lanț de la croșetă, 1 pd în lanțul următor, *1 pc în lanțul următor, 1 pd în lanțul următor* rep până la capăt ({a} o).
+Rândul 2: 1 lanț, întoarce, *1 pc în următorul pd, 1 pd în următorul pc* rep până la capăt ({a} o).
+Rândul 2: 2 lanțuri (nu se socotesc ochi), întoarce, 1 pdj în fiecare ochi ({a} pdj).
+Rândul 1: 1 pd în al 4-lea lanț de la croșetă și în fiecare lanț ({a} pd).
+Rândul 2: 3 lanțuri (nu se socotesc ochi), întoarce, 1 pd în fiecare ochi ({a} pd).
+Rândul 2: 1 lanț, întoarce, 1 pc în bucla din spate a fiecărui ochi ({a} pc).
+Repetă rândul 2 până când piesa are cam {a} cm.
+Fă {a} piese la fel.
+Pune cele două piese una peste alta, coase trei laturi, introdu perna și coase ultima latură.
+Umple bine.
+Taie firul, strânge orificiul și ascunde capătul.
+Taie firul lăsând un capăt lung pentru cusut.
+Mărgele (câte vrei)
+Corp
+Bile (fă 5)
+Urechi (fă 2)
+Brațe (fă 2)
+Picioare (fă 2)
+Înșiră mărgelele pe un fir rezistent ca să faci o ghirlandă.
+Coase capul deasupra corpului.
+Brodează ochii și nasul cu fir închis la culoare.
+Coase bilele una de alta, în șir.
+Folosește fir de bumbac: rezistă mai bine la căldură decât acrilul.
+Pune înăuntru un borcan sau un tub de carton, ca suportul să stea drept.
+Trage husa peste un ghiveci sau un borcan.
+Turtește urechile fără umplutură și coase-le în creștetul capului.
+Coase urechile în creștetul capului.
+Umple puțin brațele și picioarele și coase-le de corp.
+Suporturi de pahar în punct orez
+Păturică de bebe în punct orez
+Fular în punct orez dublu
+Fular în coaste
+Fular gros în coaste
+Păturică de bebe în punct jartieră
+Lavetă în punct coș
+Păturică de bebe în punct coș
+Față de pernă în punct coș
+Lavetă în punct grătar
+Pătură în punct grătar
+Suporturi de farfurie în punct grătar
+Fular din jumătăți de pd
+Față de pernă din jumătăți de pd
+Pătură din puncte duble
+Napron lung din puncte duble
+Fular croșetat în coaste
+Prosopel croșetat în coaste
+Suporturi de pahar din puncte simple
+Mini minge antistres
+Minge moale de jucărie
+Ghirlandă de mărgele
+Omuleț de zăpadă
+Omidă din bile
+Suport rotund de pahar
+Suport rotund de vase
+Suport rotund de farfurie
+Suport de creioane
+Husă de ghiveci
+Iepuraș
+Ursuleț
+Modele de bază
+Amigurumi și cercuri
+Numărul de ochiuri se calculează pentru firul ales, așa că mărimea rămâne aceeași.

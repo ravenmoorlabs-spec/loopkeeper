@@ -1348,7 +1348,7 @@ Kb. {a} cm kerület, {b} cm magas
 Kb. {a} cm átmérő
 Lustakötéses sál
 Csak simaszemek. A tökéletes első projekt.
-Rizsmintás konyharuha
+Mosogatórongy gyöngykötéssel
 Puha, rücskös felület sima és fordított szemekből.
 Patentmintás sapka
 Körben kötve, egyszerű tetővel.
@@ -1481,3 +1481,81 @@ Oldd fel a teljes mintát a Loopkeeper Pro-val
 {a} szín
 Szín: {x}
 A Pro a könyvtár minden mintáját feloldja, az összes granny négyzettel együtt.
+Az alsó szélhez köss 6 sort lustakötéssel.
+A felső szélhez köss 6 sort lustakötéssel.
+Minden sort köss simán, amíg a darab kb. {a} cm lesz.
+1. sor: 4 s, *1 s, 1 f* ism az utolsó 5 szemig, 5 s.
+Ismételd az 1. sort, amíg a darab kb. {a} cm lesz.
+1–2. sor: *2 s, 2 f* ism a sor végéig.
+3–4. sor: *2 f, 2 s* ism a sor végéig.
+Ismételd az 1–4. sort, amíg a darab kb. {a} cm lesz.
+1. sor: *1 s, 1 f* ism a sor végéig.
+1. sor (színoldal): 2 s, *2 f, 2 s* ism a sor végéig.
+2. sor (fonákoldal): 2 f, *2 s, 2 f* ism a sor végéig.
+Ismételd az 1–2. sort, amíg a darab kb. {a} cm lesz.
+1–4. sor: 4 s, *4 s, 4 f* ism az utolsó 4 szemig, 4 s.
+5–8. sor: 4 s, *4 f, 4 s* ism az utolsó 4 szemig, 4 s.
+Ismételd az 1–8. sort, amíg a darab kb. {a} cm lesz; a 4. vagy a 8. sor után fejezd be.
+Láncold le az összes szemet simán, és dolgozd el a szálvégeket.
+1. sor: 1 rp a horgolótűtől számított 2. láncszembe, 1 egyráhajtásos pálca a következő láncszembe, *1 rp a következő láncszembe, 1 egyráhajtásos pálca a következő láncszembe* ism a sor végéig ({a} szem).
+2. sor: 1 lsz, fordíts, *1 rp a következő pálcába, 1 egyráhajtásos pálca a következő rp-be* ism a sor végéig ({a} szem).
+2. sor: 2 lsz (nem számít szemnek), fordíts, minden szembe 1 félpálca ({a} félpálca).
+1. sor: 1 egyráhajtásos pálca a horgolótűtől számított 4. láncszembe és minden további láncszembe ({a} pálca).
+2. sor: 3 lsz (nem számít szemnek), fordíts, minden szembe 1 egyráhajtásos pálca ({a} pálca).
+2. sor: 1 lsz, fordíts, minden szem hátsó szálába 1 rp ({a} rp).
+Ismételd a 2. sort, amíg a darab kb. {a} cm lesz.
+Készíts {a} egyforma darabot.
+Tedd egymásra a két darabot, varrj össze három oldalt, tedd bele a párnát, és varrd be az utolsó oldalt.
+Tömd ki szorosan.
+Vágd el a fonalat, húzd össze a nyílást, és dolgozd el a szálvéget.
+Vágd el a fonalat, hagyj hosszú szálat a felvarráshoz.
+Gyöngyök (annyi, amennyit szeretnél)
+Test
+Golyók (5 darab)
+Fülek (2 darab)
+Karok (2 darab)
+Lábak (2 darab)
+Fűzd fel a gyöngyöket egy erős fonalra, így füzért kapsz.
+Varrd a fejet a test tetejére.
+Hímezd ki a szemeket és az orrot sötét fonallal.
+Varrd össze a golyókat egy sorban.
+Pamutfonalat használj: jobban bírja a hőt, mint az akril.
+Tegyél bele egy üveget vagy papírhengert, hogy a tartó egyenesen álljon.
+Húzd a kaspót egy cserépre vagy üvegre.
+Lapítsd el a füleket tömés nélkül, és varrd őket a fej tetejére.
+Varrd a füleket a fej tetejére.
+Tömd ki enyhén a karokat és a lábakat, majd varrd őket a testhez.
+Poháralátétek gyöngykötéssel
+Babatakaró gyöngykötéssel
+Sál dupla gyöngykötéssel
+Patentkötésű sál
+Vastag patentkötésű sál
+Babatakaró lustakötéssel
+Mosogatórongy kosárfonat-mintával
+Babatakaró kosárfonat-mintával
+Párnahuzat kosárfonat-mintával
+Mosogatórongy rácsmintával
+Takaró rácsmintával
+Tányéralátétek rácsmintával
+Félpálcás sál
+Félpálcás párnahuzat
+Pálcás takaró
+Pálcás asztali futó
+Bordázott horgolt sál
+Bordázott horgolt arctörlő
+Rövidpálcás poháralátétek
+Mini stresszlabda
+Puha játéklabda
+Gyöngyfüzér
+Kis hóember
+Golyóhernyó
+Kerek poháralátét
+Kerek edényalátét
+Kerek tányéralátét
+Ceruzatartó
+Kaspó
+Kis nyuszi
+Kis maci
+Mindennapi alapok
+Amigurumi és körök
+A szemszámot a választott fonalhoz számoljuk, így a méret nem változik.

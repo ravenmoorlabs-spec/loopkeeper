@@ -1481,3 +1481,81 @@ Débloque le modèle complet avec Loopkeeper Pro
 {a} couleurs
 Couleur {x}
 Pro débloque tous les modèles de la bibliothèque, y compris tous les granny squares.
+Tricotez 6 rangs au point mousse pour la bordure du bas.
+Tricotez 6 rangs au point mousse pour la bordure du haut.
+Tricotez tous les rangs à l'endroit jusqu'à ce que l'ouvrage mesure environ {a} cm.
+Rang 1 : 4 m end, *1 m end, 1 m env* rép jusqu'aux 5 dernières m, 5 m end.
+Répétez le rang 1 jusqu'à ce que l'ouvrage mesure environ {a} cm.
+Rangs 1–2 : *2 m end, 2 m env* rép jusqu'à la fin.
+Rangs 3–4 : *2 m env, 2 m end* rép jusqu'à la fin.
+Répétez les rangs 1–4 jusqu'à ce que l'ouvrage mesure environ {a} cm.
+Rang 1 : *1 m end, 1 m env* rép jusqu'à la fin.
+Rang 1 (endroit) : 2 m end, *2 m env, 2 m end* rép jusqu'à la fin.
+Rang 2 (envers) : 2 m env, *2 m end, 2 m env* rép jusqu'à la fin.
+Répétez les rangs 1–2 jusqu'à ce que l'ouvrage mesure environ {a} cm.
+Rangs 1–4 : 4 m end, *4 m end, 4 m env* rép jusqu'aux 4 dernières m, 4 m end.
+Rangs 5–8 : 4 m end, *4 m env, 4 m end* rép jusqu'aux 4 dernières m, 4 m end.
+Répétez les rangs 1–8 jusqu'à ce que l'ouvrage mesure environ {a} cm, en terminant après le rang 4 ou 8.
+Rabattez toutes les mailles à l'endroit et rentrez les fils.
+Rang 1 : 1 ms dans la 2e ml à partir du crochet, 1 B dans la ml suivante, *1 ms dans la ml suivante, 1 B dans la ml suivante* rép sur tout le rang ({a} m).
+Rang 2 : 1 ml, tournez, *1 ms dans la B suivante, 1 B dans la ms suivante* rép sur tout le rang ({a} m).
+Rang 2 : 2 ml (ne comptent pas comme une maille), tournez, 1 demi-B dans chaque m ({a} demi-B).
+Rang 1 : 1 B dans la 4e ml à partir du crochet et dans chaque ml ({a} B).
+Rang 2 : 3 ml (ne comptent pas comme une maille), tournez, 1 B dans chaque m ({a} B).
+Rang 2 : 1 ml, tournez, 1 ms dans le brin arrière de chaque m ({a} ms).
+Répétez le rang 2 jusqu'à ce que l'ouvrage mesure environ {a} cm.
+Faites {a} pièces identiques.
+Superposez les deux pièces, cousez trois côtés, glissez le coussin et cousez le dernier côté.
+Rembourrez bien.
+Coupez le fil, fermez le trou et rentrez le fil.
+Coupez le fil en laissant une longue aiguillée pour la couture.
+Perles (autant que vous voulez)
+Corps
+Boules (faites-en 5)
+Oreilles (faites-en 2)
+Bras (faites-en 2)
+Jambes (faites-en 2)
+Enfilez les perles sur un fil solide pour faire une guirlande.
+Cousez la tête sur le haut du corps.
+Brodez les yeux et le nez avec un fil foncé.
+Cousez les boules les unes aux autres, en ligne.
+Utilisez du coton : il supporte mieux la chaleur que l'acrylique.
+Glissez un bocal ou un rouleau de carton à l'intérieur pour que le pot tienne droit.
+Enfilez la housse sur un pot de fleurs ou un bocal.
+Aplatissez les oreilles sans les rembourrer et cousez-les sur le haut de la tête.
+Cousez les oreilles sur le haut de la tête.
+Rembourrez légèrement les bras et les jambes et cousez-les au corps.
+Sous-verres au point de riz
+Couverture bébé au point de riz
+Écharpe au point de blé
+Écharpe en côtes
+Écharpe épaisse en côtes
+Couverture bébé au point mousse
+Lavette au point de vannerie
+Couverture bébé au point de vannerie
+Housse de coussin au point de vannerie
+Lavette au point grille
+Plaid au point grille
+Sets de table au point grille
+Écharpe en demi-brides
+Housse de coussin en demi-brides
+Plaid en brides
+Chemin de table en brides
+Écharpe au crochet côtelée
+Gant de toilette au crochet côtelé
+Sous-verres en mailles serrées
+Mini balle anti-stress
+Balle de jeu toute douce
+Guirlande de perles
+Petit bonhomme de neige
+Chenille en boules
+Sous-verre rond
+Dessous-de-plat rond
+Set de table rond
+Pot à crayons
+Cache-pot
+Petit lapin
+Petit ours
+Les essentiels
+Amigurumis et cercles
+Le nombre de mailles est calculé pour le fil choisi : la taille reste la même.

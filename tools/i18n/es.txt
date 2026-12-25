@@ -1348,7 +1348,7 @@ Unos {a} cm de contorno y {b} cm de alto
 Unos {a} cm de diámetro
 Bufanda en punto bobo
 Solo puntos del derecho. El primer proyecto perfecto.
-Bayeta en punto arroz
+Bayeta en punto de arroz
 Una textura suave y granulada con derecho y revés.
 Gorro de punto elástico
 Tejido en redondo con una coronilla sencilla.
@@ -1481,3 +1481,81 @@ Desbloquea el patrón completo con Loopkeeper Pro
 {a} colores
 Color {x}
 Pro desbloquea todos los patrones de la biblioteca, incluidos todos los granny squares.
+Teje 6 vueltas del derecho para el borde inferior.
+Teje 6 vueltas del derecho para el borde superior.
+Teje todas las vueltas del derecho hasta que la pieza mida unos {a} cm.
+Vuelta 1: 4 d, *1 d, 1 r* rep hasta los últimos 5 pts, 5 d.
+Repite la vuelta 1 hasta que la pieza mida unos {a} cm.
+Vueltas 1–2: *2 d, 2 r* rep hasta el final.
+Vueltas 3–4: *2 r, 2 d* rep hasta el final.
+Repite las vueltas 1–4 hasta que la pieza mida unos {a} cm.
+Vuelta 1: *1 d, 1 r* rep hasta el final.
+Vuelta 1 (LD): 2 d, *2 r, 2 d* rep hasta el final.
+Vuelta 2 (LR): 2 r, *2 d, 2 r* rep hasta el final.
+Repite las vueltas 1–2 hasta que la pieza mida unos {a} cm.
+Vueltas 1–4: 4 d, *4 d, 4 r* rep hasta los últimos 4 pts, 4 d.
+Vueltas 5–8: 4 d, *4 r, 4 d* rep hasta los últimos 4 pts, 4 d.
+Repite las vueltas 1–8 hasta que la pieza mida unos {a} cm, terminando tras la vuelta 4 o la 8.
+Cierra todos los puntos del derecho y remata las hebras.
+Fila 1: 1 pb en la 2.ª cad desde el ganchillo, 1 pa en la cad siguiente, *1 pb en la cad siguiente, 1 pa en la cad siguiente* rep a lo largo ({a} pts).
+Fila 2: 1 cad, gira, *1 pb en el pa siguiente, 1 pa en el pb siguiente* rep a lo largo ({a} pts).
+Fila 2: 2 cad (no cuentan como punto), gira, 1 mpa en cada punto ({a} mpa).
+Fila 1: 1 pa en la 4.ª cad desde el ganchillo y en cada cad ({a} pa).
+Fila 2: 3 cad (no cuentan como punto), gira, 1 pa en cada punto ({a} pa).
+Fila 2: 1 cad, gira, 1 pb en la hebra trasera de cada punto ({a} pb).
+Repite la fila 2 hasta que la pieza mida unos {a} cm.
+Haz {a} piezas iguales.
+Junta las dos piezas, cose tres lados, mete el cojín y cose el último lado.
+Rellena bien.
+Corta el hilo, cierra el agujero y remata la hebra.
+Corta el hilo dejando una hebra larga para coser.
+Cuentas (tantas como quieras)
+Cuerpo
+Bolas (haz 5)
+Orejas (haz 2)
+Brazos (haz 2)
+Piernas (haz 2)
+Ensarta las cuentas en un hilo resistente para hacer una guirnalda.
+Cose la cabeza sobre el cuerpo.
+Borda los ojos y la nariz con hilo oscuro.
+Cose las bolas en fila, una tras otra.
+Usa hilo de algodón: aguanta el calor mejor que el acrílico.
+Mete un bote o un tubo de cartón dentro para que el lapicero se mantenga recto.
+Pon la funda sobre una maceta o un bote.
+Aplana las orejas sin rellenar y cóselas en lo alto de la cabeza.
+Cose las orejas en lo alto de la cabeza.
+Rellena un poco los brazos y las piernas y cóselos al cuerpo.
+Posavasos en punto de arroz
+Mantita de bebé en punto de arroz
+Bufanda en punto de musgo doble
+Bufanda de punto elástico
+Bufanda gruesa de punto elástico
+Mantita de bebé en punto bobo
+Bayeta en punto cesta
+Mantita de bebé en punto cesta
+Funda de cojín en punto cesta
+Bayeta en punto plancha
+Manta en punto plancha
+Manteles individuales en punto plancha
+Bufanda de medio punto alto
+Funda de cojín de medio punto alto
+Manta de punto alto
+Camino de mesa de punto alto
+Bufanda de ganchillo acanalada
+Manopla de ganchillo acanalada
+Posavasos de punto bajo
+Minipelota antiestrés
+Pelota de juguete blandita
+Guirnalda de cuentas
+Muñequito de nieve
+Oruga de bolas
+Posavasos redondo
+Salvamanteles redondo
+Mantel individual redondo
+Lapicero
+Funda para maceta
+Conejito
+Osito
+Básicos del día a día
+Amigurumis y círculos
+Los puntos se calculan para el hilo que elijas, así la medida no cambia.

@@ -1348,7 +1348,7 @@ Ca. {a} cm rundt, {b} cm høj
 Ca. {a} cm i diameter
 Retstrikket halstørklæde
 Kun retmasker. Det perfekte første projekt.
-Perlestrikket karklud
+Karklud i perlestrik
 En blød, knudret struktur af ret og vrang.
 Rib-hue
 Strikket rundt med en enkel isse.
@@ -1481,3 +1481,81 @@ Lås hele opskriften op med Loopkeeper Pro
 {a} farver
 Farve {x}
 Pro låser alle opskrifter i biblioteket op, også alle granny squares.
+Strik 6 pinde retstrik til den nederste kant.
+Strik 6 pinde retstrik til den øverste kant.
+Strik alle pinde ret, til arbejdet måler ca. {a} cm.
+Pind 1: 4 r, *1 r, 1 vr* gentag til de sidste 5 m, 5 r.
+Gentag pind 1, til arbejdet måler ca. {a} cm.
+Pind 1–2: *2 r, 2 vr* gentag pinden ud.
+Pind 3–4: *2 vr, 2 r* gentag pinden ud.
+Gentag pind 1–4, til arbejdet måler ca. {a} cm.
+Pind 1: *1 r, 1 vr* gentag pinden ud.
+Pind 1 (retsiden): 2 r, *2 vr, 2 r* gentag pinden ud.
+Pind 2 (vrangsiden): 2 vr, *2 r, 2 vr* gentag pinden ud.
+Gentag pind 1–2, til arbejdet måler ca. {a} cm.
+Pind 1–4: 4 r, *4 r, 4 vr* gentag til de sidste 4 m, 4 r.
+Pind 5–8: 4 r, *4 vr, 4 r* gentag til de sidste 4 m, 4 r.
+Gentag pind 1–8, til arbejdet måler ca. {a} cm, og slut efter pind 4 eller 8.
+Luk alle masker af ret og hæft enderne.
+Række 1: 1 fm i 2. lm fra nålen, 1 stm i næste lm, *1 fm i næste lm, 1 stm i næste lm* gentag rækken ud ({a} m).
+Række 2: 1 lm, vend, *1 fm i næste stm, 1 stm i næste fm* gentag rækken ud ({a} m).
+Række 2: 2 lm (tæller ikke som maske), vend, 1 hstm i hver m ({a} hstm).
+Række 1: 1 stm i 4. lm fra nålen og i hver lm ({a} stm).
+Række 2: 3 lm (tæller ikke som maske), vend, 1 stm i hver m ({a} stm).
+Række 2: 1 lm, vend, 1 fm i bageste maskeled i hver m ({a} fm).
+Gentag række 2, til arbejdet måler ca. {a} cm.
+Lav {a} ens dele.
+Læg de to dele mod hinanden, sy tre sider sammen, læg puden i og sy den sidste side.
+Stop godt.
+Klip garnet, luk hullet og hæft enden.
+Klip garnet, og lad en lang ende være til at sy med.
+Perler (så mange du vil)
+Krop
+Kugler (lav 5)
+Ører (lav 2)
+Arme (lav 2)
+Ben (lav 2)
+Træk perlerne på et stærkt garn, så får du en guirlande.
+Sy hovedet fast oven på kroppen.
+Brodér øjne og næse med mørkt garn.
+Sy kuglerne sammen på række.
+Brug bomuldsgarn: det tåler varme bedre end akryl.
+Sæt et glas eller et paprør ind i bægeret, så det står lige.
+Træk overtrækket over en urtepotte eller et glas.
+Pres ørerne flade uden fyld og sy dem fast øverst på hovedet.
+Sy ørerne fast øverst på hovedet.
+Stop arme og ben let og sy dem fast på kroppen.
+Glasbrikker i perlestrik
+Babytæppe i perlestrik
+Halstørklæde i dobbelt perlestrik
+Ribstrikket halstørklæde
+Tykt ribstrikket halstørklæde
+Babytæppe i retstrik
+Karklud i kurvemønster
+Babytæppe i kurvemønster
+Pudebetræk i kurvemønster
+Karklud i gittermønster
+Tæppe i gittermønster
+Dækkeservietter i gittermønster
+Halstørklæde i halve stangmasker
+Pudebetræk i halve stangmasker
+Tæppe i stangmasker
+Bordløber i stangmasker
+Hæklet ribhalstørklæde
+Hæklet ribvaskeklud
+Glasbrikker i fastmasker
+Mini-stressbold
+Blød legebold
+Perleguirlande
+Lille snemand
+Kuglelarve
+Rund glasbrik
+Rund gryderist
+Rund dækkeserviet
+Blyantsholder
+Urtepotteskjuler
+Lille kanin
+Lille bjørn
+Hverdagsbasics
+Amigurumi og cirkler
+Maskeantallet regnes ud til det garn, du vælger, så størrelsen er den samme.

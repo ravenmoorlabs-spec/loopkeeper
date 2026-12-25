@@ -1348,7 +1348,7 @@ Ongeveer {a} cm rond, {b} cm hoog
 Ongeveer {a} cm doorsnee
 Ribbelsteek sjaal
 Alleen rechte steken. Het perfecte eerste project.
-Gerstekorrel vaatdoekje
+Vaatdoekje in gerstekorrel
 Een zachte, bobbelige structuur van rechts en averechts.
 Ribbelmuts
 In de rondte gebreid met een eenvoudige kruin.
@@ -1481,3 +1481,81 @@ Ontgrendel het hele patroon met Loopkeeper Pro
 {a} kleuren
 Kleur {x}
 Pro ontgrendelt elk patroon in de bibliotheek, ook alle granny squares.
+Brei 6 naalden ribbelsteek voor de onderrand.
+Brei 6 naalden ribbelsteek voor de bovenrand.
+Brei elke naald recht tot het werk ongeveer {a} cm meet.
+Naald 1: 4 r, *1 r, 1 av* herh tot de laatste 5 st, 5 r.
+Herhaal naald 1 tot het werk ongeveer {a} cm meet.
+Naalden 1–2: *2 r, 2 av* herh tot het einde.
+Naalden 3–4: *2 av, 2 r* herh tot het einde.
+Herhaal naalden 1–4 tot het werk ongeveer {a} cm meet.
+Naald 1: *1 r, 1 av* herh tot het einde.
+Naald 1 (goede kant): 2 r, *2 av, 2 r* herh tot het einde.
+Naald 2 (verkeerde kant): 2 av, *2 r, 2 av* herh tot het einde.
+Herhaal naalden 1–2 tot het werk ongeveer {a} cm meet.
+Naalden 1–4: 4 r, *4 r, 4 av* herh tot de laatste 4 st, 4 r.
+Naalden 5–8: 4 r, *4 av, 4 r* herh tot de laatste 4 st, 4 r.
+Herhaal naalden 1–8 tot het werk ongeveer {a} cm meet en eindig na naald 4 of 8.
+Kant alle steken recht af en werk de draden weg.
+Toer 1: 1 v in de 2e l vanaf de haaknaald, 1 stk in de volgende l, *1 v in de volgende l, 1 stk in de volgende l* herh tot het einde ({a} st).
+Toer 2: 1 l, keren, *1 v in het volgende stk, 1 stk in de volgende v* herh tot het einde ({a} st).
+Toer 2: 2 l (tellen niet als steek), keren, 1 hstk in elke st ({a} hstk).
+Toer 1: 1 stk in de 4e l vanaf de haaknaald en in elke l ({a} stk).
+Toer 2: 3 l (tellen niet als steek), keren, 1 stk in elke st ({a} stk).
+Toer 2: 1 l, keren, 1 v in de achterste lus van elke st ({a} v).
+Herhaal toer 2 tot het werk ongeveer {a} cm meet.
+Maak {a} gelijke delen.
+Leg de twee delen op elkaar, naai drie kanten dicht, doe het kussen erin en naai de laatste kant dicht.
+Stevig opvullen.
+Knip de draad af, sluit het gat en werk de draad weg.
+Knip de draad af en laat een lange draad over om vast te naaien.
+Kralen (zoveel als je wilt)
+Lijf
+Ballen (maak er 5)
+Oren (maak er 2)
+Armen (maak er 2)
+Benen (maak er 2)
+Rijg de kralen aan een stevige draad voor een slinger.
+Naai het hoofd boven op het lijf.
+Borduur de ogen en neus met donker garen.
+Naai de ballen in een rij aan elkaar.
+Gebruik katoen: dat kan beter tegen hitte dan acryl.
+Zet er een pot of kartonnen koker in zodat de beker rechtop blijft staan.
+Schuif de hoes over een bloempot of een pot.
+Druk de oren plat zonder vulling en naai ze boven op het hoofd.
+Naai de oren boven op het hoofd.
+Vul de armen en benen licht en naai ze aan het lijf.
+Onderzetters in gerstekorrel
+Babydekentje in gerstekorrel
+Sjaal in dubbele gerstekorrel
+Geribde sjaal
+Dikke geribde sjaal
+Babydekentje in ribbelsteek
+Vaatdoekje in mandsteek
+Babydekentje in mandsteek
+Kussenhoes in mandsteek
+Vaatdoekje in griddlesteek
+Deken in griddlesteek
+Placemats in griddlesteek
+Sjaal in halve stokjes
+Kussenhoes in halve stokjes
+Deken in stokjes
+Tafelloper in stokjes
+Gehaakte geribde sjaal
+Gehaakt geribd washandje
+Onderzetters in vasten
+Mini-stressbal
+Zachte speelbal
+Kralenslinger
+Sneeuwmannetje
+Ballenrups
+Ronde onderzetter
+Ronde pannenonderzetter
+Ronde placemat
+Pennenbeker
+Bloempothoes
+Klein konijntje
+Klein beertje
+Basics voor elke dag
+Amigurumi en cirkels
+Het aantal steken wordt berekend voor het garen dat je kiest, dus de maat blijft gelijk.

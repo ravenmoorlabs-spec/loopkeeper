@@ -1348,7 +1348,7 @@ Ca. {a} cm rundt, {b} cm høy
 Ca. {a} cm i diameter
 Rillestrikket skjerf
 Bare rettmasker. Det perfekte første prosjektet.
-Perlestrikket oppvaskklut
+Kjøkkenklut i perlestrikk
 En myk, knudrete struktur av rett og vrang.
 Ribbelue
 Strikket rundt med en enkel isse.
@@ -1481,3 +1481,81 @@ Lås opp hele oppskriften med Loopkeeper Pro
 {a} farger
 Farge {x}
 Pro låser opp alle oppskriftene i biblioteket, også alle grannyrutene.
+Strikk 6 pinner rillestrikk til nederkanten.
+Strikk 6 pinner rillestrikk til overkanten.
+Strikk alle pinner rett til arbeidet måler ca. {a} cm.
+Pinne 1: 4 r, *1 r, 1 vr* gjenta til de siste 5 m, 5 r.
+Gjenta pinne 1 til arbeidet måler ca. {a} cm.
+Pinne 1–2: *2 r, 2 vr* gjenta pinnen ut.
+Pinne 3–4: *2 vr, 2 r* gjenta pinnen ut.
+Gjenta pinne 1–4 til arbeidet måler ca. {a} cm.
+Pinne 1: *1 r, 1 vr* gjenta pinnen ut.
+Pinne 1 (retten): 2 r, *2 vr, 2 r* gjenta pinnen ut.
+Pinne 2 (vrangen): 2 vr, *2 r, 2 vr* gjenta pinnen ut.
+Gjenta pinne 1–2 til arbeidet måler ca. {a} cm.
+Pinne 1–4: 4 r, *4 r, 4 vr* gjenta til de siste 4 m, 4 r.
+Pinne 5–8: 4 r, *4 vr, 4 r* gjenta til de siste 4 m, 4 r.
+Gjenta pinne 1–8 til arbeidet måler ca. {a} cm, og avslutt etter pinne 4 eller 8.
+Fell av alle masker rett og fest trådene.
+Rad 1: 1 fm i 2. lm fra nålen, 1 st i neste lm, *1 fm i neste lm, 1 st i neste lm* gjenta raden ut ({a} m).
+Rad 2: 1 lm, snu, *1 fm i neste st, 1 st i neste fm* gjenta raden ut ({a} m).
+Rad 2: 2 lm (teller ikke som maske), snu, 1 hst i hver m ({a} hst).
+Rad 1: 1 st i 4. lm fra nålen og i hver lm ({a} st).
+Rad 2: 3 lm (teller ikke som maske), snu, 1 st i hver m ({a} st).
+Rad 2: 1 lm, snu, 1 fm i bakre maskeledd i hver m ({a} fm).
+Gjenta rad 2 til arbeidet måler ca. {a} cm.
+Lag {a} like deler.
+Legg delene mot hverandre, sy sammen tre sider, legg i puten og sy igjen den siste siden.
+Stopp godt.
+Klipp tråden, lukk hullet og fest tråden.
+Klipp tråden og la en lang ende være igjen til å sy med.
+Perler (så mange du vil)
+Kropp
+Kuler (lag 5)
+Ører (lag 2)
+Armer (lag 2)
+Bein (lag 2)
+Tre perlene på en sterk tråd, så får du en girlander.
+Sy hodet fast oppå kroppen.
+Brodér øyne og nese med mørkt garn.
+Sy kulene sammen på rad.
+Bruk bomullsgarn: det tåler varme bedre enn akryl.
+Sett et glass eller en papprull inni så koppen står rett.
+Trekk trekket over en potte eller et glass.
+Trykk ørene flate uten fyll og sy dem fast øverst på hodet.
+Sy ørene fast øverst på hodet.
+Stopp armer og bein lett og sy dem fast på kroppen.
+Glassbrikker i perlestrikk
+Babyteppe i perlestrikk
+Skjerf i dobbel perlestrikk
+Ribbestrikket skjerf
+Tykt ribbestrikket skjerf
+Babyteppe i rillestrikk
+Kjøkkenklut i kurvmønster
+Babyteppe i kurvmønster
+Putetrekk i kurvmønster
+Kjøkkenklut i gittermønster
+Teppe i gittermønster
+Spisebrikker i gittermønster
+Skjerf i halvstaver
+Putetrekk i halvstaver
+Teppe i staver
+Bordløper i staver
+Heklet ribbeskjerf
+Heklet ribbevaskeklut
+Glassbrikker i fastmasker
+Mini-stressball
+Myk lekeball
+Perlegirlander
+Liten snømann
+Kulelarve
+Rund glassbrikke
+Rund gryteunderlag
+Rund spisebrikke
+Blyantkopp
+Pottetrekk
+Liten kanin
+Liten bjørn
+Hverdagsbasics
+Amigurumi og sirkler
+Maskeantallet regnes ut for garnet du velger, så størrelsen blir den samme.

@@ -1348,7 +1348,7 @@ Cirka {a} cm runt, {b} cm hög
 Cirka {a} cm i diameter
 Rätstickad halsduk
 Bara räta maskor. Det perfekta första projektet.
-Mosstickad disktrasa
+Disktrasa i mosstickning
 En mjuk, knottrig struktur av räta och aviga.
 Ribbad mössa
 Stickad runt med en enkel topp.
@@ -1481,3 +1481,81 @@ Lås upp hela mönstret med Loopkeeper Pro
 {a} färger
 Färg {x}
 Pro låser upp alla mönster i biblioteket, även alla grannyrutor.
+Sticka 6 varv rätstickning för nederkanten.
+Sticka 6 varv rätstickning för överkanten.
+Sticka alla varv räta tills arbetet mäter ca {a} cm.
+Varv 1: 4 rm, *1 rm, 1 am* upp till de sista 5 m, 5 rm.
+Upprepa varv 1 tills arbetet mäter ca {a} cm.
+Varv 1–2: *2 rm, 2 am* upp varvet ut.
+Varv 3–4: *2 am, 2 rm* upp varvet ut.
+Upprepa varv 1–4 tills arbetet mäter ca {a} cm.
+Varv 1: *1 rm, 1 am* upp varvet ut.
+Varv 1 (rätsidan): 2 rm, *2 am, 2 rm* upp varvet ut.
+Varv 2 (avigsidan): 2 am, *2 rm, 2 am* upp varvet ut.
+Upprepa varv 1–2 tills arbetet mäter ca {a} cm.
+Varv 1–4: 4 rm, *4 rm, 4 am* upp till de sista 4 m, 4 rm.
+Varv 5–8: 4 rm, *4 am, 4 rm* upp till de sista 4 m, 4 rm.
+Upprepa varv 1–8 tills arbetet mäter ca {a} cm och avsluta efter varv 4 eller 8.
+Maska av alla maskor rätt och fäst trådarna.
+Varv 1: 1 fm i 2:a lm från nålen, 1 st i nästa lm, *1 fm i nästa lm, 1 st i nästa lm* upp varvet ut ({a} m).
+Varv 2: 1 lm, vänd, *1 fm i nästa st, 1 st i nästa fm* upp varvet ut ({a} m).
+Varv 2: 2 lm (räknas inte som maska), vänd, 1 hst i varje m ({a} hst).
+Varv 1: 1 st i 4:e lm från nålen och i varje lm ({a} st).
+Varv 2: 3 lm (räknas inte som maska), vänd, 1 st i varje m ({a} st).
+Varv 2: 1 lm, vänd, 1 fm i bakre maskbågen på varje m ({a} fm).
+Upprepa varv 2 tills arbetet mäter ca {a} cm.
+Gör {a} likadana delar.
+Lägg delarna mot varandra, sy ihop tre sidor, lägg i kudden och sy ihop den sista sidan.
+Stoppa ordentligt.
+Klipp tråden, dra ihop hålet och fäst tråden.
+Klipp tråden och lämna en lång ände att sy fast med.
+Pärlor (så många du vill)
+Kropp
+Bollar (gör 5)
+Öron (gör 2)
+Armar (gör 2)
+Ben (gör 2)
+Trä pärlorna på en stark tråd så blir det en girlang.
+Sy fast huvudet ovanpå kroppen.
+Brodera ögon och nos med mörkt garn.
+Sy ihop bollarna i en rad.
+Använd bomullsgarn: det tål värme bättre än akryl.
+Ställ en burk eller en pappersrulle inuti så att muggen står rakt.
+Trä överdraget över en kruka eller en burk.
+Platta till öronen utan stoppning och sy fast dem högst upp på huvudet.
+Sy fast öronen högst upp på huvudet.
+Stoppa armar och ben lätt och sy fast dem på kroppen.
+Glasunderlägg i mosstickning
+Babyfilt i mosstickning
+Halsduk i dubbel mosstickning
+Resårhalsduk
+Tjock resårhalsduk
+Babyfilt i rätstickning
+Disktrasa i korgmönster
+Babyfilt i korgmönster
+Kuddfodral i korgmönster
+Disktrasa i rutmönster
+Filt i rutmönster
+Bordstabletter i rutmönster
+Halsduk i halvstolpar
+Kuddfodral i halvstolpar
+Filt i stolpar
+Bordslöpare i stolpar
+Virkad resårhalsduk
+Virkad resårtvättlapp
+Glasunderlägg i fasta maskor
+Mini-stressboll
+Mjuk leksaksboll
+Pärlgirlang
+Liten snögubbe
+Bollarve
+Runt glasunderlägg
+Rund grytunderlägg
+Rund bordstablett
+Pennmugg
+Krukfodral
+Liten kanin
+Liten björn
+Vardagsbasics
+Amigurumi och cirklar
+Maskantalet räknas ut för garnet du väljer, så storleken blir densamma.

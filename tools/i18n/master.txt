@@ -1481,3 +1481,81 @@ Unlock the full pattern with Loopkeeper Pro
 {a} colors
 Color {x}
 Pro unlocks every pattern in the library, including all granny squares.
+Knit 6 rows for the bottom border.
+Knit 6 rows for the top border.
+Knit every row until the piece measures about {a} cm.
+Row 1: k4, *k1, p1* rep to last 5 sts, k5.
+Repeat Row 1 until the piece measures about {a} cm.
+Rows 1–2: *k2, p2* rep to end.
+Rows 3–4: *p2, k2* rep to end.
+Repeat Rows 1–4 until the piece measures about {a} cm.
+Row 1: *k1, p1* rep to end.
+Row 1 (RS): k2, *p2, k2* rep to end.
+Row 2 (WS): p2, *k2, p2* rep to end.
+Repeat Rows 1–2 until the piece measures about {a} cm.
+Rows 1–4: k4, *k4, p4* rep to last 4 sts, k4.
+Rows 5–8: k4, *p4, k4* rep to last 4 sts, k4.
+Repeat Rows 1–8 until the piece measures about {a} cm, ending after Row 4 or Row 8.
+Bind off all sts knitwise and weave in the ends.
+Row 1: sc in 2nd ch from hook, dc in next ch, *sc in next ch, dc in next ch* rep across ({a} sts).
+Row 2: ch 1, turn, *sc in next dc, dc in next sc* rep across ({a} sts).
+Row 2: ch 2 (does not count as a st), turn, hdc in each st across ({a} hdc).
+Row 1: dc in 4th ch from hook and in each ch across ({a} dc).
+Row 2: ch 3 (does not count as a st), turn, dc in each st across ({a} dc).
+Row 2: ch 1, turn, sc in the back loop of each st across ({a} sc).
+Repeat Row 2 until the piece measures about {a} cm.
+Make {a} pieces the same way.
+Place the two pieces together, sew around three sides, insert the cushion and sew the last side.
+Stuff firmly.
+Fasten off, close the hole and weave in the end.
+Fasten off, leaving a long tail for sewing.
+Beads (make as many as you like)
+Body
+Balls (make 5)
+Ears (make 2)
+Arms (make 2)
+Legs (make 2)
+Thread the beads onto a strong yarn to make a garland.
+Sew the head to the top of the body.
+Embroider the eyes and nose with dark yarn.
+Sew the balls together in a row.
+Use cotton yarn: it handles heat better than acrylic.
+Put a jar or a cardboard tube inside to keep the cup upright.
+Slip the cover over a pot or a jar.
+Flatten the ears without stuffing and sew them to the top of the head.
+Sew the ears to the top of the head.
+Stuff the arms and legs lightly and sew them to the body.
+Seed stitch coasters
+Seed stitch baby blanket
+Double moss scarf
+Rib knit scarf
+Chunky rib scarf
+Garter stitch baby blanket
+Basketweave dishcloth
+Basketweave baby blanket
+Basketweave pillow cover
+Griddle stitch dishcloth
+Griddle stitch blanket
+Griddle stitch placemats
+Half double crochet scarf
+Half double crochet pillow cover
+Double crochet blanket
+Double crochet table runner
+Ribbed crochet scarf
+Ribbed crochet washcloth
+Single crochet coasters
+Mini stress ball
+Soft toy ball
+Bead garland
+Little snowman
+Ball caterpillar
+Round coaster
+Round hot pad
+Round placemat
+Pencil cup
+Plant pot cover
+Little bunny
+Little bear
+Everyday basics
+Amigurumi and circles
+Stitch counts are worked out for the yarn you pick, so the size stays the same.

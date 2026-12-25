@@ -1481,3 +1481,81 @@ Odblokuj cały wzór z Loopkeeper Pro
 {a} kolorów
 Kolor {x}
 Pro odblokowuje każdy wzór w bibliotece, w tym wszystkie kwadraty granny.
+Przerób 6 rzędów ściegiem francuskim na dolny brzeg.
+Przerób 6 rzędów ściegiem francuskim na górny brzeg.
+Przerabiaj wszystkie rzędy na prawo, aż robótka będzie mieć ok. {a} cm.
+Rząd 1: 4 pr, *1 pr, 1 l* powt do ostatnich 5 o, 5 pr.
+Powtarzaj rząd 1, aż robótka będzie mieć ok. {a} cm.
+Rzędy 1–2: *2 pr, 2 l* powt do końca.
+Rzędy 3–4: *2 l, 2 pr* powt do końca.
+Powtarzaj rzędy 1–4, aż robótka będzie mieć ok. {a} cm.
+Rząd 1: *1 pr, 1 l* powt do końca.
+Rząd 1 (prawa strona): 2 pr, *2 l, 2 pr* powt do końca.
+Rząd 2 (lewa strona): 2 l, *2 pr, 2 l* powt do końca.
+Powtarzaj rzędy 1–2, aż robótka będzie mieć ok. {a} cm.
+Rzędy 1–4: 4 pr, *4 pr, 4 l* powt do ostatnich 4 o, 4 pr.
+Rzędy 5–8: 4 pr, *4 l, 4 pr* powt do ostatnich 4 o, 4 pr.
+Powtarzaj rzędy 1–8, aż robótka będzie mieć ok. {a} cm; zakończ po rzędzie 4 lub 8.
+Zamknij wszystkie oczka na prawo i wpleć końce.
+Rząd 1: 1 pół. w 2. oczko łańcuszka od szydełka, 1 sł. w następne oczko, *1 pół. w następne oczko, 1 sł. w następne oczko* powt do końca ({a} o).
+Rząd 2: 1 o. łańcuszka, obróć, *1 pół. w następny sł., 1 sł. w następny pół.* powt do końca ({a} o).
+Rząd 2: 2 o. łańcuszka (nie liczą się jako oczko), obróć, 1 półsł. z narz. w każde oczko ({a} półsł. z narz.).
+Rząd 1: 1 sł. w 4. oczko łańcuszka od szydełka i w każde kolejne ({a} sł.).
+Rząd 2: 3 o. łańcuszka (nie liczą się jako oczko), obróć, 1 sł. w każde oczko ({a} sł.).
+Rząd 2: 1 o. łańcuszka, obróć, 1 pół. w tylną nitkę każdego oczka ({a} pół.).
+Powtarzaj rząd 2, aż robótka będzie mieć ok. {a} cm.
+Wykonaj {a} takie same części.
+Złóż obie części, zszyj trzy boki, włóż poduszkę i zszyj ostatni bok.
+Mocno wypchaj.
+Odetnij nitkę, zamknij otwór i wpleć koniec.
+Odetnij nitkę, zostawiając długi koniec do przyszycia.
+Koraliki (ile chcesz)
+Tułów
+Kulki (5 sztuk)
+Uszy (2 sztuki)
+Ręce (2 sztuki)
+Nogi (2 sztuki)
+Nawlecz koraliki na mocną nitkę, aby zrobić girlandę.
+Przyszyj głowę na górze tułowia.
+Wyhaftuj oczy i nos ciemną nitką.
+Zszyj kulki ze sobą w rzędzie.
+Użyj bawełny: lepiej znosi ciepło niż akryl.
+Włóż do środka słoik lub tekturową tubę, aby kubek stał prosto.
+Nałóż osłonkę na doniczkę lub słoik.
+Spłaszcz uszy bez wypełnienia i przyszyj je na czubku głowy.
+Przyszyj uszy na czubku głowy.
+Lekko wypchaj ręce i nogi i przyszyj je do tułowia.
+Podkładki ściegiem ryżowym
+Kocyk dla niemowlęcia ściegiem ryżowym
+Szalik podwójnym ściegiem ryżowym
+Szalik ściągaczem
+Gruby szalik ściągaczem
+Kocyk dla niemowlęcia ściegiem francuskim
+Ściereczka ściegiem koszykowym
+Kocyk dla niemowlęcia ściegiem koszykowym
+Poszewka ściegiem koszykowym
+Ściereczka ściegiem kratkowym
+Koc ściegiem kratkowym
+Podkładki na stół ściegiem kratkowym
+Szalik z półsłupków z narzutem
+Poszewka z półsłupków z narzutem
+Koc ze słupków
+Bieżnik ze słupków
+Szalik szydełkowy w prążki
+Myjka szydełkowa w prążki
+Podkładki z półsłupków
+Mini piłeczka antystresowa
+Miękka piłka do zabawy
+Girlanda z koralików
+Mały bałwanek
+Gąsienica z kulek
+Okrągła podkładka
+Okrągła podstawka pod garnek
+Okrągła podkładka na stół
+Kubek na długopisy
+Osłonka na doniczkę
+Mały króliczek
+Mały miś
+Codzienne podstawy
+Amigurumi i koła
+Liczba oczek jest liczona dla wybranej włóczki, więc rozmiar się nie zmienia.

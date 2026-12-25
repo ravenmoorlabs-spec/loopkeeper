@@ -1481,3 +1481,81 @@ Die ganze Anleitung mit Loopkeeper Pro freischalten
 {a} Farben
 Farbe {x}
 Pro schaltet jede Anleitung der Bibliothek frei, auch alle Granny Squares.
+Für die untere Kante 6 Reihen kraus rechts stricken.
+Für die obere Kante 6 Reihen kraus rechts stricken.
+Alle Reihen rechts stricken, bis das Teil etwa {a} cm misst.
+Reihe 1: 4 re, *1 re, 1 li* bis zu den letzten 5 M wdh, 5 re.
+Reihe 1 wiederholen, bis das Teil etwa {a} cm misst.
+Reihen 1–2: *2 re, 2 li* bis zum Ende wdh.
+Reihen 3–4: *2 li, 2 re* bis zum Ende wdh.
+Reihen 1–4 wiederholen, bis das Teil etwa {a} cm misst.
+Reihe 1: *1 re, 1 li* bis zum Ende wdh.
+Reihe 1 (Hinreihe): 2 re, *2 li, 2 re* bis zum Ende wdh.
+Reihe 2 (Rückreihe): 2 li, *2 re, 2 li* bis zum Ende wdh.
+Reihen 1–2 wiederholen, bis das Teil etwa {a} cm misst.
+Reihen 1–4: 4 re, *4 re, 4 li* bis zu den letzten 4 M wdh, 4 re.
+Reihen 5–8: 4 re, *4 li, 4 re* bis zu den letzten 4 M wdh, 4 re.
+Reihen 1–8 wiederholen, bis das Teil etwa {a} cm misst; nach Reihe 4 oder 8 enden.
+Alle Maschen rechts abketten und die Fäden vernähen.
+Reihe 1: 1 fM in die 2. Lm ab Häkelnadel, 1 Stb in die nächste Lm, *1 fM in die nächste Lm, 1 Stb in die nächste Lm* bis zum Ende wdh ({a} M).
+Reihe 2: 1 Lm, wenden, *1 fM ins nächste Stb, 1 Stb in die nächste fM* bis zum Ende wdh ({a} M).
+Reihe 2: 2 Lm (zählen nicht als Masche), wenden, 1 hStb in jede M ({a} hStb).
+Reihe 1: 1 Stb in die 4. Lm ab Häkelnadel und in jede weitere Lm ({a} Stb).
+Reihe 2: 3 Lm (zählen nicht als Masche), wenden, 1 Stb in jede M ({a} Stb).
+Reihe 2: 1 Lm, wenden, 1 fM ins hintere Maschenglied jeder M ({a} fM).
+Reihe 2 wiederholen, bis das Teil etwa {a} cm misst.
+Insgesamt {a} gleiche Teile arbeiten.
+Beide Teile aufeinanderlegen, drei Seiten zusammennähen, das Kissen einlegen und die letzte Seite schließen.
+Fest ausstopfen.
+Faden abschneiden, das Loch schließen und den Faden vernähen.
+Faden mit einem langen Ende zum Annähen abschneiden.
+Perlen (so viele du möchtest)
+Körper
+Kugeln (5 Stück)
+Ohren (2 Stück)
+Arme (2 Stück)
+Beine (2 Stück)
+Die Perlen auf ein festes Garn fädeln, so entsteht eine Girlande.
+Den Kopf oben auf den Körper nähen.
+Augen und Nase mit dunklem Garn aufsticken.
+Die Kugeln in einer Reihe aneinandernähen.
+Baumwollgarn verwenden: Es verträgt Hitze besser als Acryl.
+Ein Glas oder eine Papprolle hineinstellen, damit der Becher aufrecht steht.
+Die Hülle über einen Blumentopf oder ein Glas ziehen.
+Die Ohren ohne Füllung flach drücken und oben an den Kopf nähen.
+Die Ohren oben an den Kopf nähen.
+Arme und Beine leicht ausstopfen und an den Körper nähen.
+Untersetzer im Perlmuster
+Babydecke im Perlmuster
+Schal im doppelten Perlmuster
+Rippenschal
+Dicker Rippenschal
+Babydecke kraus rechts
+Spültuch im Korbmuster
+Babydecke im Korbmuster
+Kissenhülle im Korbmuster
+Spültuch im Gittermuster
+Decke im Gittermuster
+Tischsets im Gittermuster
+Schal aus halben Stäbchen
+Kissenhülle aus halben Stäbchen
+Decke aus Stäbchen
+Tischläufer aus Stäbchen
+Gehäkelter Rippenschal
+Gehäkelter Rippen-Waschlappen
+Untersetzer aus festen Maschen
+Mini-Knautschball
+Weicher Spielball
+Perlengirlande
+Kleiner Schneemann
+Kugelraupe
+Runder Untersetzer
+Runder Topfuntersetzer
+Rundes Tischset
+Stiftebecher
+Übertopf
+Kleiner Hase
+Kleiner Bär
+Alltagsklassiker
+Amigurumi und Kreise
+Die Maschenzahl wird für das gewählte Garn berechnet, die Größe bleibt gleich.

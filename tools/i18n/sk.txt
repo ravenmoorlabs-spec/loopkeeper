@@ -1348,7 +1348,7 @@ Obvod asi {a} cm, výška {b} cm
 Priemer asi {a} cm
 Vrúbkovaný šál
 Len hladké očká. Ideálny prvý projekt.
-Utierka v ryžovom vzore
+Utierka perličkovým vzorom
 Mäkká vrúbkovaná textúra z hladkých a obratených očiek.
 Rebrovaná čiapka
 Pletená v kruhu s jednoduchým temenom.
@@ -1481,3 +1481,81 @@ Kôl: {a}
 Farieb: {a}
 Farba {x}
 Pro odomyká všetky návody v knižnici vrátane všetkých granny štvorcov.
+Na spodný okraj uplette 6 radov vrúbkovým vzorom.
+Na horný okraj uplette 6 radov vrúbkovým vzorom.
+Pleťte všetky rady hladko, kým diel nebude merať asi {a} cm.
+Rad 1: 4 hl, *1 hl, 1 obr* opak do posledných 5 očiek, 5 hl.
+Opakujte rad 1, kým diel nebude merať asi {a} cm.
+Rady 1–2: *2 hl, 2 obr* opak do konca.
+Rady 3–4: *2 obr, 2 hl* opak do konca.
+Opakujte rady 1–4, kým diel nebude merať asi {a} cm.
+Rad 1: *1 hl, 1 obr* opak do konca.
+Rad 1 (líce): 2 hl, *2 obr, 2 hl* opak do konca.
+Rad 2 (rub): 2 obr, *2 hl, 2 obr* opak do konca.
+Opakujte rady 1–2, kým diel nebude merať asi {a} cm.
+Rady 1–4: 4 hl, *4 hl, 4 obr* opak do posledných 4 očiek, 4 hl.
+Rady 5–8: 4 hl, *4 obr, 4 hl* opak do posledných 4 očiek, 4 hl.
+Opakujte rady 1–8, kým diel nebude merať asi {a} cm; skončite po 4. alebo 8. rade.
+Uzatvorte všetky očká hladko a zapracujte konce.
+Rad 1: 1 krátky stĺpik do 2. retiazkového očka od háčika, 1 dlhý stĺpik do ďalšieho očka, *1 krátky stĺpik do ďalšieho očka, 1 dlhý stĺpik do ďalšieho očka* opak do konca ({a} očiek).
+Rad 2: 1 retiazkové očko, otočte, *1 krátky stĺpik do ďalšieho dlhého stĺpika, 1 dlhý stĺpik do ďalšieho krátkeho stĺpika* opak do konca ({a} očiek).
+Rad 2: 2 retiazkové očká (nerátajú sa ako očko), otočte, 1 polodlhý stĺpik do každého očka ({a} polodlhých stĺpikov).
+Rad 1: 1 dlhý stĺpik do 4. retiazkového očka od háčika a do každého ďalšieho ({a} dlhých stĺpikov).
+Rad 2: 3 retiazkové očká (nerátajú sa ako očko), otočte, 1 dlhý stĺpik do každého očka ({a} dlhých stĺpikov).
+Rad 2: 1 retiazkové očko, otočte, 1 krátky stĺpik do zadnej nite každého očka ({a} krátkych stĺpikov).
+Opakujte rad 2, kým diel nebude merať asi {a} cm.
+Vytvorte spolu {a} rovnaké diely.
+Priložte oba diely k sebe, zošite tri strany, vložte vankúš a zošite poslednú stranu.
+Pevne vypchajte.
+Ukončite priadzu, stiahnite otvor a zapracujte koniec.
+Ukončite priadzu a nechajte dlhý koniec na prišitie.
+Korálky (koľko chcete)
+Telo
+Guľky (5 kusov)
+Uši (2 kusy)
+Ruky (2 kusy)
+Nohy (2 kusy)
+Navlečte korálky na pevnú priadzu a máte girlandu.
+Prišite hlavu navrch tela.
+Vyšite oči a nos tmavou priadzou.
+Zošite guľky k sebe do radu.
+Použite bavlnu: znáša teplo lepšie ako akryl.
+Vložte dovnútra pohár alebo kartónovú rolku, aby stojan stál rovno.
+Navlečte obal na kvetináč alebo pohár.
+Uši bez vypchávky sploštite a prišite navrch hlavy.
+Prišite uši navrch hlavy.
+Ruky a nohy zľahka vypchajte a prišite k telu.
+Podložky pod poháre perličkovým vzorom
+Detská deka perličkovým vzorom
+Šál dvojitým perličkovým vzorom
+Rebrovaný šál
+Hrubý rebrovaný šál
+Detská deka vrúbkovým vzorom
+Utierka košíkovým vzorom
+Detská deka košíkovým vzorom
+Obliečka na vankúš košíkovým vzorom
+Utierka mriežkovým vzorom
+Deka mriežkovým vzorom
+Prestieranie mriežkovým vzorom
+Šál z polodlhých stĺpikov
+Obliečka na vankúš z polodlhých stĺpikov
+Deka z dlhých stĺpikov
+Behúň z dlhých stĺpikov
+Háčkovaný rebrovaný šál
+Háčkovaná rebrovaná žinka
+Podložky pod poháre z krátkych stĺpikov
+Mini antistresová loptička
+Mäkká lopta na hranie
+Girlanda z korálok
+Malý snehuliak
+Húsenica z guliek
+Okrúhla podložka pod pohár
+Okrúhla podložka pod hrniec
+Okrúhle prestieranie
+Stojan na ceruzky
+Obal na kvetináč
+Malý zajačik
+Malý macko
+Základné projekty
+Amigurumi a kruhy
+Počet očiek sa vypočíta pre zvolenú priadzu, takže veľkosť zostane rovnaká.

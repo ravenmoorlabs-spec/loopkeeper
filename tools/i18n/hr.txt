@@ -1348,7 +1348,7 @@ Opseg oko {a} cm, visina {b} cm
 Promjer oko {a} cm
 Šal u platnenom vezu
 Samo prave očice. Savršen prvi projekt.
-Krpica u rižinom vezu
+Krpa za suđe u bisernom uzorku
 Mekana, kvrgava tekstura od pravih i krivih očica.
 Kapa s rebrastim vezom
 Pletena u krug s jednostavnim tjemenom.
@@ -1481,3 +1481,81 @@ Krugova: {a}
 Boja: {a}
 Boja {x}
 Pro otključava sve uzorke u knjižnici, uključujući sve granny kvadrate.
+Za donji rub isplećite 6 redova gerter prepletom.
+Za gornji rub isplećite 6 redova gerter prepletom.
+Sve redove pletite desno dok rad ne bude dug oko {a} cm.
+Red 1: 4 d, *1 d, 1 l* pon do zadnjih 5 o, 5 d.
+Ponavljajte red 1 dok rad ne bude dug oko {a} cm.
+Redovi 1–2: *2 d, 2 l* pon do kraja.
+Redovi 3–4: *2 l, 2 d* pon do kraja.
+Ponavljajte redove 1–4 dok rad ne bude dug oko {a} cm.
+Red 1: *1 d, 1 l* pon do kraja.
+Red 1 (lice): 2 d, *2 l, 2 d* pon do kraja.
+Red 2 (naličje): 2 l, *2 d, 2 l* pon do kraja.
+Ponavljajte redove 1–2 dok rad ne bude dug oko {a} cm.
+Redovi 1–4: 4 d, *4 d, 4 l* pon do zadnje 4 o, 4 d.
+Redovi 5–8: 4 d, *4 l, 4 d* pon do zadnje 4 o, 4 d.
+Ponavljajte redove 1–8 dok rad ne bude dug oko {a} cm; završite nakon 4. ili 8. reda.
+Zatvorite sve očice desno i provucite krajeve.
+Red 1: 1 čvrsti bod u 2. lančanicu od kukice, 1 štapić u sljedeću lančanicu, *1 čvrsti bod u sljedeću lančanicu, 1 štapić u sljedeću lančanicu* pon do kraja ({a} b).
+Red 2: 1 lančanica, okrenite, *1 čvrsti bod u sljedeći štapić, 1 štapić u sljedeći čvrsti bod* pon do kraja ({a} b).
+Red 2: 2 lančanice (ne broje se kao bod), okrenite, 1 polustapić u svaki bod ({a} polustapića).
+Red 1: 1 štapić u 4. lančanicu od kukice i u svaku lančanicu ({a} štapića).
+Red 2: 3 lančanice (ne broje se kao bod), okrenite, 1 štapić u svaki bod ({a} štapića).
+Red 2: 1 lančanica, okrenite, 1 čvrsti bod u stražnju nit svakog boda ({a} čvrstih bodova).
+Ponavljajte red 2 dok rad ne bude dug oko {a} cm.
+Izradite {a} jednaka dijela.
+Složite oba dijela jedan na drugi, sašijte tri strane, umetnite jastuk i sašijte zadnju stranu.
+Čvrsto napunite.
+Prekinite nit, zatvorite otvor i provucite kraj.
+Prekinite nit i ostavite dug kraj za šivanje.
+Perlice (koliko želite)
+Tijelo
+Kuglice (izradite 5)
+Uši (izradite 2)
+Ruke (izradite 2)
+Noge (izradite 2)
+Nanižite perlice na čvrstu nit i dobit ćete girlandu.
+Prišijte glavu na vrh tijela.
+Izvezite oči i nos tamnom niti.
+Sašijte kuglice jednu uz drugu u nizu.
+Koristite pamuk: bolje podnosi toplinu od akrila.
+Stavite unutra staklenku ili kartonsku rolu da čaša stoji uspravno.
+Navucite navlaku na teglu ili staklenku.
+Spljoštite uši bez punjenja i prišijte ih na vrh glave.
+Prišijte uši na vrh glave.
+Ruke i noge lagano napunite i prišijte ih na tijelo.
+Podmetači u bisernom uzorku
+Dječja dekica u bisernom uzorku
+Šal u dvostrukom bisernom uzorku
+Rebrasti šal
+Debeli rebrasti šal
+Dječja dekica u gerter prepletu
+Krpa za suđe u košarastom uzorku
+Dječja dekica u košarastom uzorku
+Jastučnica u košarastom uzorku
+Krpa za suđe u rešetkastom uzorku
+Deka u rešetkastom uzorku
+Podmetači za stol u rešetkastom uzorku
+Šal od polustapića
+Jastučnica od polustapića
+Deka od štapića
+Stolnjak-staza od štapića
+Kukičani rebrasti šal
+Kukičana rebrasta krpica za lice
+Podmetači od čvrstih bodova
+Mini loptica protiv stresa
+Mekana lopta za igru
+Girlanda od perlica
+Mali snjegović
+Gusjenica od kuglica
+Okrugli podmetač
+Okrugli podmetač za lonac
+Okrugli podmetač za stol
+Čaša za olovke
+Navlaka za teglu
+Mali zečić
+Mali medo
+Svakodnevne osnove
+Amigurumi i krugovi
+Broj očica računa se za pređu koju odaberete, pa veličina ostaje ista.

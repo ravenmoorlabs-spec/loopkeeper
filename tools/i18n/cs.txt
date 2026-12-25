@@ -1481,3 +1481,81 @@ Kruhů: {a}
 Barev: {a}
 Barva {x}
 Pro odemyká všechny návody v knihovně včetně všech granny čtverců.
+Na spodní okraj upleťte 6 řad vroubkovým vzorem.
+Na horní okraj upleťte 6 řad vroubkovým vzorem.
+Pleťte všechny řady hladce, dokud dílec nebude měřit asi {a} cm.
+Řada 1: 4 hl, *1 hl, 1 obr* opak do posledních 5 ok, 5 hl.
+Opakujte řadu 1, dokud dílec nebude měřit asi {a} cm.
+Řady 1–2: *2 hl, 2 obr* opak do konce.
+Řady 3–4: *2 obr, 2 hl* opak do konce.
+Opakujte řady 1–4, dokud dílec nebude měřit asi {a} cm.
+Řada 1: *1 hl, 1 obr* opak do konce.
+Řada 1 (líc): 2 hl, *2 obr, 2 hl* opak do konce.
+Řada 2 (rub): 2 obr, *2 hl, 2 obr* opak do konce.
+Opakujte řady 1–2, dokud dílec nebude měřit asi {a} cm.
+Řady 1–4: 4 hl, *4 hl, 4 obr* opak do posledních 4 ok, 4 hl.
+Řady 5–8: 4 hl, *4 obr, 4 hl* opak do posledních 4 ok, 4 hl.
+Opakujte řady 1–8, dokud dílec nebude měřit asi {a} cm; skončete po 4. nebo 8. řadě.
+Uzavřete všechna oka hladce a zapošijte konce.
+Řada 1: 1 kr. sloupek do 2. řet. oka od háčku, 1 dl. sloupek do dalšího řet. oka, *1 kr. sloupek do dalšího řet. oka, 1 dl. sloupek do dalšího řet. oka* opak do konce ({a} ok).
+Řada 2: 1 řet. oko, otočte, *1 kr. sloupek do dalšího dl. sloupku, 1 dl. sloupek do dalšího kr. sloupku* opak do konce ({a} ok).
+Řada 2: 2 řet. oka (nepočítají se jako oko), otočte, 1 pol. sloupek do každého oka ({a} pol. sloupků).
+Řada 1: 1 dl. sloupek do 4. řet. oka od háčku a do každého řet. oka ({a} dl. sloupků).
+Řada 2: 3 řet. oka (nepočítají se jako oko), otočte, 1 dl. sloupek do každého oka ({a} dl. sloupků).
+Řada 2: 1 řet. oko, otočte, 1 kr. sloupek do zadní nitky každého oka ({a} kr. sloupků).
+Opakujte řadu 2, dokud dílec nebude měřit asi {a} cm.
+Vytvořte celkem {a} stejné díly.
+Přiložte oba díly k sobě, sešijte tři strany, vložte polštář a sešijte poslední stranu.
+Pevně vycpěte.
+Ukončete přízi, stáhněte otvor a zapošijte konec.
+Ukončete přízi a nechte dlouhý konec na přišití.
+Korálky (kolik chcete)
+Tělo
+Kuličky (5 kusů)
+Uši (2 kusy)
+Ruce (2 kusy)
+Nohy (2 kusy)
+Navlékněte korálky na pevnou přízi a máte girlandu.
+Přišijte hlavu navrch těla.
+Vyšijte oči a nos tmavou přízí.
+Sešijte kuličky k sobě do řady.
+Použijte bavlnu: snáší horko lépe než akryl.
+Vložte dovnitř sklenici nebo kartonovou ruličku, aby kelímek stál rovně.
+Navlékněte obal na květináč nebo sklenici.
+Uši bez vycpávky zploštěte a přišijte navrch hlavy.
+Přišijte uši navrch hlavy.
+Ruce a nohy lehce vycpěte a přišijte k tělu.
+Podtácky perličkovým vzorem
+Dětská deka perličkovým vzorem
+Šála dvojitým perličkovým vzorem
+Žebrovaná šála
+Silná žebrovaná šála
+Dětská deka vroubkovým vzorem
+Utěrka košíčkovým vzorem
+Dětská deka košíčkovým vzorem
+Povlak na polštář košíčkovým vzorem
+Utěrka mřížkovým vzorem
+Deka mřížkovým vzorem
+Prostírání mřížkovým vzorem
+Šála z polodlouhých sloupků
+Povlak na polštář z polodlouhých sloupků
+Deka z dlouhých sloupků
+Běhoun z dlouhých sloupků
+Háčkovaná žebrovaná šála
+Háčkovaná žebrovaná žínka
+Podtácky z krátkých sloupků
+Mini antistresový míček
+Měkký míček na hraní
+Girlanda z korálků
+Malý sněhulák
+Housenka z kuliček
+Kulatý podtácek
+Kulatá podložka pod hrnec
+Kulaté prostírání
+Kelímek na tužky
+Obal na květináč
+Malý zajíček
+Malý medvídek
+Základní projekty
+Amigurumi a kruhy
+Počet ok se spočítá pro zvolenou přízi, takže velikost zůstane stejná.

@@ -1481,3 +1481,81 @@ Kalıbın tamamını Loopkeeper Pro ile aç
 {a} renk
 {x} rengi
 Pro, granny karelerin tümü dahil kütüphanedeki her kalıbın kilidini açar.
+Alt kenar için 6 sıra düz örün.
+Üst kenar için 6 sıra düz örün.
+Parça yaklaşık {a} cm olana kadar her sırayı düz örün.
+1. sıra: 4 düz, *1 düz, 1 ters* son 5 ilmeğe kadar tekrarla, 5 düz.
+Parça yaklaşık {a} cm olana kadar 1. sırayı tekrarlayın.
+1–2. sıralar: *2 düz, 2 ters* sıra sonuna kadar tekrarla.
+3–4. sıralar: *2 ters, 2 düz* sıra sonuna kadar tekrarla.
+Parça yaklaşık {a} cm olana kadar 1–4. sıraları tekrarlayın.
+1. sıra: *1 düz, 1 ters* sıra sonuna kadar tekrarla.
+1. sıra (ön yüz): 2 düz, *2 ters, 2 düz* sıra sonuna kadar tekrarla.
+2. sıra (arka yüz): 2 ters, *2 düz, 2 ters* sıra sonuna kadar tekrarla.
+Parça yaklaşık {a} cm olana kadar 1–2. sıraları tekrarlayın.
+1–4. sıralar: 4 düz, *4 düz, 4 ters* son 4 ilmeğe kadar tekrarla, 4 düz.
+5–8. sıralar: 4 düz, *4 ters, 4 düz* son 4 ilmeğe kadar tekrarla, 4 düz.
+Parça yaklaşık {a} cm olana kadar 1–8. sıraları tekrarlayın; 4. ya da 8. sırada bitirin.
+Tüm ilmekleri düz örerek kapatın ve uçları gizleyin.
+1. sıra: tığdan itibaren 2. zincire 1 sık iğne, sonraki zincire 1 çubuk, *sonraki zincire 1 sık iğne, sonraki zincire 1 çubuk* sıra boyunca tekrarla ({a} ilmek).
+2. sıra: 1 zincir, çevir, *sonraki çubuğa 1 sık iğne, sonraki sık iğneye 1 çubuk* sıra boyunca tekrarla ({a} ilmek).
+2. sıra: 2 zincir (ilmek sayılmaz), çevir, her ilmeğe 1 yarım çubuk ({a} yarım çubuk).
+1. sıra: tığdan itibaren 4. zincire ve sonraki her zincire 1 çubuk ({a} çubuk).
+2. sıra: 3 zincir (ilmek sayılmaz), çevir, her ilmeğe 1 çubuk ({a} çubuk).
+2. sıra: 1 zincir, çevir, her ilmeğin yalnızca arka ilmeğine 1 sık iğne ({a} sık iğne).
+Parça yaklaşık {a} cm olana kadar 2. sırayı tekrarlayın.
+Aynı şekilde toplam {a} parça örün.
+İki parçayı üst üste koyun, üç kenarını dikin, yastığı içine yerleştirip son kenarı da dikin.
+Sıkıca elyaf doldurun.
+İpi kesin, deliği kapatın ve ucu gizleyin.
+İpi dikiş için uzun bir uç bırakarak kesin.
+Boncuklar (istediğiniz kadar)
+Gövde
+Toplar (5 adet)
+Kulaklar (2 adet)
+Kollar (2 adet)
+Bacaklar (2 adet)
+Boncukları sağlam bir ipe dizerek girlanda yapın.
+Başı gövdenin üstüne dikin.
+Gözleri ve burnu koyu renk iple işleyin.
+Topları yan yana bir sıra halinde birbirine dikin.
+Pamuk ip kullanın: sıcağa akrilikten daha dayanıklıdır.
+Kalemliğin dik durması için içine bir kavanoz ya da karton rulo koyun.
+Kılıfı bir saksının ya da kavanozun üzerine geçirin.
+Kulakları doldurmadan yassılaştırın ve başın üstüne dikin.
+Kulakları başın üstüne dikin.
+Kolları ve bacakları hafifçe doldurup gövdeye dikin.
+Pirinç örgü bardak altlıkları
+Pirinç örgü bebek battaniyesi
+Çift pirinç örgü atkı
+Lastik örgü atkı
+Kalın lastik örgü atkı
+Haraşo bebek battaniyesi
+Sepet örgü bulaşık bezi
+Sepet örgü bebek battaniyesi
+Sepet örgü yastık kılıfı
+Izgara örgü bulaşık bezi
+Izgara örgü battaniye
+Izgara örgü amerikan servisler
+Yarım çubuk atkı
+Yarım çubuk yastık kılıfı
+Çubuk battaniye
+Çubuk masa runner'ı
+Fitilli tığ atkı
+Fitilli tığ banyo lifi
+Sık iğne bardak altlıkları
+Mini stres topu
+Yumuşak oyuncak top
+Boncuk girlanda
+Küçük kardan adam
+Top tırtıl
+Yuvarlak bardak altlığı
+Yuvarlak nihale
+Yuvarlak amerikan servis
+Kalemlik
+Saksı kılıfı
+Küçük tavşan
+Küçük ayı
+Günlük temeller
+Amigurumi ve daireler
+İlmek sayıları seçtiğiniz ipliğe göre hesaplanır; ölçü aynı kalır.

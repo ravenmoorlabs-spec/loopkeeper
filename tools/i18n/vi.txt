@@ -1348,7 +1348,7 @@ Chu vi khoảng {a} cm, cao {b} cm
 Đường kính khoảng {a} cm
 Khăn quàng mũi garter
 Chỉ có mũi lên. Dự án đầu tiên hoàn hảo.
-Khăn lau mũi gạo
+Khăn lau bát mũi hạt gạo
 Bề mặt mềm, gồ ghề tạo bởi mũi lên và mũi xuống.
 Mũ len gân
 Đan vòng với phần đỉnh đơn giản.
@@ -1481,3 +1481,81 @@ Mở toàn bộ chart với Loopkeeper Pro
 {a} màu
 Màu {x}
 Pro mở khóa mọi chart trong thư viện, kể cả tất cả ô vuông granny.
+Đan 6 hàng mũi garter cho mép dưới.
+Đan 6 hàng mũi garter cho mép trên.
+Đan mũi lên ở mọi hàng đến khi tấm đan dài khoảng {a} cm.
+Hàng 1: 4 lên, *1 lên, 1 xuống* lặp lại đến khi còn 5 mũi, 5 lên.
+Lặp lại hàng 1 đến khi tấm đan dài khoảng {a} cm.
+Hàng 1–2: *2 lên, 2 xuống* lặp lại đến hết hàng.
+Hàng 3–4: *2 xuống, 2 lên* lặp lại đến hết hàng.
+Lặp lại hàng 1–4 đến khi tấm đan dài khoảng {a} cm.
+Hàng 1: *1 lên, 1 xuống* lặp lại đến hết hàng.
+Hàng 1 (mặt phải): 2 lên, *2 xuống, 2 lên* lặp lại đến hết hàng.
+Hàng 2 (mặt trái): 2 xuống, *2 lên, 2 xuống* lặp lại đến hết hàng.
+Lặp lại hàng 1–2 đến khi tấm đan dài khoảng {a} cm.
+Hàng 1–4: 4 lên, *4 lên, 4 xuống* lặp lại đến khi còn 4 mũi, 4 lên.
+Hàng 5–8: 4 lên, *4 xuống, 4 lên* lặp lại đến khi còn 4 mũi, 4 lên.
+Lặp lại hàng 1–8 đến khi tấm đan dài khoảng {a} cm, kết thúc sau hàng 4 hoặc 8.
+Chốt tất cả mũi bằng mũi lên và giấu đầu sợi.
+Hàng 1: 1 mũi đơn vào mũi xích thứ 2 tính từ kim, 1 mũi kép vào mũi xích kế tiếp, *1 mũi đơn vào mũi xích kế tiếp, 1 mũi kép vào mũi xích kế tiếp* lặp lại đến hết ({a} mũi).
+Hàng 2: 1 mũi xích, lật, *1 mũi đơn vào mũi kép kế tiếp, 1 mũi kép vào mũi đơn kế tiếp* lặp lại đến hết ({a} mũi).
+Hàng 2: 2 mũi xích (không tính là mũi), lật, 1 mũi nửa kép vào mỗi mũi ({a} mũi nửa kép).
+Hàng 1: 1 mũi kép vào mũi xích thứ 4 tính từ kim và vào mỗi mũi xích ({a} mũi kép).
+Hàng 2: 3 mũi xích (không tính là mũi), lật, 1 mũi kép vào mỗi mũi ({a} mũi kép).
+Hàng 2: 1 mũi xích, lật, 1 mũi đơn vào sợi sau của mỗi mũi ({a} mũi đơn).
+Lặp lại hàng 2 đến khi tấm móc dài khoảng {a} cm.
+Làm {a} miếng giống nhau.
+Đặt hai miếng chồng lên nhau, khâu ba cạnh, cho ruột gối vào rồi khâu cạnh cuối.
+Nhồi bông thật chặt.
+Cắt sợi, khép lỗ lại và giấu đầu sợi.
+Cắt sợi, chừa một đoạn dài để khâu.
+Hạt (bao nhiêu tùy thích)
+Thân
+Bóng (làm 5)
+Tai (làm 2)
+Tay (làm 2)
+Chân (làm 2)
+Xâu các hạt vào một sợi chắc để làm dây trang trí.
+Khâu đầu lên trên thân.
+Thêu mắt và mũi bằng sợi màu tối.
+Khâu các quả bóng nối thành một hàng.
+Hãy dùng sợi cotton: chịu nhiệt tốt hơn sợi acrylic.
+Đặt một cái lọ hoặc ống giấy bên trong để cốc đứng thẳng.
+Lồng vỏ bọc vào chậu cây hoặc lọ.
+Ép dẹt tai, không nhồi bông, rồi khâu lên đỉnh đầu.
+Khâu tai lên đỉnh đầu.
+Nhồi nhẹ tay và chân rồi khâu vào thân.
+Lót ly mũi hạt gạo
+Chăn em bé mũi hạt gạo
+Khăn quàng mũi hạt gạo đôi
+Khăn quàng mũi gân
+Khăn quàng mũi gân sợi to
+Chăn em bé mũi garter
+Khăn lau bát mũi đan rổ
+Chăn em bé mũi đan rổ
+Vỏ gối mũi đan rổ
+Khăn lau bát mũi griddle
+Chăn mũi griddle
+Tấm lót bàn ăn mũi griddle
+Khăn quàng mũi nửa kép
+Vỏ gối mũi nửa kép
+Chăn mũi kép
+Khăn trải bàn dài mũi kép
+Khăn quàng móc gân nổi
+Khăn rửa mặt móc gân nổi
+Lót ly mũi đơn
+Bóng bóp giảm stress mini
+Bóng đồ chơi mềm
+Dây trang trí hạt
+Người tuyết nhỏ
+Sâu bóng
+Lót ly tròn
+Lót nồi tròn
+Tấm lót bàn ăn tròn
+Cốc cắm bút
+Vỏ bọc chậu cây
+Thỏ nhỏ
+Gấu nhỏ
+Cơ bản hằng ngày
+Amigurumi và hình tròn
+Số mũi được tính theo sợi bạn chọn, nên kích thước vẫn giữ nguyên.

@@ -1348,7 +1348,7 @@ Obseg približno {a} cm, višina {b} cm
 Premer približno {a} cm
 Šal v ježkovem vzorcu
 Samo desne zanke. Popoln prvi projekt.
-Krpa v rižkovem vzorcu
+Krpa za posodo v bisernem vzorcu
 Mehka, bunkasta tekstura iz desnih in levih zank.
 Kapa z rebrastim vzorcem
 Pletena v krogu s preprostim temenom.
@@ -1481,3 +1481,81 @@ Krogov: {a}
 Barv: {a}
 Barva {x}
 Pro odklene vse vzorce v knjižnici, tudi vse granny kvadrate.
+Za spodnji rob spletite 6 vrst, vse desno.
+Za zgornji rob spletite 6 vrst, vse desno.
+Pletite vse vrste desno, dokler izdelek ne meri približno {a} cm.
+Vrsta 1: 4 d, *1 d, 1 l* pon do zadnjih 5 z, 5 d.
+Ponavljajte vrsto 1, dokler izdelek ne meri približno {a} cm.
+Vrsti 1–2: *2 d, 2 l* pon do konca.
+Vrsti 3–4: *2 l, 2 d* pon do konca.
+Ponavljajte vrste 1–4, dokler izdelek ne meri približno {a} cm.
+Vrsta 1: *1 d, 1 l* pon do konca.
+Vrsta 1 (prava stran): 2 d, *2 l, 2 d* pon do konca.
+Vrsta 2 (narobe stran): 2 l, *2 d, 2 l* pon do konca.
+Ponavljajte vrsti 1–2, dokler izdelek ne meri približno {a} cm.
+Vrste 1–4: 4 d, *4 d, 4 l* pon do zadnjih 4 z, 4 d.
+Vrste 5–8: 4 d, *4 l, 4 d* pon do zadnjih 4 z, 4 d.
+Ponavljajte vrste 1–8, dokler izdelek ne meri približno {a} cm; končajte po 4. ali 8. vrsti.
+Vse zanke zaključite desno in skrijte konce.
+Vrsta 1: 1 nizki šiv v 2. verižico od kvačke, 1 visoki šiv v naslednjo verižico, *1 nizki šiv v naslednjo verižico, 1 visoki šiv v naslednjo verižico* pon do konca ({a} šivov).
+Vrsta 2: 1 verižica, obrnite, *1 nizki šiv v naslednji visoki šiv, 1 visoki šiv v naslednji nizki šiv* pon do konca ({a} šivov).
+Vrsta 2: 2 verižici (ne štejeta kot šiv), obrnite, 1 poldvojni šiv v vsak šiv ({a} poldvojnih šivov).
+Vrsta 1: 1 visoki šiv v 4. verižico od kvačke in v vsako verižico ({a} visokih šivov).
+Vrsta 2: 3 verižice (ne štejejo kot šiv), obrnite, 1 visoki šiv v vsak šiv ({a} visokih šivov).
+Vrsta 2: 1 verižica, obrnite, 1 nizki šiv v zadnjo nit vsakega šiva ({a} nizkih šivov).
+Ponavljajte vrsto 2, dokler izdelek ne meri približno {a} cm.
+Izdelajte {a} enake dele.
+Položite oba dela skupaj, sešijte tri stranice, vstavite blazino in sešijte zadnjo stranico.
+Trdno napolnite.
+Odrežite nit, zaprite odprtino in skrijte konec.
+Odrežite nit in pustite dolg konec za prišivanje.
+Perle (kolikor želite)
+Telo
+Kroglice (izdelajte 5)
+Ušesa (izdelajte 2)
+Roke (izdelajte 2)
+Noge (izdelajte 2)
+Perle nanizajte na močno nit in dobili boste girlando.
+Glavo prišijte na vrh telesa.
+Oči in nos izvezite s temno nitjo.
+Kroglice sešijte skupaj v vrsto.
+Uporabite bombažno prejo: bolje prenese vročino kot akril.
+Vstavite kozarec ali kartonski tulec, da lonček stoji pokonci.
+Prevleko nataknite na lonček za rože ali kozarec.
+Ušesa brez polnila sploščite in jih prišijte na vrh glave.
+Ušesa prišijte na vrh glave.
+Roke in noge rahlo napolnite in jih prišijte na telo.
+Podstavki za kozarce v bisernem vzorcu
+Otroška odejica v bisernem vzorcu
+Šal v dvojnem bisernem vzorcu
+Rebrast šal
+Debel rebrast šal
+Otroška odejica v ravnem vzorcu
+Krpa za posodo v košarastem vzorcu
+Otroška odejica v košarastem vzorcu
+Prevleka za blazino v košarastem vzorcu
+Krpa za posodo v mrežastem vzorcu
+Odeja v mrežastem vzorcu
+Pogrinjki v mrežastem vzorcu
+Šal iz poldvojnih šivov
+Prevleka za blazino iz poldvojnih šivov
+Odeja iz visokih šivov
+Namizni tekač iz visokih šivov
+Kvačkan rebrast šal
+Kvačkana rebrasta krpica za obraz
+Podstavki za kozarce iz nizkih šivov
+Mini žogica proti stresu
+Mehka žoga za igro
+Girlanda iz perl
+Mali snežak
+Gosenica iz kroglic
+Okrogel podstavek za kozarec
+Okrogel podstavek za lonec
+Okrogel pogrinjek
+Lonček za svinčnike
+Prevleka za cvetlični lonček
+Mali zajček
+Mali medvedek
+Vsakdanje osnove
+Amigurumi in krogi
+Število zank se izračuna za prejo, ki jo izberete, zato velikost ostane enaka.

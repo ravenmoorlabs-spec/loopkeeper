@@ -1348,7 +1348,7 @@ Ympärys noin {a} cm, korkeus {b} cm
 Halkaisija noin {a} cm
 Ainaoikeinneulottu kaulaliina
 Pelkkiä oikeita silmukoita. Täydellinen ensimmäinen työ.
-Helmineuleinen tiskirätti
+Tiskirätti helmineuleella
 Pehmeä, nyppyinen pinta oikeista ja nurjista.
 Joustinneulepipo
 Neulotaan suljettuna neuleena, helppo latvakavennus.
@@ -1481,3 +1481,81 @@ Avaa koko ohje Loopkeeper Prolla
 {a} väriä
 Väri {x}
 Pro avaa kaikki kirjaston ohjeet, myös kaikki isoäidinneliöt.
+Neulo alareunaan 6 kerrosta ainaoikeaa.
+Neulo yläreunaan 6 kerrosta ainaoikeaa.
+Neulo kaikki kerrokset oikein, kunnes työn pituus on noin {a} cm.
+Kerros 1: 4 o, *1 o, 1 n* toista viimeiseen 5 s:aan, 5 o.
+Toista kerrosta 1, kunnes työn pituus on noin {a} cm.
+Kerrokset 1–2: *2 o, 2 n* toista kerroksen loppuun.
+Kerrokset 3–4: *2 n, 2 o* toista kerroksen loppuun.
+Toista kerroksia 1–4, kunnes työn pituus on noin {a} cm.
+Kerros 1: *1 o, 1 n* toista kerroksen loppuun.
+Kerros 1 (oikea puoli): 2 o, *2 n, 2 o* toista kerroksen loppuun.
+Kerros 2 (nurja puoli): 2 n, *2 o, 2 n* toista kerroksen loppuun.
+Toista kerroksia 1–2, kunnes työn pituus on noin {a} cm.
+Kerrokset 1–4: 4 o, *4 o, 4 n* toista viimeiseen 4 s:aan, 4 o.
+Kerrokset 5–8: 4 o, *4 n, 4 o* toista viimeiseen 4 s:aan, 4 o.
+Toista kerroksia 1–8, kunnes työn pituus on noin {a} cm; lopeta kerroksen 4 tai 8 jälkeen.
+Päättele kaikki silmukat oikein ja päättele langanpäät.
+Kerros 1: 1 ks koukusta laskien 2. kjs:aan, 1 p seuraavaan kjs:aan, *1 ks seuraavaan kjs:aan, 1 p seuraavaan kjs:aan* toista kerroksen loppuun ({a} s).
+Kerros 2: 1 kjs, käännä, *1 ks seuraavaan p:hen, 1 p seuraavaan ks:aan* toista kerroksen loppuun ({a} s).
+Kerros 2: 2 kjs (ei lasketa silmukaksi), käännä, 1 puolipylväs jokaiseen s:aan ({a} puolipylvästä).
+Kerros 1: 1 p koukusta laskien 4. kjs:aan ja jokaiseen kjs:aan ({a} p).
+Kerros 2: 3 kjs (ei lasketa silmukaksi), käännä, 1 p jokaiseen s:aan ({a} p).
+Kerros 2: 1 kjs, käännä, 1 ks jokaisen s:n takimmaiseen silmukan reunaan ({a} ks).
+Toista kerrosta 2, kunnes työn pituus on noin {a} cm.
+Tee {a} samanlaista osaa.
+Aseta osat vastakkain, ompele kolme sivua, laita tyyny sisään ja ompele viimeinen sivu.
+Täytä tiiviisti.
+Katkaise lanka, sulje reikä ja päättele langanpää.
+Katkaise lanka ja jätä pitkä pää ompelua varten.
+Helmet (niin monta kuin haluat)
+Vartalo
+Pallot (tee 5)
+Korvat (tee 2)
+Kädet (tee 2)
+Jalat (tee 2)
+Pujota helmet vahvaan lankaan, niin saat köynnöksen.
+Ompele pää vartalon päälle.
+Kirjo silmät ja nenä tummalla langalla.
+Ompele pallot yhteen riviin.
+Käytä puuvillalankaa: se kestää kuumuutta paremmin kuin akryyli.
+Laita sisään purkki tai pahviputki, niin kynäpurkki pysyy pystyssä.
+Pujota suojus ruukun tai purkin päälle.
+Litistä korvat ilman täytettä ja ompele ne pään päälle.
+Ompele korvat pään päälle.
+Täytä kädet ja jalat kevyesti ja ompele ne vartaloon.
+Lasinaluset helmineuleella
+Vauvanpeitto helmineuleella
+Kaulaliina kaksinkertaisella helmineuleella
+Joustinneulekaulaliina
+Paksu joustinneulekaulaliina
+Vauvanpeitto ainaoikealla
+Tiskirätti korineuleella
+Vauvanpeitto korineuleella
+Tyynynpäällinen korineuleella
+Tiskirätti ritiläkuviolla
+Peitto ritiläkuviolla
+Tabletit ritiläkuviolla
+Puolipylväskaulaliina
+Puolipylväs-tyynynpäällinen
+Pylväspeitto
+Pylväskaitaliina
+Virkattu joustinkaulaliina
+Virkattu joustinpesulappu
+Lasinaluset kiinteillä silmukoilla
+Mini-stressipallo
+Pehmeä leikkipallo
+Helmiköynnös
+Pieni lumiukko
+Pallotoukka
+Pyöreä lasinalunen
+Pyöreä pannunalunen
+Pyöreä tabletti
+Kynäpurkki
+Ruukun suojus
+Pieni pupu
+Pieni nalle
+Arjen perusmallit
+Amigurumit ja ympyrät
+Silmukkamäärät lasketaan valitsemallesi langalle, joten koko pysyy samana.

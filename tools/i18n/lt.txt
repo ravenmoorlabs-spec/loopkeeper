@@ -1348,7 +1348,7 @@ Apimtis apie {a} cm, aukštis {b} cm
 Skersmuo apie {a} cm
 Keliaraištinio rašto šalikas
 Tik akys į priekį. Puikus pirmasis projektas.
-Ryžiukų rašto šluostė
+Indų šluostė ryžių raštu
 Minkšta, gumbuota tekstūra iš priekinių ir išvirkščių akių.
 Kepurė su rėmeliu
 Megzta ratu su paprastu viršugalviu.
@@ -1481,3 +1481,81 @@ Ratų: {a}
 Spalvų: {a}
 Spalva {x}
 Pro atrakina visus bibliotekos raštus, įskaitant visus granny kvadratus.
+Apatiniam kraštui numegzkite 6 eiles keliaraiščiu.
+Viršutiniam kraštui numegzkite 6 eiles keliaraiščiu.
+Visas eiles megzkite iš priekio, kol mezginys bus apie {a} cm.
+1 eilė: 4 pr, *1 pr, 1 išv* kart iki paskutinių 5 a, 5 pr.
+Kartokite 1 eilę, kol mezginys bus apie {a} cm.
+1–2 eilės: *2 pr, 2 išv* kart iki galo.
+3–4 eilės: *2 išv, 2 pr* kart iki galo.
+Kartokite 1–4 eiles, kol mezginys bus apie {a} cm.
+1 eilė: *1 pr, 1 išv* kart iki galo.
+1 eilė (geroji pusė): 2 pr, *2 išv, 2 pr* kart iki galo.
+2 eilė (išvirkščioji pusė): 2 išv, *2 pr, 2 išv* kart iki galo.
+Kartokite 1–2 eiles, kol mezginys bus apie {a} cm.
+1–4 eilės: 4 pr, *4 pr, 4 išv* kart iki paskutinių 4 a, 4 pr.
+5–8 eilės: 4 pr, *4 išv, 4 pr* kart iki paskutinių 4 a, 4 pr.
+Kartokite 1–8 eiles, kol mezginys bus apie {a} cm; baikite po 4 arba 8 eilės.
+Visas akis nuverkite iš priekio ir paslėpkite siūlų galus.
+1 eilė: 1 trumpasis stulpelis į 2-ą grandinėlės akį nuo vąšelio, 1 dvigubas stulpelis į kitą akį, *1 trumpasis stulpelis į kitą akį, 1 dvigubas stulpelis į kitą akį* kart iki galo ({a} a).
+2 eilė: 1 oro akis, apsukite, *1 trumpasis stulpelis į kitą dvigubą stulpelį, 1 dvigubas stulpelis į kitą trumpąjį stulpelį* kart iki galo ({a} a).
+2 eilė: 2 oro akys (neskaičiuojamos kaip akis), apsukite, 1 pusinis stulpelis į kiekvieną akį ({a} pusinių stulpelių).
+1 eilė: 1 dvigubas stulpelis į 4-ą grandinėlės akį nuo vąšelio ir į kiekvieną akį ({a} dvigubų stulpelių).
+2 eilė: 3 oro akys (neskaičiuojamos kaip akis), apsukite, 1 dvigubas stulpelis į kiekvieną akį ({a} dvigubų stulpelių).
+2 eilė: 1 oro akis, apsukite, 1 trumpasis stulpelis į galinę kiekvienos akies sienelę ({a} trumpųjų stulpelių).
+Kartokite 2 eilę, kol mezginys bus apie {a} cm.
+Padarykite {a} vienodas dalis.
+Sudėkite abi dalis, susiūkite tris kraštus, įdėkite pagalvę ir susiūkite paskutinį kraštą.
+Tvirtai prikimškite.
+Nukirpkite siūlą, sutraukite angą ir paslėpkite galą.
+Nukirpkite siūlą, palikę ilgą galą prisiuvimui.
+Karoliukai (kiek norite)
+Kūnas
+Kamuoliukai (padarykite 5)
+Ausys (padarykite 2)
+Rankos (padarykite 2)
+Kojos (padarykite 2)
+Suverkite karoliukus ant tvirto siūlo ir turėsite girliandą.
+Prisiūkite galvą ant kūno viršaus.
+Išsiuvinėkite akis ir nosį tamsiu siūlu.
+Susiūkite kamuoliukus vieną prie kito eile.
+Naudokite medvilnės siūlus: jie geriau atlaiko karštį nei akrilas.
+Įdėkite stiklainį ar kartoninę tūtelę, kad puodelis stovėtų tiesiai.
+Užmaukite užvalkalą ant vazono ar stiklainio.
+Ausis be kamšalo suplokite ir prisiūkite galvos viršuje.
+Prisiūkite ausis galvos viršuje.
+Rankas ir kojas lengvai prikimškite ir prisiūkite prie kūno.
+Padėkliukai ryžių raštu
+Kūdikio pledukas ryžių raštu
+Šalikas dvigubu ryžių raštu
+Briaunuotas šalikas
+Storas briaunuotas šalikas
+Kūdikio pledukas keliaraiščiu
+Indų šluostė pintinės raštu
+Kūdikio pledukas pintinės raštu
+Pagalvės užvalkalas pintinės raštu
+Indų šluostė grotelių raštu
+Pledas grotelių raštu
+Stalo padėkliukai grotelių raštu
+Šalikas iš pusinių stulpelių
+Pagalvės užvalkalas iš pusinių stulpelių
+Pledas iš dvigubų stulpelių
+Stalo takelis iš dvigubų stulpelių
+Nertas briaunuotas šalikas
+Nertas briaunuotas veido rankšluostėlis
+Padėkliukai iš trumpųjų stulpelių
+Mini antistresinis kamuoliukas
+Minkštas žaislinis kamuolys
+Karoliukų girlianda
+Mažas besmegenis
+Kamuoliukų vikšras
+Apvalus padėkliukas
+Apvalus padėklas puodui
+Apvalus stalo padėkliukas
+Pieštukinė
+Vazono užvalkalas
+Mažas zuikutis
+Mažas meškiukas
+Kasdieniai pagrindai
+Amigurumi ir apskritimai
+Akių skaičius apskaičiuojamas pagal pasirinktus siūlus, todėl dydis nesikeičia.

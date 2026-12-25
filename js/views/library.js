@@ -11,6 +11,7 @@ import { prefs } from '../db.js';
 import { splitSteps } from './steps.js';
 import { translateLine } from '../patternTr.js';
 import { makeRounds } from '../rounds.js';
+import { TEXTURES, SHAPES, buildTexture, buildShape, drawTexture, drawShape } from '../made.js';
 import { weightLabel, WEIGHTS, fmtLen, PRESET_COLORS } from '../yarn.js';
 
 export const PATTERNS = [
@@ -103,14 +104,22 @@ const nearW = k => { const i = WEIGHTS.findIndex(w => w[0] === k), a = Math.max(
 // Kütüphane: fotoğraflı kalıplar + granny kare koleksiyonu; filtre ve arama
 const ALL = () => [
   ...PATTERNS.map(p => ({ id: p.id, kind: 'photo', craft: p.craft, level: p.level, free: true, title: td(p.title), img: p.img })),
+  ...TEXTURES.map(t => ({ id: t.id, kind: 'made', craft: buildTexture(t).craft, level: t.level, free: !!t.free, title: td(t.title), t })),
+  ...SHAPES.map(t => ({ id: t.id, kind: 'made', craft: 'crochet', level: t.level, free: !!t.free, title: td(t.title), t, shape: true })),
   ...GRANNIES.map(g => ({ id: g.id, kind: 'granny', craft: 'crochet', level: g.level, free: g.free, title: grannyTitle(g), g })),
 ];
-const thumb = it => it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
+const thumb = it => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : drawTexture(it.t)}</span>`
+  : it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
 const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
   <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
 
 export function renderLibrary(root, id) {
-  if (id) { const g = GRANNIES.find(x => x.id === id); return g ? renderGranny(root, g) : renderOne(root, PATTERNS.find(p => p.id === id)); }
+  if (id) {
+    const g = GRANNIES.find(x => x.id === id); if (g) return renderGranny(root, g);
+    const t = TEXTURES.find(x => x.id === id), sh = SHAPES.find(x => x.id === id);
+    if (t || sh) return renderMade(root, t || sh, !!sh);
+    return renderOne(root, PATTERNS.find(p => p.id === id));
+  }
   const f = prefs.get('lib-filter', { craft: '', level: '', access: '', q: '' });
   const chip = (k, v, l) => `<button class="lib-chip${f[k] === v ? ' on' : ''}" data-k="${k}" data-v="${v}">${l}</button>`;
   root.innerHTML = `
@@ -125,9 +134,10 @@ export function renderLibrary(root, id) {
     const items = ALL().filter(it => (!f.craft || it.craft === f.craft) && (!f.level || it.level === f.level)
       && (!f.access || (f.access === 'free') === it.free) && (!q || (it.title + ' ' + td(it.level) + ' ' + td(it.craft === 'knit' ? 'Knitting' : 'Crochet')).toLocaleLowerCase().includes(q)));
     const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
+    const basics = items.filter(i => i.kind === 'made' && !i.shape), shapes = items.filter(i => i.kind === 'made' && i.shape);
+    const sec = (h, list, cls = '') => list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : '';
     $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
-      ${photos.length ? `<div class="sec-head"><h2>Projects</h2><span class="tiny">${photos.length}</span></div><div class="lib-grid">${photos.map(card).join('')}</div>` : ''}
-      ${grans.length ? `<div class="sec-head"><h2>Granny squares</h2><span class="tiny">${grans.length}</span></div><div class="lib-grid lib-grid3">${grans.map(card).join('')}</div>` : ''}`;
+      ${sec('Projects', photos)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
   };
   draw();
   $('.lib-chips', root).onclick = e => {
@@ -186,6 +196,51 @@ function renderGranny(root, g) {
     if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
     const name = grannyTitle(g), text = patternLines(g.seq, g.colors).join('\n');
     const proj = newProject({ name, craft: 'crochet', status: 'active', startDate: dayKey(), tool: td(`${fmtNum({ sport: 3.5, dk: 4, worsted: 5, aran: 5.5 }[w])} mm hook`), yarn: td(weightLabel(w)) });
+    proj.written = { name, text, steps: splitSteps(text), at: 0, rows: true };
+    await putProject(proj);
+    toast('Project created. Happy making!');
+    location.hash = `#/project/${proj.id}/steps`;
+  };
+}
+
+// Kodla üretilen kalıp: seçilen ipliğe göre ilmek sayıları yeniden hesaplanır, ölçü aynı kalır
+function renderMade(root, t, shape) {
+  const locked = !t.free && !isPro();
+  const def = shape ? 'worsted' : t.wt, build = w => shape ? buildShape(t, w) : buildTexture(t, w);
+  const opts = shape ? ['sport', 'dk', 'worsted', 'aran'] : nearW(def);
+  let w = def, cur = build(w);
+  root.innerHTML = `
+  <div class="page lib-one">
+    <header class="page-head"><a class="icon-btn" href="#/library" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">${esc(t.title)}</h1></header>
+    <div class="gr-art made-art">${shape ? drawShape(t, 260) : drawTexture(t, 260)}</div>
+    <div class="lib-facts2" id="facts"></div>
+    <div class="seg lib-w" id="wsel">${opts.map(x => `<button data-w="${x}" class="${x === w ? 'on' : ''}">${weightLabel(x)}</button>`).join('')}</div>
+    <p class="tiny lib-wnote">Stitch counts are worked out for the yarn you pick, so the size stays the same.</p>
+    <button class="btn btn-primary btn-block" id="libStart">${icon('plus')}${locked ? 'Unlock with Pro' : 'Start this project'}</button>
+    <h3 class="yl-h">Pattern</h3>
+    <div class="card tr-out${locked ? ' gr-locked' : ''}" translate="no" id="lines"></div>
+    <p class="tiny" style="margin-top:10px">A free pattern by Loopkeeper. Make it, gift it, sell what you make.</p>
+  </div>`;
+  const tool = () => `${fmtNum(cur.tool)} mm ${cur.craft === 'knit' ? 'needles' : 'hook'}`;
+  const draw = () => {
+    const sz = cur.cm[0] === cur.cm[1] && shape ? `${fmtNum(cur.cm[0])} cm` : `${fmtNum(cur.cm[0])} × ${fmtNum(cur.cm[1])} cm`;
+    $('#facts', root).innerHTML = `
+      <span>${dots(t.level)}<b>${t.level}</b></span>
+      <span>${icon('clock')}<b>${fmtMins(cur.mins)}</b></span>
+      <span>${icon('grid')}<b>${sz}</b>${t.n ? `<i>× ${t.n}</i>` : ''}</span>
+      <span>${icon('yarn')}<b>${td('About {n} of yarn'.replace('{n}', fmtLen(cur.meters)))}</b><i>${fmtNum(cur.grams)} g · ${weightLabel(w)}</i></span>
+      <span class="wide">${icon(cur.craft === 'knit' ? 'needles' : 'hook')}<b>${tool()}</b><i>${cur.craft === 'knit' ? 'Knitting' : 'Crochet'}</i></span>`;
+    const L = locked ? cur.lines.slice(0, 3) : cur.lines;
+    $('#lines', root).innerHTML = L.map((l, i) => cur.heads && cur.heads.includes(i) ? `<span class="tr-l made-h">${esc(td(l))}</span>` : `<span class="tr-l">${esc(loc(l))}</span>`).join('')
+      + (locked ? `<span class="tr-l gr-more">${icon('star')}${td('Unlock the full pattern with Loopkeeper Pro')}</span>` : '');
+  };
+  draw();
+  $('#wsel', root).onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; w = b.dataset.w; cur = build(w); $$('#wsel button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
+  $('#libStart', root).onclick = async () => {
+    if (locked) { location.hash = '#/pro/patterns'; return; }
+    if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
+    const name = td(t.title), text = cur.lines.map(l => loc(l)).join('\n');
+    const proj = newProject({ name, craft: cur.craft, status: 'active', startDate: dayKey(), tool: td(tool()), yarn: td(weightLabel(w)) + ` · ${fmtNum(cur.grams)} g` });
     proj.written = { name, text, steps: splitSteps(text), at: 0, rows: true };
     await putProject(proj);
     toast('Project created. Happy making!');

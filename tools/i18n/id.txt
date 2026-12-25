@@ -1348,7 +1348,7 @@ Keliling sekitar {a} cm, tinggi {b} cm
 Diameter sekitar {a} cm
 Syal tusuk garter
 Hanya tusuk rajut. Proyek pertama yang sempurna.
-Lap piring tusuk biji
+Lap piring setik biji
 Tekstur lembut berbintil dari tusuk rajut dan purl.
 Kupluk rib
 Dirajut melingkar dengan puncak sederhana.
@@ -1481,3 +1481,81 @@ Buka pola lengkap dengan Loopkeeper Pro
 {a} warna
 Warna {x}
 Pro membuka semua pola di pustaka, termasuk semua granny square.
+Rajut 6 baris setik garter untuk tepi bawah.
+Rajut 6 baris setik garter untuk tepi atas.
+Rajut setiap baris dengan setik knit sampai rajutan sekitar {a} cm.
+Baris 1: k4, *k1, p1* ulangi sampai sisa 5 st, k5.
+Ulangi baris 1 sampai rajutan sekitar {a} cm.
+Baris 1–2: *k2, p2* ulangi sampai akhir.
+Baris 3–4: *p2, k2* ulangi sampai akhir.
+Ulangi baris 1–4 sampai rajutan sekitar {a} cm.
+Baris 1: *k1, p1* ulangi sampai akhir.
+Baris 1 (sisi depan): k2, *p2, k2* ulangi sampai akhir.
+Baris 2 (sisi belakang): p2, *k2, p2* ulangi sampai akhir.
+Ulangi baris 1–2 sampai rajutan sekitar {a} cm.
+Baris 1–4: k4, *k4, p4* ulangi sampai sisa 4 st, k4.
+Baris 5–8: k4, *p4, k4* ulangi sampai sisa 4 st, k4.
+Ulangi baris 1–8 sampai rajutan sekitar {a} cm, akhiri setelah baris 4 atau 8.
+Tutup semua setik dengan knit lalu rapikan ujung benang.
+Baris 1: 1 sc di rantai ke-2 dari hakpen, 1 dc di rantai berikutnya, *1 sc di rantai berikutnya, 1 dc di rantai berikutnya* ulangi sampai akhir ({a} st).
+Baris 2: 1 rantai, balik, *1 sc di dc berikutnya, 1 dc di sc berikutnya* ulangi sampai akhir ({a} st).
+Baris 2: 2 rantai (tidak dihitung sebagai setik), balik, 1 hdc di setiap setik ({a} hdc).
+Baris 1: 1 dc di rantai ke-4 dari hakpen dan di setiap rantai ({a} dc).
+Baris 2: 3 rantai (tidak dihitung sebagai setik), balik, 1 dc di setiap setik ({a} dc).
+Baris 2: 1 rantai, balik, 1 sc di lubang belakang setiap setik ({a} sc).
+Ulangi baris 2 sampai rajutan sekitar {a} cm.
+Buat {a} bagian yang sama.
+Tumpuk kedua bagian, jahit tiga sisi, masukkan bantal lalu jahit sisi terakhir.
+Isi dengan dakron sampai padat.
+Potong benang, tutup lubangnya dan rapikan ujungnya.
+Potong benang dengan menyisakan ujung panjang untuk menjahit.
+Manik (sebanyak yang kamu mau)
+Badan
+Bola (buat 5)
+Telinga (buat 2)
+Lengan (buat 2)
+Kaki (buat 2)
+Rangkai manik-manik pada benang yang kuat untuk membuat garland.
+Jahit kepala di atas badan.
+Sulam mata dan hidung dengan benang gelap.
+Jahit bola-bola menjadi satu baris.
+Pakai benang katun: lebih tahan panas daripada akrilik.
+Masukkan toples atau tabung karton ke dalam agar tempat pensil berdiri tegak.
+Pasang sarung ini pada pot atau toples.
+Pipihkan telinga tanpa isian lalu jahit di atas kepala.
+Jahit telinga di atas kepala.
+Isi lengan dan kaki sedikit saja lalu jahit ke badan.
+Tatakan gelas setik biji
+Selimut bayi setik biji
+Syal setik moss ganda
+Syal rib
+Syal rib tebal
+Selimut bayi setik garter
+Lap piring setik anyaman
+Selimut bayi setik anyaman
+Sarung bantal setik anyaman
+Lap piring setik griddle
+Selimut setik griddle
+Alas piring setik griddle
+Syal half double crochet
+Sarung bantal half double crochet
+Selimut double crochet
+Taplak meja panjang double crochet
+Syal crochet bergaris timbul
+Waslap crochet bergaris timbul
+Tatakan gelas single crochet
+Bola antistres mini
+Bola mainan empuk
+Garland manik
+Manusia salju kecil
+Ulat bola
+Tatakan gelas bundar
+Alas panci bundar
+Alas piring bundar
+Tempat pensil
+Sarung pot tanaman
+Kelinci kecil
+Beruang kecil
+Dasar sehari-hari
+Amigurumi dan lingkaran
+Jumlah setik dihitung untuk benang yang kamu pilih, jadi ukurannya tetap sama.
