@@ -115,16 +115,33 @@ const looks = it => it.kind === 'granny' ? [it.g.name, it.g.palName] : it.shape 
 function spread(list) {
   const rest = [...list], out = [];
   while (rest.length) {
-    const prev = out.slice(-2).map(looks), ok = i => { const k = looks(rest[i]); return prev.every(p => p[0] !== k[0] && p[1] !== k[1]); };
+    const prev = out.slice(-2).map(looks), above = out.length >= 3 ? looks(out[out.length - 3])[0] : null;   // 3'lü ızgarada hemen üstteki
+    const ok = i => { const k = looks(rest[i]); return prev.every(p => p[0] !== k[0] && p[1] !== k[1]) && k[0] !== above; };
     let i = rest.findIndex((_, j) => ok(j));
     if (i < 0) i = rest.findIndex(x => !out.length || looks(out[out.length - 1])[0] !== looks(x)[0]);
     out.push(rest.splice(Math.max(0, i), 1)[0]);
   }
   return out;
 }
-const thumb = it => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)}</span>`
-  : it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
-const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
+// Granny küçük resimleri birbirine benzemesin: tek kare, 2×2 battaniye parçası ya da baklava; zemin paletin açık tonu
+const mix = (hex, k) => { const n = parseInt(hex.slice(1), 16); return '#' + [n >> 16, (n >> 8) & 255, n & 255].map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join(''); };
+const lum = hex => { const n = parseInt(hex.slice(1), 16); return (n >> 16) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11; };
+function grannyThumb(g, pos = 0) {
+  const pal = g.pal, sorted = [...new Set(pal)].sort((a, b) => lum(a) - lum(b));
+  const dark = sorted[0], light = sorted[sorted.length - 1], mid = sorted[Math.floor(sorted.length / 2)];
+  const bg = mix(mid, .78), mode = ['quad', 'single', 'diamond', 'single'][pos % 4];
+  let inner;
+  if (mode === 'quad') {
+    const rot = (p, k) => p.map((_, i) => p[(i + k) % p.length]);
+    inner = [[0, 0, 0], [80, 0, 1], [0, 80, 1], [80, 80, 0]].map(([x, y, k]) => drawSquare(g.seq, k ? rot(pal, 2) : pal, 80, dark).replace('<svg ', `<svg x="${x}" y="${y}" width="80" height="80" `)).join('');
+  } else if (mode === 'diamond') {
+    inner = `<g transform="rotate(45 80 80) translate(22 22) scale(.725)">${drawSquare(g.seq, pal, 160, dark)}</g>`;
+  } else inner = `<g transform="translate(8 8) scale(.9)">${drawSquare(g.seq, pal, 160, mix(dark, .35))}</g>`;
+  return `<svg viewBox="0 0 160 160" width="160" height="160" aria-hidden="true"><rect width="160" height="160" fill="${bg}"/>${inner}</svg>`;
+}
+const thumb = (it, pos) => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)}</span>`
+  : it.kind === 'granny' ? `<span class="lib-img lib-svg lib-made">${grannyThumb(it.g, pos)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
+const card = (it, pos) => `<a class="lib-card" href="#/library/${it.id}">${thumb(it, pos)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
   <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
 
 let libFrom = '#/tools', prevHash = '', curHash = location.hash;

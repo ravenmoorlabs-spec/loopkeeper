@@ -110,13 +110,13 @@ export function stats(seq) {
 
 /* ---------- Çizim ---------- */
 const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, n >> 8 & 255, n & 255].map(v => Math.max(0, Math.min(255, Math.round(v * k)))); return `rgb(${c})`; };
-export function drawSquare(seq, pal, size = 200) {
+export function drawSquare(seq, pal, size = 200, back = '#c8d0c9') {
   const c = countRounds(seq), S = size, mid = S / 2, out = [];
   const hs = seq.map(t => ST[t][1]), tot = 1.75 + hs.slice(1).reduce((a, b) => a + b, 0);
   const k = (S / 2 - 8) / tot, bands = [[0, 1.75 * k]];
   for (let i = 1; i < seq.length; i++) { const r0 = bands[i - 1][1]; bands.push([r0, r0 + hs[i] * k]); }
   const R = bands[bands.length - 1][1];
-  out.push(`<rect x="${mid - R - 4}" y="${mid - R - 4}" width="${2 * R + 8}" height="${2 * R + 8}" rx="${S * .07}" fill="#c8d0c9"/>`);
+  out.push(`<rect x="${mid - R - 4}" y="${mid - R - 4}" width="${2 * R + 8}" height="${2 * R + 8}" rx="${S * .07}" fill="${back}"/>`);
   // ilmek: taban (x,y) noktasından yukarı doğru, açı (derece), boy ve en
   const post = (x, y, len, w, ang, col, dark) => {
     const r = Math.min(w / 2, len / 2);
