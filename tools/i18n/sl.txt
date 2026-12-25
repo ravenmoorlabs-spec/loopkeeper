@@ -1430,3 +1430,10 @@ Danes si že pletla. Nadaljuj tako ves teden!
 Odličen začetek tedna!
 Preštej danes vrsto in nadaljuj teden
 Preštej danes vrsto in začni svoj teden
+Približno {n} min
+Približno {n} h
+Približno {n} preje
+Izberi debelino preje in poglej velikost ter potrebno prejo.
+Isti vzorec, debelejša preja: izdelek bo večji.
+Isti vzorec, tanjša preja: izdelek bo manjši.
+Ta vzorec je za določeno velikost. Z drugo prejo prilagodi število zank s prilagoditvijo vzorca.

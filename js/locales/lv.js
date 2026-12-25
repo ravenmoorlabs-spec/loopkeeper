@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Lielisks nedēļas sākums!",
  "Count a row today to keep your week going": "Saskaiti šodien rindu, lai turpinātu nedēļu",
  "Count a row today to start your week": "Saskaiti šodien rindu, lai sāktu nedēļu",
+ "About {n} min": "Apm. {n} min",
+ "About {n} h": "Apm. {n} h",
+ "About {n} of yarn": "Apm. {n} dzijas",
+ "Pick a yarn weight to see the size and yarn you need.": "Izvēlies dzijas biezumu, lai redzētu izmēru un vajadzīgo dziju.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Tas pats raksts, biezāka dzija: darbs būs lielāks.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Tas pats raksts, plānāka dzija: darbs būs mazāks.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Šis raksts ir noteiktam izmēram. Ar citu dziju pielāgo valdziņu skaitu ar raksta izmēra maiņu.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

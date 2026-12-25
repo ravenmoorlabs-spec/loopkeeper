@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Υπέροχο ξεκίνημα εβδομάδας!",
  "Count a row today to keep your week going": "Μέτρησε μια σειρά σήμερα για να συνεχίσεις την εβδομάδα",
  "Count a row today to start your week": "Μέτρησε μια σειρά σήμερα για να ξεκινήσεις την εβδομάδα",
+ "About {n} min": "Περίπου {n} λεπτά",
+ "About {n} h": "Περίπου {n} ώρες",
+ "About {n} of yarn": "Περίπου {n} νήμα",
+ "Pick a yarn weight to see the size and yarn you need.": "Διάλεξε πάχος νήματος για να δεις το μέγεθος και το νήμα που χρειάζεσαι.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Ίδιο σχέδιο, πιο χοντρό νήμα: το έργο βγαίνει μεγαλύτερο.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Ίδιο σχέδιο, πιο λεπτό νήμα: το έργο βγαίνει μικρότερο.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Το σχέδιο είναι για συγκεκριμένο μέγεθος. Με άλλο νήμα, προσάρμοσε τους πόντους με την αλλαγή μεγέθους σχεδίου.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

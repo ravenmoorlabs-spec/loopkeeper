@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Un început grozav de săptămână!",
  "Count a row today to keep your week going": "Numără un rând azi ca să-ți continui săptămâna",
  "Count a row today to start your week": "Numără un rând azi ca să-ți începi săptămâna",
+ "About {n} min": "Cam {n} min",
+ "About {n} h": "Cam {n} h",
+ "About {n} of yarn": "Cam {n} de fir",
+ "Pick a yarn weight to see the size and yarn you need.": "Alege grosimea firului ca să vezi mărimea și firul necesar.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Același model, fir mai gros: piesa iese mai mare.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Același model, fir mai subțire: piesa iese mai mică.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Acest model are o mărime fixă. Cu alt fir, ajustează ochiurile cu redimensionarea modelului.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Remek hétkezdés!",
  "Count a row today to keep your week going": "Számolj ma egy sort, hogy folytasd a hetet",
  "Count a row today to start your week": "Számolj ma egy sort, és kezdd el a hetet",
+ "About {n} min": "Kb. {n} perc",
+ "About {n} h": "Kb. {n} óra",
+ "About {n} of yarn": "Kb. {n} fonal",
+ "Pick a yarn weight to see the size and yarn you need.": "Válassz fonalvastagságot, és látod a méretet és a fonalszükségletet.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Ugyanaz a minta, vastagabb fonal: nagyobb lesz a darab.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Ugyanaz a minta, vékonyabb fonal: kisebb lesz a darab.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Ez a minta adott méretre készült. Más fonalnál a szemszámot a mintaátméretezővel állítsd be.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

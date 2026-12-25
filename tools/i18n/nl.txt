@@ -1430,3 +1430,10 @@ Je hebt vandaag gehaakt of gebreid. Ga zo door!
 Mooie start van je week!
 Tel vandaag een toer om je week vol te houden
 Tel vandaag een toer om je week te beginnen
+Ongeveer {n} min
+Ongeveer {n} uur
+Ongeveer {n} garen
+Kies een garendikte om de maat en het benodigde garen te zien.
+Zelfde patroon, dikker garen: je werk wordt groter.
+Zelfde patroon, dunner garen: je werk wordt kleiner.
+Dit patroon heeft een vaste maat. Met ander garen pas je de steken aan met Patroon omrekenen.

@@ -1430,3 +1430,10 @@ Täna said juba kududa. Jätka kogu nädal!
 Suurepärane nädala algus!
 Loe täna üks rida, et nädal jätkuks
 Loe täna üks rida ja alusta oma nädalat
+Umbes {n} min
+Umbes {n} h
+Umbes {n} lõnga
+Vali lõnga jämedus, et näha suurust ja vajalikku lõnga.
+Sama muster, jämedam lõng: töö tuleb suurem.
+Sama muster, peenem lõng: töö tuleb väiksem.
+See muster on kindla suurusega. Teise lõngaga kohanda silmuste arvu mustri suuruse muutmisega.

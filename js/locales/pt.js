@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Ótimo começo de semana!",
  "Count a row today to keep your week going": "Conte uma carreira hoje para manter sua semana",
  "Count a row today to start your week": "Conte uma carreira hoje para começar sua semana",
+ "About {n} min": "Cerca de {n} min",
+ "About {n} h": "Cerca de {n} h",
+ "About {n} of yarn": "Cerca de {n} de fio",
+ "Pick a yarn weight to see the size and yarn you need.": "Escolha uma espessura de fio para ver o tamanho e o fio necessários.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Mesma receita, fio mais grosso: a peça fica maior.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Mesma receita, fio mais fino: a peça fica menor.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Esta receita tem tamanho certo. Com outro fio, ajuste os pontos com o Ajuste de receitas.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

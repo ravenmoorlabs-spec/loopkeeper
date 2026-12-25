@@ -1430,3 +1430,10 @@ Bugün ördün. Haftaya böyle devam!
 Haftaya harika bir başlangıç!
 Haftanı sürdürmek için bugün bir sıra say
 Haftanı başlatmak için bugün bir sıra say
+Yaklaşık {n} dk
+Yaklaşık {n} sa
+Yaklaşık {n} iplik
+İhtiyacın olan ölçüyü ve ipliği görmek için bir iplik kalınlığı seç.
+Aynı kalıp, daha kalın iplik: parçan daha büyük çıkar.
+Aynı kalıp, daha ince iplik: parçan daha küçük çıkar.
+Bu kalıp belirli bir ölçüye göre. Başka iplikle ilmek sayısını Kalıp boyutlandırıcı ile ayarla.

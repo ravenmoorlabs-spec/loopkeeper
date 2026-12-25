@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Skvělý začátek týdne!",
  "Count a row today to keep your week going": "Započítejte dnes řadu a pokračujte v týdnu",
  "Count a row today to start your week": "Započítejte dnes řadu a začněte svůj týden",
+ "About {n} min": "Asi {n} min",
+ "About {n} h": "Asi {n} h",
+ "About {n} of yarn": "Asi {n} příze",
+ "Pick a yarn weight to see the size and yarn you need.": "Vyberte sílu příze a uvidíte velikost a potřebnou přízi.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Stejný návod, silnější příze: výrobek bude větší.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Stejný návod, slabší příze: výrobek bude menší.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Tento návod je na určitou velikost. S jinou přízí upravte počet ok přepočtem návodu.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

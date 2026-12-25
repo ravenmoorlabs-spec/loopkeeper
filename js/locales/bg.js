@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Чудесно начало на седмицата!",
  "Count a row today to keep your week going": "Отбележи ред днес, за да продължиш седмицата",
  "Count a row today to start your week": "Отбележи ред днес, за да започнеш седмицата",
+ "About {n} min": "Около {n} мин",
+ "About {n} h": "Около {n} ч",
+ "About {n} of yarn": "Около {n} прежда",
+ "Pick a yarn weight to see the size and yarn you need.": "Избери дебелина на преждата, за да видиш размера и нужната прежда.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Същата схема, по-дебела прежда: изделието става по-голямо.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Същата схема, по-тънка прежда: изделието става по-малко.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Тази схема е за определен размер. С друга прежда коригирай бримките с преоразмеряването на схеми.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

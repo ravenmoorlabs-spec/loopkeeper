@@ -1430,3 +1430,10 @@ Du har strikket i dag. Fortsett sånn hele uka!
 Flott start på uka!
 Tell en omgang i dag for å holde uka i gang
 Tell en omgang i dag for å starte uka
+Cirka {n} min
+Cirka {n} t
+Cirka {n} garn
+Velg en garntykkelse for å se størrelse og garnforbruk.
+Samme oppskrift, tykkere garn: arbeidet blir større.
+Samme oppskrift, tynnere garn: arbeidet blir mindre.
+Oppskriften passer en bestemt størrelse. Med annet garn justerer du maskeantallet med mønsterskalering.

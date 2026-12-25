@@ -1430,3 +1430,10 @@ Ai lucrat azi. Ține-o tot așa toată săptămâna!
 Un început grozav de săptămână!
 Numără un rând azi ca să-ți continui săptămâna
 Numără un rând azi ca să-ți începi săptămâna
+Cam {n} min
+Cam {n} h
+Cam {n} de fir
+Alege grosimea firului ca să vezi mărimea și firul necesar.
+Același model, fir mai gros: piesa iese mai mare.
+Același model, fir mai subțire: piesa iese mai mică.
+Acest model are o mărime fixă. Cu alt fir, ajustează ochiurile cu redimensionarea modelului.

@@ -1430,3 +1430,10 @@ Dziś już działałaś. Tak trzymaj w tym tygodniu!
 Świetny początek tygodnia!
 Policz dziś rząd, żeby podtrzymać tydzień
 Policz dziś rząd, żeby zacząć tydzień
+Około {n} min
+Około {n} godz.
+Około {n} włóczki
+Wybierz grubość włóczki, aby zobaczyć rozmiar i potrzebną włóczkę.
+Ten sam wzór, grubsza włóczka: praca wyjdzie większa.
+Ten sam wzór, cieńsza włóczka: praca wyjdzie mniejsza.
+Ten wzór ma określony rozmiar. Przy innej włóczce dopasuj oczka przeliczaniem wzoru.

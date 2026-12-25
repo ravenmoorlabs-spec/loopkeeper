@@ -1430,3 +1430,10 @@ Dnes ste už plietli. Pokračujte celý týždeň!
 Skvelý začiatok týždňa!
 Započítajte dnes rad a pokračujte v týždni
 Započítajte dnes rad a začnite svoj týždeň
+Asi {n} min
+Asi {n} h
+Asi {n} priadze
+Vyberte hrúbku priadze a uvidíte veľkosť a potrebnú priadzu.
+Rovnaký návod, hrubšia priadza: výrobok bude väčší.
+Rovnaký návod, tenšia priadza: výrobok bude menší.
+Tento návod je na určitú veľkosť. S inou priadzou upravte počet očiek prepočtom návodu.

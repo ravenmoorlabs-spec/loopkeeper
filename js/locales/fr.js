@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Super début de semaine !",
  "Count a row today to keep your week going": "Compte un rang aujourd’hui pour continuer ta semaine",
  "Count a row today to start your week": "Compte un rang aujourd’hui pour lancer ta semaine",
+ "About {n} min": "Environ {n} min",
+ "About {n} h": "Environ {n} h",
+ "About {n} of yarn": "Environ {n} de laine",
+ "Pick a yarn weight to see the size and yarn you need.": "Choisis une grosseur de fil pour voir la taille et la laine nécessaires.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Même modèle, fil plus épais : ta pièce sera plus grande.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Même modèle, fil plus fin : ta pièce sera plus petite.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Ce modèle est prévu pour une taille. Avec un autre fil, ajuste les mailles avec l’Ajustement des modèles.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

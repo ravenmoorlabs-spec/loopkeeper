@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "멋진 한 주의 시작이에요!",
  "Count a row today to keep your week going": "오늘 한 단을 세고 이번 주를 이어가세요",
  "Count a row today to start your week": "오늘 한 단을 세고 이번 주를 시작하세요",
+ "About {n} min": "약 {n}분",
+ "About {n} h": "약 {n}시간",
+ "About {n} of yarn": "실 약 {n}",
+ "Pick a yarn weight to see the size and yarn you need.": "실 굵기를 고르면 크기와 필요한 실 양을 볼 수 있어요.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "같은 도안, 더 굵은 실: 작품이 더 커져요.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "같은 도안, 더 가는 실: 작품이 더 작아져요.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "이 도안은 크기에 맞춰져 있어요. 다른 실을 쓰면 '도안 크기 조절'로 코 수를 맞추세요.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

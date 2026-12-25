@@ -1173,3 +1173,16 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 .ws-day.future i { opacity: .55; }
 
 .home-head h1 { font-size: clamp(24px, 7.2vw, 30px); }
+/* Kalıp sayfası: bilgi kartları ve iplik kalınlığı seçici */
+.lib-facts2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 10px; }
+.lib-facts2 > span { display: flex; align-items: center; gap: 9px; padding: 11px 12px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); min-width: 0; flex-wrap: wrap; }
+.lib-facts2 > span.wide { grid-column: 1 / -1; }
+.lib-facts2 svg { width: 20px; height: 20px; flex: none; color: var(--coral); }
+.lib-facts2 b { font-size: 14px; line-height: 1.25; flex: 1 1 0; min-width: 0; }
+.lib-facts2 i { font-style: normal; font-size: 12.5px; color: var(--ink-3); flex-basis: 100%; padding-left: 29px; margin-top: -4px; }
+.lib-facts2 .wide i { flex-basis: auto; padding-left: 0; margin: 0 0 0 auto; }
+.lvl-dots { display: inline-flex; gap: 3px; flex: none; }
+.lvl-dots i { width: 8px; height: 8px; transform: rotate(45deg); border-radius: 2px; background: var(--line); padding: 0 !important; margin: 0 !important; flex-basis: auto !important; }
+.lvl-dots i.on { background: var(--coral); }
+.lib-w { margin: 2px 0 4px; }
+.lib-wnote { margin: 4px 2px 14px; min-height: 1.3em; }

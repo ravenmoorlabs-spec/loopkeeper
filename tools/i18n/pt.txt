@@ -1430,3 +1430,10 @@ Você tricotou hoje. Continue a semana assim!
 Ótimo começo de semana!
 Conte uma carreira hoje para manter sua semana
 Conte uma carreira hoje para começar sua semana
+Cerca de {n} min
+Cerca de {n} h
+Cerca de {n} de fio
+Escolha uma espessura de fio para ver o tamanho e o fio necessários.
+Mesma receita, fio mais grosso: a peça fica maior.
+Mesma receita, fio mais fino: a peça fica menor.
+Esta receita tem tamanho certo. Com outro fio, ajuste os pontos com o Ajuste de receitas.

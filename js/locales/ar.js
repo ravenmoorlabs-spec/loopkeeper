@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "بداية رائعة لأسبوعك!",
  "Count a row today to keep your week going": "احسبي صفًا اليوم لتواصلي أسبوعك",
  "Count a row today to start your week": "احسبي صفًا اليوم لتبدئي أسبوعك",
+ "About {n} min": "نحو {n} دقيقة",
+ "About {n} h": "نحو {n} ساعة",
+ "About {n} of yarn": "نحو {n} من الخيط",
+ "Pick a yarn weight to see the size and yarn you need.": "اختاري سماكة الخيط لتري المقاس وكمية الخيط اللازمة.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "النموذج نفسه بخيط أسمك: تخرج القطعة أكبر.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "النموذج نفسه بخيط أرفع: تخرج القطعة أصغر.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "هذا النموذج مصمّم لمقاس محدد. مع خيط آخر، عدّلي عدد الغرز بأداة تغيير مقاس النماذج.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

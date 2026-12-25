@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Puiki savaitės pradžia!",
  "Count a row today to keep your week going": "Suskaičiuokite eilę šiandien ir tęskite savaitę",
  "Count a row today to start your week": "Suskaičiuokite eilę šiandien ir pradėkite savaitę",
+ "About {n} min": "Apie {n} min.",
+ "About {n} h": "Apie {n} val.",
+ "About {n} of yarn": "Apie {n} siūlų",
+ "Pick a yarn weight to see the size and yarn you need.": "Pasirinkite siūlų storį ir pamatysite dydį bei reikiamą siūlų kiekį.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Tas pats raštas, storesni siūlai: dirbinys bus didesnis.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Tas pats raštas, plonesni siūlai: dirbinys bus mažesnis.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Šis raštas pritaikytas dydžiui. Su kitais siūlais pakoreguokite akių skaičių schemų dydžio keitimu.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

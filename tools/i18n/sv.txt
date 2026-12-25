@@ -1430,3 +1430,10 @@ Du har stickat i dag. Fortsätt så hela veckan!
 Bra start på veckan!
 Räkna ett varv i dag för att hålla igång veckan
 Räkna ett varv i dag för att starta veckan
+Cirka {n} min
+Cirka {n} h
+Cirka {n} garn
+Välj garntjocklek för att se storlek och garnåtgång.
+Samma mönster, tjockare garn: arbetet blir större.
+Samma mönster, tunnare garn: arbetet blir mindre.
+Mönstret är anpassat till en storlek. Med annat garn justerar du maskantalet med mönsterskalningen.

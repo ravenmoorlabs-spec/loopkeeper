@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Hieno alku viikolle!",
  "Count a row today to keep your week going": "Laske tänään kerros, niin viikko jatkuu",
  "Count a row today to start your week": "Laske tänään kerros ja aloita viikkosi",
+ "About {n} min": "Noin {n} min",
+ "About {n} h": "Noin {n} h",
+ "About {n} of yarn": "Noin {n} lankaa",
+ "Pick a yarn weight to see the size and yarn you need.": "Valitse langan paksuus nähdäksesi koon ja lankamäärän.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Sama ohje, paksumpi lanka: työstä tulee isompi.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Sama ohje, ohuempi lanka: työstä tulee pienempi.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Ohje on mitoitettu tiettyyn kokoon. Toisella langalla säädä silmukkamäärä ohjeen mitoituksella.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

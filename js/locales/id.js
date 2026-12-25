@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Awal minggu yang hebat!",
  "Count a row today to keep your week going": "Hitung satu baris hari ini agar minggumu berlanjut",
  "Count a row today to start your week": "Hitung satu baris hari ini untuk memulai minggumu",
+ "About {n} min": "Sekitar {n} mnt",
+ "About {n} h": "Sekitar {n} jam",
+ "About {n} of yarn": "Sekitar {n} benang",
+ "Pick a yarn weight to see the size and yarn you need.": "Pilih ketebalan benang untuk melihat ukuran dan benang yang dibutuhkan.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Pola sama, benang lebih tebal: hasilnya lebih besar.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Pola sama, benang lebih tipis: hasilnya lebih kecil.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Pola ini dibuat untuk ukuran tertentu. Dengan benang lain, sesuaikan jumlah tusukan dengan pengubah ukuran pola.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

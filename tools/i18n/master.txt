@@ -1430,3 +1430,10 @@ You stitched today. Keep the week going!
 Great start to your week!
 Count a row today to keep your week going
 Count a row today to start your week
+About {n} min
+About {n} h
+About {n} of yarn
+Pick a yarn weight to see the size and yarn you need.
+Same pattern, thicker yarn: your piece comes out bigger.
+Same pattern, thinner yarn: your piece comes out smaller.
+This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.

@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Flott start på uka!",
  "Count a row today to keep your week going": "Tell en omgang i dag for å holde uka i gang",
  "Count a row today to start your week": "Tell en omgang i dag for å starte uka",
+ "About {n} min": "Cirka {n} min",
+ "About {n} h": "Cirka {n} t",
+ "About {n} of yarn": "Cirka {n} garn",
+ "Pick a yarn weight to see the size and yarn you need.": "Velg en garntykkelse for å se størrelse og garnforbruk.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Samme oppskrift, tykkere garn: arbeidet blir større.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Samme oppskrift, tynnere garn: arbeidet blir mindre.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Oppskriften passer en bestemt størrelse. Med annet garn justerer du maskeantallet med mønsterskalering.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

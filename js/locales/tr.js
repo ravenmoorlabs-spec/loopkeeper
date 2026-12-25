@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Haftaya harika bir başlangıç!",
  "Count a row today to keep your week going": "Haftanı sürdürmek için bugün bir sıra say",
  "Count a row today to start your week": "Haftanı başlatmak için bugün bir sıra say",
+ "About {n} min": "Yaklaşık {n} dk",
+ "About {n} h": "Yaklaşık {n} sa",
+ "About {n} of yarn": "Yaklaşık {n} iplik",
+ "Pick a yarn weight to see the size and yarn you need.": "İhtiyacın olan ölçüyü ve ipliği görmek için bir iplik kalınlığı seç.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Aynı kalıp, daha kalın iplik: parçan daha büyük çıkar.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Aynı kalıp, daha ince iplik: parçan daha küçük çıkar.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Bu kalıp belirli bir ölçüye göre. Başka iplikle ilmek sayısını Kalıp boyutlandırıcı ile ayarla.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Suurepärane nädala algus!",
  "Count a row today to keep your week going": "Loe täna üks rida, et nädal jätkuks",
  "Count a row today to start your week": "Loe täna üks rida ja alusta oma nädalat",
+ "About {n} min": "Umbes {n} min",
+ "About {n} h": "Umbes {n} h",
+ "About {n} of yarn": "Umbes {n} lõnga",
+ "Pick a yarn weight to see the size and yarn you need.": "Vali lõnga jämedus, et näha suurust ja vajalikku lõnga.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Sama muster, jämedam lõng: töö tuleb suurem.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Sama muster, peenem lõng: töö tuleb väiksem.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "See muster on kindla suurusega. Teise lõngaga kohanda silmuste arvu mustri suuruse muutmisega.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

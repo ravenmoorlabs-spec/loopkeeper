@@ -1430,3 +1430,10 @@ Neuloit tänään. Jatka samaan malliin koko viikko!
 Hieno alku viikolle!
 Laske tänään kerros, niin viikko jatkuu
 Laske tänään kerros ja aloita viikkosi
+Noin {n} min
+Noin {n} h
+Noin {n} lankaa
+Valitse langan paksuus nähdäksesi koon ja lankamäärän.
+Sama ohje, paksumpi lanka: työstä tulee isompi.
+Sama ohje, ohuempi lanka: työstä tulee pienempi.
+Ohje on mitoitettu tiettyyn kokoon. Toisella langalla säädä silmukkamäärä ohjeen mitoituksella.

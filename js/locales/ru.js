@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Отличное начало недели!",
  "Count a row today to keep your week going": "Отметьте ряд сегодня, чтобы продолжить неделю",
  "Count a row today to start your week": "Отметьте ряд сегодня, чтобы начать неделю",
+ "About {n} min": "Около {n} мин",
+ "About {n} h": "Около {n} ч",
+ "About {n} of yarn": "Около {n} пряжи",
+ "Pick a yarn weight to see the size and yarn you need.": "Выберите толщину пряжи, чтобы увидеть размер и расход.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Та же схема, пряжа толще: изделие получится больше.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Та же схема, пряжа тоньше: изделие получится меньше.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Эта схема рассчитана на размер. С другой пряжей пересчитайте петли с помощью пересчёта схем.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

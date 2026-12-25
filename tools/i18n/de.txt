@@ -1430,3 +1430,10 @@ Du hast heute gestrickt. Weiter so diese Woche!
 Toller Start in die Woche!
 Zähl heute eine Reihe, um dranzubleiben
 Zähl heute eine Reihe, um deine Woche zu starten
+Etwa {n} Min.
+Etwa {n} Std.
+Etwa {n} Garn
+Wähle eine Garnstärke, um Größe und Garnbedarf zu sehen.
+Gleiche Anleitung, dickeres Garn: Dein Stück wird größer.
+Gleiche Anleitung, dünneres Garn: Dein Stück wird kleiner.
+Diese Anleitung ist auf eine Größe abgestimmt. Mit anderem Garn passt du die Maschen mit dem Muster-Umrechner an.

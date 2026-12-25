@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "เริ่มต้นสัปดาห์ได้ดีมาก!",
  "Count a row today to keep your week going": "นับสักแถววันนี้เพื่อให้สัปดาห์ต่อเนื่อง",
  "Count a row today to start your week": "นับสักแถววันนี้เพื่อเริ่มสัปดาห์ของคุณ",
+ "About {n} min": "ประมาณ {n} นาที",
+ "About {n} h": "ประมาณ {n} ชม.",
+ "About {n} of yarn": "ไหมประมาณ {n}",
+ "Pick a yarn weight to see the size and yarn you need.": "เลือกความหนาไหมเพื่อดูขนาดและปริมาณไหมที่ต้องใช้",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "แพทเทิร์นเดิม ไหมหนาขึ้น: ชิ้นงานจะใหญ่ขึ้น",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "แพทเทิร์นเดิม ไหมบางลง: ชิ้นงานจะเล็กลง",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "แพทเทิร์นนี้ออกแบบตามขนาด หากใช้ไหมอื่น ให้ปรับจำนวนห่วงด้วยเครื่องมือปรับขนาดแพทเทิร์น",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

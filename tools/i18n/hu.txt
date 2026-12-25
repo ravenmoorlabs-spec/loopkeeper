@@ -1430,3 +1430,10 @@ Ma már kézimunkáztál. Így tovább a héten!
 Remek hétkezdés!
 Számolj ma egy sort, hogy folytasd a hetet
 Számolj ma egy sort, és kezdd el a hetet
+Kb. {n} perc
+Kb. {n} óra
+Kb. {n} fonal
+Válassz fonalvastagságot, és látod a méretet és a fonalszükségletet.
+Ugyanaz a minta, vastagabb fonal: nagyobb lesz a darab.
+Ugyanaz a minta, vékonyabb fonal: kisebb lesz a darab.
+Ez a minta adott méretre készült. Más fonalnál a szemszámot a mintaátméretezővel állítsd be.

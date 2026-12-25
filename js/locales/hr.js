@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Odličan početak tjedna!",
  "Count a row today to keep your week going": "Izbroji danas red da nastaviš tjedan",
  "Count a row today to start your week": "Izbroji danas red da započneš tjedan",
+ "About {n} min": "Oko {n} min",
+ "About {n} h": "Oko {n} h",
+ "About {n} of yarn": "Oko {n} pređe",
+ "Pick a yarn weight to see the size and yarn you need.": "Odaberi debljinu pređe da vidiš veličinu i potrebnu pređu.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Isti uzorak, deblja pređa: rad će biti veći.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Isti uzorak, tanja pređa: rad će biti manji.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Ovaj uzorak je za određenu veličinu. S drugom pređom prilagodi broj očica promjenom veličine uzorka.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

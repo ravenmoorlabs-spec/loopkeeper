@@ -1430,3 +1430,10 @@ Neizdevās saglabāt rezerves kopiju šajā tālrunī
 Lielisks nedēļas sākums!
 Saskaiti šodien rindu, lai turpinātu nedēļu
 Saskaiti šodien rindu, lai sāktu nedēļu
+Apm. {n} min
+Apm. {n} h
+Apm. {n} dzijas
+Izvēlies dzijas biezumu, lai redzētu izmēru un vajadzīgo dziju.
+Tas pats raksts, biezāka dzija: darbs būs lielāks.
+Tas pats raksts, plānāka dzija: darbs būs mazāks.
+Šis raksts ir noteiktam izmēram. Ar citu dziju pielāgo valdziņu skaitu ar raksta izmēra maiņu.

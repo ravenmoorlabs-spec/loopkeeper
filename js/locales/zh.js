@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "本周开局很棒！",
  "Count a row today to keep your week going": "今天数一行，让这一周继续下去",
  "Count a row today to start your week": "今天数一行，开启你的一周",
+ "About {n} min": "约 {n} 分钟",
+ "About {n} h": "约 {n} 小时",
+ "About {n} of yarn": "约 {n} 毛线",
+ "Pick a yarn weight to see the size and yarn you need.": "选择毛线粗细，查看成品尺寸和所需线量。",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "同一图解，线更粗：成品会更大。",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "同一图解，线更细：成品会更小。",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "此图解按尺寸设计。换用其他毛线时，请用“图解换算”调整针数。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

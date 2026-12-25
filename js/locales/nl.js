@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Mooie start van je week!",
  "Count a row today to keep your week going": "Tel vandaag een toer om je week vol te houden",
  "Count a row today to start your week": "Tel vandaag een toer om je week te beginnen",
+ "About {n} min": "Ongeveer {n} min",
+ "About {n} h": "Ongeveer {n} uur",
+ "About {n} of yarn": "Ongeveer {n} garen",
+ "Pick a yarn weight to see the size and yarn you need.": "Kies een garendikte om de maat en het benodigde garen te zien.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Zelfde patroon, dikker garen: je werk wordt groter.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Zelfde patroon, dunner garen: je werk wordt kleiner.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Dit patroon heeft een vaste maat. Met ander garen pas je de steken aan met Patroon omrekenen.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

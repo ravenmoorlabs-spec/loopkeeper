@@ -1430,3 +1430,10 @@ Dnes už jste pletli. Pokračujte celý týden!
 Skvělý začátek týdne!
 Započítejte dnes řadu a pokračujte v týdnu
 Započítejte dnes řadu a začněte svůj týden
+Asi {n} min
+Asi {n} h
+Asi {n} příze
+Vyberte sílu příze a uvidíte velikost a potřebnou přízi.
+Stejný návod, silnější příze: výrobek bude větší.
+Stejný návod, slabší příze: výrobek bude menší.
+Tento návod je na určitou velikost. S jinou přízí upravte počet ok přepočtem návodu.

@@ -1430,3 +1430,10 @@ Du har strikket i dag. Bliv ved hele ugen!
 Flot start på ugen!
 Tæl en omgang i dag for at holde ugen i gang
 Tæl en omgang i dag for at starte ugen
+Cirka {n} min
+Cirka {n} t
+Cirka {n} garn
+Vælg en garntykkelse for at se størrelse og garnforbrug.
+Samme opskrift, tykkere garn: arbejdet bliver større.
+Samme opskrift, tyndere garn: arbejdet bliver mindre.
+Opskriften passer til en bestemt størrelse. Med andet garn justerer du maskeantallet med mønsterskalering.

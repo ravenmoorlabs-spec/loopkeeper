@@ -1430,3 +1430,10 @@ Hoy has tejido. ¡Sigue así toda la semana!
 ¡Gran comienzo de semana!
 Cuenta una vuelta hoy para seguir tu semana
 Cuenta una vuelta hoy para empezar tu semana
+Unos {n} min
+Unas {n} h
+Unos {n} de lana
+Elige un grosor de lana para ver la medida y la lana que necesitas.
+Mismo patrón, lana más gruesa: la pieza sale más grande.
+Mismo patrón, lana más fina: la pieza sale más pequeña.
+Este patrón está pensado para una talla. Con otra lana, ajusta los puntos con el Ajuste de patrones.

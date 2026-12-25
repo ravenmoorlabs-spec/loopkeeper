@@ -1430,3 +1430,10 @@ Kamu sudah merajut hari ini. Lanjutkan minggu ini!
 Awal minggu yang hebat!
 Hitung satu baris hari ini agar minggumu berlanjut
 Hitung satu baris hari ini untuk memulai minggumu
+Sekitar {n} mnt
+Sekitar {n} jam
+Sekitar {n} benang
+Pilih ketebalan benang untuk melihat ukuran dan benang yang dibutuhkan.
+Pola sama, benang lebih tebal: hasilnya lebih besar.
+Pola sama, benang lebih tipis: hasilnya lebih kecil.
+Pola ini dibuat untuk ukuran tertentu. Dengan benang lain, sesuaikan jumlah tusukan dengan pengubah ukuran pola.

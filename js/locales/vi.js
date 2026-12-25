@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Khởi đầu tuần thật tuyệt!",
  "Count a row today to keep your week going": "Đếm một hàng hôm nay để giữ nhịp tuần",
  "Count a row today to start your week": "Đếm một hàng hôm nay để bắt đầu tuần mới",
+ "About {n} min": "Khoảng {n} phút",
+ "About {n} h": "Khoảng {n} giờ",
+ "About {n} of yarn": "Khoảng {n} len",
+ "Pick a yarn weight to see the size and yarn you need.": "Chọn độ dày len để xem kích thước và lượng len cần.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Cùng mẫu, len dày hơn: sản phẩm sẽ to hơn.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Cùng mẫu, len mảnh hơn: sản phẩm sẽ nhỏ hơn.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Mẫu này theo kích cỡ cố định. Với len khác, hãy chỉnh số mũi bằng công cụ đổi cỡ mẫu.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

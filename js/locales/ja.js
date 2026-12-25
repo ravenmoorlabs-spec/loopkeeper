@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "いい週のスタート！",
  "Count a row today to keep your week going": "今日1段数えて、今週を続けましょう",
  "Count a row today to start your week": "今日1段数えて、今週をスタートしましょう",
+ "About {n} min": "約{n}分",
+ "About {n} h": "約{n}時間",
+ "About {n} of yarn": "糸 約{n}",
+ "Pick a yarn weight to see the size and yarn you need.": "糸の太さを選ぶと、サイズと必要な糸の量がわかります。",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "同じ編み図でも太い糸なら仕上がりが大きくなります。",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "同じ編み図でも細い糸なら仕上がりが小さくなります。",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "この編み図はサイズが決まっています。別の糸で編むときは「編み図リサイズ」で目数を調整してください。",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

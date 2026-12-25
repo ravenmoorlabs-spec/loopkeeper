@@ -1430,3 +1430,10 @@ Nepavyko išsaugoti atsarginės kopijos šiame telefone
 Puiki savaitės pradžia!
 Suskaičiuokite eilę šiandien ir tęskite savaitę
 Suskaičiuokite eilę šiandien ir pradėkite savaitę
+Apie {n} min.
+Apie {n} val.
+Apie {n} siūlų
+Pasirinkite siūlų storį ir pamatysite dydį bei reikiamą siūlų kiekį.
+Tas pats raštas, storesni siūlai: dirbinys bus didesnis.
+Tas pats raštas, plonesni siūlai: dirbinys bus mažesnis.
+Šis raštas pritaikytas dydžiui. Su kitais siūlais pakoreguokite akių skaičių schemų dydžio keitimu.

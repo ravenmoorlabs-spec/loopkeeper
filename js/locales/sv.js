@@ -1430,6 +1430,13 @@ export default {
  "Great start to your week!": "Bra start på veckan!",
  "Count a row today to keep your week going": "Räkna ett varv i dag för att hålla igång veckan",
  "Count a row today to start your week": "Räkna ett varv i dag för att starta veckan",
+ "About {n} min": "Cirka {n} min",
+ "About {n} h": "Cirka {n} h",
+ "About {n} of yarn": "Cirka {n} garn",
+ "Pick a yarn weight to see the size and yarn you need.": "Välj garntjocklek för att se storlek och garnåtgång.",
+ "Same pattern, thicker yarn: your piece comes out bigger.": "Samma mönster, tjockare garn: arbetet blir större.",
+ "Same pattern, thinner yarn: your piece comes out smaller.": "Samma mönster, tunnare garn: arbetet blir mindre.",
+ "This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.": "Mönstret är anpassat till en storlek. Med annat garn justerar du maskantalet med mönsterskalningen.",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

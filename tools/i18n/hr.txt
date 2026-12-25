@@ -1430,3 +1430,10 @@ Danas si već plela. Nastavi tako cijeli tjedan!
 Odličan početak tjedna!
 Izbroji danas red da nastaviš tjedan
 Izbroji danas red da započneš tjedan
+Oko {n} min
+Oko {n} h
+Oko {n} pređe
+Odaberi debljinu pređe da vidiš veličinu i potrebnu pređu.
+Isti uzorak, deblja pređa: rad će biti veći.
+Isti uzorak, tanja pređa: rad će biti manji.
+Ovaj uzorak je za određenu veličinu. S drugom pređom prilagodi broj očica promjenom veličine uzorka.

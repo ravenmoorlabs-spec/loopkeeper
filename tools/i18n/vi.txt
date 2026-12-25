@@ -1430,3 +1430,10 @@ Hôm nay bạn đã đan móc. Giữ vững cả tuần nhé!
 Khởi đầu tuần thật tuyệt!
 Đếm một hàng hôm nay để giữ nhịp tuần
 Đếm một hàng hôm nay để bắt đầu tuần mới
+Khoảng {n} phút
+Khoảng {n} giờ
+Khoảng {n} len
+Chọn độ dày len để xem kích thước và lượng len cần.
+Cùng mẫu, len dày hơn: sản phẩm sẽ to hơn.
+Cùng mẫu, len mảnh hơn: sản phẩm sẽ nhỏ hơn.
+Mẫu này theo kích cỡ cố định. Với len khác, hãy chỉnh số mũi bằng công cụ đổi cỡ mẫu.
