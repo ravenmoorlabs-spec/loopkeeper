@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Gehaakte kersen",
  "Hats and cowls": "Mutsen en colletjes",
  "Fits a {a} cm head": "Voor een hoofd van {a} cm",
+ "Start from a ready pattern": "Begin met een kant-en-klaar patroon",
+ "100 patterns with stitch counts for your yarn": "100 patronen met steken berekend voor jouw garen",
+ "Browse 100 patterns": "Bekijk 100 patronen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

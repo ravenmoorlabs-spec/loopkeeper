@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Πλεκτά κεράσια",
  "Hats and cowls": "Σκούφοι και περιλαίμια",
  "Fits a {a} cm head": "Για περίμετρο κεφαλιού {a} εκ.",
+ "Start from a ready pattern": "Ξεκινήστε από έτοιμο σχέδιο",
+ "100 patterns with stitch counts for your yarn": "100 σχέδια με θηλιές υπολογισμένες για το νήμα σας",
+ "Browse 100 patterns": "Δείτε 100 σχέδια",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

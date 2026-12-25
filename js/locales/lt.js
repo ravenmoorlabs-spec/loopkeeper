@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Nertos vyšnios",
  "Hats and cowls": "Kepurės ir žiediniai šalikai",
  "Fits a {a} cm head": "Galvos apimčiai {a} cm",
+ "Start from a ready pattern": "Pradėkite nuo paruošto rašto",
+ "100 patterns with stitch counts for your yarn": "100 raštų su akių skaičiumi jūsų siūlams",
+ "Browse 100 patterns": "Peržiūrėti 100 raštų",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

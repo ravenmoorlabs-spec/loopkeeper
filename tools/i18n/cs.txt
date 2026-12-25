@@ -1603,3 +1603,6 @@ Háčkovaná dýně
 Háčkované třešně
 Čepice a nákrčníky
 Na obvod hlavy {a} cm
+Začít hotovým návodem
+100 návodů s počtem ok pro vaši přízi
+Prohlédnout 100 návodů

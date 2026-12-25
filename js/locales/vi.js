@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Anh đào móc len",
  "Hats and cowls": "Mũ và khăn ống",
  "Fits a {a} cm head": "Vừa vòng đầu {a} cm",
+ "Start from a ready pattern": "Bắt đầu từ một chart có sẵn",
+ "100 patterns with stitch counts for your yarn": "100 chart có số mũi tính theo sợi của bạn",
+ "Browse 100 patterns": "Xem 100 chart",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

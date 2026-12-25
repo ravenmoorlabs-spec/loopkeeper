@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Virkade körsbär",
  "Hats and cowls": "Mössor och tubhalsdukar",
  "Fits a {a} cm head": "Passar ett huvudomfång på {a} cm",
+ "Start from a ready pattern": "Börja med ett färdigt mönster",
+ "100 patterns with stitch counts for your yarn": "100 mönster med maskantal för ditt garn",
+ "Browse 100 patterns": "Bläddra bland 100 mönster",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

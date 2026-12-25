@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Cireșe croșetate",
  "Hats and cowls": "Căciuli și gulere",
  "Fits a {a} cm head": "Pentru un cap de {a} cm",
+ "Start from a ready pattern": "Pornește de la un model gata făcut",
+ "100 patterns with stitch counts for your yarn": "100 de modele cu ochiurile calculate pentru firul tău",
+ "Browse 100 patterns": "Vezi 100 de modele",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

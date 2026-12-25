@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Heegeldatud kirsid",
  "Hats and cowls": "Mütsid ja tuubsallid",
  "Fits a {a} cm head": "Peaümbermõõdule {a} cm",
+ "Start from a ready pattern": "Alusta valmis mustriga",
+ "100 patterns with stitch counts for your yarn": "100 mustrit, silmuste arv sinu lõngale",
+ "Browse 100 patterns": "Vaata 100 mustrit",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

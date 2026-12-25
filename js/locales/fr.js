@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Cerises au crochet",
  "Hats and cowls": "Bonnets et snoods",
  "Fits a {a} cm head": "Pour un tour de tête de {a} cm",
+ "Start from a ready pattern": "Partir d'un modèle prêt",
+ "100 patterns with stitch counts for your yarn": "100 modèles avec les mailles calculées pour votre fil",
+ "Browse 100 patterns": "Voir 100 modèles",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Wisienki na szydełku",
  "Hats and cowls": "Czapki i kominy",
  "Fits a {a} cm head": "Na głowę o obwodzie {a} cm",
+ "Start from a ready pattern": "Zacznij od gotowego wzoru",
+ "100 patterns with stitch counts for your yarn": "100 wzorów z oczkami policzonymi dla Twojej włóczki",
+ "Browse 100 patterns": "Przeglądaj 100 wzorów",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

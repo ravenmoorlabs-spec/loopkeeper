@@ -1603,3 +1603,6 @@ Virkattu kurpitsa
 Virkatut kirsikat
 Pipot ja tuubihuivit
 Sopii {a} cm:n päänympärykselle
+Aloita valmiista ohjeesta
+100 ohjetta, silmukkamäärät lasketaan langallesi
+Selaa 100 ohjetta

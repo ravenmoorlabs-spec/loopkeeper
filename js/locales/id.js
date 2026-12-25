@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Ceri crochet",
  "Hats and cowls": "Topi dan syal tabung",
  "Fits a {a} cm head": "Untuk lingkar kepala {a} cm",
+ "Start from a ready pattern": "Mulai dari pola siap pakai",
+ "100 patterns with stitch counts for your yarn": "100 pola dengan jumlah setik untuk benangmu",
+ "Browse 100 patterns": "Lihat 100 pola",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -109,12 +109,28 @@ const ALL = () => [
   ...SHAPES.map(t => ({ id: t.id, kind: 'made', craft: 'crochet', level: t.level, free: !!t.free, title: td(t.title), t, shape: true })),
   ...GRANNIES.map(g => ({ id: g.id, kind: 'granny', craft: 'crochet', level: g.level, free: g.free, title: grannyTitle(g), g })),
 ];
+// Benzer görünenler yan yana gelmesin: her adımda son seçilenlerden farklı türde olan ilk kalıbı al
+const looks = it => it.kind === 'granny' ? [it.g.name, it.g.palName] : it.shape ? [it.t.parts.length > 1 ? 'combo' : it.t.parts[0][1], it.t.hue]
+  : it.round ? [it.t.kind, it.t.hue] : it.kind === 'made' ? [it.t.st, it.t.hue] : [it.craft, it.id];
+function spread(list) {
+  const rest = [...list], out = [];
+  while (rest.length) {
+    const prev = out.slice(-2).map(looks), ok = i => { const k = looks(rest[i]); return prev.every(p => p[0] !== k[0] && p[1] !== k[1]); };
+    let i = rest.findIndex((_, j) => ok(j));
+    if (i < 0) i = rest.findIndex(x => !out.length || looks(out[out.length - 1])[0] !== looks(x)[0]);
+    out.push(rest.splice(Math.max(0, i), 1)[0]);
+  }
+  return out;
+}
 const thumb = it => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)}</span>`
   : it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
 const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
   <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
 
+let libFrom = '#/tools', prevHash = '', curHash = location.hash;
+addEventListener('hashchange', () => { prevHash = curHash; curHash = location.hash; });
 export function renderLibrary(root, id) {
+  if (!id && /^#\/(projects|new|home|tools)?$/.test(prevHash || '')) libFrom = prevHash || '#/home';
   if (id) {
     const g = GRANNIES.find(x => x.id === id); if (g) return renderGranny(root, g);
     const t = TEXTURES.find(x => x.id === id), sh = SHAPES.find(x => x.id === id), rd = ROUNDS.find(x => x.id === id);
@@ -125,7 +141,7 @@ export function renderLibrary(root, id) {
   const chip = (k, v, l) => `<button class="lib-chip${f[k] === v ? ' on' : ''}" data-k="${k}" data-v="${v}">${l}</button>`;
   root.innerHTML = `
   <div class="page">
-    <header class="page-head"><a class="icon-btn" href="#/tools" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">Patterns</h1></header>
+    <header class="page-head"><a class="icon-btn" href="${libFrom}" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">Patterns</h1></header>
     <label class="lib-search">${icon('search')}<input id="lq" type="search" placeholder="Search patterns" value="${esc(f.q)}"></label>
     <div class="lib-chips">${chip('craft', '', 'All')}${chip('craft', 'knit', 'Knitting')}${chip('craft', 'crochet', 'Crochet')}<span class="lib-sep"></span>${chip('level', 'Beginner', 'Beginner')}${chip('level', 'Easy', 'Easy')}${chip('level', 'Intermediate', 'Intermediate')}<span class="lib-sep"></span>${chip('access', 'free', 'Free')}${chip('access', 'pro', 'Pro')}</div>
     <div id="libList"></div>
@@ -136,7 +152,7 @@ export function renderLibrary(root, id) {
       && (!f.access || (f.access === 'free') === it.free) && (!q || (it.title + ' ' + td(it.level) + ' ' + td(it.craft === 'knit' ? 'Knitting' : 'Crochet')).toLocaleLowerCase().includes(q)));
     const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
     const basics = items.filter(i => i.kind === 'made' && !i.shape && !i.round), shapes = items.filter(i => i.kind === 'made' && i.shape), rounds = items.filter(i => i.kind === 'made' && i.round);
-    const sec = (h, list, cls = '') => list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : '';
+    const sec = (h, list0, cls = '') => { const list = spread(list0); return list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : ''; };
     $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
       ${sec('Projects', photos)}${sec('Hats and cowls', rounds)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
   };

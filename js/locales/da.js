@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Hæklede kirsebær",
  "Hats and cowls": "Huer og halsedisser",
  "Fits a {a} cm head": "Passer til et hovedmål på {a} cm",
+ "Start from a ready pattern": "Start med en færdig opskrift",
+ "100 patterns with stitch counts for your yarn": "100 opskrifter med maskeantal til dit garn",
+ "Browse 100 patterns": "Se 100 opskrifter",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

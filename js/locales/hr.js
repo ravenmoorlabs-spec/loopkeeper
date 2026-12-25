@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Kukičane trešnje",
  "Hats and cowls": "Kape i šalovi-tuneli",
  "Fits a {a} cm head": "Za opseg glave {a} cm",
+ "Start from a ready pattern": "Počnite od gotovog uzorka",
+ "100 patterns with stitch counts for your yarn": "100 uzoraka s brojem očica za vašu pređu",
+ "Browse 100 patterns": "Pregledajte 100 uzoraka",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

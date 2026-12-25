@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Háčkované čerešne",
  "Hats and cowls": "Čiapky a nákrčníky",
  "Fits a {a} cm head": "Na obvod hlavy {a} cm",
+ "Start from a ready pattern": "Začať hotovým návodom",
+ "100 patterns with stitch counts for your yarn": "100 návodov s počtom očiek pre vašu priadzu",
+ "Browse 100 patterns": "Prezrieť 100 návodov",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

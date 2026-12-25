@@ -1603,3 +1603,6 @@ Quả bí móc len
 Anh đào móc len
 Mũ và khăn ống
 Vừa vòng đầu {a} cm
+Bắt đầu từ một chart có sẵn
+100 chart có số mũi tính theo sợi của bạn
+Xem 100 chart

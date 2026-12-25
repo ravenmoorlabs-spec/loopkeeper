@@ -20,6 +20,7 @@ export async function renderForm(root, id) {
       <button class="btn btn-primary" id="save" style="min-height:44px">Save</button>
     </header>
 
+    ${editing ? '' : `<a class="lib-link lib-link-new" href="#/library">${icon('book')}<span class="grow"><b>Start from a ready pattern</b><br><span class="tiny">100 patterns with stitch counts for your yarn</span></span>${icon('chev')}</a>`}
     <form id="f" class="stack" novalidate>
       <div class="cover-pick">
         <div class="cover-prev" id="coverPrev">${coverArt(p.name || 'New', p.craft)}</div>

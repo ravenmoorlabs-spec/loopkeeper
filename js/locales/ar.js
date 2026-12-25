@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "كرز كروشيه",
  "Hats and cowls": "قبعات ولفحات",
  "Fits a {a} cm head": "لمحيط رأس {a} سم",
+ "Start from a ready pattern": "ابدأ بنمط جاهز",
+ "100 patterns with stitch counts for your yarn": "100 نمط بعدد غرز محسوب لخيطك",
+ "Browse 100 patterns": "تصفح 100 نمط",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

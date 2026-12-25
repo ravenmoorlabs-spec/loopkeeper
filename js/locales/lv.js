@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Tamborēti ķirši",
  "Hats and cowls": "Cepures un cilpveida šalles",
  "Fits a {a} cm head": "Galvas apkārtmēram {a} cm",
+ "Start from a ready pattern": "Sāciet ar gatavu rakstu",
+ "100 patterns with stitch counts for your yarn": "100 raksti ar valdziņu skaitu jūsu dzijai",
+ "Browse 100 patterns": "Apskatīt 100 rakstus",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

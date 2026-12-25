@@ -1603,3 +1603,6 @@ Tığ işi balkabağı
 Tığ işi kirazlar
 Bere ve boyunluklar
 {a} cm baş çevresine uyar
+Hazır bir kalıpla başla
+İpliğine göre ilmek sayısı hesaplanan 100 kalıp
+100 kalıba göz at

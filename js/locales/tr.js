@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Tığ işi kirazlar",
  "Hats and cowls": "Bere ve boyunluklar",
  "Fits a {a} cm head": "{a} cm baş çevresine uyar",
+ "Start from a ready pattern": "Hazır bir kalıpla başla",
+ "100 patterns with stitch counts for your yarn": "İpliğine göre ilmek sayısı hesaplanan 100 kalıp",
+ "Browse 100 patterns": "100 kalıba göz at",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

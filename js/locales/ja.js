@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "さくらんぼのあみぐるみ",
  "Hats and cowls": "帽子とスヌード",
  "Fits a {a} cm head": "頭囲{a} cm用",
+ "Start from a ready pattern": "完成した編み図から始める",
+ "100 patterns with stitch counts for your yarn": "糸に合わせて目数を計算する100の編み図",
+ "Browse 100 patterns": "100の編み図を見る",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

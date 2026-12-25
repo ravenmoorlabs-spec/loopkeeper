@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Вишенки крючком",
  "Hats and cowls": "Шапки и снуды",
  "Fits a {a} cm head": "На обхват головы {a} см",
+ "Start from a ready pattern": "Начать с готовой схемы",
+ "100 patterns with stitch counts for your yarn": "100 схем с расчётом петель под вашу пряжу",
+ "Browse 100 patterns": "Смотреть 100 схем",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

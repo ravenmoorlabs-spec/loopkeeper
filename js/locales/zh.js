@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "钩针樱桃",
  "Hats and cowls": "帽子和围脖",
  "Fits a {a} cm head": "适合头围{a}厘米",
+ "Start from a ready pattern": "从现成的图解开始",
+ "100 patterns with stitch counts for your yarn": "100份图解，针数按你的线计算",
+ "Browse 100 patterns": "浏览100份图解",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Virkatut kirsikat",
  "Hats and cowls": "Pipot ja tuubihuivit",
  "Fits a {a} cm head": "Sopii {a} cm:n päänympärykselle",
+ "Start from a ready pattern": "Aloita valmiista ohjeesta",
+ "100 patterns with stitch counts for your yarn": "100 ohjetta, silmukkamäärät lasketaan langallesi",
+ "Browse 100 patterns": "Selaa 100 ohjetta",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

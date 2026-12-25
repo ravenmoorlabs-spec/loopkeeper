@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Horgolt cseresznye",
  "Hats and cowls": "Sapkák és csősálak",
  "Fits a {a} cm head": "{a} cm-es fejkörfogatra",
+ "Start from a ready pattern": "Kezdd egy kész mintával",
+ "100 patterns with stitch counts for your yarn": "100 minta a fonaladhoz számolt szemszámmal",
+ "Browse 100 patterns": "100 minta böngészése",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

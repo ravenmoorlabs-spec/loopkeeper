@@ -1603,3 +1603,6 @@ Heklet gresskar
 Heklede kirsebær
 Luer og tubeskjerf
 Passer et hodemål på {a} cm
+Start med en ferdig oppskrift
+100 oppskrifter med maskeantall for garnet ditt
+Se 100 oppskrifter

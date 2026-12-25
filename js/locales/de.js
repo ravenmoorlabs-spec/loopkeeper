@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Gehäkelte Kirschen",
  "Hats and cowls": "Mützen und Loops",
  "Fits a {a} cm head": "Für {a} cm Kopfumfang",
+ "Start from a ready pattern": "Mit einer fertigen Anleitung starten",
+ "100 patterns with stitch counts for your yarn": "100 Anleitungen, Maschenzahl passend zu deinem Garn",
+ "Browse 100 patterns": "100 Anleitungen ansehen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

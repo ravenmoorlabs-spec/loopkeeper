@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "코바늘 체리",
  "Hats and cowls": "모자와 스누드",
  "Fits a {a} cm head": "머리둘레 {a} cm용",
+ "Start from a ready pattern": "준비된 도안으로 시작하기",
+ "100 patterns with stitch counts for your yarn": "실에 맞춰 코 수를 계산하는 도안 100개",
+ "Browse 100 patterns": "도안 100개 보기",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

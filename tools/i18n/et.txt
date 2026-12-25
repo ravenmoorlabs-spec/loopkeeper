@@ -1603,3 +1603,6 @@ Heegeldatud kõrvits
 Heegeldatud kirsid
 Mütsid ja tuubsallid
 Peaümbermõõdule {a} cm
+Alusta valmis mustriga
+100 mustrit, silmuste arv sinu lõngale
+Vaata 100 mustrit

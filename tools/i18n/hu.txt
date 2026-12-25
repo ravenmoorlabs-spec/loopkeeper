@@ -1603,3 +1603,6 @@ Horgolt tök
 Horgolt cseresznye
 Sapkák és csősálak
 {a} cm-es fejkörfogatra
+Kezdd egy kész mintával
+100 minta a fonaladhoz számolt szemszámmal
+100 minta böngészése

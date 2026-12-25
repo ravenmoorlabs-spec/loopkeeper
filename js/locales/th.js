@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "เชอร์รี่ถักโครเชต์",
  "Hats and cowls": "หมวกและผ้าพันคอวง",
  "Fits a {a} cm head": "สำหรับรอบศีรษะ {a} ซม.",
+ "Start from a ready pattern": "เริ่มจากแพทเทิร์นสำเร็จรูป",
+ "100 patterns with stitch counts for your yarn": "100 แพทเทิร์นที่คำนวณจำนวนห่วงตามไหมของคุณ",
+ "Browse 100 patterns": "ดูแพทเทิร์นทั้ง 100 แบบ",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

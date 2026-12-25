@@ -25,6 +25,7 @@ export async function renderList(root) {
   <div class="page">
     <header class="page-head">
       <div class="grow"><h1>Projects${mascot()}</h1>${projects.length ? `<p class="sub">${projects.length} project${projects.length === 1 ? '' : 's'}${active ? ` · ${active} in progress` : ''}</p>` : ''}</div>
+      <a class="icon-btn" href="#/library" aria-label="Patterns">${icon('book')}</a>
       ${projects.length ? `<button class="icon-btn" id="viewBtn" aria-label="Switch layout"></button>
       <button class="icon-btn" id="sortBtn" aria-label="Sort projects">${icon('sort')}</button>` : ''}
     </header>
@@ -123,5 +124,6 @@ function emptyState() {
     <h2>Start your first project</h2>
     <p>Track rows, time, photos and notes for everything on your hook or needles.</p>
     <a class="btn btn-primary" href="#/new">${icon('plus')}New project</a>
+    <a class="btn btn-ghost" href="#/library">${icon('book')}Browse 100 patterns</a>
   </div>`;
 }

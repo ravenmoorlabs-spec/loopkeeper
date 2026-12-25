@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Ciliegie all'uncinetto",
  "Hats and cowls": "Berretti e scaldacollo",
  "Fits a {a} cm head": "Per una testa di {a} cm",
+ "Start from a ready pattern": "Parti da uno schema pronto",
+ "100 patterns with stitch counts for your yarn": "100 schemi con le maglie calcolate per il tuo filato",
+ "Browse 100 patterns": "Sfoglia 100 schemi",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

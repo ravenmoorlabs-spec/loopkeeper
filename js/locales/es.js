@@ -1603,6 +1603,9 @@ export default {
  "Crochet cherries": "Cerezas de ganchillo",
  "Hats and cowls": "Gorros y cuellos",
  "Fits a {a} cm head": "Para una cabeza de {a} cm",
+ "Start from a ready pattern": "Empieza con un patrón listo",
+ "100 patterns with stitch counts for your yarn": "100 patrones con los puntos calculados para tu hilo",
+ "Browse 100 patterns": "Ver 100 patrones",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
