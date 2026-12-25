@@ -1250,3 +1250,6 @@ body.no-nav #app { padding-bottom: calc(24px + var(--safe-b)); }
   background: radial-gradient(120% 90% at 28% 18%, rgba(255,255,255,.28), transparent 55%), linear-gradient(to bottom, transparent 55%, rgba(0,0,0,.14)); }
 .lib-made svg { filter: saturate(.9); }
 .lib-svg.lib-made { aspect-ratio: 4 / 3; padding: 0; } .lib-svg.lib-made svg { width: 100%; height: 100%; }
+/* Uzun kalıp listesi hızlı açılsın: ekran dışındaki kartları tarayıcı sonra çizer */
+.lib-grid .lib-card { content-visibility: auto; contain-intrinsic-size: auto 230px; }
+.lib-grid3 .lib-card { contain-intrinsic-size: auto 170px; }

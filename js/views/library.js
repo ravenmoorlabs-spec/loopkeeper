@@ -167,6 +167,8 @@ const card = (it, pos) => `<a class="lib-card" href="#/library/${it.id}">${thumb
 
 let libFrom = '#/tools', prevHash = '', curHash = location.hash;
 addEventListener('hashchange', () => { prevHash = curHash; curHash = location.hash; });
+let drawJob = 0, backTo = 0;
+addEventListener('click', e => { if (e.target.closest?.('#libList .lib-card')) backTo = scrollY; }, true);
 export function renderLibrary(root, id) {
   if (!id && /^#\/(projects|new|home|tools)?$/.test(prevHash || '')) libFrom = prevHash || '#/home';
   if (id) {
@@ -191,8 +193,17 @@ export function renderLibrary(root, id) {
     const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
     const basics = items.filter(i => i.kind === 'made' && !i.shape && !i.round), shapes = items.filter(i => i.kind === 'made' && i.shape), rounds = items.filter(i => i.kind === 'made' && i.round);
     const sec = (h, list0, cls = '') => { const list = interleave(list0, cls.includes('grid3') ? 3 : 2); return list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : ''; };
-    $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
-      ${sec('Projects', photos)}${sec('Hats and cowls', rounds)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
+    const list = $('#libList', root), job = ++drawJob;
+    if (!items.length) { list.innerHTML = `<p class="muted lib-none">No patterns match. Try another filter.</p>`; return; }
+    // İlk ekranı hemen göster, aşağıdaki bölümleri bir sonraki karede ekle (dokunur dokunmaz açılsın)
+    list.innerHTML = sec('Projects', photos) + sec('Hats and cowls', rounds);
+    requestAnimationFrame(() => setTimeout(() => {
+      if (job !== drawJob || !list.isConnected) return;
+      list.insertAdjacentHTML('beforeend', sec('Everyday basics', basics) + sec('Amigurumi and circles', shapes, ' lib-grid3') + sec('Granny squares', grans, ' lib-grid3'));
+      // Bir kalıptan geri dönünce listede kalınan yere dön
+      if (backTo && /^#\/library\/./.test(prevHash)) window.scrollTo(0, backTo);
+      backTo = 0;
+    }, 0));
   };
   draw();
   // Önceki sayfadaki dokunuş yeni açılan listeye geçmesin (ilk 450 ms'deki tıklamaları yut)
