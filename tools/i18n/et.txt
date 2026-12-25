@@ -1559,3 +1559,47 @@ Väike karu
 Igapäevased põhimustrid
 Amigurumid ja ringid
 Silmuste arv arvutatakse valitud lõngale, nii et suurus jääb samaks.
+Vars
+Tiivad (tee 2)
+Saba
+Kärss
+Kombitsad (tee 8)
+Kaktus
+Pott
+Kirsid (tee 2)
+Varred (tee 2)
+Õmble vars peale.
+Heegelda 20 ahelsilmusest kett ja õmble mõlemad otsad peale riputusaasaks.
+Tikanda musta lõngaga täpid ja joon mööda selga.
+Õmble tiivad keha külgedele.
+Tikanda oranži lõngaga väike nokk.
+Õmble kõrvad peale ja saba taha.
+Õmble kärss ette ja kõrvad peale.
+Topi kombitsad kergelt ja õmble need ringiratast pea alaserva külge.
+Topi pott täis ja õmble siis kaktus sinna sisse.
+Kasuta kõrvade, käte ja jalgade jaoks musta lõnga.
+Mähi lõnga paar korda ümber kõrvitsa ülevalt alla, et tekiksid sooned.
+Õmble igale kirsile vars ja ühenda varred ülevalt.
+Käterätik pärlkoes
+Beebimüts
+Lastemüts
+Lõdvem müts
+Paks müts
+Pööratava äärega müts
+Kaelasoojendaja
+Pikk tuubsall
+Laste tuubsall
+Heegeldatud õun
+Jõulukuul
+Väike lepatriinu
+Väike tibu
+Väike pingviin
+Väike hiir
+Väike põrsas
+Väike kaheksajalg
+Kaktus potis
+Väike panda
+Heegeldatud kõrvits
+Heegeldatud kirsid
+Mütsid ja tuubsallid
+Peaümbermõõdule {a} cm

@@ -1559,3 +1559,47 @@ Liten björn
 Vardagsbasics
 Amigurumi och cirklar
 Maskantalet räknas ut för garnet du väljer, så storleken blir densamma.
+Skaft
+Vingar (gör 2)
+Svans
+Tryne
+Armar (gör 8)
+Kaktus
+Kruka
+Körsbär (gör 2)
+Skaft (gör 2)
+Sy fast skaftet överst.
+Virka en lmrad på 20 m och sy fast båda ändarna överst som upphängning.
+Brodera prickar och en linje längs ryggen med svart garn.
+Sy fast vingarna på sidorna av kroppen.
+Brodera en liten näbb med orange garn.
+Sy fast öronen överst och svansen baktill.
+Sy fast trynet framtill och öronen överst.
+Stoppa armarna lätt och sy fast dem runt huvudets underkant.
+Stoppa krukan och sy sedan fast kaktusen i den.
+Använd svart garn till öron, armar och ben.
+Linda garn runt pumpan uppifrån och ned några gånger så att det blir klyftor.
+Sy fast ett skaft på varje körsbär och sy ihop skaften upptill.
+Handduk i mosstickning
+Babymössa
+Barnmössa
+Slouchmössa
+Tjock mössa
+Mössa med uppvik
+Halsvärmare
+Lång tubhalsduk
+Barntub
+Virkat äpple
+Julkula
+Liten nyckelpiga
+Liten kyckling
+Liten pingvin
+Liten mus
+Liten gris
+Liten bläckfisk
+Kaktus i kruka
+Liten panda
+Virkad pumpa
+Virkade körsbär
+Mössor och tubhalsdukar
+Passar ett huvudomfång på {a} cm

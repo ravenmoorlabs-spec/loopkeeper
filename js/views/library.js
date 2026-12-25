@@ -1,4 +1,4 @@
-// Ücretsiz kalıp kütüphanesi: Loopkeeper'a ait, yeni başlayanlar için 8 kolay kalıp. Tek dokunuşla projeye dönüşür.
+// Kalıp kütüphanesi: 100 kalıp (8 fotoğraflı, 92 kodla üretilen ve doğrulanan). Tek dokunuşla projeye dönüşür.
 import { icon } from '../icons.js';
 import { esc, $, $$, toast } from '../ui.js';
 import { td, fmtNum } from '../i18n.js';
@@ -11,7 +11,7 @@ import { prefs } from '../db.js';
 import { splitSteps } from './steps.js';
 import { translateLine } from '../patternTr.js';
 import { makeRounds } from '../rounds.js';
-import { TEXTURES, SHAPES, buildTexture, buildShape, drawTexture, drawShape } from '../made.js';
+import { TEXTURES, SHAPES, ROUNDS, buildTexture, buildShape, buildRound, drawTexture, drawShape, drawRound } from '../made.js';
 import { weightLabel, WEIGHTS, fmtLen, PRESET_COLORS } from '../yarn.js';
 
 export const PATTERNS = [
@@ -105,10 +105,11 @@ const nearW = k => { const i = WEIGHTS.findIndex(w => w[0] === k), a = Math.max(
 const ALL = () => [
   ...PATTERNS.map(p => ({ id: p.id, kind: 'photo', craft: p.craft, level: p.level, free: true, title: td(p.title), img: p.img })),
   ...TEXTURES.map(t => ({ id: t.id, kind: 'made', craft: buildTexture(t).craft, level: t.level, free: !!t.free, title: td(t.title), t })),
+  ...ROUNDS.map(t => ({ id: t.id, kind: 'made', craft: 'knit', level: t.level, free: !!t.free, title: td(t.title), t, round: true })),
   ...SHAPES.map(t => ({ id: t.id, kind: 'made', craft: 'crochet', level: t.level, free: !!t.free, title: td(t.title), t, shape: true })),
   ...GRANNIES.map(g => ({ id: g.id, kind: 'granny', craft: 'crochet', level: g.level, free: g.free, title: grannyTitle(g), g })),
 ];
-const thumb = it => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : drawTexture(it.t)}</span>`
+const thumb = it => it.kind === 'made' ? `<span class="lib-img lib-svg lib-made">${it.shape ? drawShape(it.t) : it.round ? drawRound(it.t) : drawTexture(it.t)}</span>`
   : it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
 const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
   <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
@@ -116,8 +117,8 @@ const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${
 export function renderLibrary(root, id) {
   if (id) {
     const g = GRANNIES.find(x => x.id === id); if (g) return renderGranny(root, g);
-    const t = TEXTURES.find(x => x.id === id), sh = SHAPES.find(x => x.id === id);
-    if (t || sh) return renderMade(root, t || sh, !!sh);
+    const t = TEXTURES.find(x => x.id === id), sh = SHAPES.find(x => x.id === id), rd = ROUNDS.find(x => x.id === id);
+    if (t || sh || rd) return renderMade(root, t || sh || rd, sh ? 'shape' : rd ? 'round' : 'tex');
     return renderOne(root, PATTERNS.find(p => p.id === id));
   }
   const f = prefs.get('lib-filter', { craft: '', level: '', access: '', q: '' });
@@ -134,10 +135,10 @@ export function renderLibrary(root, id) {
     const items = ALL().filter(it => (!f.craft || it.craft === f.craft) && (!f.level || it.level === f.level)
       && (!f.access || (f.access === 'free') === it.free) && (!q || (it.title + ' ' + td(it.level) + ' ' + td(it.craft === 'knit' ? 'Knitting' : 'Crochet')).toLocaleLowerCase().includes(q)));
     const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
-    const basics = items.filter(i => i.kind === 'made' && !i.shape), shapes = items.filter(i => i.kind === 'made' && i.shape);
+    const basics = items.filter(i => i.kind === 'made' && !i.shape && !i.round), shapes = items.filter(i => i.kind === 'made' && i.shape), rounds = items.filter(i => i.kind === 'made' && i.round);
     const sec = (h, list, cls = '') => list.length ? `<div class="sec-head"><h2>${h}</h2><span class="tiny">${list.length}</span></div><div class="lib-grid${cls}">${list.map(card).join('')}</div>` : '';
     $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
-      ${sec('Projects', photos)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
+      ${sec('Projects', photos)}${sec('Hats and cowls', rounds)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
   };
   draw();
   $('.lib-chips', root).onclick = e => {
@@ -204,15 +205,15 @@ function renderGranny(root, g) {
 }
 
 // Kodla üretilen kalıp: seçilen ipliğe göre ilmek sayıları yeniden hesaplanır, ölçü aynı kalır
-function renderMade(root, t, shape) {
-  const locked = !t.free && !isPro();
-  const def = shape ? 'worsted' : t.wt, build = w => shape ? buildShape(t, w) : buildTexture(t, w);
+function renderMade(root, t, type) {
+  const locked = !t.free && !isPro(), shape = type === 'shape';
+  const def = shape ? 'worsted' : t.wt, build = w => shape ? buildShape(t, w) : type === 'round' ? buildRound(t, w) : buildTexture(t, w);
   const opts = shape ? ['sport', 'dk', 'worsted', 'aran'] : nearW(def);
   let w = def, cur = build(w);
   root.innerHTML = `
   <div class="page lib-one">
     <header class="page-head"><a class="icon-btn" href="#/library" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">${esc(t.title)}</h1></header>
-    <div class="gr-art made-art">${shape ? drawShape(t, 260) : drawTexture(t, 260)}</div>
+    <div class="gr-art made-art">${shape ? drawShape(t, 260) : type === 'round' ? drawRound(t, 260) : drawTexture(t, 260)}</div>
     <div class="lib-facts2" id="facts"></div>
     <div class="seg lib-w" id="wsel">${opts.map(x => `<button data-w="${x}" class="${x === w ? 'on' : ''}">${weightLabel(x)}</button>`).join('')}</div>
     <p class="tiny lib-wnote">Stitch counts are worked out for the yarn you pick, so the size stays the same.</p>
@@ -223,7 +224,8 @@ function renderMade(root, t, shape) {
   </div>`;
   const tool = () => `${fmtNum(cur.tool)} mm ${cur.craft === 'knit' ? 'needles' : 'hook'}`;
   const draw = () => {
-    const sz = cur.cm[0] === cur.cm[1] && shape ? `${fmtNum(cur.cm[0])} cm` : `${fmtNum(cur.cm[0])} × ${fmtNum(cur.cm[1])} cm`;
+    const sz = cur.fit ? td('Fits a {a} cm head'.replace('{a}', fmtNum(cur.cm[0]))) : t.kind === 'cowl' ? td('About {a} cm around, {b} cm tall'.replace('{a}', fmtNum(cur.cm[0])).replace('{b}', fmtNum(cur.cm[1])))
+      : cur.cm[0] === cur.cm[1] && shape ? `${fmtNum(cur.cm[0])} cm` : `${fmtNum(cur.cm[0])} × ${fmtNum(cur.cm[1])} cm`;
     $('#facts', root).innerHTML = `
       <span>${dots(t.level)}<b>${t.level}</b></span>
       <span>${icon('clock')}<b>${fmtMins(cur.mins)}</b></span>

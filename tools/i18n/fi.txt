@@ -1559,3 +1559,47 @@ Pieni nalle
 Arjen perusmallit
 Amigurumit ja ympyrät
 Silmukkamäärät lasketaan valitsemallesi langalle, joten koko pysyy samana.
+Varsi
+Siivet (tee 2)
+Häntä
+Kärsä
+Lonkerot (tee 8)
+Kaktus
+Ruukku
+Kirsikat (tee 2)
+Varret (tee 2)
+Ompele varsi päälle.
+Virkkaa 20 kjs:n ketju ja ompele molemmat päät ylös ripustuslenkiksi.
+Kirjo mustalla langalla pilkut ja viiva selkään.
+Ompele siivet vartalon sivuille.
+Kirjo oranssilla langalla pieni nokka.
+Ompele korvat ylös ja häntä taakse.
+Ompele kärsä eteen ja korvat ylös.
+Täytä lonkerot kevyesti ja ompele ne pään alareunaan ympäriinsä.
+Täytä ruukku ja ompele sitten kaktus sen sisään.
+Käytä mustaa lankaa korviin, käsiin ja jalkoihin.
+Kierrä lankaa kurpitsan ympäri ylhäältä alas muutaman kerran, niin syntyvät lohkot.
+Ompele jokaiseen kirsikkaan varsi ja yhdistä varret ylhäältä.
+Käsipyyhe helmineuleella
+Vauvan pipo
+Lasten pipo
+Väljä pipo
+Paksu pipo
+Käänteellinen pipo
+Kaulaliina-tuubi
+Pitkä tuubihuivi
+Lasten tuubihuivi
+Virkattu omena
+Joulupallo
+Pieni leppäkerttu
+Pieni tipu
+Pieni pingviini
+Pieni hiiri
+Pieni possu
+Pieni mustekala
+Kaktus ruukussa
+Pieni panda
+Virkattu kurpitsa
+Virkatut kirsikat
+Pipot ja tuubihuivit
+Sopii {a} cm:n päänympärykselle

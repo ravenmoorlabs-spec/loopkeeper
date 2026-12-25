@@ -102,5 +102,23 @@ for (const s of M.SHAPES) for (const wt of Object.keys(M.YW)) {
     }
   } catch (e) { fail(`${s.id}/${wt}`, e.message); }
 }
-console.log(`${n - bad}/${n} pattern checks passed (${g.GRANNIES.length} granny, ${M.TEXTURES.length} textures, ${M.SHAPES.length} shapes × ${Object.keys(M.YW).length} yarns)`);
+// ---- şapka ve boyunluk ----
+for (const h of M.ROUNDS) for (const wt of Object.keys(M.YW)) {
+  n++;
+  try {
+    const b = M.buildRound(h, wt), co = +b.lines[0].match(/^Cast on (\d+) sts/)[1];
+    if (co !== b.N || b.N % 4) throw new Error('cast on / rib multiple');
+    let cur = b.N;
+    for (const l of b.lines) {
+      let m;
+      if ((m = l.match(/^Crown rnd \d+: \*k(\d+), k2tog\* around \((\d+) sts\)/))) { const k = +m[1]; if (cur % (k + 2)) throw new Error(`${cur} not divisible by ${k + 2}`); cur = cur / (k + 2) * (k + 1); if (cur !== +m[2]) throw new Error(l); }
+      else if ((m = l.match(/^Crown rnd \d+: k2tog around \((\d+) sts\)/))) { if (cur % 2) throw new Error('odd before k2tog'); cur /= 2; if (cur !== +m[1]) throw new Error(l); }
+      else if ((m = l.match(/remaining (\d+) sts/))) { if (+m[1] !== cur) throw new Error('final count'); }
+    }
+    if (h.kind === 'hat' && cur >= b.N) throw new Error('no crown');
+    const nums = b.lines.map(l => [...l.matchAll(/\d+/g)].map(x => +x[0])).flat();
+    if (nums.some(x => !(x >= 0))) throw new Error('nan');
+  } catch (e) { fail(`${h.id}/${wt}`, e.message); }
+}
+console.log(`${n - bad}/${n} pattern checks passed (${g.GRANNIES.length} granny, ${M.TEXTURES.length} textures, ${M.SHAPES.length} shapes, ${M.ROUNDS.length} hats/cowls × ${Object.keys(M.YW).length} yarns)`);
 process.exit(bad ? 1 : 0);
