@@ -1426,3 +1426,7 @@ Ketuk Ya jika kamu mengirimnya ke Google Drive atau aplikasi lain.
 Ya
 Tidak
 Tidak dapat menyimpan cadangan ke ponsel ini
+Kamu sudah merajut hari ini. Lanjutkan minggu ini!
+Awal minggu yang hebat!
+Hitung satu baris hari ini agar minggumu berlanjut
+Hitung satu baris hari ini untuk memulai minggumu

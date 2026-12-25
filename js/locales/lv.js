@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Jā",
  "No": "Nē",
  "Could not save the backup to this phone": "Neizdevās saglabāt rezerves kopiju šajā tālrunī",
+ "You stitched today. Keep the week going!": "Šodien jau adīji. Turpini visu nedēļu!",
+ "Great start to your week!": "Lielisks nedēļas sākums!",
+ "Count a row today to keep your week going": "Saskaiti šodien rindu, lai turpinātu nedēļu",
+ "Count a row today to start your week": "Saskaiti šodien rindu, lai sāktu nedēļu",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

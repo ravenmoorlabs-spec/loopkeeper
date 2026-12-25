@@ -1426,3 +1426,7 @@ Touche Oui si tu l’as envoyée vers Google Drive ou une autre appli.
 Oui
 Non
 Impossible d’enregistrer la sauvegarde sur ce téléphone
+Tu as tricoté aujourd’hui. Continue ta semaine !
+Super début de semaine !
+Compte un rang aujourd’hui pour continuer ta semaine
+Compte un rang aujourd’hui pour lancer ta semaine

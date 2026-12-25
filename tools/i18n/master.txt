@@ -1426,3 +1426,7 @@ Tap Yes if you sent it to Google Drive or another app.
 Yes
 No
 Could not save the backup to this phone
+You stitched today. Keep the week going!
+Great start to your week!
+Count a row today to keep your week going
+Count a row today to start your week

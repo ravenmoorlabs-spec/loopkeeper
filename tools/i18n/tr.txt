@@ -1426,3 +1426,7 @@ Google Drive'a ya da başka bir uygulamaya gönderdiysen Evet'e dokun.
 Evet
 Hayır
 Yedek bu telefona kaydedilemedi
+Bugün ördün. Haftaya böyle devam!
+Haftaya harika bir başlangıç!
+Haftanı sürdürmek için bugün bir sıra say
+Haftanı başlatmak için bugün bir sıra say

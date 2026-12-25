@@ -1426,6 +1426,10 @@ export default {
  "Yes": "はい",
  "No": "いいえ",
  "Could not save the backup to this phone": "この端末にバックアップを保存できませんでした",
+ "You stitched today. Keep the week going!": "今日も編みました。この調子で1週間続けましょう！",
+ "Great start to your week!": "いい週のスタート！",
+ "Count a row today to keep your week going": "今日1段数えて、今週を続けましょう",
+ "Count a row today to start your week": "今日1段数えて、今週をスタートしましょう",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

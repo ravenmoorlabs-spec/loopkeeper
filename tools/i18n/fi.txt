@@ -1426,3 +1426,7 @@ Napauta Kyllä, jos lähetit sen Google Driveen tai muuhun sovellukseen.
 Kyllä
 Ei
 Varmuuskopiota ei voitu tallentaa tähän puhelimeen
+Neuloit tänään. Jatka samaan malliin koko viikko!
+Hieno alku viikolle!
+Laske tänään kerros, niin viikko jatkuu
+Laske tänään kerros ja aloita viikkosi

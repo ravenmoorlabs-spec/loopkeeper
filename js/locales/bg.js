@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Да",
  "No": "Не",
  "Could not save the backup to this phone": "Резервното копие не може да се запази на този телефон",
+ "You stitched today. Keep the week going!": "Днес вече плете. Продължавай така цялата седмица!",
+ "Great start to your week!": "Чудесно начало на седмицата!",
+ "Count a row today to keep your week going": "Отбележи ред днес, за да продължиш седмицата",
+ "Count a row today to start your week": "Отбележи ред днес, за да започнеш седмицата",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

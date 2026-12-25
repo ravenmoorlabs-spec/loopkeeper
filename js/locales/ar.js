@@ -1426,6 +1426,10 @@ export default {
  "Yes": "نعم",
  "No": "لا",
  "Could not save the backup to this phone": "تعذّر حفظ النسخة الاحتياطية على هذا الهاتف",
+ "You stitched today. Keep the week going!": "لقد حبكتِ اليوم. واصلي طوال الأسبوع!",
+ "Great start to your week!": "بداية رائعة لأسبوعك!",
+ "Count a row today to keep your week going": "احسبي صفًا اليوم لتواصلي أسبوعك",
+ "Count a row today to start your week": "احسبي صفًا اليوم لتبدئي أسبوعك",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

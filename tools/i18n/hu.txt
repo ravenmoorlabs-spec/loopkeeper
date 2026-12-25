@@ -1426,3 +1426,7 @@ Koppints az Igen gombra, ha elküldted a Google Drive-ra vagy más alkalmazásba
 Igen
 Nem
 Nem sikerült menteni a biztonsági mentést erre a telefonra
+Ma már kézimunkáztál. Így tovább a héten!
+Remek hétkezdés!
+Számolj ma egy sort, hogy folytasd a hetet
+Számolj ma egy sort, és kezdd el a hetet

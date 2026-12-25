@@ -1426,3 +1426,7 @@ Pieskaries Jā, ja to nosūtīji uz Google Drive vai citu lietotni.
 Jā
 Nē
 Neizdevās saglabāt rezerves kopiju šajā tālrunī
+Šodien jau adīji. Turpini visu nedēļu!
+Lielisks nedēļas sākums!
+Saskaiti šodien rindu, lai turpinātu nedēļu
+Saskaiti šodien rindu, lai sāktu nedēļu

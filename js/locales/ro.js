@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Da",
  "No": "Nu",
  "Could not save the backup to this phone": "Copia de rezervă nu a putut fi salvată pe acest telefon",
+ "You stitched today. Keep the week going!": "Ai lucrat azi. Ține-o tot așa toată săptămâna!",
+ "Great start to your week!": "Un început grozav de săptămână!",
+ "Count a row today to keep your week going": "Numără un rând azi ca să-ți continui săptămâna",
+ "Count a row today to start your week": "Numără un rând azi ca să-ți începi săptămâna",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1426,3 +1426,7 @@ Toca Sí si la enviaste a Google Drive u otra app.
 Sí
 No
 No se pudo guardar la copia en este teléfono
+Hoy has tejido. ¡Sigue así toda la semana!
+¡Gran comienzo de semana!
+Cuenta una vuelta hoy para seguir tu semana
+Cuenta una vuelta hoy para empezar tu semana

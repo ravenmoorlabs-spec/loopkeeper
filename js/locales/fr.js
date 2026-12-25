@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Oui",
  "No": "Non",
  "Could not save the backup to this phone": "Impossible d’enregistrer la sauvegarde sur ce téléphone",
+ "You stitched today. Keep the week going!": "Tu as tricoté aujourd’hui. Continue ta semaine !",
+ "Great start to your week!": "Super début de semaine !",
+ "Count a row today to keep your week going": "Compte un rang aujourd’hui pour continuer ta semaine",
+ "Count a row today to start your week": "Compte un rang aujourd’hui pour lancer ta semaine",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

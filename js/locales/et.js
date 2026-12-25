@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Jah",
  "No": "Ei",
  "Could not save the backup to this phone": "Varukoopiat ei õnnestunud sellesse telefoni salvestada",
+ "You stitched today. Keep the week going!": "Täna said juba kududa. Jätka kogu nädal!",
+ "Great start to your week!": "Suurepärane nädala algus!",
+ "Count a row today to keep your week going": "Loe täna üks rida, et nädal jätkuks",
+ "Count a row today to start your week": "Loe täna üks rida ja alusta oma nädalat",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

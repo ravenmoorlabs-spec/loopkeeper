@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Da",
  "No": "Ne",
  "Could not save the backup to this phone": "Sigurnosnu kopiju nije moguće spremiti na ovaj telefon",
+ "You stitched today. Keep the week going!": "Danas si već plela. Nastavi tako cijeli tjedan!",
+ "Great start to your week!": "Odličan početak tjedna!",
+ "Count a row today to keep your week going": "Izbroji danas red da nastaviš tjedan",
+ "Count a row today to start your week": "Izbroji danas red da započneš tjedan",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

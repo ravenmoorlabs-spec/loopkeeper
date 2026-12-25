@@ -1426,6 +1426,10 @@ export default {
  "Yes": "是",
  "No": "否",
  "Could not save the backup to this phone": "无法将备份保存到此手机",
+ "You stitched today. Keep the week going!": "今天已经编织了，本周继续保持！",
+ "Great start to your week!": "本周开局很棒！",
+ "Count a row today to keep your week going": "今天数一行，让这一周继续下去",
+ "Count a row today to start your week": "今天数一行，开启你的一周",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

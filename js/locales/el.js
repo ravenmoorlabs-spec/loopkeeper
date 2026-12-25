@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Ναι",
  "No": "Όχι",
  "Could not save the backup to this phone": "Δεν ήταν δυνατή η αποθήκευση του αντιγράφου σε αυτό το τηλέφωνο",
+ "You stitched today. Keep the week going!": "Έπλεξες σήμερα. Συνέχισε έτσι όλη την εβδομάδα!",
+ "Great start to your week!": "Υπέροχο ξεκίνημα εβδομάδας!",
+ "Count a row today to keep your week going": "Μέτρησε μια σειρά σήμερα για να συνεχίσεις την εβδομάδα",
+ "Count a row today to start your week": "Μέτρησε μια σειρά σήμερα για να ξεκινήσεις την εβδομάδα",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

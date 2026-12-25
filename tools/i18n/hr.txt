@@ -1426,3 +1426,7 @@ Dodirni Da ako si je poslao na Google disk ili u drugu aplikaciju.
 Da
 Ne
 Sigurnosnu kopiju nije moguće spremiti na ovaj telefon
+Danas si već plela. Nastavi tako cijeli tjedan!
+Odličan početak tjedna!
+Izbroji danas red da nastaviš tjedan
+Izbroji danas red da započneš tjedan

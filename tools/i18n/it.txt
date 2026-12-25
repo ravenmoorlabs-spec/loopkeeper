@@ -1426,3 +1426,7 @@ Tocca Sì se l’hai inviato a Google Drive o a un’altra app.
 Sì
 No
 Impossibile salvare il backup su questo telefono
+Oggi hai lavorato. Continua così questa settimana!
+Ottimo inizio di settimana!
+Conta un giro oggi per continuare la settimana
+Conta un giro oggi per iniziare la settimana

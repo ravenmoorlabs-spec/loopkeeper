@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Có",
  "No": "Không",
  "Could not save the backup to this phone": "Không lưu được bản sao lưu vào điện thoại này",
+ "You stitched today. Keep the week going!": "Hôm nay bạn đã đan móc. Giữ vững cả tuần nhé!",
+ "Great start to your week!": "Khởi đầu tuần thật tuyệt!",
+ "Count a row today to keep your week going": "Đếm một hàng hôm nay để giữ nhịp tuần",
+ "Count a row today to start your week": "Đếm một hàng hôm nay để bắt đầu tuần mới",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

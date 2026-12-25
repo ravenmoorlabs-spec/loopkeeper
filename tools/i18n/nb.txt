@@ -1426,3 +1426,7 @@ Trykk Ja hvis du sendte den til Google Disk eller en annen app.
 Ja
 Nei
 Kunne ikke lagre sikkerhetskopien på telefonen
+Du har strikket i dag. Fortsett sånn hele uka!
+Flott start på uka!
+Tell en omgang i dag for å holde uka i gang
+Tell en omgang i dag for å starte uka

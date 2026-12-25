@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Ya",
  "No": "Tidak",
  "Could not save the backup to this phone": "Tidak dapat menyimpan cadangan ke ponsel ini",
+ "You stitched today. Keep the week going!": "Kamu sudah merajut hari ini. Lanjutkan minggu ini!",
+ "Great start to your week!": "Awal minggu yang hebat!",
+ "Count a row today to keep your week going": "Hitung satu baris hari ini agar minggumu berlanjut",
+ "Count a row today to start your week": "Hitung satu baris hari ini untuk memulai minggumu",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

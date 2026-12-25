@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Ja",
  "No": "Nee",
  "Could not save the backup to this phone": "Kan de back-up niet op deze telefoon opslaan",
+ "You stitched today. Keep the week going!": "Je hebt vandaag gehaakt of gebreid. Ga zo door!",
+ "Great start to your week!": "Mooie start van je week!",
+ "Count a row today to keep your week going": "Tel vandaag een toer om je week vol te houden",
+ "Count a row today to start your week": "Tel vandaag een toer om je week te beginnen",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

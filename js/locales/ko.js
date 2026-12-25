@@ -1426,6 +1426,10 @@ export default {
  "Yes": "예",
  "No": "아니요",
  "Could not save the backup to this phone": "이 휴대폰에 백업을 저장할 수 없습니다",
+ "You stitched today. Keep the week going!": "오늘도 뜨개질했어요. 이번 주도 이대로!",
+ "Great start to your week!": "멋진 한 주의 시작이에요!",
+ "Count a row today to keep your week going": "오늘 한 단을 세고 이번 주를 이어가세요",
+ "Count a row today to start your week": "오늘 한 단을 세고 이번 주를 시작하세요",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

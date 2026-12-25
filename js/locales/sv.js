@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Ja",
  "No": "Nej",
  "Could not save the backup to this phone": "Det gick inte att spara säkerhetskopian på telefonen",
+ "You stitched today. Keep the week going!": "Du har stickat i dag. Fortsätt så hela veckan!",
+ "Great start to your week!": "Bra start på veckan!",
+ "Count a row today to keep your week going": "Räkna ett varv i dag för att hålla igång veckan",
+ "Count a row today to start your week": "Räkna ett varv i dag för att starta veckan",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

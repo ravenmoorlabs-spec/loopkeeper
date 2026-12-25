@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Taip",
  "No": "Ne",
  "Could not save the backup to this phone": "Nepavyko išsaugoti atsarginės kopijos šiame telefone",
+ "You stitched today. Keep the week going!": "Šiandien jau mezgėte. Tęskite visą savaitę!",
+ "Great start to your week!": "Puiki savaitės pradžia!",
+ "Count a row today to keep your week going": "Suskaičiuokite eilę šiandien ir tęskite savaitę",
+ "Count a row today to start your week": "Suskaičiuokite eilę šiandien ir pradėkite savaitę",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

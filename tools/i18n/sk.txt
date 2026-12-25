@@ -1426,3 +1426,7 @@ Uložili ste zálohu?
 Áno
 Nie
 Zálohu nemožno uložiť do tohto telefónu
+Dnes ste už plietli. Pokračujte celý týždeň!
+Skvelý začiatok týždňa!
+Započítajte dnes rad a pokračujte v týždni
+Započítajte dnes rad a začnite svoj týždeň

@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Evet",
  "No": "Hayır",
  "Could not save the backup to this phone": "Yedek bu telefona kaydedilemedi",
+ "You stitched today. Keep the week going!": "Bugün ördün. Haftaya böyle devam!",
+ "Great start to your week!": "Haftaya harika bir başlangıç!",
+ "Count a row today to keep your week going": "Haftanı sürdürmek için bugün bir sıra say",
+ "Count a row today to start your week": "Haftanı başlatmak için bugün bir sıra say",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

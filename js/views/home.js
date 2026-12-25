@@ -11,7 +11,7 @@ import { icon } from '../icons.js';
 import { esc, $, $$, coverArt, fmtDuration, fmtHours, fmtDate, timeAgo, toast, buzz } from '../ui.js';
 import { progress, touch } from '../model.js';
 import { normalize, step, hitsAt, nextAfter, snapshot } from '../counters.js';
-import { weekSummary, streak, delta, logActivity } from '../stats.js';
+import { weekSummary, streak, delta, logActivity, totalsByDay, dayKey } from '../stats.js';
 import { isPro, noTrial } from '../pro.js';
 import { advanceRows } from '../rows.js';
 import { goalCard, bindGoal } from '../goal.js';
@@ -29,6 +29,20 @@ function daysUntil(s) {
   return Math.round((new Date(y, m - 1, d) - t) / DAY);
 }
 
+// Bu haftanın çizelgesi (Pazartesi–Pazar): örülen günler dolu, bugün vurgulu
+function weekStrip(projects) {
+  if (!projects.some(p => !p.sample)) return '';
+  const now = new Date(), dow = (now.getDay() + 6) % 7;
+  const days = [...Array(7)].map((_, i) => { const d = new Date(now); d.setDate(now.getDate() - dow + i); return d; });
+  const tot = totalsByDay(projects, days.map(d => dayKey(d)));
+  const done = tot.map(t => t.r > 0 || t.m > 0), todayDone = done[dow], n = done.filter(Boolean).length;
+  const msg = todayDone ? (n > 1 ? 'You stitched today. Keep the week going!' : 'Great start to your week!')
+    : (n ? 'Count a row today to keep your week going' : 'Count a row today to start your week');
+  const wd = d => d.toLocaleDateString(locale(), { weekday: 'narrow' });
+  return `<section class="card week-strip"><p class="ws-msg">${msg}</p><div class="ws-days">${days.map((d, i) =>
+    `<div class="ws-day${done[i] ? ' done' : ''}${i === dow ? ' today' : ''}${i > dow ? ' future' : ''}"><i>${done[i] ? icon('check') : ''}</i><span>${wd(d)}</span></div>`).join('')}</div></section>`;
+}
+
 export async function renderHome(root) {
   const projects = (await allProjects()).map(normalize);
   const byRecent = [...projects].sort((a, b) => (b.lastWorkedAt || 0) - (a.lastWorkedAt || 0));
@@ -44,7 +58,7 @@ export async function renderHome(root) {
   <div class="page home">
     <header class="home-head">
       <div class="grow"><p class="eyebrow">${dateLine}</p><h1>${greeting()}${mascot()}</h1></div>
-      <div class="head-btns">${themeButton()}<a class="icon-btn framed" href="#/settings" aria-label="Settings">${icon('settings')}</a></div>
+      <div class="head-btns">${isPro() ? '' : `<a class="pro-chip" href="#/pro">${icon('star')}<span>Pro</span></a>`}${themeButton()}<a class="icon-btn framed" href="#/settings" aria-label="Settings">${icon('settings')}</a></div>
     </header>
 
     ${current ? continueCard(current) : `
@@ -63,6 +77,8 @@ export async function renderHome(root) {
       ${kpi('Time this week', fmtShort(wk.ms), delta(wk.ms, wk.prevMs))}
       ${kpi('Day streak', st, st ? (st === 1 ? 'day' : 'days') : 'Start today', true)}
     </section>
+
+    ${weekStrip(projects)}
 
     ${goalCard(projects)}
 

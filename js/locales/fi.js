@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Kyllä",
  "No": "Ei",
  "Could not save the backup to this phone": "Varmuuskopiota ei voitu tallentaa tähän puhelimeen",
+ "You stitched today. Keep the week going!": "Neuloit tänään. Jatka samaan malliin koko viikko!",
+ "Great start to your week!": "Hieno alku viikolle!",
+ "Count a row today to keep your week going": "Laske tänään kerros, niin viikko jatkuu",
+ "Count a row today to start your week": "Laske tänään kerros ja aloita viikkosi",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

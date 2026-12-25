@@ -1426,3 +1426,7 @@ Puuduta Jah, kui saatsid selle Google Drive’i või muusse rakendusse.
 Jah
 Ei
 Varukoopiat ei õnnestunud sellesse telefoni salvestada
+Täna said juba kududa. Jätka kogu nädal!
+Suurepärane nädala algus!
+Loe täna üks rida, et nädal jätkuks
+Loe täna üks rida ja alusta oma nädalat

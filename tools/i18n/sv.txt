@@ -1426,3 +1426,7 @@ Tryck på Ja om du skickade den till Google Drive eller en annan app.
 Ja
 Nej
 Det gick inte att spara säkerhetskopian på telefonen
+Du har stickat i dag. Fortsätt så hela veckan!
+Bra start på veckan!
+Räkna ett varv i dag för att hålla igång veckan
+Räkna ett varv i dag för att starta veckan

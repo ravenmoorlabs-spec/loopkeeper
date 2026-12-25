@@ -1426,6 +1426,10 @@ export default {
  "Yes": "ใช่",
  "No": "ไม่",
  "Could not save the backup to this phone": "บันทึกข้อมูลสำรองลงโทรศัพท์นี้ไม่ได้",
+ "You stitched today. Keep the week going!": "วันนี้คุณถักแล้ว ทำต่อไปตลอดสัปดาห์นะ!",
+ "Great start to your week!": "เริ่มต้นสัปดาห์ได้ดีมาก!",
+ "Count a row today to keep your week going": "นับสักแถววันนี้เพื่อให้สัปดาห์ต่อเนื่อง",
+ "Count a row today to start your week": "นับสักแถววันนี้เพื่อเริ่มสัปดาห์ของคุณ",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

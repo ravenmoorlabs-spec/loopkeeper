@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Ano",
  "No": "Ne",
  "Could not save the backup to this phone": "Zálohu nelze uložit do tohoto telefonu",
+ "You stitched today. Keep the week going!": "Dnes už jste pletli. Pokračujte celý týden!",
+ "Great start to your week!": "Skvělý začátek týdne!",
+ "Count a row today to keep your week going": "Započítejte dnes řadu a pokračujte v týdnu",
+ "Count a row today to start your week": "Započítejte dnes řadu a začněte svůj týden",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

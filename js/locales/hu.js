@@ -1426,6 +1426,10 @@ export default {
  "Yes": "Igen",
  "No": "Nem",
  "Could not save the backup to this phone": "Nem sikerült menteni a biztonsági mentést erre a telefonra",
+ "You stitched today. Keep the week going!": "Ma már kézimunkáztál. Így tovább a héten!",
+ "Great start to your week!": "Remek hétkezdés!",
+ "Count a row today to keep your week going": "Számolj ma egy sort, hogy folytasd a hetet",
+ "Count a row today to start your week": "Számolj ma egy sort, és kezdd el a hetet",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
