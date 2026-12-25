@@ -1606,3 +1606,13 @@ Passer til et hovedmål på {a} cm
 Start med en færdig opskrift
 100 opskrifter med maskeantal til dit garn
 Se 100 opskrifter
+Vægt (g, oz, lb)
+Omgang {a}: 6 fm i en magisk ring ({b})
+Omgang {a}: udtagning i hver m ({b})
+Omgang {a}: 1 fm i hver m ({b})
+Omgang {a}–{b}: 1 fm i hver m ({c})
+Omgang {a}: indtagninger hele omgangen ({b})
+Omgang {a}: *{b} fm, udtagning* ×6 ({c})
+Omgang {a}: *{b} fm, indtagning* ×6 ({c})
+Omgang {a}: {b} fm, udtagning, *{c} fm, udtagning* ×5, {d} fm ({e})
+Omgang {a}: {b} fm, indtagning, *{c} fm, indtagning* ×5, {d} fm ({e})

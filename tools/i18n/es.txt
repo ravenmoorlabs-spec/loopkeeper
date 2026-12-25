@@ -1606,3 +1606,13 @@ Para una cabeza de {a} cm
 Empieza con un patrón listo
 100 patrones con los puntos calculados para tu hilo
 Ver 100 patrones
+Peso (g, oz, lb)
+Vuelta {a}: 6 pb en un anillo mágico ({b})
+Vuelta {a}: aumento en cada punto ({b})
+Vuelta {a}: 1 pb en cada punto ({b})
+Vueltas {a}–{b}: 1 pb en cada punto ({c})
+Vuelta {a}: disminución en toda la vuelta ({b})
+Vuelta {a}: *{b} pb, aumento* ×6 ({c})
+Vuelta {a}: *{b} pb, disminución* ×6 ({c})
+Vuelta {a}: {b} pb, aumento, *{c} pb, aumento* ×5, {d} pb ({e})
+Vuelta {a}: {b} pb, disminución, *{c} pb, disminución* ×5, {d} pb ({e})

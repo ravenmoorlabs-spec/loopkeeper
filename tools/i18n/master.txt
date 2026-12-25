@@ -1606,3 +1606,13 @@ Fits a {a} cm head
 Start from a ready pattern
 100 patterns with stitch counts for your yarn
 Browse 100 patterns
+Weight (g, oz, lb)
+Rnd {a}: 6 sc in a magic ring ({b})
+Rnd {a}: inc in each st around ({b})
+Rnd {a}: sc in each st around ({b})
+Rnds {a}–{b}: sc in each st around ({c})
+Rnd {a}: dec around ({b})
+Rnd {a}: *{b} sc, inc* x6 ({c})
+Rnd {a}: *{b} sc, dec* x6 ({c})
+Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})
+Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})

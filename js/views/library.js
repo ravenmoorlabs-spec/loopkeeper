@@ -157,6 +157,9 @@ export function renderLibrary(root, id) {
       ${sec('Projects', photos)}${sec('Hats and cowls', rounds)}${sec('Everyday basics', basics)}${sec('Amigurumi and circles', shapes, ' lib-grid3')}${sec('Granny squares', grans, ' lib-grid3')}`;
   };
   draw();
+  // Önceki sayfadaki dokunuş yeni açılan listeye geçmesin (ilk 450 ms'deki tıklamaları yut)
+  const born = performance.now();
+  $('#libList', root).addEventListener('click', e => { if (performance.now() - born < 450 && e.target.closest('.lib-card')) { e.preventDefault(); e.stopPropagation(); } }, true);
   $('.lib-chips', root).onclick = e => {
     const b = e.target.closest('[data-k]'); if (!b) return;
     const k = b.dataset.k, v = b.dataset.v; f[k] = f[k] === v && v ? '' : v; prefs.set('lib-filter', f);

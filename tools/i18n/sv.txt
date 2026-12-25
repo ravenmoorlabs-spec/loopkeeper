@@ -1606,3 +1606,13 @@ Passar ett huvudomfång på {a} cm
 Börja med ett färdigt mönster
 100 mönster med maskantal för ditt garn
 Bläddra bland 100 mönster
+Vikt (g, oz, lb)
+Varv {a}: 6 fm i en magisk ring ({b})
+Varv {a}: ökning i varje m ({b})
+Varv {a}: 1 fm i varje m ({b})
+Varv {a}–{b}: 1 fm i varje m ({c})
+Varv {a}: minskningar varvet runt ({b})
+Varv {a}: *{b} fm, ökning* ×6 ({c})
+Varv {a}: *{b} fm, minskning* ×6 ({c})
+Varv {a}: {b} fm, ökning, *{c} fm, ökning* ×5, {d} fm ({e})
+Varv {a}: {b} fm, minskning, *{c} fm, minskning* ×5, {d} fm ({e})

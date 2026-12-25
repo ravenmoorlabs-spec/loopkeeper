@@ -1606,3 +1606,13 @@ Sapkák és csősálak
 Kezdd egy kész mintával
 100 minta a fonaladhoz számolt szemszámmal
 100 minta böngészése
+Tömeg (g, oz, lb)
+{a}. kör: 6 rp a varázskörbe ({b})
+{a}. kör: minden szembe szaporítás ({b})
+{a}. kör: minden szembe 1 rp ({b})
+{a}–{b}. kör: minden szembe 1 rp ({c})
+{a}. kör: körbe fogyasztás ({b})
+{a}. kör: *{b} rp, szaporítás* ×6 ({c})
+{a}. kör: *{b} rp, fogyasztás* ×6 ({c})
+{a}. kör: {b} rp, szaporítás, *{c} rp, szaporítás* ×5, {d} rp ({e})
+{a}. kör: {b} rp, fogyasztás, *{c} rp, fogyasztás* ×5, {d} rp ({e})

@@ -1606,3 +1606,13 @@ Na obvod hlavy {a} cm
 Začať hotovým návodom
 100 návodov s počtom očiek pre vašu priadzu
 Prezrieť 100 návodov
+Hmotnosť (g, oz, lb)
+{a}. kolo: 6 ks do magického krúžku ({b})
+{a}. kolo: pridanie do každého očka ({b})
+{a}. kolo: 1 ks do každého očka ({b})
+{a}.–{b}. kolo: 1 ks do každého očka ({c})
+{a}. kolo: uberanie dookola ({b})
+{a}. kolo: *{b} ks, pridanie* ×6 ({c})
+{a}. kolo: *{b} ks, ubratie* ×6 ({c})
+{a}. kolo: {b} ks, pridanie, *{c} ks, pridanie* ×5, {d} ks ({e})
+{a}. kolo: {b} ks, ubratie, *{c} ks, ubratie* ×5, {d} ks ({e})

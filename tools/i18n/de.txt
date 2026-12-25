@@ -1606,3 +1606,13 @@ Für {a} cm Kopfumfang
 Mit einer fertigen Anleitung starten
 100 Anleitungen, Maschenzahl passend zu deinem Garn
 100 Anleitungen ansehen
+Gewicht (g, oz, lb)
+Runde {a}: 6 fM in einen Fadenring ({b})
+Runde {a}: in jede M 1 Zunahme ({b})
+Runde {a}: 1 fM in jede M ({b})
+Runden {a}–{b}: 1 fM in jede M ({c})
+Runde {a}: rundum Abnahmen ({b})
+Runde {a}: *{b} fM, Zunahme* ×6 ({c})
+Runde {a}: *{b} fM, Abnahme* ×6 ({c})
+Runde {a}: {b} fM, Zunahme, *{c} fM, Zunahme* ×5, {d} fM ({e})
+Runde {a}: {b} fM, Abnahme, *{c} fM, Abnahme* ×5, {d} fM ({e})

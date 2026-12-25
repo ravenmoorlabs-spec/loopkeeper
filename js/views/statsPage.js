@@ -78,7 +78,7 @@ export async function renderStats(root) {
     $('#bars', root).innerHTML = series.map((x, i) => {
       const [y, m, d] = x.key.split('-').map(Number);
       const date = daily ? new Date(y, m - 1, d) : new Date(y, m - 1, 1);
-      const label = daily ? (series.length > 7 ? (i % 5 === 4 || i === series.length - 1 ? String(d) : '') : (/^(ar|he|fa)/.test(locale()) ? date.toLocaleDateString(locale(), { weekday: 'narrow' }) : date.toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2)))
+      const label = daily ? (series.length > 7 ? (i % 5 === 4 || i === series.length - 1 ? String(d) : '') : (/^(ar|he|fa)/.test(locale()) ? date.toLocaleDateString(locale(), { weekday: 'narrow' }) : date.toLocaleDateString(locale(), { weekday: 'short' }).replace(/\.$/, '').slice(0, 3)))
         : date.toLocaleDateString(locale(), { month: 'short' }).slice(0, series.length > 12 ? 1 : 3);
       const v = vals[i], h = Math.round(v / max * 100);
       const show = series.length <= 12 && v;

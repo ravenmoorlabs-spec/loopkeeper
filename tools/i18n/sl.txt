@@ -1606,3 +1606,13 @@ Za obseg glave {a} cm
 Začnite z že pripravljenim vzorcem
 100 vzorcev s številom zank za vašo prejo
 Prebrskajte 100 vzorcev
+Teža (g, oz, lb)
+{a}. krog: 6 ns v čarobni obroček ({b})
+{a}. krog: povečanje v vsak šiv ({b})
+{a}. krog: 1 ns v vsak šiv ({b})
+{a}.–{b}. krog: 1 ns v vsak šiv ({c})
+{a}. krog: zmanjšanja po vsem krogu ({b})
+{a}. krog: *{b} ns, povečanje* ×6 ({c})
+{a}. krog: *{b} ns, zmanjšanje* ×6 ({c})
+{a}. krog: {b} ns, povečanje, *{c} ns, povečanje* ×5, {d} ns ({e})
+{a}. krog: {b} ns, zmanjšanje, *{c} ns, zmanjšanje* ×5, {d} ns ({e})

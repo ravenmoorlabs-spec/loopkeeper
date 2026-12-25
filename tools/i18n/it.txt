@@ -1606,3 +1606,13 @@ Per una testa di {a} cm
 Parti da uno schema pronto
 100 schemi con le maglie calcolate per il tuo filato
 Sfoglia 100 schemi
+Peso (g, oz, lb)
+Giro {a}: 6 mb in un anello magico ({b})
+Giro {a}: 1 aumento in ogni maglia ({b})
+Giro {a}: 1 mb in ogni maglia ({b})
+Giri {a}–{b}: 1 mb in ogni maglia ({c})
+Giro {a}: diminuzioni per tutto il giro ({b})
+Giro {a}: *{b} mb, aumento* ×6 ({c})
+Giro {a}: *{b} mb, diminuzione* ×6 ({c})
+Giro {a}: {b} mb, aumento, *{c} mb, aumento* ×5, {d} mb ({e})
+Giro {a}: {b} mb, diminuzione, *{c} mb, diminuzione* ×5, {d} mb ({e})

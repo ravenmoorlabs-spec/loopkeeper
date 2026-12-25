@@ -38,7 +38,7 @@ function weekStrip(projects) {
   const done = tot.map(t => t.r > 0 || t.m > 0), todayDone = done[dow], n = done.filter(Boolean).length;
   const msg = todayDone ? (n > 1 ? 'You stitched today. Keep the week going!' : 'Great start to your week!')
     : (n ? 'Count a row today to keep your week going' : 'Count a row today to start your week');
-  const wd = d => d.toLocaleDateString(locale(), { weekday: 'narrow' });
+  const wd = d => /^(ar|he|fa)/.test(locale()) ? d.toLocaleDateString(locale(), { weekday: 'narrow' }) : d.toLocaleDateString(locale(), { weekday: 'short' }).replace(/\.$/, '').slice(0, 3);
   return `<section class="card week-strip"><p class="ws-msg">${msg}</p><div class="ws-days">${days.map((d, i) =>
     `<div class="ws-day${done[i] ? ' done' : ''}${i === dow ? ' today' : ''}${i > dow ? ' future' : ''}"><i>${done[i] ? icon('check') : ''}</i><span>${wd(d)}</span></div>`).join('')}</div></section>`;
 }
@@ -65,7 +65,7 @@ export async function renderHome(root) {
       <div class="card start-card"><h2>Start something new</h2><p class="muted">Create a project to count rows, time your sessions and keep photos and notes together.</p>
       <div class="start-actions"><a class="btn btn-accent" href="#/new">${icon('plus')}New project</a>
       <button class="btn btn-ghost" id="trySample">Try a sample project</button></div>
-      <a class="lib-link" href="#/library">${icon('book')}<span class="grow">Browse free patterns</span>${icon('chev')}</a></div>`}
+      <a class="lib-link" href="#/library">${icon('book')}<span class="grow">Browse 100 patterns</span>${icon('chev')}</a></div>`}
 
     ${backupDue(projects) ? `<div class="card bk-card" id="bkCard">${icon('shield')}<div class="grow"><b>Back up your projects</b><p class="tiny">${prefs.get('last-backup', 0) ? 'Your last backup is more than 2 weeks old.' : 'Keep a copy in Google Drive in case you lose or change your phone.'}</p></div>
       <div class="bk-btns"><button class="btn btn-primary small" id="bkNow">Back up</button><button class="icon-btn" id="bkLater" aria-label="Remind me later">${icon('close')}</button></div></div>` : ''}
@@ -127,7 +127,7 @@ export async function renderHome(root) {
     const max = Math.max(1, ...vals);
     $('#bars', root).innerHTML = wk.days.map((d, i) => {
       const [y, m, dd] = d.key.split('-').map(Number);
-      const label = (d0 => /^(ar|he|fa)/.test(locale()) ? d0.toLocaleDateString(locale(), { weekday: 'narrow' }) : d0.toLocaleDateString(locale(), { weekday: 'short' }).slice(0, 2))(new Date(y, m - 1, dd));
+      const label = (d0 => /^(ar|he|fa)/.test(locale()) ? d0.toLocaleDateString(locale(), { weekday: 'narrow' }) : d0.toLocaleDateString(locale(), { weekday: 'short' }).replace(/\.$/, '').slice(0, 3))(new Date(y, m - 1, dd));
       const v = vals[i], h = Math.round(v / max * 100);
       const txt = metric === 'r' ? v : (v ? fmtShort(v) : '');
       return `<div class="bar ${i === 6 ? 'today' : ''}" title="${label}: ${metric === 'r' ? v + ' rows' : fmtDuration(v)}">

@@ -32,7 +32,7 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
-  { id: 'library', href: '#/library', title: 'Free patterns', text: 'Easy patterns to start today', ic: 'book', tone: 'coral' },
+  { id: 'library', href: '#/library', title: 'Patterns', text: '100 patterns with stitch counts for your yarn', ic: 'book', tone: 'coral' },
   { id: 'chart', title: 'Chart from photo', text: 'Turn any picture into a stitch chart', ic: 'grid', pro: true, tone: 'sky' },
   { id: 'rounds', title: 'Amigurumi maker', text: 'Round-by-round patterns for balls, circles and tubes', ic: 'hook', tone: 'sage' },
   { id: 'measure', title: 'Size notebook', text: 'Measurements of your loved ones, plus size charts', ic: 'note', tone: 'plum' },
@@ -162,8 +162,8 @@ function renderTool(root, t) {
       <p class="tiny" style="margin-top:10px">Sizes follow the Craft Yarn Council chart. Brands can differ slightly; the metric size is the most reliable.</p>`);
     const draw = m => {
       $('#tbl', root).innerHTML = m === 'n'
-        ? `<thead><tr><th>Metric</th><th>US</th><th>UK</th></tr></thead><tbody>${NEEDLES.map(([a, b, c]) => `<tr><td><b>${a} mm</b></td><td>${b || '—'}</td><td>${c || '—'}</td></tr>`).join('')}</tbody>`
-        : `<thead><tr><th>Metric</th><th>US</th></tr></thead><tbody>${HOOKS.map(([a, b]) => `<tr><td><b>${a} mm</b></td><td>${b}</td></tr>`).join('')}</tbody>`;
+        ? `<thead><tr><th>Metric</th><th>US</th><th>UK</th></tr></thead><tbody>${NEEDLES.map(([a, b, c]) => `<tr><td><b>${fmtNum(parseFloat(a))} mm</b></td><td>${b || '—'}</td><td>${c || '—'}</td></tr>`).join('')}</tbody>`
+        : `<thead><tr><th>Metric</th><th>US</th></tr></thead><tbody>${HOOKS.map(([a, b]) => `<tr><td><b>${fmtNum(parseFloat(a))} mm</b></td><td>${b}</td></tr>`).join('')}</tbody>`;
     };
     $('#mode', root).onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return; $$('#mode button', root).forEach(x => x.classList.toggle('on', x === b)); draw(b.dataset.m); };
     draw('n');
@@ -377,7 +377,7 @@ function renderTool(root, t) {
     shell(root, t, `
       <div class="seg" id="rdShape">${[['ball', 'Ball'], ['circle', 'Flat circle'], ['tube', 'Tube']].map(([k, l]) => `<button data-k="${k}" class="${st.shape === k ? 'on' : ''}">${l}</button>`).join('')}</div>
       <div class="grid2" style="margin-top:12px">${field('rdD', `Diameter (${U})`, st.d)}<span id="rdLenBox">${field('rdL', `Length (${U})`, st.len)}</span></div>
-      <p class="tiny">Your single crochet gauge (a small swatch worked in the round is best):</p>
+      <p class="tiny" style="margin-top:14px">Your single crochet gauge (a small swatch worked in the round is best):</p>
       <div class="grid2">${field('rdS', `Stitches in ${base} ${U}`, st.s)}${field('rdR', `Rows in ${base} ${U}`, st.r)}</div>
       <div class="card rd-out tr-out" id="rdOut" style="margin-top:12px"></div>
       <div class="grid2" style="margin-top:12px">
@@ -579,7 +579,7 @@ function renderTool(root, t) {
     shell(root, t, `
       <p class="tiny">The same stitch can have different names. Check which terms your pattern uses — it’s usually stated near the top.</p>
       <div class="card table-card" style="margin-top:12px"><table class="tbl"><thead><tr><th>US</th><th>UK</th></tr></thead><tbody>
-        ${TERMS.map(([a, an, b, bn]) => `<tr><td><b>${a}</b><br><span class="tiny">${an}</span></td><td><b>${b}</b><br><span class="tiny">${bn}</span></td></tr>`).join('')}
+        ${TERMS.map(([a, an, b, bn]) => { const loc = td(an); return `<tr><td><b>${a}</b><br><span class="tiny" translate="no">${an}</span></td><td><b>${b}</b><br><span class="tiny" translate="no">${bn}</span></td></tr>${loc !== an ? `<tr class="term-loc"><td colspan="2" translate="no">= ${esc(loc)}</td></tr>` : ''}`; }).join('')}
       </tbody></table></div>`);
   }
 }

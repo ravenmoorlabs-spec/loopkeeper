@@ -78,7 +78,7 @@ export const TERMS = [
 /* ---------- Birim çevirici ---------- */
 export const CONVERT = {
   length: { label: 'Length', units: [['cm', 1], ['in', 2.54], ['m', 100], ['yd', 91.44]] },
-  weight: { label: 'Weight', units: [['g', 1], ['oz', 28.3495], ['kg', 1000], ['lb', 453.592]] }
+  weight: { label: 'Weight (g, oz, lb)', units: [['g', 1], ['oz', 28.3495], ['kg', 1000], ['lb', 453.592]] }
 };
 export function convert(kind, value, from, to) {
   const u = CONVERT[kind].units, a = u.find(x => x[0] === from)?.[1], b = u.find(x => x[0] === to)?.[1];

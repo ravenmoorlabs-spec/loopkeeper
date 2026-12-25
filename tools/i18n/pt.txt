@@ -1606,3 +1606,13 @@ Para cabeça de {a} cm
 Comece com um padrão pronto
 100 padrões com os pontos calculados para o seu fio
 Ver 100 padrões
+Peso (g, oz, lb)
+Volta {a}: 6 pb no anel mágico ({b})
+Volta {a}: aumento em cada ponto ({b})
+Volta {a}: 1 pb em cada ponto ({b})
+Voltas {a}–{b}: 1 pb em cada ponto ({c})
+Volta {a}: diminuição em toda a volta ({b})
+Volta {a}: *{b} pb, aumento* ×6 ({c})
+Volta {a}: *{b} pb, diminuição* ×6 ({c})
+Volta {a}: {b} pb, aumento, *{c} pb, aumento* ×5, {d} pb ({e})
+Volta {a}: {b} pb, diminuição, *{c} pb, diminuição* ×5, {d} pb ({e})

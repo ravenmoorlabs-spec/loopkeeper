@@ -1606,3 +1606,13 @@ Galvas apkārtmēram {a} cm
 Sāciet ar gatavu rakstu
 100 raksti ar valdziņu skaitu jūsu dzijai
 Apskatīt 100 rakstus
+Svars (g, oz, lb)
+{a}. aplis: 6 īs burvju lokā ({b})
+{a}. aplis: palielinājums katrā valdziņā ({b})
+{a}. aplis: 1 īs katrā valdziņā ({b})
+{a}.–{b}. aplis: 1 īs katrā valdziņā ({c})
+{a}. aplis: samazinājumi visā aplī ({b})
+{a}. aplis: *{b} īs, palielinājums* ×6 ({c})
+{a}. aplis: *{b} īs, samazinājums* ×6 ({c})
+{a}. aplis: {b} īs, palielinājums, *{c} īs, palielinājums* ×5, {d} īs ({e})
+{a}. aplis: {b} īs, samazinājums, *{c} īs, samazinājums* ×5, {d} īs ({e})

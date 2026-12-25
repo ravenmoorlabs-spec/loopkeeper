@@ -1606,3 +1606,13 @@ Pour un tour de tête de {a} cm
 Partir d'un modèle prêt
 100 modèles avec les mailles calculées pour votre fil
 Voir 100 modèles
+Poids (g, oz, lb)
+Tour {a}: 6 ms dans un cercle magique ({b})
+Tour {a}: 1 augmentation dans chaque maille ({b})
+Tour {a}: 1 ms dans chaque maille ({b})
+Tours {a} à {b}: 1 ms dans chaque maille ({c})
+Tour {a}: diminutions sur tout le tour ({b})
+Tour {a}: *{b} ms, augmentation* ×6 ({c})
+Tour {a}: *{b} ms, diminution* ×6 ({c})
+Tour {a}: {b} ms, augmentation, *{c} ms, augmentation* ×5, {d} ms ({e})
+Tour {a}: {b} ms, diminution, *{c} ms, diminution* ×5, {d} ms ({e})

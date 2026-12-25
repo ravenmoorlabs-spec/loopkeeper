@@ -50,6 +50,7 @@ const lc = (s, l) => (l === 'de' ? s : s.charAt(0).toLocaleLowerCase(l) + s.slic
 // Aynı satır tekrar tekrar çevrilmesin (ücretsiz kalıp sayfası ve adım ekranı aynı satırları kullanır)
 const LINE_CACHE = new Map();
 export function translateLine(line) {
+  const full = td(line); if (full !== line) return full;     // sözlükte hazır cümle varsa onu kullan
   const ck = lang() + '\u0000' + line;
   const hit = LINE_CACHE.get(ck); if (hit !== undefined) return hit;
   const res = translateLineRaw(line);

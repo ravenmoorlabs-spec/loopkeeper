@@ -1606,3 +1606,13 @@ Voor een hoofd van {a} cm
 Begin met een kant-en-klaar patroon
 100 patronen met steken berekend voor jouw garen
 Bekijk 100 patronen
+Gewicht (g, oz, lb)
+Toer {a}: 6 v in een magische ring ({b})
+Toer {a}: in elke st 1 meerdering ({b})
+Toer {a}: 1 v in elke st ({b})
+Toeren {a}–{b}: 1 v in elke st ({c})
+Toer {a}: rondom minderingen ({b})
+Toer {a}: *{b} v, meerdering* ×6 ({c})
+Toer {a}: *{b} v, mindering* ×6 ({c})
+Toer {a}: {b} v, meerdering, *{c} v, meerdering* ×5, {d} v ({e})
+Toer {a}: {b} v, mindering, *{c} v, mindering* ×5, {d} v ({e})

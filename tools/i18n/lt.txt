@@ -1606,3 +1606,13 @@ Galvos apimčiai {a} cm
 Pradėkite nuo paruošto rašto
 100 raštų su akių skaičiumi jūsų siūlams
 Peržiūrėti 100 raštų
+Svoris (g, oz, lb)
+{a} ratas: 6 ts į magišką žiedą ({b})
+{a} ratas: pridėjimas į kiekvieną akį ({b})
+{a} ratas: 1 ts į kiekvieną akį ({b})
+{a}–{b} ratai: 1 ts į kiekvieną akį ({c})
+{a} ratas: sumažinimai visame rate ({b})
+{a} ratas: *{b} ts, pridėjimas* ×6 ({c})
+{a} ratas: *{b} ts, sumažinimas* ×6 ({c})
+{a} ratas: {b} ts, pridėjimas, *{c} ts, pridėjimas* ×5, {d} ts ({e})
+{a} ratas: {b} ts, sumažinimas, *{c} ts, sumažinimas* ×5, {d} ts ({e})

@@ -1606,3 +1606,13 @@ Peaümbermõõdule {a} cm
 Alusta valmis mustriga
 100 mustrit, silmuste arv sinu lõngale
 Vaata 100 mustrit
+Kaal (g, oz, lb)
+{a}. ring: 6 ks võluringi ({b})
+{a}. ring: kasvatus igasse silmusesse ({b})
+{a}. ring: 1 ks igasse silmusesse ({b})
+{a}.–{b}. ring: 1 ks igasse silmusesse ({c})
+{a}. ring: kahandused kogu ringi ulatuses ({b})
+{a}. ring: *{b} ks, kasvatus* ×6 ({c})
+{a}. ring: *{b} ks, kahandus* ×6 ({c})
+{a}. ring: {b} ks, kasvatus, *{c} ks, kasvatus* ×5, {d} ks ({e})
+{a}. ring: {b} ks, kahandus, *{c} ks, kahandus* ×5, {d} ks ({e})

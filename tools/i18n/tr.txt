@@ -1606,3 +1606,13 @@ Bere ve boyunluklar
 Hazır bir kalıpla başla
 İpliğine göre ilmek sayısı hesaplanan 100 kalıp
 100 kalıba göz at
+Ağırlık (g, ons, lb)
+{a}. tur: sihirli halkaya 6 sık iğne ({b})
+{a}. tur: her ilmeğe artırma ({b})
+{a}. tur: her ilmeğe 1 sık iğne ({b})
+{a}–{b}. turlar: her ilmeğe 1 sık iğne ({c})
+{a}. tur: tur boyunca hep azaltma ({b})
+{a}. tur: *{b} sık iğne, artırma* ×6 ({c})
+{a}. tur: *{b} sık iğne, azaltma* ×6 ({c})
+{a}. tur: {b} sık iğne, artırma, *{c} sık iğne, artırma* ×5, {d} sık iğne ({e})
+{a}. tur: {b} sık iğne, azaltma, *{c} sık iğne, azaltma* ×5, {d} sık iğne ({e})

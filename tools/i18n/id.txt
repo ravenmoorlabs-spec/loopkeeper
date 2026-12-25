@@ -1606,3 +1606,13 @@ Untuk lingkar kepala {a} cm
 Mulai dari pola siap pakai
 100 pola dengan jumlah setik untuk benangmu
 Lihat 100 pola
+Berat (g, oz, lb)
+Putaran {a}: 6 sc dalam magic ring ({b})
+Putaran {a}: inc di setiap setik ({b})
+Putaran {a}: 1 sc di setiap setik ({b})
+Putaran {a}–{b}: 1 sc di setiap setik ({c})
+Putaran {a}: dec sepanjang putaran ({b})
+Putaran {a}: *{b} sc, inc* ×6 ({c})
+Putaran {a}: *{b} sc, dec* ×6 ({c})
+Putaran {a}: {b} sc, inc, *{c} sc, inc* ×5, {d} sc ({e})
+Putaran {a}: {b} sc, dec, *{c} sc, dec* ×5, {d} sc ({e})

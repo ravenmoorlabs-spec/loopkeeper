@@ -1606,3 +1606,13 @@ Pentru un cap de {a} cm
 Pornește de la un model gata făcut
 100 de modele cu ochiurile calculate pentru firul tău
 Vezi 100 de modele
+Greutate (g, oz, lb)
+Turul {a}: 6 pc în inelul magic ({b})
+Turul {a}: creștere în fiecare ochi ({b})
+Turul {a}: 1 pc în fiecare ochi ({b})
+Turele {a}–{b}: 1 pc în fiecare ochi ({c})
+Turul {a}: scăderi pe tot turul ({b})
+Turul {a}: *{b} pc, creștere* ×6 ({c})
+Turul {a}: *{b} pc, scădere* ×6 ({c})
+Turul {a}: {b} pc, creștere, *{c} pc, creștere* ×5, {d} pc ({e})
+Turul {a}: {b} pc, scădere, *{c} pc, scădere* ×5, {d} pc ({e})

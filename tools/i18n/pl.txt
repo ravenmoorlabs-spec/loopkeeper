@@ -1606,3 +1606,13 @@ Na głowę o obwodzie {a} cm
 Zacznij od gotowego wzoru
 100 wzorów z oczkami policzonymi dla Twojej włóczki
 Przeglądaj 100 wzorów
+Waga (g, oz, lb)
+Okrążenie {a}: 6 pół. w magiczne kółko ({b})
+Okrążenie {a}: dodanie w każde oczko ({b})
+Okrążenie {a}: 1 pół. w każde oczko ({b})
+Okrążenia {a}–{b}: 1 pół. w każde oczko ({c})
+Okrążenie {a}: ujęcia dookoła ({b})
+Okrążenie {a}: *{b} pół., dodanie* ×6 ({c})
+Okrążenie {a}: *{b} pół., ujęcie* ×6 ({c})
+Okrążenie {a}: {b} pół., dodanie, *{c} pół., dodanie* ×5, {d} pół. ({e})
+Okrążenie {a}: {b} pół., ujęcie, *{c} pół., ujęcie* ×5, {d} pół. ({e})

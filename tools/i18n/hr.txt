@@ -1606,3 +1606,13 @@ Za opseg glave {a} cm
 Počnite od gotovog uzorka
 100 uzoraka s brojem očica za vašu pređu
 Pregledajte 100 uzoraka
+Težina (g, oz, lb)
+{a}. krug: 6 čb u čarobni prsten ({b})
+{a}. krug: povećanje u svaki bod ({b})
+{a}. krug: 1 čb u svaki bod ({b})
+{a}.–{b}. krug: 1 čb u svaki bod ({c})
+{a}. krug: smanjenja cijelim krugom ({b})
+{a}. krug: *{b} čb, povećanje* ×6 ({c})
+{a}. krug: *{b} čb, smanjenje* ×6 ({c})
+{a}. krug: {b} čb, povećanje, *{c} čb, povećanje* ×5, {d} čb ({e})
+{a}. krug: {b} čb, smanjenje, *{c} čb, smanjenje* ×5, {d} čb ({e})

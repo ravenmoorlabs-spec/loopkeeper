@@ -1606,3 +1606,13 @@ Passer et hodemål på {a} cm
 Start med en ferdig oppskrift
 100 oppskrifter med maskeantall for garnet ditt
 Se 100 oppskrifter
+Vekt (g, oz, lb)
+Omgang {a}: 6 fm i en magisk ring ({b})
+Omgang {a}: økning i hver m ({b})
+Omgang {a}: 1 fm i hver m ({b})
+Omgang {a}–{b}: 1 fm i hver m ({c})
+Omgang {a}: fellinger hele omgangen ({b})
+Omgang {a}: *{b} fm, økning* ×6 ({c})
+Omgang {a}: *{b} fm, felling* ×6 ({c})
+Omgang {a}: {b} fm, økning, *{c} fm, økning* ×5, {d} fm ({e})
+Omgang {a}: {b} fm, felling, *{c} fm, felling* ×5, {d} fm ({e})

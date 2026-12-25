@@ -1606,3 +1606,13 @@ Na obvod hlavy {a} cm
 Začít hotovým návodem
 100 návodů s počtem ok pro vaši přízi
 Prohlédnout 100 návodů
+Hmotnost (g, oz, lb)
+{a}. kruh: 6 ks do magického kroužku ({b})
+{a}. kruh: přidání do každého oka ({b})
+{a}. kruh: 1 ks do každého oka ({b})
+{a}.–{b}. kruh: 1 ks do každého oka ({c})
+{a}. kruh: ubírání dokola ({b})
+{a}. kruh: *{b} ks, přidání* ×6 ({c})
+{a}. kruh: *{b} ks, ubrání* ×6 ({c})
+{a}. kruh: {b} ks, přidání, *{c} ks, přidání* ×5, {d} ks ({e})
+{a}. kruh: {b} ks, ubrání, *{c} ks, ubrání* ×5, {d} ks ({e})

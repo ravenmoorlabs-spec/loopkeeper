@@ -1606,3 +1606,13 @@ Vừa vòng đầu {a} cm
 Bắt đầu từ một chart có sẵn
 100 chart có số mũi tính theo sợi của bạn
 Xem 100 chart
+Trọng lượng (g, oz, lb)
+Vòng {a}: 6 X vào vòng tròn ma thuật ({b})
+Vòng {a}: V vào mỗi mũi ({b})
+Vòng {a}: 1 X vào mỗi mũi ({b})
+Vòng {a}–{b}: 1 X vào mỗi mũi ({c})
+Vòng {a}: A cả vòng ({b})
+Vòng {a}: *{b} X, V* ×6 ({c})
+Vòng {a}: *{b} X, A* ×6 ({c})
+Vòng {a}: {b} X, V, *{c} X, V* ×5, {d} X ({e})
+Vòng {a}: {b} X, A, *{c} X, A* ×5, {d} X ({e})
