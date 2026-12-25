@@ -581,7 +581,7 @@ Cable 4 back — 2 sts held in back
 Wrap and turn — for short rows
 Gauge (tension) — stitches and rows per 10 cm / 4 in
 Your crafting, in numbers
-Your crafting history, streaks and one-tap backups
+Your crafting history, streaks and progress over time
 Last 7 days
 Last 30 days
 Last 12 months
@@ -672,7 +672,7 @@ Unlimited counters & reminders
 Open PDF patterns with a row highlighter and notes
 Repeats, linked counters and row alerts for complex patterns
 Yarn stash & tools
-Full stats & backups
+Full stats & history
 Choose a plan
 Yearly
 Monthly
@@ -1418,3 +1418,11 @@ Open counter
 Tip: press and hold a project or yarn for more options
 Subscribe yearly
 {price} per year. Renews automatically every year until you cancel in Google Play.
+Backup sent
+Backup not sent
+Could not open the share menu
+Did you save the backup?
+Tap Yes if you sent it to Google Drive or another app.
+Yes
+No
+Could not save the backup to this phone

@@ -581,7 +581,7 @@ Xoắn 4 sau — giữ 2 mũi phía sau
 Quấn và quay — cho hàng ngắn
 Mật độ — số mũi và hàng trên 10 cm / 4 in
 Công việc đan móc của bạn, qua những con số
-Lịch sử đan móc, chuỗi ngày và sao lưu một chạm
+Lịch sử, chuỗi ngày và tiến bộ của bạn theo thời gian
 7 ngày qua
 30 ngày qua
 12 tháng qua
@@ -672,7 +672,7 @@ Không giới hạn bộ đếm & lời nhắc
 Mở chart PDF với thước đánh dấu hàng và ghi chú
 Lặp, bộ đếm liên kết và nhắc hàng cho chart phức tạp
 Kho len & công cụ
-Thống kê đầy đủ & sao lưu
+Thống kê đầy đủ và lịch sử
 Chọn gói
 Hằng năm
 Hằng tháng
@@ -1418,3 +1418,11 @@ Mở bộ đếm
 Mẹo: nhấn giữ một dự án hoặc cuộn len để xem thêm tùy chọn
 Đăng ký theo năm
 {price} mỗi năm. Tự động gia hạn hằng năm cho đến khi bạn hủy trên Google Play.
+Đã gửi bản sao lưu
+Chưa gửi bản sao lưu
+Không mở được menu chia sẻ
+Bạn đã lưu bản sao lưu chưa?
+Nhấn Có nếu bạn đã gửi nó tới Google Drive hoặc ứng dụng khác.
+Có
+Không
+Không lưu được bản sao lưu vào điện thoại này

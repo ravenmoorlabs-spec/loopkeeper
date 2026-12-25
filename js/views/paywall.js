@@ -7,7 +7,6 @@ const REASONS = {
   projects:  `The free plan includes ${FREE.projects} projects. Go Pro for unlimited projects.`,
   counters:  `The free plan includes ${FREE.counters} extra counter per project.`,
   reminders: `The free plan includes ${FREE.reminders} reminder per project.`,
-  backup:    'Backups are part of Loopkeeper Pro.',
   feature:   'This feature is part of Loopkeeper Pro.'
 };
 
@@ -16,7 +15,7 @@ const PERKS = [
   ['sort', 'Unlimited counters & reminders', 'Repeats, linked counters and row alerts for complex patterns'],
   ['note', 'Unlimited PDF patterns', 'Add every pattern you own and pin a chart key while you work'],
   ['stash', 'Full stash & all calculators', 'Track every skein, plus gauge, increase/decrease, substitution and palette tools'],
-  ['stats', 'Full stats & backups', 'Your crafting history, streaks and one-tap backups']
+  ['stats', 'Full stats & history', 'Your crafting history, streaks and progress over time']
 ];
 
 export async function renderPaywall(root, reason) {

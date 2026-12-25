@@ -42,12 +42,16 @@ const wait = req => new Promise((res, rej) => { req.onsuccess = () => res(req.re
 
 async function tx(store, mode, fn) {
   const db = await open();
-  if (!db) return fn(null, memory[store]);
+  if (!db) { if (mode === 'readwrite') markChanged(); return fn(null, memory[store]); }
+  if (mode === 'readwrite') markChanged();
   const t = db.transaction(store, mode);
   const result = await fn(t.objectStore(store));
   await new Promise((res, rej) => { t.oncomplete = res; t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); });
   return result;
 }
+
+// Verinin en son değiştiği an: yedek hatırlatması yalnızca son yedekten sonra bir şey değiştiyse çıkar
+export function markChanged() { try { localStorage.setItem('lks-data-changed', String(Date.now())); } catch (e) {} }
 
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 
@@ -120,7 +124,7 @@ function revoke(id) {
 /* ---------- Ayarlar (küçük tercihler) ---------- */
 export const prefs = {
   get(k, d) { try { const v = localStorage.getItem('lks-' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem('lks-' + k, JSON.stringify(v)); } catch (e) {} }
+  set(k, v) { try { localStorage.setItem('lks-' + k, JSON.stringify(v)); if (k === 'shop' || k === 'people') markChanged(); } catch (e) {} }
 };
 
 /* ---------- Yedekleme için ham erişim ---------- */

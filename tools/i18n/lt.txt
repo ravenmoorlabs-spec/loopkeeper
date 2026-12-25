@@ -581,7 +581,7 @@ Pynė 4 gale — 2 akys laikomos gale
 Apvyniok ir apsuk — sutrumpintoms eilėms
 Tankis — akys ir eilės 10 cm / 4 in
 Jūsų rankdarbiai skaičiais
-Rankdarbių istorija, serijos ir atsarginė kopija vienu palietimu
+Jūsų istorija, serijos ir pažanga laikui bėgant
 Paskutinės 7 dienos
 Paskutinės 30 dienų
 Paskutiniai 12 mėnesių
@@ -672,7 +672,7 @@ Neriboti skaitikliai ir priminimai
 PDF raštai su eilės žymekliu ir pastabomis
 Pakartojimai, susieti skaitikliai ir eilių įspėjimai sudėtingiems raštams
 Siūlų atsargos ir įrankiai
-Visa statistika ir atsarginės kopijos
+Visa statistika ir istorija
 Pasirinkite planą
 Metinis
 Mėnesinis
@@ -1418,3 +1418,11 @@ Atidaryti skaitiklį
 Patarimas: palaikykite paspaudę projektą ar siūlus, kad pamatytumėte daugiau parinkčių
 Prenumeruoti metams
 {price} per metus. Automatiškai atnaujinama kasmet, kol atšauksite „Google Play“.
+Atsarginė kopija išsiųsta
+Atsarginė kopija neišsiųsta
+Nepavyko atidaryti bendrinimo meniu
+Ar išsaugojote atsarginę kopiją?
+Palieskite Taip, jei išsiuntėte ją į „Google“ diską ar kitą programą.
+Taip
+Ne
+Nepavyko išsaugoti atsarginės kopijos šiame telefone

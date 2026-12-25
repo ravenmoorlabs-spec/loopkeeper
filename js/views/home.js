@@ -208,13 +208,16 @@ function dueRow(p) {
   </a>`;
 }
 
-// Yedek hatırlatması: Pro kullanıcı, en az 1 gerçek proje, son yedek 14 günden eski, "sonra" denmişse 7 gün sus
-function backupDue(projects) {
-  if (!isPro() || !projects.some(p => !p.sample)) return false;
-  const now = Date.now(), last = prefs.get('last-backup', 0), snooze = prefs.get('backup-snooze', 0);
+// Yedek hatırlatması (herkese, yalnızca uygulama içinde, bildirim yok):
+// en az 1 gerçek proje; ilki ilk açılıştan 3 gün sonra, sonra son yedekten 14 gün sonra;
+// son yedekten beri hiçbir şey değişmediyse çıkmaz; "sonra" denince 7 gün susar
+export function backupDue(projects, now = Date.now()) {
+  if (!projects.some(p => !p.sample)) return false;
+  const last = prefs.get('last-backup', 0), snooze = prefs.get('backup-snooze', 0), changed = prefs.get('data-changed', 0);
   const first = prefs.get('first-seen', 0) || (prefs.set('first-seen', now), now);
   if (now - snooze < 7 * 864e5) return false;
-  return last ? now - last > 14 * 864e5 : now - first > 7 * 864e5;
+  if (last && changed <= last) return false;
+  return last ? now - last >= 14 * 864e5 : now - first >= 3 * 864e5;
 }
 
 // Yıl özeti afişi: aralık ve ocakta, o yıl için veri varsa (kapatılabilir)

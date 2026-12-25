@@ -581,7 +581,7 @@ Vrkoč 4 vzadu — 2 očká držané vzadu
 Ovinúť a otočiť — pre skrátené rady
 Hustota — očká a rady na 10 cm / 4 in
 Vaše ručné práce v číslach
-Vaša história, série a záloha jedným ťuknutím
+Vaša história, série a pokrok v čase
 Posledných 7 dní
 Posledných 30 dní
 Posledných 12 mesiacov
@@ -672,7 +672,7 @@ Neobmedzené počítadlá a pripomienky
 PDF návody so zvýrazňovačom radov a poznámkami
 Opakovania, prepojené počítadlá a upozornenia radov pre zložité návody
 Zásoby priadze a nástroje
-Úplné štatistiky a zálohy
+Úplné štatistiky a história
 Vyberte si plán
 Ročne
 Mesačne
@@ -1418,3 +1418,11 @@ Otvoriť počítadlo
 Tip: podržte projekt alebo priadzu pre ďalšie možnosti
 Predplatiť ročne
 {price} ročne. Automaticky sa obnovuje každý rok, kým ho nezrušíte v Google Play.
+Záloha odoslaná
+Záloha nebola odoslaná
+Ponuku zdieľania nemožno otvoriť
+Uložili ste zálohu?
+Ťuknite na Áno, ak ste ju odoslali na Disk Google alebo do inej aplikácie.
+Áno
+Nie
+Zálohu nemožno uložiť do tohto telefónu

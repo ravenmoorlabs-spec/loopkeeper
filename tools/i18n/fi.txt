@@ -581,7 +581,7 @@ Palmikko 4 taakse — 2 s työn takana
 Kierrä ja käännä — lyhennettyihin kerroksiin
 Neuletiheys — silmukat ja kerrokset 10 cm / 4 tuumaa kohden
 Käsityösi numeroina
-Historia, putket ja varmuuskopiot yhdellä napautuksella
+Käsityöhistoriasi, putkesi ja edistymisesi ajan mittaan
 Viimeiset 7 päivää
 Viimeiset 30 päivää
 Viimeiset 12 kuukautta
@@ -672,7 +672,7 @@ Rajattomasti laskureita ja muistutuksia
 Avaa PDF-ohjeet kerroskorostimen ja muistiinpanojen kera
 Toistot, linkitetyt laskurit ja kerroshälytykset vaativiin ohjeisiin
 Lankavarasto ja työkalut
-Täydet tilastot ja varmuuskopiot
+Täydet tilastot ja historia
 Valitse tilaus
 Vuosittain
 Kuukausittain
@@ -1418,3 +1418,11 @@ Avaa laskuri
 Vinkki: paina pitkään projektia tai lankaa nähdäksesi lisää vaihtoehtoja
 Tilaa vuodeksi
 {price} vuodessa. Uusiutuu automaattisesti joka vuosi, kunnes perut tilauksen Google Playssa.
+Varmuuskopio lähetetty
+Varmuuskopiota ei lähetetty
+Jakovalikkoa ei voitu avata
+Tallensitko varmuuskopion?
+Napauta Kyllä, jos lähetit sen Google Driveen tai muuhun sovellukseen.
+Kyllä
+Ei
+Varmuuskopiota ei voitu tallentaa tähän puhelimeen

@@ -581,7 +581,7 @@ Palmik 4 taga — 2 silmust taga
 Mähi ja pööra — lühendatud ridade jaoks
 Koetihedus — silmused ja read 10 cm / 4 in kohta
 Sinu käsitöö numbrites
-Käsitöö ajalugu, seeriad ja varukoopia ühe puudutusega
+Sinu ajalugu, järjestikused päevad ja areng ajas
 Viimased 7 päeva
 Viimased 30 päeva
 Viimased 12 kuud
@@ -672,7 +672,7 @@ Piiramatult loendureid ja meeldetuletusi
 PDF-mustrid reamarkeri ja märkmetega
 Kordused, seotud loendurid ja reahoiatused keeruliste mustrite jaoks
 Lõngavarud ja tööriistad
-Täielik statistika ja varukoopiad
+Täielik statistika ja ajalugu
 Vali pakett
 Aastane
 Kuine
@@ -1418,3 +1418,11 @@ Ava loendur
 Vihje: hoia projekti või lõnga all, et näha rohkem valikuid
 Telli aastaks
 {price} aastas. Uueneb automaatselt igal aastal, kuni tühistad Google Plays.
+Varukoopia saadetud
+Varukoopiat ei saadetud
+Jagamismenüüd ei õnnestunud avada
+Kas salvestasid varukoopia?
+Puuduta Jah, kui saatsid selle Google Drive’i või muusse rakendusse.
+Jah
+Ei
+Varukoopiat ei õnnestunud sellesse telefoni salvestada

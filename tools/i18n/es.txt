@@ -581,7 +581,7 @@ Ocho de 4 detrás — 2 p. sujetos detrás
 Envolver y girar — para vueltas cortas
 Muestra (tensión) — puntos y vueltas en 10 cm / 4 in
 Tus labores, en números
-Tu historial, rachas y copias de seguridad con un toque
+Tu historial, rachas y progreso a lo largo del tiempo
 Últimos 7 días
 Últimos 30 días
 Últimos 12 meses
@@ -672,7 +672,7 @@ Contadores y recordatorios ilimitados
 Abre patrones PDF con resaltador de vuelta y notas
 Repeticiones, contadores vinculados y avisos para patrones complejos
 Alijo de lana y herramientas
-Estadísticas completas y copias
+Estadísticas completas e historial
 Elige un plan
 Anual
 Mensual
@@ -1418,3 +1418,11 @@ Abrir contador
 Consejo: mantén pulsado un proyecto o hilo para ver más opciones
 Suscribirse al plan anual
 {price} al año. Se renueva automáticamente cada año hasta que lo canceles en Google Play.
+Copia enviada
+Copia no enviada
+No se pudo abrir el menú de compartir
+¿Guardaste la copia?
+Toca Sí si la enviaste a Google Drive u otra app.
+Sí
+No
+No se pudo guardar la copia en este teléfono

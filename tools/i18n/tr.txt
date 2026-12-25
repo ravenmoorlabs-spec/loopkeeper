@@ -581,7 +581,7 @@ Burgu 4 arka — 2 ilmek arkada tutulur
 Sar ve dön — kısa sıralar için
 Örnek (gerginlik) — 10 cm / 4 inçteki ilmek ve sıra
 Sayılarla el işin
-El işi geçmişin, serilerin ve tek dokunuşla yedekler
+Örgü geçmişin, serilerin ve zaman içindeki ilerlemen
 Son 7 gün
 Son 30 gün
 Son 12 ay
@@ -672,7 +672,7 @@ Sınırsız sayaç ve hatırlatma
 PDF kalıpları satır vurgulayıcı ve notlarla aç
 Karmaşık kalıplar için tekrarlar, bağlı sayaçlar ve sıra uyarıları
 İplik stoğu ve araçlar
-Tüm istatistikler ve yedekler
+Tüm istatistikler ve geçmiş
 Bir plan seç
 Yıllık
 Aylık
@@ -1418,3 +1418,11 @@ Sayacı aç
 İpucu: Daha fazla seçenek için bir projeye ya da ipliğe basılı tutun
 Yıllık abone ol
 Yıllık {price}. Google Play’den iptal edene kadar her yıl otomatik yenilenir.
+Yedek gönderildi
+Yedek gönderilmedi
+Paylaşım menüsü açılamadı
+Yedeği kaydettin mi?
+Google Drive'a ya da başka bir uygulamaya gönderdiysen Evet'e dokun.
+Evet
+Hayır
+Yedek bu telefona kaydedilemedi

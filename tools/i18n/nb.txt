@@ -581,7 +581,7 @@ Flette 4 bak — 2 m bak arbeidet
 Vikle og snu — for forkortede omganger
 Strikkefasthet (spenning) — masker og omganger på 10 cm / 4 tommer
 Håndarbeidet ditt i tall
-Historikk, rekker og sikkerhetskopier med ett trykk
+Historikken din, rekkene og fremgangen over tid
 Siste 7 dager
 Siste 30 dager
 Siste 12 måneder
@@ -672,7 +672,7 @@ Ubegrenset med tellere og påminnelser
 Åpne PDF-oppskrifter med omgangsmarkør og notater
 Gjentakelser, koblede tellere og varsler for vanskelige oppskrifter
 Garnlager og verktøy
-Full statistikk og sikkerhetskopier
+Full statistikk og historikk
 Velg et abonnement
 Årlig
 Månedlig
@@ -1418,3 +1418,11 @@ En kort anmeldelse hjelper andre strikkere å finne oss
 Tips: hold inne på et prosjekt eller garn for flere valg
 Abonner årlig
 {price} per år. Fornyes automatisk hvert år til du sier opp i Google Play.
+Sikkerhetskopi sendt
+Sikkerhetskopien ble ikke sendt
+Kunne ikke åpne delingsmenyen
+Lagret du sikkerhetskopien?
+Trykk Ja hvis du sendte den til Google Disk eller en annen app.
+Ja
+Nei
+Kunne ikke lagre sikkerhetskopien på telefonen

@@ -581,7 +581,7 @@ Snoning 4 bagved — 2 m bag arbejdet
 Vikl og vend — til forkortede pinde
 Strikkefasthed (spænding) — masker og pinde på 10 cm / 4 tommer
 Dit håndarbejde i tal
-Din historik, stimer og sikkerhedskopier med ét tryk
+Din historik, dine stimer og din udvikling over tid
 Seneste 7 dage
 Seneste 30 dage
 Seneste 12 måneder
@@ -672,7 +672,7 @@ Ubegrænsede tællere og påmindelser
 Åbn PDF-opskrifter med pindmarkør og noter
 Gentagelser, forbundne tællere og pindadvarsler til svære opskrifter
 Garnlager og værktøjer
-Fuld statistik og sikkerhedskopier
+Fuld statistik og historik
 Vælg et abonnement
 Årligt
 Månedligt
@@ -1418,3 +1418,11 @@ En hurtig anmeldelse hjælper andre strikkere med at finde os
 Tip: hold fingeren på et projekt eller garn for flere muligheder
 Abonner årligt
 {price} om året. Fornyes automatisk hvert år, indtil du opsiger i Google Play.
+Sikkerhedskopi sendt
+Sikkerhedskopien blev ikke sendt
+Delingsmenuen kunne ikke åbnes
+Gemte du sikkerhedskopien?
+Tryk på Ja, hvis du sendte den til Google Drev eller en anden app.
+Ja
+Nej
+Sikkerhedskopien kunne ikke gemmes på telefonen

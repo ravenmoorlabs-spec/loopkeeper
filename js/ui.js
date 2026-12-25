@@ -145,11 +145,11 @@ export function sheet(html, { label = 'Dialog' } = {}) {
 }
 
 // Onay penceresi: Promise döner → true (onaylandı) / false
-export function confirmSheet({ title, text, ok = 'Confirm', danger = false }) {
+export function confirmSheet({ title, text, ok = 'Confirm', cancel = 'Cancel', danger = false }) {
   return new Promise(resolve => {
     const s = sheet(`<h2>${esc(title)}</h2><p class="muted">${esc(text)}</p>
       <div class="acts"><button class="btn ${danger ? 'btn-danger' : 'btn-primary'}" data-ok>${esc(ok)}</button>
-      <button class="btn btn-soft" data-no>Cancel</button></div>`, { label: title });
+      <button class="btn btn-soft" data-no>${esc(cancel)}</button></div>`, { label: title });
     $('[data-ok]', s.el).onclick = () => { s.close(); resolve(true); };
     $('[data-no]', s.el).onclick = () => { s.close(); resolve(false); };
   });

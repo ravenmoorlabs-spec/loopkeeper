@@ -581,7 +581,7 @@ Csavart minta — szemek keresztezése segédtűvel
 Körbetekerés és fordítás — rövidített sorokhoz
 Kötéssűrűség — szemek és sorok 10 cm / 4 in-en
 A kézimunkád számokban
-Kézimunka-előzmények, sorozatok és egyérintéses biztonsági mentés
+Kézimunka-előzményeid, sorozataid és fejlődésed az idő során
 Elmúlt 7 nap
 Elmúlt 30 nap
 Elmúlt 12 hónap
@@ -672,7 +672,7 @@ Korlátlan számláló és emlékeztető
 PDF-minták megnyitása sorjelzővel és jegyzetekkel
 Ismétlések, összekapcsolt számlálók és sorjelzések bonyolult mintákhoz
 Fonalkészlet és eszközök
-Teljes statisztika és biztonsági mentés
+Teljes statisztika és előzmények
 Válassz csomagot
 Éves
 Havi
@@ -1418,3 +1418,11 @@ Számláló megnyitása
 Tipp: tartsd lenyomva a projektet vagy a fonalat a további lehetőségekért
 Éves előfizetés
 Évi {price}. Minden évben automatikusan megújul, amíg le nem mondod a Google Playen.
+Biztonsági mentés elküldve
+A biztonsági mentés nem lett elküldve
+Nem sikerült megnyitni a megosztás menüt
+Elmentetted a biztonsági mentést?
+Koppints az Igen gombra, ha elküldted a Google Drive-ra vagy más alkalmazásba.
+Igen
+Nem
+Nem sikerült menteni a biztonsági mentést erre a telefonra

@@ -581,7 +581,7 @@ Kabel 4 achter — 2 st. achter het werk
 Omslaan en keren — voor verkorte toeren
 Stekenproef (spanning) — steken en toeren over 10 cm / 4 inch
 Jouw handwerk in cijfers
-Je geschiedenis, reeksen en back-ups met één tik
+Je handwerkgeschiedenis, reeksen en voortgang door de tijd
 Laatste 7 dagen
 Laatste 30 dagen
 Laatste 12 maanden
@@ -672,7 +672,7 @@ Onbeperkt tellers en herinneringen
 Open pdf-patronen met toermarkeerder en notities
 Herhalingen, gekoppelde tellers en toermeldingen voor ingewikkelde patronen
 Garenvoorraad en hulpmiddelen
-Volledige statistieken en back-ups
+Volledige statistieken en geschiedenis
 Kies een abonnement
 Jaarlijks
 Maandelijks
@@ -1418,3 +1418,11 @@ Teller openen
 Tip: houd een project of garen ingedrukt voor meer opties
 Jaarlijks abonneren
 {price} per jaar. Wordt elk jaar automatisch verlengd tot je opzegt in Google Play.
+Back-up verstuurd
+Back-up niet verstuurd
+Kan het deelmenu niet openen
+Heb je de back-up opgeslagen?
+Tik op Ja als je hem naar Google Drive of een andere app hebt gestuurd.
+Ja
+Nee
+Kan de back-up niet op deze telefoon opslaan

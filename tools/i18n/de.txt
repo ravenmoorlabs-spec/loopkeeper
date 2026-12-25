@@ -581,7 +581,7 @@ Zopf 4 hinten — 2 M. hinter der Arbeit
 Wickeln und wenden — für verkürzte Reihen
 Maschenprobe (Spannung) — Maschen und Reihen auf 10 cm / 4 Zoll
 Dein Handarbeiten in Zahlen
-Dein Verlauf, Serien und Sicherungen mit einem Tipp
+Dein Handarbeitsverlauf, Serien und Fortschritt über die Zeit
 Letzte 7 Tage
 Letzte 30 Tage
 Letzte 12 Monate
@@ -672,7 +672,7 @@ Unbegrenzte Zähler und Erinnerungen
 PDF-Anleitungen mit Reihenmarker und Notizen öffnen
 Wiederholungen, verknüpfte Zähler und Reihen-Hinweise für komplexe Anleitungen
 Garnvorrat und Werkzeuge
-Volle Statistik und Sicherungen
+Volle Statistik & Verlauf
 Wähle einen Tarif
 Jährlich
 Monatlich
@@ -1418,3 +1418,11 @@ Zähler öffnen
 Tipp: Halte ein Projekt oder Garn gedrückt, um mehr Optionen zu sehen
 Jährlich abonnieren
 {price} pro Jahr. Verlängert sich jedes Jahr automatisch, bis du in Google Play kündigst.
+Sicherung gesendet
+Sicherung nicht gesendet
+Teilen-Menü konnte nicht geöffnet werden
+Hast du die Sicherung gespeichert?
+Tippe auf Ja, wenn du sie an Google Drive oder eine andere App gesendet hast.
+Ja
+Nein
+Sicherung konnte nicht auf diesem Handy gespeichert werden

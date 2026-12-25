@@ -581,7 +581,7 @@ Treccia 4 dietro — 2 m. tenute dietro
 Avvolgi e gira — per i ferri accorciati
 Campione (tensione) — maglie e ferri su 10 cm / 4 in
 Il tuo lavoro a maglia, in numeri
-La tua storia, le serie e i backup con un tocco
+La tua cronologia, le serie e i progressi nel tempo
 Ultimi 7 giorni
 Ultimi 30 giorni
 Ultimi 12 mesi
@@ -672,7 +672,7 @@ Contatori e promemoria illimitati
 Apri schemi PDF con evidenziatore di riga e note
 Ripetizioni, contatori collegati e avvisi per schemi complessi
 Scorta di filati e strumenti
-Statistiche complete e backup
+Statistiche complete e cronologia
 Scegli un piano
 Annuale
 Mensile
@@ -1418,3 +1418,11 @@ Apri contatore
 Suggerimento: tieni premuto un progetto o un filato per altre opzioni
 Abbonati annualmente
 {price} all’anno. Si rinnova automaticamente ogni anno finché non annulli su Google Play.
+Backup inviato
+Backup non inviato
+Impossibile aprire il menu di condivisione
+Hai salvato il backup?
+Tocca Sì se l’hai inviato a Google Drive o a un’altra app.
+Sì
+No
+Impossibile salvare il backup su questo telefono

@@ -581,7 +581,7 @@ Torsadă 4 spate — 2 och. ținute în spate
 Înfășoară și întoarce — pentru rânduri scurte
 Densitate — ochiuri și rânduri pe 10 cm / 4 in
 Lucrul tău manual, în cifre
-Istoricul lucrului, zilele la rând și backup cu o atingere
+Istoricul tău, seriile și progresul în timp
 Ultimele 7 zile
 Ultimele 30 de zile
 Ultimele 12 luni
@@ -672,7 +672,7 @@ Contoare și mementouri nelimitate
 Deschide modele PDF cu marcator de rând și notițe
 Repetări, contoare legate și alerte de rând pentru modele complexe
 Stoc de fire și unelte
-Statistici complete și backup
+Statistici complete și istoric
 Alege un plan
 Anual
 Lunar
@@ -1418,3 +1418,11 @@ Deschide contorul
 Sfat: ține apăsat pe un proiect sau un fir pentru mai multe opțiuni
 Abonează-te anual
 {price} pe an. Se reînnoiește automat în fiecare an până când anulezi în Google Play.
+Copie de rezervă trimisă
+Copia de rezervă nu a fost trimisă
+Meniul de partajare nu a putut fi deschis
+Ai salvat copia de rezervă?
+Atinge Da dacă ai trimis-o în Google Drive sau în altă aplicație.
+Da
+Nu
+Copia de rezervă nu a putut fi salvată pe acest telefon

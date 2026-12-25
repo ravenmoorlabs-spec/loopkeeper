@@ -581,7 +581,7 @@ Pīne 4 aizmugurē — 2 valdziņi aizmugurē
 Aptīt un apgriezt — saīsinātām rindām
 Blīvums — valdziņi un rindas uz 10 cm / 4 in
 Jūsu rokdarbi skaitļos
-Rokdarbu vēsture, sērijas un rezerves kopija ar vienu pieskārienu
+Tava vēsture, sērijas un progress laika gaitā
 Pēdējās 7 dienas
 Pēdējās 30 dienas
 Pēdējie 12 mēneši
@@ -672,7 +672,7 @@ Neierobežoti skaitītāji un atgādinājumi
 PDF raksti ar rindas marķieri un piezīmēm
 Atkārtojumi, saistīti skaitītāji un rindu brīdinājumi sarežģītiem rakstiem
 Dzijas krājumi un rīki
-Pilna statistika un rezerves kopijas
+Pilna statistika un vēsture
 Izvēlieties plānu
 Gada
 Mēneša
@@ -1418,3 +1418,11 @@ Atvērt skaitītāju
 Padoms: turiet nospiestu projektu vai dziju, lai redzētu vairāk iespēju
 Abonēt uz gadu
 {price} gadā. Automātiski atjaunojas katru gadu, līdz atceļat Google Play.
+Rezerves kopija nosūtīta
+Rezerves kopija netika nosūtīta
+Neizdevās atvērt kopīgošanas izvēlni
+Vai saglabāji rezerves kopiju?
+Pieskaries Jā, ja to nosūtīji uz Google Drive vai citu lietotni.
+Jā
+Nē
+Neizdevās saglabāt rezerves kopiju šajā tālrunī

@@ -581,7 +581,7 @@ Kepang 4 belakang — 2 tsk ditahan di belakang
 Lilit dan balik — untuk baris pendek
 Gauge (ketegangan) — tusukan dan baris per 10 cm / 4 inci
 Kerajinanmu dalam angka
-Riwayat, rentetan, dan cadangan sekali ketuk
+Riwayat, rangkaian hari, dan kemajuanmu dari waktu ke waktu
 7 hari terakhir
 30 hari terakhir
 12 bulan terakhir
@@ -672,7 +672,7 @@ Penghitung & pengingat tanpa batas
 Buka pola PDF dengan penanda baris dan catatan
 Pengulangan, penghitung tertaut, dan peringatan baris untuk pola rumit
 Stok benang & alat
-Statistik lengkap & cadangan
+Statistik lengkap & riwayat
 Pilih paket
 Tahunan
 Bulanan
@@ -1418,3 +1418,11 @@ Buka penghitung
 Tips: tekan lama proyek atau benang untuk pilihan lainnya
 Berlangganan tahunan
 {price} per tahun. Diperpanjang otomatis setiap tahun sampai kamu membatalkannya di Google Play.
+Cadangan terkirim
+Cadangan tidak terkirim
+Tidak dapat membuka menu bagikan
+Apakah kamu sudah menyimpan cadangan?
+Ketuk Ya jika kamu mengirimnya ke Google Drive atau aplikasi lain.
+Ya
+Tidak
+Tidak dapat menyimpan cadangan ke ponsel ini

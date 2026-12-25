@@ -581,7 +581,7 @@ Trança de 4 trás — 2 p. atrás
 Enrolar e virar — para carreiras encurtadas
 Amostra (tensão) — pontos e carreiras em 10 cm / 4 in
 Seu artesanato, em números
-Seu histórico, sequências e backups com um toque
+Seu histórico, sequências e progresso ao longo do tempo
 Últimos 7 dias
 Últimos 30 dias
 Últimos 12 meses
@@ -672,7 +672,7 @@ Contadores e lembretes ilimitados
 Abra receitas em PDF com marcador de carreira e notas
 Repetições, contadores vinculados e alertas para receitas complexas
 Estoque de fios e ferramentas
-Estatísticas completas e backups
+Estatísticas completas e histórico
 Escolha um plano
 Anual
 Mensal
@@ -1418,3 +1418,11 @@ Abrir contador
 Dica: toque e segure um projeto ou fio para ver mais opções
 Assinar plano anual
 {price} por ano. Renova automaticamente todo ano até você cancelar no Google Play.
+Backup enviado
+Backup não enviado
+Não foi possível abrir o menu de compartilhamento
+Você salvou o backup?
+Toque em Sim se você o enviou ao Google Drive ou a outro app.
+Sim
+Não
+Não foi possível salvar o backup neste telefone

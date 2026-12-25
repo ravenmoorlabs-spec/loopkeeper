@@ -581,7 +581,7 @@ Warkocz 4 tył — 2 o. z tyłu
 Owiń i odwróć — do rzędów skróconych
 Próbka (naprężenie) — oczka i rzędy na 10 cm / 4 cale
 Twoje robótki w liczbach
-Twoja historia, serie i kopie zapasowe jednym dotknięciem
+Twoja historia, serie i postępy w czasie
 Ostatnie 7 dni
 Ostatnie 30 dni
 Ostatnie 12 miesięcy
@@ -672,7 +672,7 @@ Bez limitu liczników i przypomnień
 Otwieraj wzory PDF z zakreślaczem rzędów i notatkami
 Powtórzenia, połączone liczniki i alerty rzędów dla złożonych wzorów
 Zapasy włóczki i narzędzia
-Pełne statystyki i kopie zapasowe
+Pełne statystyki i historia
 Wybierz plan
 Roczny
 Miesięczny
@@ -1418,3 +1418,11 @@ Otwórz licznik
 Wskazówka: przytrzymaj projekt lub włóczkę, aby zobaczyć więcej opcji
 Subskrybuj rocznie
 {price} rocznie. Odnawia się automatycznie co roku, dopóki nie anulujesz w Google Play.
+Kopia wysłana
+Kopia nie została wysłana
+Nie udało się otworzyć menu udostępniania
+Czy kopia została zapisana?
+Dotknij Tak, jeśli wysłano ją na Dysk Google lub do innej aplikacji.
+Tak
+Nie
+Nie udało się zapisać kopii na tym telefonie

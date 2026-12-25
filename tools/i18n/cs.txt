@@ -581,7 +581,7 @@ Copánek 4 vzadu — 2 oka za prací
 Obtočit a otočit — pro zkrácené řady
 Vzorek (napětí) — oka a řady na 10 cm / 4 palce
 Vaše ruční práce v číslech
-Historie, série a zálohy jedním klepnutím
+Vaše historie, série a pokrok v čase
 Posledních 7 dní
 Posledních 30 dní
 Posledních 12 měsíců
@@ -672,7 +672,7 @@ Neomezená počítadla a připomínky
 Otevírejte PDF návody se zvýrazňovačem řady a poznámkami
 Opakování, propojená počítadla a upozornění pro složité návody
 Zásoby příze a nástroje
-Kompletní statistiky a zálohy
+Úplné statistiky a historie
 Vyberte tarif
 Roční
 Měsíční
@@ -1418,3 +1418,11 @@ Otevřít počítadlo
 Tip: podržte projekt nebo přízi pro další možnosti
 Předplatit ročně
 {price} ročně. Automaticky se obnovuje každý rok, dokud jej nezrušíte v Google Play.
+Záloha odeslána
+Záloha nebyla odeslána
+Nabídku sdílení nelze otevřít
+Uložili jste zálohu?
+Klepněte na Ano, pokud jste ji odeslali na Disk Google nebo do jiné aplikace.
+Ano
+Ne
+Zálohu nelze uložit do tohoto telefonu

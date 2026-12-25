@@ -501,7 +501,7 @@ async def settings_backup(b):
         await c.boot(); await c.go('#/settings')
         await c.pg.click('#theme [data-v=dark]'); check(await c.pg.evaluate('document.documentElement.dataset.theme') == 'dark', 'theme dark')
         await c.pg.click('#theme [data-v=system]')
-        await c.pg.click('#export'); await c.pg.wait_for_timeout(400); check('#/pro' in await c.hash(), 'export locked when free')
+        await c.pg.click('#export'); await c.pg.wait_for_timeout(400); check('#/pro' not in await c.hash() and await c.count('[data-to=save]') == 1, 'export free for everyone')
     async with Ctx(b, pro=True) as c:
         await c.boot(); await c.go('#/settings')
         await c.pg.click('#export'); await c.pg.wait_for_timeout(300)

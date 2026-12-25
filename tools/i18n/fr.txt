@@ -581,7 +581,7 @@ Torsade 4 derrière — 2 m. tenues derrière
 Envelopper et tourner — pour les rangs raccourcis
 Échantillon (tension) — mailles et rangs sur 10 cm / 4 po
 Vos ouvrages, en chiffres
-Votre historique, vos séries et des sauvegardes en un geste
+Ton historique, tes séries et tes progrès au fil du temps
 7 derniers jours
 30 derniers jours
 12 derniers mois
@@ -672,7 +672,7 @@ Compteurs et rappels illimités
 Ouvrez des modèles PDF avec surligneur de rang et notes
 Répétitions, compteurs liés et alertes de rang pour les modèles complexes
 Stock de fils et outils
-Statistiques complètes et sauvegardes
+Statistiques complètes et historique
 Choisissez une offre
 Annuel
 Mensuel
@@ -1418,3 +1418,11 @@ Ouvrir le compteur
 Astuce : appuyez longuement sur un projet ou un fil pour plus d’options
 S’abonner à l’année
 {price} par an. Renouvelé automatiquement chaque année jusqu’à résiliation dans Google Play.
+Sauvegarde envoyée
+Sauvegarde non envoyée
+Impossible d’ouvrir le menu de partage
+As-tu enregistré la sauvegarde ?
+Touche Oui si tu l’as envoyée vers Google Drive ou une autre appli.
+Oui
+Non
+Impossible d’enregistrer la sauvegarde sur ce téléphone

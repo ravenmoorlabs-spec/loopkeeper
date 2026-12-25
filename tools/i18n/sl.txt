@@ -581,7 +581,7 @@ Kita 4 zadaj — 2 zanki zadaj
 Ovij in obrni — za skrajšane vrste
 Gostota — zanke in vrste na 10 cm / 4 in
 Vaše ročno delo v številkah
-Zgodovina, zaporedni dnevi in varnostna kopija z enim dotikom
+Tvoja zgodovina, nizi in napredek skozi čas
 Zadnjih 7 dni
 Zadnjih 30 dni
 Zadnjih 12 mesecev
@@ -672,7 +672,7 @@ Neomejeni števci in opomniki
 PDF vzorci z označevalnikom vrst in zapiski
 Ponovitve, povezani števci in opozorila za vrste pri zahtevnih vzorcih
 Zaloga preje in orodja
-Popolna statistika in varnostne kopije
+Celotna statistika in zgodovina
 Izberite paket
 Letno
 Mesečno
@@ -1418,3 +1418,11 @@ Odpri števec
 Namig: pridržite projekt ali prejo za več možnosti
 Naroči se letno
 {price} na leto. Samodejno se podaljša vsako leto, dokler ga ne prekličete v Google Play.
+Varnostna kopija poslana
+Varnostna kopija ni bila poslana
+Menija za deljenje ni bilo mogoče odpreti
+Si shranil varnostno kopijo?
+Tapni Da, če si jo poslal v Google Drive ali drugo aplikacijo.
+Da
+Ne
+Varnostne kopije ni bilo mogoče shraniti v ta telefon

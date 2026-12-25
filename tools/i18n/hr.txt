@@ -581,7 +581,7 @@ Pletenica 4 natrag — 2 očice iza
 Omotaj i okreni — za skraćene redove
 Gustoća — očice i redovi na 10 cm / 4 in
 Vaše ručne radinosti u brojkama
-Povijest rada, nizovi i sigurnosna kopija jednim dodirom
+Tvoja povijest, nizovi i napredak kroz vrijeme
 Zadnjih 7 dana
 Zadnjih 30 dana
 Zadnjih 12 mjeseci
@@ -672,7 +672,7 @@ Neograničeni brojači i podsjetnici
 PDF uzorci s označivačem redova i bilješkama
 Ponavljanja, povezani brojači i upozorenja za redove za složene uzorke
 Zaliha pređe i alati
-Potpuna statistika i sigurnosne kopije
+Potpuna statistika i povijest
 Odaberite plan
 Godišnje
 Mjesečno
@@ -1418,3 +1418,11 @@ Otvori brojač
 Savjet: zadržite prst na projektu ili pređi za više opcija
 Pretplati se godišnje
 {price} godišnje. Automatski se obnavlja svake godine dok ne otkažete u Google Playu.
+Sigurnosna kopija poslana
+Sigurnosna kopija nije poslana
+Izbornik za dijeljenje nije moguće otvoriti
+Jesi li spremio sigurnosnu kopiju?
+Dodirni Da ako si je poslao na Google disk ili u drugu aplikaciju.
+Da
+Ne
+Sigurnosnu kopiju nije moguće spremiti na ovaj telefon

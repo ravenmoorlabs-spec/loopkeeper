@@ -581,7 +581,7 @@ Fläta 4 bak — 2 m bakom arbetet
 Linda och vänd — för förkortade varv
 Stickfasthet (spänning) — maskor och varv på 10 cm / 4 tum
 Ditt handarbete i siffror
-Din historik, sviter och säkerhetskopior med ett tryck
+Din historik, dina sviter och din utveckling över tid
 Senaste 7 dagarna
 Senaste 30 dagarna
 Senaste 12 månaderna
@@ -672,7 +672,7 @@ Obegränsat med räknare och påminnelser
 Öppna PDF-mönster med varvmarkör och anteckningar
 Upprepningar, länkade räknare och varvaviseringar för svåra mönster
 Garnförråd och verktyg
-Full statistik och säkerhetskopior
+Full statistik och historik
 Välj en plan
 Årlig
 Månatlig
@@ -1418,3 +1418,11 @@ En snabb recension hjälper andra stickare att hitta oss
 Tips: håll in ett projekt eller garn för fler alternativ
 Prenumerera årsvis
 {price} per år. Förnyas automatiskt varje år tills du avslutar i Google Play.
+Säkerhetskopia skickad
+Säkerhetskopian skickades inte
+Det gick inte att öppna delningsmenyn
+Sparade du säkerhetskopian?
+Tryck på Ja om du skickade den till Google Drive eller en annan app.
+Ja
+Nej
+Det gick inte att spara säkerhetskopian på telefonen
