@@ -7,7 +7,8 @@ const REASONS = {
   projects:  `The free plan includes ${FREE.projects} projects. Go Pro for unlimited projects.`,
   counters:  `The free plan includes ${FREE.counters} extra counter per project.`,
   reminders: `The free plan includes ${FREE.reminders} reminder per project.`,
-  feature:   'This feature is part of Loopkeeper Pro.'
+  feature:   'This feature is part of Loopkeeper Pro.',
+  patterns:  'Pro unlocks every pattern in the library, including all granny squares.'
 };
 
 const PERKS = [

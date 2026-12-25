@@ -1186,3 +1186,32 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 .lvl-dots i.on { background: var(--coral); }
 .lib-w { margin: 2px 0 4px; }
 .lib-wnote { margin: 4px 2px 14px; min-height: 1.3em; }
+/* Kalıp kütüphanesi: arama, filtre çipleri, granny kartları */
+.lib-search { display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 14px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); margin: 4px 0 10px; }
+.lib-search svg { width: 18px; height: 18px; color: var(--ink-3); flex: none; }
+.lib-search input { flex: 1; border: 0; background: none; font: inherit; color: inherit; outline: none; min-width: 0; }
+.lib-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
+.lib-chips::-webkit-scrollbar { display: none; }
+.lib-chip { flex: none; height: 34px; padding: 0 13px; border-radius: 99px; background: var(--surface); box-shadow: var(--shadow); font-weight: 600; font-size: 13.5px; color: var(--ink-2); }
+.lib-chip.on { background: var(--ink); color: var(--bg); box-shadow: none; }
+.lib-sep { flex: none; width: 1px; background: var(--line); margin: 6px 2px; }
+#libList .sec-head { margin-top: 16px; display: flex; align-items: baseline; gap: 8px; }
+.lib-grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.lib-grid3 .lib-body b { font-size: 12.5px; }
+.lib-grid3 .lib-tags { display: none; }
+.lib-card { position: relative; }
+.lib-svg { display: grid; place-items: center; aspect-ratio: 1; background: var(--surface-2); padding: 6px; }
+.lib-svg svg { width: 100%; height: 100%; }
+.lib-pro { position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; border-radius: 50%; background: #ffd166; display: grid; place-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.lib-pro svg { width: 13px; height: 13px; fill: #4a2a12; color: #4a2a12; }
+.lib-none { text-align: center; padding: 40px 0; }
+.gr-art { display: grid; place-items: center; background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); padding: 16px; margin: 2px 0 6px; }
+.gr-art svg { width: min(78vw, 300px); height: auto; }
+.gr-cols { margin: 12px 0; }
+.gr-cols .card-head { display: flex; align-items: center; }
+.gr-sw { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.gr-c { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; color: var(--ink-2); font-weight: 600; }
+.gr-c i { width: 40px; height: 40px; border-radius: 12px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+.gr-locked .tr-l:nth-child(3) { opacity: .45; }
+.gr-more { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--coral); }
+.gr-more svg { width: 16px; height: 16px; fill: var(--sun); color: var(--sun); }

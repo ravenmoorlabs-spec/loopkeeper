@@ -5,11 +5,13 @@ import { td, fmtNum } from '../i18n.js';
 import { putProject, addPhoto } from '../db.js';
 import { newProject } from '../model.js';
 import { dayKey } from '../stats.js';
-import { canAddProject } from '../pro.js';
+import { canAddProject, isPro } from '../pro.js';
+import { GRANNIES, grannyTitle, drawSquare, patternLines, stats as gStats, countRounds } from '../granny.js';
+import { prefs } from '../db.js';
 import { splitSteps } from './steps.js';
 import { translateLine } from '../patternTr.js';
 import { makeRounds } from '../rounds.js';
-import { weightLabel, WEIGHTS, fmtLen } from '../yarn.js';
+import { weightLabel, WEIGHTS, fmtLen, PRESET_COLORS } from '../yarn.js';
 
 export const PATTERNS = [
   { id: 'scarf', mins: 600, craft: 'knit', level: 'Beginner', img: 'scarf', title: 'Garter stitch scarf', blurb: 'Only knit stitches. The perfect first project.',
@@ -98,18 +100,97 @@ const dots = l => `<span class="lvl-dots" aria-hidden="true">${[1, 2, 3].map(i =
 const fmtMins = m => m < 60 ? td('About {n} min').replace('{n}', fmtNum(m)) : td('About {n} h').replace('{n}', fmtNum(Math.round(m / 30) / 2));
 const nearW = k => { const i = WEIGHTS.findIndex(w => w[0] === k), a = Math.max(0, Math.min(WEIGHTS.length - 4, i - 1)); return WEIGHTS.slice(a, a + 4).map(w => w[0]); };
 
+// Kütüphane: fotoğraflı kalıplar + granny kare koleksiyonu; filtre ve arama
+const ALL = () => [
+  ...PATTERNS.map(p => ({ id: p.id, kind: 'photo', craft: p.craft, level: p.level, free: true, title: td(p.title), img: p.img })),
+  ...GRANNIES.map(g => ({ id: g.id, kind: 'granny', craft: 'crochet', level: g.level, free: g.free, title: grannyTitle(g), g })),
+];
+const thumb = it => it.kind === 'granny' ? `<span class="lib-img lib-svg">${drawSquare(it.g.seq, it.g.pal, 160)}</span>` : `<span class="lib-img" style="background-image:url(img/patterns/${it.img}.jpg)"></span>`;
+const card = it => `<a class="lib-card" href="#/library/${it.id}">${thumb(it)}${!it.free && !isPro() ? `<span class="lib-pro">${icon('star')}</span>` : ''}
+  <span class="lib-body"><b translate="no">${esc(it.title)}</b><span class="lib-tags"><i>${it.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${it.level}</i></span></span></a>`;
+
 export function renderLibrary(root, id) {
-  if (id) return renderOne(root, PATTERNS.find(p => p.id === id));
+  if (id) { const g = GRANNIES.find(x => x.id === id); return g ? renderGranny(root, g) : renderOne(root, PATTERNS.find(p => p.id === id)); }
+  const f = prefs.get('lib-filter', { craft: '', level: '', access: '', q: '' });
+  const chip = (k, v, l) => `<button class="lib-chip${f[k] === v ? ' on' : ''}" data-k="${k}" data-v="${v}">${l}</button>`;
   root.innerHTML = `
   <div class="page">
-    <header class="page-head"><a class="icon-btn" href="#/tools" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">Free patterns</h1></header>
-    <p class="sub">Easy patterns to start today. Each one becomes a project you can follow step by step.</p>
-    <div class="lib-grid">${PATTERNS.map(p => `
-      <a class="lib-card" href="#/library/${p.id}">
-        <span class="lib-img" style="background-image:url(img/patterns/${p.img}.jpg)"></span>
-        <span class="lib-body"><b>${p.title}</b><span class="lib-tags"><i>${p.craft === 'knit' ? 'Knitting' : 'Crochet'}</i><i>${p.level}</i></span></span>
-      </a>`).join('')}</div>
+    <header class="page-head"><a class="icon-btn" href="#/tools" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">Patterns</h1></header>
+    <label class="lib-search">${icon('search')}<input id="lq" type="search" placeholder="Search patterns" value="${esc(f.q)}"></label>
+    <div class="lib-chips">${chip('craft', '', 'All')}${chip('craft', 'knit', 'Knitting')}${chip('craft', 'crochet', 'Crochet')}<span class="lib-sep"></span>${chip('level', 'Beginner', 'Beginner')}${chip('level', 'Easy', 'Easy')}${chip('level', 'Intermediate', 'Intermediate')}<span class="lib-sep"></span>${chip('access', 'free', 'Free')}${chip('access', 'pro', 'Pro')}</div>
+    <div id="libList"></div>
   </div>`;
+  const draw = () => {
+    const q = f.q.trim().toLocaleLowerCase();
+    const items = ALL().filter(it => (!f.craft || it.craft === f.craft) && (!f.level || it.level === f.level)
+      && (!f.access || (f.access === 'free') === it.free) && (!q || (it.title + ' ' + td(it.level) + ' ' + td(it.craft === 'knit' ? 'Knitting' : 'Crochet')).toLocaleLowerCase().includes(q)));
+    const photos = items.filter(i => i.kind === 'photo'), grans = items.filter(i => i.kind === 'granny');
+    $('#libList', root).innerHTML = !items.length ? `<p class="muted lib-none">No patterns match. Try another filter.</p>` : `
+      ${photos.length ? `<div class="sec-head"><h2>Projects</h2><span class="tiny">${photos.length}</span></div><div class="lib-grid">${photos.map(card).join('')}</div>` : ''}
+      ${grans.length ? `<div class="sec-head"><h2>Granny squares</h2><span class="tiny">${grans.length}</span></div><div class="lib-grid lib-grid3">${grans.map(card).join('')}</div>` : ''}`;
+  };
+  draw();
+  $('.lib-chips', root).onclick = e => {
+    const b = e.target.closest('[data-k]'); if (!b) return;
+    const k = b.dataset.k, v = b.dataset.v; f[k] = f[k] === v && v ? '' : v; prefs.set('lib-filter', f);
+    $$('.lib-chips [data-k="' + k + '"]', root).forEach(x => x.classList.toggle('on', f[k] === x.dataset.v)); draw();
+  };
+  $('#lq', root).oninput = e => { f.q = e.target.value; prefs.set('lib-filter', f); draw(); };
+}
+
+// Granny kare sayfası: renkler değiştirilebilir, iplik kalınlığına göre ölçü/iplik, Pro'da tarifin tamamı
+function renderGranny(root, g) {
+  const locked = !g.free && !isPro();
+  const key = 'gcol-' + g.id, pal = prefs.get(key, null) || [...g.pal];
+  const base = { weight: 'dk', craft: 'crochet', tool: 4 };
+  let w = 'dk';
+  root.innerHTML = `
+  <div class="page lib-one">
+    <header class="page-head"><a class="icon-btn" href="#/library" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow" translate="no">${esc(grannyTitle(g))}</h1></header>
+    <div class="gr-art" id="art"></div>
+    <div class="lib-facts2" id="facts"></div>
+    <div class="seg lib-w" id="wsel">${['sport', 'dk', 'worsted', 'aran'].map(x => `<button data-w="${x}" class="${x === w ? 'on' : ''}">${weightLabel(x)}</button>`).join('')}</div>
+    <div class="card gr-cols"><div class="card-head"><h3 class="grow">Colors</h3><button class="icon-btn" id="shuffle" aria-label="Shuffle colors">${icon('auto')}</button></div>
+      <p class="tiny">Tap a color to change it</p><div class="gr-sw" id="sw"></div></div>
+    <button class="btn btn-primary btn-block" id="libStart">${icon('plus')}${locked ? 'Unlock with Pro' : 'Start this project'}</button>
+    <h3 class="yl-h">Pattern</h3>
+    <div class="card tr-out${locked ? ' gr-locked' : ''}" translate="no" id="lines"></div>
+    <p class="tiny" style="margin-top:10px">A free pattern by Loopkeeper. Make it, gift it, sell what you make.</p>
+  </div>`;
+  const order = () => [...new Set(g.colors)];
+  const draw = () => {
+    $('#art', root).innerHTML = drawSquare(g.seq, g.colors.map(c => pal[g.colors.indexOf(c)]), 260);
+    const st = gStats(g.seq), base_m = st.meters, wf = { sport: [24, 300], dk: [22, 230], worsted: [18, 190], aran: [16, 160] }, s = 22 / wf[w][0];
+    const m = Math.round(base_m * s), grams = Math.max(5, Math.round(m / wf[w][1] * 100 / 5) * 5), cm = Math.round(st.cm * s);
+    const tool = { sport: 3.5, dk: 4, worsted: 5, aran: 5.5 }[w];
+    $('#facts', root).innerHTML = `
+      <span>${dots(g.level)}<b>${g.level}</b></span>
+      <span>${icon('clock')}<b>${fmtMins(st.mins)}</b></span>
+      <span>${icon('grid')}<b>${fmtNum(cm)} × ${fmtNum(cm)} cm</b><i>${td('{a} rounds').replace('{a}', st.rounds)}</i></span>
+      <span>${icon('yarn')}<b>${td('About {n} of yarn').replace('{n}', fmtLen(m))}</b><i>${fmtNum(grams)} g · ${td('{a} colors').replace('{a}', order().length)}</i></span>
+      <span class="wide">${icon('hook')}<b>${fmtNum(tool)} mm hook</b><i>${weightLabel(w)}</i></span>`;
+    $('#sw', root).innerHTML = order().map((c, i) => `<button class="gr-c" data-i="${i}" style="--c:${pal[g.colors.indexOf(c)]}"><i></i><span>${td('Color {a}').replace('{a}', String.fromCharCode(65 + i))}</span></button>`).join('');
+    const L = patternLines(g.seq, g.colors);
+    $('#lines', root).innerHTML = (locked ? L.slice(0, 3) : L).map(l => `<span class="tr-l">${esc(l)}</span>`).join('') + (locked ? `<span class="tr-l gr-more">${icon('star')}${td('Unlock the full pattern with Loopkeeper Pro')}</span>` : '');
+  };
+  draw();
+  $('#wsel', root).onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; w = b.dataset.w; $$('#wsel button', root).forEach(x => x.classList.toggle('on', x === b)); draw(); };
+  $('#sw', root).onclick = e => {
+    const b = e.target.closest('[data-i]'); if (!b) return;
+    const c = order()[+b.dataset.i], idx = g.colors.indexOf(c), cur = PRESET_COLORS.indexOf(pal[idx]);
+    pal[idx] = PRESET_COLORS[(cur + 1) % PRESET_COLORS.length]; prefs.set(key, pal); draw();
+  };
+  $('#shuffle', root).onclick = () => { order().forEach(c => { pal[g.colors.indexOf(c)] = PRESET_COLORS[Math.floor(Math.random() * PRESET_COLORS.length)]; }); prefs.set(key, pal); draw(); };
+  $('#libStart', root).onclick = async () => {
+    if (locked) { location.hash = '#/pro/patterns'; return; }
+    if (!(await canAddProject())) { location.hash = '#/pro/projects'; return; }
+    const name = grannyTitle(g), text = patternLines(g.seq, g.colors).join('\n');
+    const proj = newProject({ name, craft: 'crochet', status: 'active', startDate: dayKey(), tool: td(`${fmtNum({ sport: 3.5, dk: 4, worsted: 5, aran: 5.5 }[w])} mm hook`), yarn: td(weightLabel(w)) });
+    proj.written = { name, text, steps: splitSteps(text), at: 0, rows: true };
+    await putProject(proj);
+    toast('Project created. Happy making!');
+    location.hash = `#/project/${proj.id}/steps`;
+  };
 }
 
 function renderOne(root, p) {
