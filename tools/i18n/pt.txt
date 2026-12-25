@@ -1437,3 +1437,47 @@ Escolha uma espessura de fio para ver o tamanho e o fio necessários.
 Mesma receita, fio mais grosso: a peça fica maior.
 Mesma receita, fio mais fino: a peça fica menor.
 Esta receita tem tamanho certo. Com outro fio, ajuste os pontos com o Ajuste de receitas.
+Com a cor {x}, faça um anel mágico.
+Arremate. Prenda a cor {x} em qualquer espaço de canto.
+Pbx até o próximo espaço de canto.
+Volta {a}: 3 corr, (2 pa, 2 corr, 3 pa) no mesmo espaço de canto, *1 corr, (3 pa, 2 corr, 3 pa) no próximo espaço de canto* 3 vezes, 1 corr, una (2 grupos em cada lado).
+Volta {a}: 3 corr, (2 pa, 2 corr, 3 pa) no mesmo espaço de canto, *1 corr, (3 pa, 1 corr) em cada espaço de 1 corr ao longo do lado, (3 pa, 2 corr, 3 pa) no próximo espaço de canto* 3 vezes, 1 corr, (3 pa, 1 corr) em cada espaço de 1 corr do último lado, una ({b} grupos em cada lado).
+Volta {a}: 3 corr, (1 pa, 2 corr, 2 pa) no mesmo espaço de canto, 1 pa em cada pa e em cada espaço de 1 corr ao longo dos lados, (2 pa, 2 corr, 2 pa) em cada um dos outros 3 espaços de canto, una ({b} pa em cada lado).
+Volta {a}: 3 corr, (1 pa, 2 corr, 2 pa) no mesmo espaço de canto, 1 pa em cada ponto ao longo dos lados, (2 pa, 2 corr, 2 pa) em cada um dos outros 3 espaços de canto, una ({b} pa em cada lado).
+Volta {a}: 2 corr, (1 mpa, 2 corr, 2 mpa) no mesmo espaço de canto, 1 mpa em cada pa e em cada espaço de 1 corr ao longo dos lados, (2 mpa, 2 corr, 2 mpa) em cada um dos outros 3 espaços de canto, una ({b} mpa em cada lado).
+Volta {a}: 2 corr, (1 mpa, 2 corr, 2 mpa) no mesmo espaço de canto, 1 mpa em cada ponto ao longo dos lados, (2 mpa, 2 corr, 2 mpa) em cada um dos outros 3 espaços de canto, una ({b} mpa em cada lado).
+Volta {a}: 1 corr, (1 pb, 2 corr, 1 pb) no mesmo espaço de canto, 1 pb em cada pa e em cada espaço de 1 corr ao longo dos lados, (1 pb, 2 corr, 1 pb) em cada um dos outros 3 espaços de canto, una no primeiro pb ({b} pb em cada lado).
+Volta {a}: 1 corr, (1 pb, 2 corr, 1 pb) no mesmo espaço de canto, 1 pb em cada ponto ao longo dos lados, (1 pb, 2 corr, 1 pb) em cada um dos outros 3 espaços de canto, una no primeiro pb ({b} pb em cada lado).
+Arremate, esconda as pontas e bloqueie o quadrado.
+Granny clássico
+Quadrado fechado
+Granny com moldura
+Granny com acabamento
+Granny com moldura suave
+Quadrado fechado com borda
+Quadrado de meio ponto alto
+Pôr do sol
+Oceano
+Campina
+Frutas vermelhas
+Alcaçuz
+Limonada
+Lavanda
+Outono
+Hortelã
+Roseiral
+Receitas
+Buscar receitas
+Grátis
+Intermediário
+Granny squares
+Nenhuma receita encontrada. Tente outro filtro.
+Cores
+Toque em uma cor para trocá-la
+Misturar cores
+Desbloquear com o Pro
+Desbloqueie a receita completa com o Loopkeeper Pro
+{a} voltas
+{a} cores
+Cor {x}
+O Pro desbloqueia todas as receitas da biblioteca, incluindo todos os granny squares.

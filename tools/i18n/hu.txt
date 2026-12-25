@@ -1437,3 +1437,47 @@ Válassz fonalvastagságot, és látod a méretet és a fonalszükségletet.
 Ugyanaz a minta, vastagabb fonal: nagyobb lesz a darab.
 Ugyanaz a minta, vékonyabb fonal: kisebb lesz a darab.
 Ez a minta adott méretre készült. Más fonalnál a szemszámot a mintaátméretezővel állítsd be.
+A(z) {x} színnel készíts varázsgyűrűt.
+Vágd el a fonalat. Kösd be a(z) {x} színt bármelyik sarokívbe.
+Kispálcával a következő sarokívig.
+{a}. kör: 3 lsz, (2 dc, 2 lsz, 3 dc) ugyanabba a sarokívbe, *1 lsz, (3 dc, 2 lsz, 3 dc) a következő sarokívbe* 3-szor, 1 lsz, zárd (2 csoport oldalanként).
+{a}. kör: 3 lsz, (2 dc, 2 lsz, 3 dc) ugyanabba a sarokívbe, *1 lsz, (3 dc, 1 lsz) minden 1 lsz-es ívbe az oldal mentén, (3 dc, 2 lsz, 3 dc) a következő sarokívbe* 3-szor, 1 lsz, (3 dc, 1 lsz) minden 1 lsz-es ívbe az utolsó oldal mentén, zárd ({b} csoport oldalanként).
+{a}. kör: 3 lsz, (1 dc, 2 lsz, 2 dc) ugyanabba a sarokívbe, 1 dc minden dc-be és minden 1 lsz-es ívbe az oldalak mentén, (2 dc, 2 lsz, 2 dc) a másik 3 sarokív mindegyikébe, zárd ({b} dc oldalanként).
+{a}. kör: 3 lsz, (1 dc, 2 lsz, 2 dc) ugyanabba a sarokívbe, 1 dc minden szembe az oldalak mentén, (2 dc, 2 lsz, 2 dc) a másik 3 sarokív mindegyikébe, zárd ({b} dc oldalanként).
+{a}. kör: 2 lsz, (1 hdc, 2 lsz, 2 hdc) ugyanabba a sarokívbe, 1 hdc minden dc-be és minden 1 lsz-es ívbe az oldalak mentén, (2 hdc, 2 lsz, 2 hdc) a másik 3 sarokív mindegyikébe, zárd ({b} hdc oldalanként).
+{a}. kör: 2 lsz, (1 hdc, 2 lsz, 2 hdc) ugyanabba a sarokívbe, 1 hdc minden szembe az oldalak mentén, (2 hdc, 2 lsz, 2 hdc) a másik 3 sarokív mindegyikébe, zárd ({b} hdc oldalanként).
+{a}. kör: 1 lsz, (1 sc, 2 lsz, 1 sc) ugyanabba a sarokívbe, 1 sc minden dc-be és minden 1 lsz-es ívbe az oldalak mentén, (1 sc, 2 lsz, 1 sc) a másik 3 sarokív mindegyikébe, zárd az első sc-be ({b} sc oldalanként).
+{a}. kör: 1 lsz, (1 sc, 2 lsz, 1 sc) ugyanabba a sarokívbe, 1 sc minden szembe az oldalak mentén, (1 sc, 2 lsz, 1 sc) a másik 3 sarokív mindegyikébe, zárd az első sc-be ({b} sc oldalanként).
+Vágd el a fonalat, dolgozd el a szálvégeket, és formázd meg a négyzetet.
+Klasszikus granny
+Tömör négyzet
+Keretes granny
+Szegélyes granny
+Puha keretes granny
+Szegélyes tömör négyzet
+hdc-négyzet
+Naplemente
+Óceán
+Rét
+Bogyó
+Édesgyökér
+Limonádé
+Levendula
+Ősz
+Menta
+Rózsakert
+Minták
+Minták keresése
+Ingyenes
+Középhaladó
+Granny négyzetek
+Nincs megfelelő minta. Próbálj másik szűrőt.
+Színek
+Koppints egy színre a cseréhez
+Színek keverése
+Feloldás Pro-val
+Oldd fel a teljes mintát a Loopkeeper Pro-val
+{a} kör
+{a} szín
+Szín: {x}
+A Pro a könyvtár minden mintáját feloldja, az összes granny négyzettel együtt.

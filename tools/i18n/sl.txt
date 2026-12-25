@@ -1437,3 +1437,47 @@ Izberi debelino preje in poglej velikost ter potrebno prejo.
 Isti vzorec, debelejša preja: izdelek bo večji.
 Isti vzorec, tanjša preja: izdelek bo manjši.
 Ta vzorec je za določeno velikost. Z drugo prejo prilagodi število zank s prilagoditvijo vzorca.
+Z barvo {x} naredi čarobni obroček.
+Odreži prejo. Priveži barvo {x} v poljuben kotni lok.
+Z verižnimi zankami do naslednjega kotnega loka.
+{a}. krog: 3 verižic, (2 dc, 2 verižic, 3 dc) v isti kotni lok, *1 verižic, (3 dc, 2 verižic, 3 dc) v naslednji kotni lok* 3-krat, 1 verižic, spoji (2 skupin na stranico).
+{a}. krog: 3 verižic, (2 dc, 2 verižic, 3 dc) v isti kotni lok, *1 verižic, (3 dc, 1 verižic) v vsak lok iz 1 verižice vzdolž stranice, (3 dc, 2 verižic, 3 dc) v naslednji kotni lok* 3-krat, 1 verižic, (3 dc, 1 verižic) v vsak lok iz 1 verižice vzdolž zadnje stranice, spoji ({b} skupin na stranico).
+{a}. krog: 3 verižic, (1 dc, 2 verižic, 2 dc) v isti kotni lok, 1 dc v vsak dc in v vsak lok iz 1 verižice vzdolž stranic, (2 dc, 2 verižic, 2 dc) v vsakega od preostalih 3 kotnih lokov, spoji ({b} dc na stranico).
+{a}. krog: 3 verižic, (1 dc, 2 verižic, 2 dc) v isti kotni lok, 1 dc v vsako zanko vzdolž stranic, (2 dc, 2 verižic, 2 dc) v vsakega od preostalih 3 kotnih lokov, spoji ({b} dc na stranico).
+{a}. krog: 2 verižic, (1 hdc, 2 verižic, 2 hdc) v isti kotni lok, 1 hdc v vsak dc in v vsak lok iz 1 verižice vzdolž stranic, (2 hdc, 2 verižic, 2 hdc) v vsakega od preostalih 3 kotnih lokov, spoji ({b} hdc na stranico).
+{a}. krog: 2 verižic, (1 hdc, 2 verižic, 2 hdc) v isti kotni lok, 1 hdc v vsako zanko vzdolž stranic, (2 hdc, 2 verižic, 2 hdc) v vsakega od preostalih 3 kotnih lokov, spoji ({b} hdc na stranico).
+{a}. krog: 1 verižic, (1 sc, 2 verižic, 1 sc) v isti kotni lok, 1 sc v vsak dc in v vsak lok iz 1 verižice vzdolž stranic, (1 sc, 2 verižic, 1 sc) v vsakega od preostalih 3 kotnih lokov, spoji v prvi sc ({b} sc na stranico).
+{a}. krog: 1 verižic, (1 sc, 2 verižic, 1 sc) v isti kotni lok, 1 sc v vsako zanko vzdolž stranic, (1 sc, 2 verižic, 1 sc) v vsakega od preostalih 3 kotnih lokov, spoji v prvi sc ({b} sc na stranico).
+Odreži prejo, skrij konce in oblikuj kvadrat.
+Klasični granny
+Polni kvadrat
+Granny z okvirjem
+Granny z robom
+Granny z mehkim okvirjem
+Polni kvadrat z robom
+Kvadrat iz hdc
+Sončni zahod
+Ocean
+Travnik
+Jagodičje
+Sladki koren
+Limonada
+Sivka
+Jesen
+Meta
+Rožni vrt
+Vzorci
+Išči vzorce
+Brezplačno
+Srednje
+Granny kvadrati
+Noben vzorec ne ustreza. Poskusi drug filter.
+Barve
+Tapni barvo, da jo zamenjaš
+Premešaj barve
+Odkleni s Pro
+Odkleni celoten vzorec z Loopkeeper Pro
+Krogov: {a}
+Barv: {a}
+Barva {x}
+Pro odklene vse vzorce v knjižnici, tudi vse granny kvadrate.

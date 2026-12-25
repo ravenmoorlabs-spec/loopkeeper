@@ -1437,3 +1437,47 @@ Pick a yarn weight to see the size and yarn you need.
 Same pattern, thicker yarn: your piece comes out bigger.
 Same pattern, thinner yarn: your piece comes out smaller.
 This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.
+With color {x}, make a magic ring.
+Fasten off. Join color {x} in any corner space.
+Sl st to the next corner space.
+Rnd {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space, *ch 1, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1, join (2 clusters on each side).
+Rnd {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space, *ch 1, (3 dc, ch 1) in each ch-1 space along the side, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1, (3 dc, ch 1) in each ch-1 space along the last side, join ({b} clusters on each side).
+Rnd {a}: ch 3, (dc, ch 2, 2 dc) in the same corner space, dc in each dc and in each ch-1 space along the sides, (2 dc, ch 2, 2 dc) in each of the other 3 corner spaces, join ({b} dc on each side).
+Rnd {a}: ch 3, (dc, ch 2, 2 dc) in the same corner space, dc in each st along the sides, (2 dc, ch 2, 2 dc) in each of the other 3 corner spaces, join ({b} dc on each side).
+Rnd {a}: ch 2, (hdc, ch 2, 2 hdc) in the same corner space, hdc in each dc and in each ch-1 space along the sides, (2 hdc, ch 2, 2 hdc) in each of the other 3 corner spaces, join ({b} hdc on each side).
+Rnd {a}: ch 2, (hdc, ch 2, 2 hdc) in the same corner space, hdc in each st along the sides, (2 hdc, ch 2, 2 hdc) in each of the other 3 corner spaces, join ({b} hdc on each side).
+Rnd {a}: ch 1, (sc, ch 2, sc) in the same corner space, sc in each dc and in each ch-1 space along the sides, (sc, ch 2, sc) in each of the other 3 corner spaces, join to the first sc ({b} sc on each side).
+Rnd {a}: ch 1, (sc, ch 2, sc) in the same corner space, sc in each st along the sides, (sc, ch 2, sc) in each of the other 3 corner spaces, join to the first sc ({b} sc on each side).
+Fasten off, weave in the ends and block the square.
+Classic granny
+Solid square
+Framed granny
+Granny with edging
+Soft frame granny
+Bordered solid square
+Half double square
+Sunset
+Ocean
+Meadow
+Berry
+Licorice
+Lemonade
+Lavender
+Autumn
+Mint
+Rose garden
+Patterns
+Search patterns
+Free
+Intermediate
+Granny squares
+No patterns match. Try another filter.
+Colors
+Tap a color to change it
+Shuffle colors
+Unlock with Pro
+Unlock the full pattern with Loopkeeper Pro
+{a} rounds
+{a} colors
+Color {x}
+Pro unlocks every pattern in the library, including all granny squares.

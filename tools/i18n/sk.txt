@@ -1437,3 +1437,47 @@ Vyberte hrúbku priadze a uvidíte veľkosť a potrebnú priadzu.
 Rovnaký návod, hrubšia priadza: výrobok bude väčší.
 Rovnaký návod, tenšia priadza: výrobok bude menší.
 Tento návod je na určitú veľkosť. S inou priadzou upravte počet očiek prepočtom návodu.
+Farbou {x} urobte magický krúžok.
+Ukončite priadzu. Pripojte farbu {x} do ľubovoľného rohového oblúčika.
+Spojovacími očkami do ďalšieho rohového oblúčika.
+{a}. kolo: 3 retiazkové, (2 dc, 2 retiazkové, 3 dc) do toho istého rohového oblúčika, *1 retiazkové, (3 dc, 2 retiazkové, 3 dc) do ďalšieho rohového oblúčika* 3×, 1 retiazkové, spojte (2 skupiny na každej strane).
+{a}. kolo: 3 retiazkové, (2 dc, 2 retiazkové, 3 dc) do toho istého rohového oblúčika, *1 retiazkové, (3 dc, 1 retiazkové) do každého oblúčika z 1 retiazkového pozdĺž strany, (3 dc, 2 retiazkové, 3 dc) do ďalšieho rohového oblúčika* 3×, 1 retiazkové, (3 dc, 1 retiazkové) do každého oblúčika z 1 retiazkového pozdĺž poslednej strany, spojte (skupín na každej strane: {b}).
+{a}. kolo: 3 retiazkové, (1 dc, 2 retiazkové, 2 dc) do toho istého rohového oblúčika, 1 dc do každého dc a do každého oblúčika z 1 retiazkového pozdĺž strán, (2 dc, 2 retiazkové, 2 dc) do každého zo zvyšných 3 rohových oblúčikov, spojte ({b} dc na každej strane).
+{a}. kolo: 3 retiazkové, (1 dc, 2 retiazkové, 2 dc) do toho istého rohového oblúčika, 1 dc do každého očka pozdĺž strán, (2 dc, 2 retiazkové, 2 dc) do každého zo zvyšných 3 rohových oblúčikov, spojte ({b} dc na každej strane).
+{a}. kolo: 2 retiazkové, (1 hdc, 2 retiazkové, 2 hdc) do toho istého rohového oblúčika, 1 hdc do každého dc a do každého oblúčika z 1 retiazkového pozdĺž strán, (2 hdc, 2 retiazkové, 2 hdc) do každého zo zvyšných 3 rohových oblúčikov, spojte ({b} hdc na každej strane).
+{a}. kolo: 2 retiazkové, (1 hdc, 2 retiazkové, 2 hdc) do toho istého rohového oblúčika, 1 hdc do každého očka pozdĺž strán, (2 hdc, 2 retiazkové, 2 hdc) do každého zo zvyšných 3 rohových oblúčikov, spojte ({b} hdc na každej strane).
+{a}. kolo: 1 retiazkové, (1 sc, 2 retiazkové, 1 sc) do toho istého rohového oblúčika, 1 sc do každého dc a do každého oblúčika z 1 retiazkového pozdĺž strán, (1 sc, 2 retiazkové, 1 sc) do každého zo zvyšných 3 rohových oblúčikov, spojte do prvého sc ({b} sc na každej strane).
+{a}. kolo: 1 retiazkové, (1 sc, 2 retiazkové, 1 sc) do toho istého rohového oblúčika, 1 sc do každého očka pozdĺž strán, (1 sc, 2 retiazkové, 1 sc) do každého zo zvyšných 3 rohových oblúčikov, spojte do prvého sc ({b} sc na každej strane).
+Ukončite priadzu, zapracujte konce a štvorec napnite.
+Klasický granny
+Plný štvorec
+Granny s rámikom
+Granny s lemom
+Granny s jemným rámikom
+Plný štvorec s lemom
+Štvorec z polodlhých stĺpikov
+Západ slnka
+Oceán
+Lúka
+Bobule
+Sladké drievko
+Limonáda
+Levanduľa
+Jeseň
+Mäta
+Ružová záhrada
+Návody
+Hľadať návody
+Zadarmo
+Stredne pokročilé
+Granny štvorce
+Žiadny návod nevyhovuje. Skúste iný filter.
+Farby
+Ťuknutím na farbu ju zmeníte
+Premiešať farby
+Odomknúť s Pro
+Odomknite celý návod s Loopkeeper Pro
+Kôl: {a}
+Farieb: {a}
+Farba {x}
+Pro odomyká všetky návody v knižnici vrátane všetkých granny štvorcov.

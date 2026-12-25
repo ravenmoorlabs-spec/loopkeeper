@@ -97,7 +97,7 @@ export function forWeight(p, w) {
 const scaleSize = (txt, s) => s === 1 ? txt : txt.replace(/\d+(?:[.,]\d+)?/g, m => fmtNum(Math.round(parseFloat(m.replace(',', '.')) * s)));
 const LEVEL = { Beginner: 1, Easy: 2, Intermediate: 3 };
 const dots = l => `<span class="lvl-dots" aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i <= (LEVEL[l] || 1) ? 'on' : ''}"></i>`).join('')}</span>`;
-const fmtMins = m => m < 60 ? td('About {n} min').replace('{n}', fmtNum(m)) : td('About {n} h').replace('{n}', fmtNum(Math.round(m / 30) / 2));
+const fmtMins = m => m < 60 ? td('About {n} min'.replace('{n}', fmtNum(m))) : td('About {n} h'.replace('{n}', fmtNum(Math.round(m / 30) / 2)));
 const nearW = k => { const i = WEIGHTS.findIndex(w => w[0] === k), a = Math.max(0, Math.min(WEIGHTS.length - 4, i - 1)); return WEIGHTS.slice(a, a + 4).map(w => w[0]); };
 
 // Kütüphane: fotoğraflı kalıplar + granny kare koleksiyonu; filtre ve arama
@@ -166,10 +166,10 @@ function renderGranny(root, g) {
     $('#facts', root).innerHTML = `
       <span>${dots(g.level)}<b>${g.level}</b></span>
       <span>${icon('clock')}<b>${fmtMins(st.mins)}</b></span>
-      <span>${icon('grid')}<b>${fmtNum(cm)} × ${fmtNum(cm)} cm</b><i>${td('{a} rounds').replace('{a}', st.rounds)}</i></span>
-      <span>${icon('yarn')}<b>${td('About {n} of yarn').replace('{n}', fmtLen(m))}</b><i>${fmtNum(grams)} g · ${td('{a} colors').replace('{a}', order().length)}</i></span>
+      <span>${icon('grid')}<b>${fmtNum(cm)} × ${fmtNum(cm)} cm</b><i>${td('{a} rounds'.replace('{a}', st.rounds))}</i></span>
+      <span>${icon('yarn')}<b>${td('About {n} of yarn'.replace('{n}', fmtLen(m)))}</b><i>${fmtNum(grams)} g · ${td('{a} colors'.replace('{a}', order().length))}</i></span>
       <span class="wide">${icon('hook')}<b>${fmtNum(tool)} mm hook</b><i>${weightLabel(w)}</i></span>`;
-    $('#sw', root).innerHTML = order().map((c, i) => `<button class="gr-c" data-i="${i}" style="--c:${pal[g.colors.indexOf(c)]}"><i></i><span>${td('Color {a}').replace('{a}', String.fromCharCode(65 + i))}</span></button>`).join('');
+    $('#sw', root).innerHTML = order().map((c, i) => `<button class="gr-c" data-i="${i}" style="--c:${pal[g.colors.indexOf(c)]}"><i></i><span>${td('Color {x}'.replace('{x}', String.fromCharCode(65 + i)))}</span></button>`).join('');
     const L = patternLines(g.seq, g.colors);
     $('#lines', root).innerHTML = (locked ? L.slice(0, 3) : L).map(l => `<span class="tr-l">${esc(l)}</span>`).join('') + (locked ? `<span class="tr-l gr-more">${icon('star')}${td('Unlock the full pattern with Loopkeeper Pro')}</span>` : '');
   };
@@ -215,7 +215,7 @@ function renderOne(root, p) {
       <span>${dots(p.level)}<b>${p.level}</b></span>
       <span>${icon('clock')}<b>${fmtMins(p.mins)}</b></span>
       <span>${icon('grid')}<b>${esc(p.fit ? td(p.size) : scaleSize(td(p.size), cur.s))}</b></span>
-      <span>${icon('yarn')}<b>${td('About {n} of yarn').replace('{n}', fmtLen(cur.meters))}</b><i>${fmtNum(cur.grams)} g · ${weightLabel(cur.w)}</i></span>
+      <span>${icon('yarn')}<b>${td('About {n} of yarn'.replace('{n}', fmtLen(cur.meters)))}</b><i>${fmtNum(cur.grams)} g · ${weightLabel(cur.w)}</i></span>
       <span class="wide">${icon(p.craft === 'knit' ? 'needles' : 'hook')}<b>${toolText(p, cur.tool)}</b><i>${p.craft === 'knit' ? 'Knitting' : 'Crochet'}</i></span>`;
     $('#wnote', root).textContent = cur.w === p.weight ? 'Pick a yarn weight to see the size and yarn you need.'
       : p.fit ? 'This pattern is sized to fit. With another yarn, adjust the stitch count with the Pattern resizer.'

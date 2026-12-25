@@ -1437,3 +1437,47 @@ Alege grosimea firului ca să vezi mărimea și firul necesar.
 Același model, fir mai gros: piesa iese mai mare.
 Același model, fir mai subțire: piesa iese mai mică.
 Acest model are o mărime fixă. Cu alt fir, ajustează ochiurile cu redimensionarea modelului.
+Cu culoarea {x}, fă un inel magic.
+Rupe firul. Atașează culoarea {x} în orice spațiu de colț.
+Ochi glisat până la următorul spațiu de colț.
+Turul {a}: 3 lănț., (2 dc, 2 lănț., 3 dc) în același spațiu de colț, *1 lănț., (3 dc, 2 lănț., 3 dc) în următorul spațiu de colț* de 3 ori, 1 lănț., unește (2 grupe pe fiecare latură).
+Turul {a}: 3 lănț., (2 dc, 2 lănț., 3 dc) în același spațiu de colț, *1 lănț., (3 dc, 1 lănț.) în fiecare spațiu de 1 lănț. de-a lungul laturii, (3 dc, 2 lănț., 3 dc) în următorul spațiu de colț* de 3 ori, 1 lănț., (3 dc, 1 lănț.) în fiecare spațiu de 1 lănț. de-a lungul ultimei laturi, unește ({b} grupe pe fiecare latură).
+Turul {a}: 3 lănț., (1 dc, 2 lănț., 2 dc) în același spațiu de colț, 1 dc în fiecare dc și în fiecare spațiu de 1 lănț. de-a lungul laturilor, (2 dc, 2 lănț., 2 dc) în fiecare dintre celelalte 3 spații de colț, unește ({b} dc pe fiecare latură).
+Turul {a}: 3 lănț., (1 dc, 2 lănț., 2 dc) în același spațiu de colț, 1 dc în fiecare ochi de-a lungul laturilor, (2 dc, 2 lănț., 2 dc) în fiecare dintre celelalte 3 spații de colț, unește ({b} dc pe fiecare latură).
+Turul {a}: 2 lănț., (1 hdc, 2 lănț., 2 hdc) în același spațiu de colț, 1 hdc în fiecare dc și în fiecare spațiu de 1 lănț. de-a lungul laturilor, (2 hdc, 2 lănț., 2 hdc) în fiecare dintre celelalte 3 spații de colț, unește ({b} hdc pe fiecare latură).
+Turul {a}: 2 lănț., (1 hdc, 2 lănț., 2 hdc) în același spațiu de colț, 1 hdc în fiecare ochi de-a lungul laturilor, (2 hdc, 2 lănț., 2 hdc) în fiecare dintre celelalte 3 spații de colț, unește ({b} hdc pe fiecare latură).
+Turul {a}: 1 lănț., (1 sc, 2 lănț., 1 sc) în același spațiu de colț, 1 sc în fiecare dc și în fiecare spațiu de 1 lănț. de-a lungul laturilor, (1 sc, 2 lănț., 1 sc) în fiecare dintre celelalte 3 spații de colț, unește în primul sc ({b} sc pe fiecare latură).
+Turul {a}: 1 lănț., (1 sc, 2 lănț., 1 sc) în același spațiu de colț, 1 sc în fiecare ochi de-a lungul laturilor, (1 sc, 2 lănț., 1 sc) în fiecare dintre celelalte 3 spații de colț, unește în primul sc ({b} sc pe fiecare latură).
+Rupe firul, ascunde capetele și dă formă pătratului.
+Granny clasic
+Pătrat plin
+Granny cu ramă
+Granny cu bordură
+Granny cu ramă moale
+Pătrat plin cu bordură
+Pătrat din hdc
+Apus
+Ocean
+Pajiște
+Fructe de pădure
+Lemn dulce
+Limonadă
+Lavandă
+Toamnă
+Mentă
+Grădină de trandafiri
+Modele
+Caută modele
+Gratuit
+Mediu
+Pătrate granny
+Niciun model nu se potrivește. Încearcă alt filtru.
+Culori
+Atinge o culoare ca s-o schimbi
+Amestecă culorile
+Deblochează cu Pro
+Deblochează tot modelul cu Loopkeeper Pro
+{a} ture
+{a} culori
+Culoarea {x}
+Pro deblochează toate modelele din bibliotecă, inclusiv toate pătratele granny.

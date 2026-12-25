@@ -1437,3 +1437,47 @@ Odaberi debljinu pređe da vidiš veličinu i potrebnu pređu.
 Isti uzorak, deblja pređa: rad će biti veći.
 Isti uzorak, tanja pređa: rad će biti manji.
 Ovaj uzorak je za određenu veličinu. S drugom pređom prilagodi broj očica promjenom veličine uzorka.
+Bojom {x} napravi čarobni prsten.
+Odreži pređu. Priveži boju {x} u bilo koji kutni luk.
+Kliznim očicama do sljedećeg kutnog luka.
+{a}. krug: 3 lančića, (2 dc, 2 lančića, 3 dc) u isti kutni luk, *1 lančića, (3 dc, 2 lančića, 3 dc) u sljedeći kutni luk* 3 puta, 1 lančića, spoji (2 grupa po strani).
+{a}. krug: 3 lančića, (2 dc, 2 lančića, 3 dc) u isti kutni luk, *1 lančića, (3 dc, 1 lančića) u svaki luk od 1 lančića duž strane, (3 dc, 2 lančića, 3 dc) u sljedeći kutni luk* 3 puta, 1 lančića, (3 dc, 1 lančića) u svaki luk od 1 lančića duž zadnje strane, spoji ({b} grupa po strani).
+{a}. krug: 3 lančića, (1 dc, 2 lančića, 2 dc) u isti kutni luk, 1 dc u svaki dc i u svaki luk od 1 lančića duž strana, (2 dc, 2 lančića, 2 dc) u svaki od preostala 3 kutna luka, spoji ({b} dc po strani).
+{a}. krug: 3 lančića, (1 dc, 2 lančića, 2 dc) u isti kutni luk, 1 dc u svaku očicu duž strana, (2 dc, 2 lančića, 2 dc) u svaki od preostala 3 kutna luka, spoji ({b} dc po strani).
+{a}. krug: 2 lančića, (1 hdc, 2 lančića, 2 hdc) u isti kutni luk, 1 hdc u svaki dc i u svaki luk od 1 lančića duž strana, (2 hdc, 2 lančića, 2 hdc) u svaki od preostala 3 kutna luka, spoji ({b} hdc po strani).
+{a}. krug: 2 lančića, (1 hdc, 2 lančića, 2 hdc) u isti kutni luk, 1 hdc u svaku očicu duž strana, (2 hdc, 2 lančića, 2 hdc) u svaki od preostala 3 kutna luka, spoji ({b} hdc po strani).
+{a}. krug: 1 lančića, (1 sc, 2 lančića, 1 sc) u isti kutni luk, 1 sc u svaki dc i u svaki luk od 1 lančića duž strana, (1 sc, 2 lančića, 1 sc) u svaki od preostala 3 kutna luka, spoji u prvi sc ({b} sc po strani).
+{a}. krug: 1 lančića, (1 sc, 2 lančića, 1 sc) u isti kutni luk, 1 sc u svaku očicu duž strana, (1 sc, 2 lančića, 1 sc) u svaki od preostala 3 kutna luka, spoji u prvi sc ({b} sc po strani).
+Odreži pređu, skrij krajeve i oblikuj kvadrat.
+Klasični granny
+Puni kvadrat
+Granny s okvirom
+Granny s rubom
+Granny s mekim okvirom
+Puni kvadrat s rubom
+Kvadrat od hdc
+Zalazak sunca
+Ocean
+Livada
+Bobice
+Sladić
+Limunada
+Lavanda
+Jesen
+Metvica
+Ružičnjak
+Uzorci
+Traži uzorke
+Besplatno
+Srednje
+Granny kvadrati
+Nijedan uzorak ne odgovara. Pokušaj drugi filtar.
+Boje
+Dodirni boju da je promijeniš
+Promiješaj boje
+Otključaj s Pro
+Otključaj cijeli uzorak s Loopkeeper Pro
+Krugova: {a}
+Boja: {a}
+Boja {x}
+Pro otključava sve uzorke u knjižnici, uključujući sve granny kvadrate.

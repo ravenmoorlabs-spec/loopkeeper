@@ -1437,3 +1437,47 @@ Chọn độ dày len để xem kích thước và lượng len cần.
 Cùng mẫu, len dày hơn: sản phẩm sẽ to hơn.
 Cùng mẫu, len mảnh hơn: sản phẩm sẽ nhỏ hơn.
 Mẫu này theo kích cỡ cố định. Với len khác, hãy chỉnh số mũi bằng công cụ đổi cỡ mẫu.
+Với màu {x}, tạo vòng tròn ma thuật.
+Cắt sợi. Nối màu {x} vào khoảng trống góc bất kỳ.
+Mũi trượt đến khoảng trống góc kế tiếp.
+Vòng {a}: 3 mũi bính, (2 mũi kép, 2 mũi bính, 3 mũi kép) vào cùng khoảng trống góc, *1 mũi bính, (3 mũi kép, 2 mũi bính, 3 mũi kép) vào khoảng trống góc kế tiếp* 3 lần, 1 mũi bính, nối (2 cụm mỗi cạnh).
+Vòng {a}: 3 mũi bính, (2 mũi kép, 2 mũi bính, 3 mũi kép) vào cùng khoảng trống góc, *1 mũi bính, (3 mũi kép, 1 mũi bính) vào mỗi khoảng trống 1 mũi bính dọc cạnh, (3 mũi kép, 2 mũi bính, 3 mũi kép) vào khoảng trống góc kế tiếp* 3 lần, 1 mũi bính, (3 mũi kép, 1 mũi bính) vào mỗi khoảng trống 1 mũi bính dọc cạnh cuối, nối ({b} cụm mỗi cạnh).
+Vòng {a}: 3 mũi bính, (1 mũi kép, 2 mũi bính, 2 mũi kép) vào cùng khoảng trống góc, 1 mũi kép vào mỗi mũi kép và mỗi khoảng trống 1 mũi bính dọc các cạnh, (2 mũi kép, 2 mũi bính, 2 mũi kép) vào mỗi khoảng trống trong 3 góc còn lại, nối ({b} mũi kép mỗi cạnh).
+Vòng {a}: 3 mũi bính, (1 mũi kép, 2 mũi bính, 2 mũi kép) vào cùng khoảng trống góc, 1 mũi kép vào mỗi mũi dọc các cạnh, (2 mũi kép, 2 mũi bính, 2 mũi kép) vào mỗi khoảng trống trong 3 góc còn lại, nối ({b} mũi kép mỗi cạnh).
+Vòng {a}: 2 mũi bính, (1 mũi nửa kép, 2 mũi bính, 2 mũi nửa kép) vào cùng khoảng trống góc, 1 mũi nửa kép vào mỗi mũi kép và mỗi khoảng trống 1 mũi bính dọc các cạnh, (2 mũi nửa kép, 2 mũi bính, 2 mũi nửa kép) vào mỗi khoảng trống trong 3 góc còn lại, nối ({b} mũi nửa kép mỗi cạnh).
+Vòng {a}: 2 mũi bính, (1 mũi nửa kép, 2 mũi bính, 2 mũi nửa kép) vào cùng khoảng trống góc, 1 mũi nửa kép vào mỗi mũi dọc các cạnh, (2 mũi nửa kép, 2 mũi bính, 2 mũi nửa kép) vào mỗi khoảng trống trong 3 góc còn lại, nối ({b} mũi nửa kép mỗi cạnh).
+Vòng {a}: 1 mũi bính, (1 mũi đơn, 2 mũi bính, 1 mũi đơn) vào cùng khoảng trống góc, 1 mũi đơn vào mỗi mũi kép và mỗi khoảng trống 1 mũi bính dọc các cạnh, (1 mũi đơn, 2 mũi bính, 1 mũi đơn) vào mỗi khoảng trống trong 3 góc còn lại, nối vào mũi đơn đầu tiên ({b} mũi đơn mỗi cạnh).
+Vòng {a}: 1 mũi bính, (1 mũi đơn, 2 mũi bính, 1 mũi đơn) vào cùng khoảng trống góc, 1 mũi đơn vào mỗi mũi dọc các cạnh, (1 mũi đơn, 2 mũi bính, 1 mũi đơn) vào mỗi khoảng trống trong 3 góc còn lại, nối vào mũi đơn đầu tiên ({b} mũi đơn mỗi cạnh).
+Cắt sợi, giấu đầu sợi và định hình ô vuông.
+Granny cổ điển
+Ô vuông đặc
+Granny có khung
+Granny có viền
+Granny khung mềm
+Ô vuông đặc có viền
+Ô vuông mũi nửa kép
+Hoàng hôn
+Đại dương
+Đồng cỏ
+Quả mọng
+Cam thảo
+Nước chanh
+Oải hương
+Mùa thu
+Bạc hà
+Vườn hồng
+Chart
+Tìm chart
+Miễn phí
+Trung bình
+Ô vuông granny
+Không có chart phù hợp. Hãy thử bộ lọc khác.
+Màu sắc
+Chạm vào màu để đổi
+Trộn màu
+Mở khóa bằng Pro
+Mở toàn bộ chart với Loopkeeper Pro
+{a} vòng
+{a} màu
+Màu {x}
+Pro mở khóa mọi chart trong thư viện, kể cả tất cả ô vuông granny.

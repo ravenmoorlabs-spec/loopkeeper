@@ -1437,3 +1437,47 @@ Pilih ketebalan benang untuk melihat ukuran dan benang yang dibutuhkan.
 Pola sama, benang lebih tebal: hasilnya lebih besar.
 Pola sama, benang lebih tipis: hasilnya lebih kecil.
 Pola ini dibuat untuk ukuran tertentu. Dengan benang lain, sesuaikan jumlah tusukan dengan pengubah ukuran pola.
+Dengan warna {x}, buat lingkaran ajaib.
+Potong benang. Sambungkan warna {x} di ruang sudut mana saja.
+Tusuk slip sampai ruang sudut berikutnya.
+Putaran {a}: 3 rantai, (2 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang sudut yang sama, *1 rantai, (3 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang sudut berikutnya* 3 kali, 1 rantai, sambung (2 kelompok di setiap sisi).
+Putaran {a}: 3 rantai, (2 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang sudut yang sama, *1 rantai, (3 tusuk tiga, 1 rantai) di setiap ruang 1 rantai di sepanjang sisi, (3 tusuk tiga, 2 rantai, 3 tusuk tiga) di ruang sudut berikutnya* 3 kali, 1 rantai, (3 tusuk tiga, 1 rantai) di setiap ruang 1 rantai di sepanjang sisi terakhir, sambung ({b} kelompok di setiap sisi).
+Putaran {a}: 3 rantai, (1 tusuk tiga, 2 rantai, 2 tusuk tiga) di ruang sudut yang sama, 1 tusuk tiga di setiap tusuk tiga dan setiap ruang 1 rantai di sepanjang sisi-sisi, (2 tusuk tiga, 2 rantai, 2 tusuk tiga) di masing-masing 3 ruang sudut lainnya, sambung ({b} tusuk tiga di setiap sisi).
+Putaran {a}: 3 rantai, (1 tusuk tiga, 2 rantai, 2 tusuk tiga) di ruang sudut yang sama, 1 tusuk tiga di setiap tusuk di sepanjang sisi-sisi, (2 tusuk tiga, 2 rantai, 2 tusuk tiga) di masing-masing 3 ruang sudut lainnya, sambung ({b} tusuk tiga di setiap sisi).
+Putaran {a}: 2 rantai, (1 tusuk setengah tiga, 2 rantai, 2 tusuk setengah tiga) di ruang sudut yang sama, 1 tusuk setengah tiga di setiap tusuk tiga dan setiap ruang 1 rantai di sepanjang sisi-sisi, (2 tusuk setengah tiga, 2 rantai, 2 tusuk setengah tiga) di masing-masing 3 ruang sudut lainnya, sambung ({b} tusuk setengah tiga di setiap sisi).
+Putaran {a}: 2 rantai, (1 tusuk setengah tiga, 2 rantai, 2 tusuk setengah tiga) di ruang sudut yang sama, 1 tusuk setengah tiga di setiap tusuk di sepanjang sisi-sisi, (2 tusuk setengah tiga, 2 rantai, 2 tusuk setengah tiga) di masing-masing 3 ruang sudut lainnya, sambung ({b} tusuk setengah tiga di setiap sisi).
+Putaran {a}: 1 rantai, (1 tusuk tunggal, 2 rantai, 1 tusuk tunggal) di ruang sudut yang sama, 1 tusuk tunggal di setiap tusuk tiga dan setiap ruang 1 rantai di sepanjang sisi-sisi, (1 tusuk tunggal, 2 rantai, 1 tusuk tunggal) di masing-masing 3 ruang sudut lainnya, sambung ke tusuk tunggal pertama ({b} tusuk tunggal di setiap sisi).
+Putaran {a}: 1 rantai, (1 tusuk tunggal, 2 rantai, 1 tusuk tunggal) di ruang sudut yang sama, 1 tusuk tunggal di setiap tusuk di sepanjang sisi-sisi, (1 tusuk tunggal, 2 rantai, 1 tusuk tunggal) di masing-masing 3 ruang sudut lainnya, sambung ke tusuk tunggal pertama ({b} tusuk tunggal di setiap sisi).
+Potong benang, rapikan ujungnya, lalu bentuk persegi.
+Granny klasik
+Persegi padat
+Granny berbingkai
+Granny bertepi
+Granny berbingkai lembut
+Persegi padat bertepi
+Persegi tusuk setengah tiga
+Senja
+Samudra
+Padang rumput
+Beri
+Akar manis
+Limun
+Lavender
+Musim gugur
+Mint
+Taman mawar
+Pola
+Cari pola
+Gratis
+Menengah
+Granny square
+Tidak ada pola yang cocok. Coba filter lain.
+Warna
+Ketuk warna untuk menggantinya
+Acak warna
+Buka dengan Pro
+Buka pola lengkap dengan Loopkeeper Pro
+{a} putaran
+{a} warna
+Warna {x}
+Pro membuka semua pola di pustaka, termasuk semua granny square.

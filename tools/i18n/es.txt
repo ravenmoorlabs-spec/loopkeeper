@@ -1437,3 +1437,47 @@ Elige un grosor de lana para ver la medida y la lana que necesitas.
 Mismo patrón, lana más gruesa: la pieza sale más grande.
 Mismo patrón, lana más fina: la pieza sale más pequeña.
 Este patrón está pensado para una talla. Con otra lana, ajusta los puntos con el Ajuste de patrones.
+Con el color {x}, haz un anillo mágico.
+Corta el hilo. Une el color {x} en cualquier espacio de esquina.
+Puntos rasos hasta el siguiente espacio de esquina.
+Vuelta {a}: 3 cad, (2 varetas, 2 cad, 3 varetas) en el mismo espacio de esquina, *1 cad, (3 varetas, 2 cad, 3 varetas) en el siguiente espacio de esquina* 3 veces, 1 cad, une (2 grupos por lado).
+Vuelta {a}: 3 cad, (2 varetas, 2 cad, 3 varetas) en el mismo espacio de esquina, *1 cad, (3 varetas, 1 cad) en cada espacio de 1 cad a lo largo del lado, (3 varetas, 2 cad, 3 varetas) en el siguiente espacio de esquina* 3 veces, 1 cad, (3 varetas, 1 cad) en cada espacio de 1 cad del último lado, une ({b} grupos por lado).
+Vuelta {a}: 3 cad, (1 vareta, 2 cad, 2 varetas) en el mismo espacio de esquina, 1 vareta en cada vareta y en cada espacio de 1 cad a lo largo de los lados, (2 varetas, 2 cad, 2 varetas) en cada uno de los otros 3 espacios de esquina, une ({b} varetas por lado).
+Vuelta {a}: 3 cad, (1 vareta, 2 cad, 2 varetas) en el mismo espacio de esquina, 1 vareta en cada punto a lo largo de los lados, (2 varetas, 2 cad, 2 varetas) en cada uno de los otros 3 espacios de esquina, une ({b} varetas por lado).
+Vuelta {a}: 2 cad, (1 media vareta, 2 cad, 2 medias varetas) en el mismo espacio de esquina, 1 media vareta en cada vareta y en cada espacio de 1 cad a lo largo de los lados, (2 medias varetas, 2 cad, 2 medias varetas) en cada uno de los otros 3 espacios de esquina, une ({b} medias varetas por lado).
+Vuelta {a}: 2 cad, (1 media vareta, 2 cad, 2 medias varetas) en el mismo espacio de esquina, 1 media vareta en cada punto a lo largo de los lados, (2 medias varetas, 2 cad, 2 medias varetas) en cada uno de los otros 3 espacios de esquina, une ({b} medias varetas por lado).
+Vuelta {a}: 1 cad, (1 punto bajo, 2 cad, 1 punto bajo) en el mismo espacio de esquina, 1 punto bajo en cada vareta y en cada espacio de 1 cad a lo largo de los lados, (1 punto bajo, 2 cad, 1 punto bajo) en cada uno de los otros 3 espacios de esquina, une al primer punto bajo ({b} puntos bajos por lado).
+Vuelta {a}: 1 cad, (1 punto bajo, 2 cad, 1 punto bajo) en el mismo espacio de esquina, 1 punto bajo en cada punto a lo largo de los lados, (1 punto bajo, 2 cad, 1 punto bajo) en cada uno de los otros 3 espacios de esquina, une al primer punto bajo ({b} puntos bajos por lado).
+Corta el hilo, esconde las hebras y bloquea el cuadrado.
+Granny clásico
+Cuadrado macizo
+Granny enmarcado
+Granny con borde
+Granny con marco suave
+Cuadrado macizo con borde
+Cuadrado de medias varetas
+Atardecer
+Océano
+Pradera
+Frutos rojos
+Regaliz
+Limonada
+Lavanda
+Otoño
+Menta
+Rosaleda
+Patrones
+Buscar patrones
+Gratis
+Intermedio
+Granny squares
+Ningún patrón coincide. Prueba otro filtro.
+Colores
+Toca un color para cambiarlo
+Mezclar colores
+Desbloquear con Pro
+Desbloquea el patrón completo con Loopkeeper Pro
+{a} vueltas
+{a} colores
+Color {x}
+Pro desbloquea todos los patrones de la biblioteca, incluidos todos los granny squares.

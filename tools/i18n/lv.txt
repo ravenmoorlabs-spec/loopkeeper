@@ -1437,3 +1437,47 @@ Izvēlies dzijas biezumu, lai redzētu izmēru un vajadzīgo dziju.
 Tas pats raksts, biezāka dzija: darbs būs lielāks.
 Tas pats raksts, plānāka dzija: darbs būs mazāks.
 Šis raksts ir noteiktam izmēram. Ar citu dziju pielāgo valdziņu skaitu ar raksta izmēra maiņu.
+Ar krāsu {x} uztamborē maģisko apli.
+Nogriez dziju. Piesien krāsu {x} jebkurā stūra spraugā.
+Ar ievilktajiem valdziņiem līdz nākamajai stūra spraugai.
+{a}. aplis: 3 gaisa valdziņi, (2 dc, 2 gaisa valdziņi, 3 dc) tajā pašā stūra spraugā, *1 gaisa valdziņi, (3 dc, 2 gaisa valdziņi, 3 dc) nākamajā stūra spraugā* 3 reizes, 1 gaisa valdziņi, savieno (2 grupas katrā malā).
+{a}. aplis: 3 gaisa valdziņi, (2 dc, 2 gaisa valdziņi, 3 dc) tajā pašā stūra spraugā, *1 gaisa valdziņi, (3 dc, 1 gaisa valdziņi) katrā 1 gaisa valdziņa spraugā gar malu, (3 dc, 2 gaisa valdziņi, 3 dc) nākamajā stūra spraugā* 3 reizes, 1 gaisa valdziņi, (3 dc, 1 gaisa valdziņi) katrā 1 gaisa valdziņa spraugā gar pēdējo malu, savieno ({b} grupas katrā malā).
+{a}. aplis: 3 gaisa valdziņi, (1 dc, 2 gaisa valdziņi, 2 dc) tajā pašā stūra spraugā, 1 dc katrā dc un katrā 1 gaisa valdziņa spraugā gar malām, (2 dc, 2 gaisa valdziņi, 2 dc) katrā no pārējām 3 stūra spraugām, savieno ({b} dc katrā malā).
+{a}. aplis: 3 gaisa valdziņi, (1 dc, 2 gaisa valdziņi, 2 dc) tajā pašā stūra spraugā, 1 dc katrā valdziņā gar malām, (2 dc, 2 gaisa valdziņi, 2 dc) katrā no pārējām 3 stūra spraugām, savieno ({b} dc katrā malā).
+{a}. aplis: 2 gaisa valdziņi, (1 hdc, 2 gaisa valdziņi, 2 hdc) tajā pašā stūra spraugā, 1 hdc katrā dc un katrā 1 gaisa valdziņa spraugā gar malām, (2 hdc, 2 gaisa valdziņi, 2 hdc) katrā no pārējām 3 stūra spraugām, savieno ({b} hdc katrā malā).
+{a}. aplis: 2 gaisa valdziņi, (1 hdc, 2 gaisa valdziņi, 2 hdc) tajā pašā stūra spraugā, 1 hdc katrā valdziņā gar malām, (2 hdc, 2 gaisa valdziņi, 2 hdc) katrā no pārējām 3 stūra spraugām, savieno ({b} hdc katrā malā).
+{a}. aplis: 1 gaisa valdziņi, (1 sc, 2 gaisa valdziņi, 1 sc) tajā pašā stūra spraugā, 1 sc katrā dc un katrā 1 gaisa valdziņa spraugā gar malām, (1 sc, 2 gaisa valdziņi, 1 sc) katrā no pārējām 3 stūra spraugām, savieno pirmajā sc ({b} sc katrā malā).
+{a}. aplis: 1 gaisa valdziņi, (1 sc, 2 gaisa valdziņi, 1 sc) tajā pašā stūra spraugā, 1 sc katrā valdziņā gar malām, (1 sc, 2 gaisa valdziņi, 1 sc) katrā no pārējām 3 stūra spraugām, savieno pirmajā sc ({b} sc katrā malā).
+Nogriez dziju, nošuj galus un izveido kvadrāta formu.
+Klasiskais granny
+Pilns kvadrāts
+Granny ar rāmi
+Granny ar apmali
+Granny ar maigu rāmi
+Pilns kvadrāts ar apmali
+Kvadrāts no hdc
+Saulriets
+Okeāns
+Pļava
+Oga
+Lakrica
+Limonāde
+Lavanda
+Rudens
+Piparmētra
+Rožu dārzs
+Raksti
+Meklēt rakstus
+Bez maksas
+Vidēji
+Granny kvadrāti
+Neviens raksts neatbilst. Izmēģini citu filtru.
+Krāsas
+Pieskaries krāsai, lai to mainītu
+Sajaukt krāsas
+Atbloķēt ar Pro
+Atbloķē visu rakstu ar Loopkeeper Pro
+Apļi: {a}
+Krāsas: {a}
+Krāsa {x}
+Pro atbloķē visus bibliotēkas rakstus, arī visus granny kvadrātus.

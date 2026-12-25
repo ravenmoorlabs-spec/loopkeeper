@@ -1437,3 +1437,47 @@ Yaklaşık {n} iplik
 Aynı kalıp, daha kalın iplik: parçan daha büyük çıkar.
 Aynı kalıp, daha ince iplik: parçan daha küçük çıkar.
 Bu kalıp belirli bir ölçüye göre. Başka iplikle ilmek sayısını Kalıp boyutlandırıcı ile ayarla.
+{x} rengiyle sihirli halka yap.
+İpi kes. {x} rengini herhangi bir köşe boşluğuna bağla.
+Kaydırma ilmeğiyle sonraki köşe boşluğuna geç.
+{a}. tur: 3 zincir, aynı köşe boşluğuna (2 çubuk, 2 zincir, 3 çubuk), *1 zincir, sonraki köşe boşluğuna (3 çubuk, 2 zincir, 3 çubuk)* 3 kez, 1 zincir, birleştir (her yanda 2 küme).
+{a}. tur: 3 zincir, aynı köşe boşluğuna (2 çubuk, 2 zincir, 3 çubuk), *1 zincir, yan boyunca her 1 zincirlik boşluğa (3 çubuk, 1 zincir), sonraki köşe boşluğuna (3 çubuk, 2 zincir, 3 çubuk)* 3 kez, 1 zincir, son yan boyunca her 1 zincirlik boşluğa (3 çubuk, 1 zincir), birleştir (her yanda {b} küme).
+{a}. tur: 3 zincir, aynı köşe boşluğuna (1 çubuk, 2 zincir, 2 çubuk), yanlar boyunca her çubuğa ve her 1 zincirlik boşluğa 1 çubuk, diğer 3 köşe boşluğunun her birine (2 çubuk, 2 zincir, 2 çubuk), birleştir (her yanda {b} çubuk).
+{a}. tur: 3 zincir, aynı köşe boşluğuna (1 çubuk, 2 zincir, 2 çubuk), yanlar boyunca her ilmeğe 1 çubuk, diğer 3 köşe boşluğunun her birine (2 çubuk, 2 zincir, 2 çubuk), birleştir (her yanda {b} çubuk).
+{a}. tur: 2 zincir, aynı köşe boşluğuna (1 yarım çubuk, 2 zincir, 2 yarım çubuk), yanlar boyunca her çubuğa ve her 1 zincirlik boşluğa 1 yarım çubuk, diğer 3 köşe boşluğunun her birine (2 yarım çubuk, 2 zincir, 2 yarım çubuk), birleştir (her yanda {b} yarım çubuk).
+{a}. tur: 2 zincir, aynı köşe boşluğuna (1 yarım çubuk, 2 zincir, 2 yarım çubuk), yanlar boyunca her ilmeğe 1 yarım çubuk, diğer 3 köşe boşluğunun her birine (2 yarım çubuk, 2 zincir, 2 yarım çubuk), birleştir (her yanda {b} yarım çubuk).
+{a}. tur: 1 zincir, aynı köşe boşluğuna (1 sık iğne, 2 zincir, 1 sık iğne), yanlar boyunca her çubuğa ve her 1 zincirlik boşluğa 1 sık iğne, diğer 3 köşe boşluğunun her birine (1 sık iğne, 2 zincir, 1 sık iğne), ilk sık iğneye birleştir (her yanda {b} sık iğne).
+{a}. tur: 1 zincir, aynı köşe boşluğuna (1 sık iğne, 2 zincir, 1 sık iğne), yanlar boyunca her ilmeğe 1 sık iğne, diğer 3 köşe boşluğunun her birine (1 sık iğne, 2 zincir, 1 sık iğne), ilk sık iğneye birleştir (her yanda {b} sık iğne).
+İpi kes, uçlarını gizle ve kareyi şekillendir.
+Klasik granny
+Dolu kare
+Çerçeveli granny
+Kenarlı granny
+Yumuşak çerçeveli granny
+Kenarlı dolu kare
+Yarım çubuk kare
+Gün batımı
+Okyanus
+Çayır
+Orman meyvesi
+Meyan kökü
+Limonata
+Lavanta
+Sonbahar
+Nane
+Gül bahçesi
+Kalıplar
+Kalıp ara
+Ücretsiz
+Orta
+Granny kareler
+Eşleşen kalıp yok. Başka bir filtre dene.
+Renkler
+Değiştirmek için bir renge dokun
+Renkleri karıştır
+Pro ile kilidi aç
+Kalıbın tamamını Loopkeeper Pro ile aç
+{a} tur
+{a} renk
+{x} rengi
+Pro, granny karelerin tümü dahil kütüphanedeki her kalıbın kilidini açar.

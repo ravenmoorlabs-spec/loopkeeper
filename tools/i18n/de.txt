@@ -1437,3 +1437,47 @@ Wähle eine Garnstärke, um Größe und Garnbedarf zu sehen.
 Gleiche Anleitung, dickeres Garn: Dein Stück wird größer.
 Gleiche Anleitung, dünneres Garn: Dein Stück wird kleiner.
 Diese Anleitung ist auf eine Größe abgestimmt. Mit anderem Garn passt du die Maschen mit dem Muster-Umrechner an.
+Mit Farbe {x} einen Magic Ring machen.
+Faden abschneiden. Farbe {x} in einem beliebigen Eckbogen anschlingen.
+Mit Km bis zum nächsten Eckbogen.
+Rd {a}: 3 Lm, (2 Stb, 2 Lm, 3 Stb) in denselben Eckbogen, *1 Lm, (3 Stb, 2 Lm, 3 Stb) in den nächsten Eckbogen* 3-mal, 1 Lm, schließen (2 Gruppen pro Seite).
+Rd {a}: 3 Lm, (2 Stb, 2 Lm, 3 Stb) in denselben Eckbogen, *1 Lm, entlang der Seite (3 Stb, 1 Lm) in jeden 1-Lm-Bogen, (3 Stb, 2 Lm, 3 Stb) in den nächsten Eckbogen* 3-mal, 1 Lm, entlang der letzten Seite (3 Stb, 1 Lm) in jeden 1-Lm-Bogen, schließen ({b} Gruppen pro Seite).
+Rd {a}: 3 Lm, (1 Stb, 2 Lm, 2 Stb) in denselben Eckbogen, entlang der Seiten 1 Stb in jedes Stb und in jeden 1-Lm-Bogen, (2 Stb, 2 Lm, 2 Stb) in jeden der anderen 3 Eckbögen, schließen ({b} Stb pro Seite).
+Rd {a}: 3 Lm, (1 Stb, 2 Lm, 2 Stb) in denselben Eckbogen, entlang der Seiten 1 Stb in jede M, (2 Stb, 2 Lm, 2 Stb) in jeden der anderen 3 Eckbögen, schließen ({b} Stb pro Seite).
+Rd {a}: 2 Lm, (1 hStb, 2 Lm, 2 hStb) in denselben Eckbogen, entlang der Seiten 1 hStb in jedes Stb und in jeden 1-Lm-Bogen, (2 hStb, 2 Lm, 2 hStb) in jeden der anderen 3 Eckbögen, schließen ({b} hStb pro Seite).
+Rd {a}: 2 Lm, (1 hStb, 2 Lm, 2 hStb) in denselben Eckbogen, entlang der Seiten 1 hStb in jede M, (2 hStb, 2 Lm, 2 hStb) in jeden der anderen 3 Eckbögen, schließen ({b} hStb pro Seite).
+Rd {a}: 1 Lm, (1 fM, 2 Lm, 1 fM) in denselben Eckbogen, entlang der Seiten 1 fM in jedes Stb und in jeden 1-Lm-Bogen, (1 fM, 2 Lm, 1 fM) in jeden der anderen 3 Eckbögen, mit Km in die erste fM schließen ({b} fM pro Seite).
+Rd {a}: 1 Lm, (1 fM, 2 Lm, 1 fM) in denselben Eckbogen, entlang der Seiten 1 fM in jede M, (1 fM, 2 Lm, 1 fM) in jeden der anderen 3 Eckbögen, mit Km in die erste fM schließen ({b} fM pro Seite).
+Faden abschneiden, Fäden vernähen und das Quadrat spannen.
+Klassisches Granny
+Volles Quadrat
+Granny mit Rahmen
+Granny mit Rand
+Granny mit weichem Rahmen
+Volles Quadrat mit Rand
+Quadrat aus halben Stäbchen
+Sonnenuntergang
+Ozean
+Wiese
+Beere
+Lakritz
+Limonade
+Lavendel
+Herbst
+Minze
+Rosengarten
+Anleitungen
+Anleitungen suchen
+Kostenlos
+Mittel
+Granny Squares
+Keine Anleitung passt. Versuche einen anderen Filter.
+Farben
+Tippe auf eine Farbe, um sie zu ändern
+Farben mischen
+Mit Pro freischalten
+Die ganze Anleitung mit Loopkeeper Pro freischalten
+{a} Runden
+{a} Farben
+Farbe {x}
+Pro schaltet jede Anleitung der Bibliothek frei, auch alle Granny Squares.

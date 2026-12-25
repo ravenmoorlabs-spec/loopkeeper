@@ -1437,3 +1437,47 @@ Valitse langan paksuus nähdäksesi koon ja lankamäärän.
 Sama ohje, paksumpi lanka: työstä tulee isompi.
 Sama ohje, ohuempi lanka: työstä tulee pienempi.
 Ohje on mitoitettu tiettyyn kokoon. Toisella langalla säädä silmukkamäärä ohjeen mitoituksella.
+Tee taikarengas värillä {x}.
+Katkaise lanka. Kiinnitä väri {x} mihin tahansa kulmakaareen.
+Ps:ia seuraavaan kulmakaareen.
+Krs {a}: 3 kjs, (2 p, 2 kjs, 3 p) samaan kulmakaareen, *1 kjs, (3 p, 2 kjs, 3 p) seuraavaan kulmakaareen* 3 kertaa, 1 kjs, yhdistä (2 ryhmää joka sivulla).
+Krs {a}: 3 kjs, (2 p, 2 kjs, 3 p) samaan kulmakaareen, *1 kjs, (3 p, 1 kjs) jokaiseen 1 kjs:n kaareen sivua pitkin, (3 p, 2 kjs, 3 p) seuraavaan kulmakaareen* 3 kertaa, 1 kjs, (3 p, 1 kjs) jokaiseen 1 kjs:n kaareen viimeisellä sivulla, yhdistä ({b} ryhmää joka sivulla).
+Krs {a}: 3 kjs, (1 p, 2 kjs, 2 p) samaan kulmakaareen, 1 p jokaiseen p:aan ja jokaiseen 1 kjs:n kaareen sivuja pitkin, (2 p, 2 kjs, 2 p) jokaiseen muuhun 3 kulmakaareen, yhdistä ({b} p joka sivulla).
+Krs {a}: 3 kjs, (1 p, 2 kjs, 2 p) samaan kulmakaareen, 1 p jokaiseen s:aan sivuja pitkin, (2 p, 2 kjs, 2 p) jokaiseen muuhun 3 kulmakaareen, yhdistä ({b} p joka sivulla).
+Krs {a}: 2 kjs, (1 puolip, 2 kjs, 2 puolip) samaan kulmakaareen, 1 puolip jokaiseen p:aan ja jokaiseen 1 kjs:n kaareen sivuja pitkin, (2 puolip, 2 kjs, 2 puolip) jokaiseen muuhun 3 kulmakaareen, yhdistä ({b} puolip joka sivulla).
+Krs {a}: 2 kjs, (1 puolip, 2 kjs, 2 puolip) samaan kulmakaareen, 1 puolip jokaiseen s:aan sivuja pitkin, (2 puolip, 2 kjs, 2 puolip) jokaiseen muuhun 3 kulmakaareen, yhdistä ({b} puolip joka sivulla).
+Krs {a}: 1 kjs, (1 ks, 2 kjs, 1 ks) samaan kulmakaareen, 1 ks jokaiseen p:aan ja jokaiseen 1 kjs:n kaareen sivuja pitkin, (1 ks, 2 kjs, 1 ks) jokaiseen muuhun 3 kulmakaareen, yhdistä ensimmäiseen ks:aan ({b} ks joka sivulla).
+Krs {a}: 1 kjs, (1 ks, 2 kjs, 1 ks) samaan kulmakaareen, 1 ks jokaiseen s:aan sivuja pitkin, (1 ks, 2 kjs, 1 ks) jokaiseen muuhun 3 kulmakaareen, yhdistä ensimmäiseen ks:aan ({b} ks joka sivulla).
+Katkaise lanka, päättele langanpäät ja muotoile neliö.
+Klassinen isoäidinneliö
+Umpinainen neliö
+Kehystetty isoäidinneliö
+Reunustettu isoäidinneliö
+Pehmeäkehyksinen isoäidinneliö
+Reunustettu umpineliö
+Puolipylväsneliö
+Auringonlasku
+Meri
+Niitty
+Marja
+Lakritsi
+Limonadi
+Laventeli
+Syksy
+Minttu
+Ruusutarha
+Ohjeet
+Hae ohjeita
+Ilmainen
+Keskitaso
+Isoäidinneliöt
+Ei sopivia ohjeita. Kokeile toista suodatinta.
+Värit
+Vaihda väriä napauttamalla
+Sekoita värit
+Avaa Prolla
+Avaa koko ohje Loopkeeper Prolla
+{a} kerrosta
+{a} väriä
+Väri {x}
+Pro avaa kaikki kirjaston ohjeet, myös kaikki isoäidinneliöt.

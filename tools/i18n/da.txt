@@ -1437,3 +1437,47 @@ Vælg en garntykkelse for at se størrelse og garnforbrug.
 Samme opskrift, tykkere garn: arbejdet bliver større.
 Samme opskrift, tyndere garn: arbejdet bliver mindre.
 Opskriften passer til en bestemt størrelse. Med andet garn justerer du maskeantallet med mønsterskalering.
+Lav en magisk ring med farve {x}.
+Klip garnet. Hæft farve {x} på i en vilkårlig hjørnebue.
+Km til næste hjørnebue.
+Omg {a}: 3 lm, (2 stm, 2 lm, 3 stm) i samme hjørnebue, *1 lm, (3 stm, 2 lm, 3 stm) i næste hjørnebue* 3 gange, 1 lm, luk (2 grupper på hver side).
+Omg {a}: 3 lm, (2 stm, 2 lm, 3 stm) i samme hjørnebue, *1 lm, (3 stm, 1 lm) i hver 1-lm-bue langs siden, (3 stm, 2 lm, 3 stm) i næste hjørnebue* 3 gange, 1 lm, (3 stm, 1 lm) i hver 1-lm-bue langs den sidste side, luk ({b} grupper på hver side).
+Omg {a}: 3 lm, (1 stm, 2 lm, 2 stm) i samme hjørnebue, 1 stm i hver stm og i hver 1-lm-bue langs siderne, (2 stm, 2 lm, 2 stm) i hver af de andre 3 hjørnebuer, luk ({b} stm på hver side).
+Omg {a}: 3 lm, (1 stm, 2 lm, 2 stm) i samme hjørnebue, 1 stm i hver m langs siderne, (2 stm, 2 lm, 2 stm) i hver af de andre 3 hjørnebuer, luk ({b} stm på hver side).
+Omg {a}: 2 lm, (1 hstm, 2 lm, 2 hstm) i samme hjørnebue, 1 hstm i hver stm og i hver 1-lm-bue langs siderne, (2 hstm, 2 lm, 2 hstm) i hver af de andre 3 hjørnebuer, luk ({b} hstm på hver side).
+Omg {a}: 2 lm, (1 hstm, 2 lm, 2 hstm) i samme hjørnebue, 1 hstm i hver m langs siderne, (2 hstm, 2 lm, 2 hstm) i hver af de andre 3 hjørnebuer, luk ({b} hstm på hver side).
+Omg {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samme hjørnebue, 1 fm i hver stm og i hver 1-lm-bue langs siderne, (1 fm, 2 lm, 1 fm) i hver af de andre 3 hjørnebuer, luk i første fm ({b} fm på hver side).
+Omg {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samme hjørnebue, 1 fm i hver m langs siderne, (1 fm, 2 lm, 1 fm) i hver af de andre 3 hjørnebuer, luk i første fm ({b} fm på hver side).
+Klip garnet, hæft enderne og spænd firkanten op.
+Klassisk granny
+Massiv firkant
+Granny med ramme
+Granny med kant
+Granny med blød ramme
+Massiv firkant med kant
+Firkant af halvstangmasker
+Solnedgang
+Hav
+Eng
+Bær
+Lakrids
+Limonade
+Lavendel
+Efterår
+Mynte
+Rosenhave
+Opskrifter
+Søg i opskrifter
+Gratis
+Øvet
+Granny squares
+Ingen opskrifter passer. Prøv et andet filter.
+Farver
+Tryk på en farve for at ændre den
+Bland farverne
+Lås op med Pro
+Lås hele opskriften op med Loopkeeper Pro
+{a} omgange
+{a} farver
+Farve {x}
+Pro låser alle opskrifter i biblioteket op, også alle granny squares.

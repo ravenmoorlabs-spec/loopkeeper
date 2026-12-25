@@ -1437,3 +1437,47 @@ Vali lõnga jämedus, et näha suurust ja vajalikku lõnga.
 Sama muster, jämedam lõng: töö tuleb suurem.
 Sama muster, peenem lõng: töö tuleb väiksem.
 See muster on kindla suurusega. Teise lõngaga kohanda silmuste arvu mustri suuruse muutmisega.
+Tee värviga {x} võlurõngas.
+Lõika lõng. Kinnita värv {x} ükskõik millisesse nurgavahesse.
+Aassilmustega järgmisse nurgavahesse.
+{a}. ring: 3 ahelsilmust, (2 dc, 2 ahelsilmust, 3 dc) samasse nurgavahesse, *1 ahelsilmust, (3 dc, 2 ahelsilmust, 3 dc) järgmisse nurgavahesse* 3 korda, 1 ahelsilmust, ühenda (2 rühma igal küljel).
+{a}. ring: 3 ahelsilmust, (2 dc, 2 ahelsilmust, 3 dc) samasse nurgavahesse, *1 ahelsilmust, (3 dc, 1 ahelsilmust) igasse 1 ahelsilmuse vahesse piki külge, (3 dc, 2 ahelsilmust, 3 dc) järgmisse nurgavahesse* 3 korda, 1 ahelsilmust, (3 dc, 1 ahelsilmust) igasse 1 ahelsilmuse vahesse piki viimast külge, ühenda ({b} rühma igal küljel).
+{a}. ring: 3 ahelsilmust, (1 dc, 2 ahelsilmust, 2 dc) samasse nurgavahesse, 1 dc igasse dc-sse ja igasse 1 ahelsilmuse vahesse piki külgi, (2 dc, 2 ahelsilmust, 2 dc) igasse ülejäänud 3 nurgavahesse, ühenda ({b} dc igal küljel).
+{a}. ring: 3 ahelsilmust, (1 dc, 2 ahelsilmust, 2 dc) samasse nurgavahesse, 1 dc igasse silmusesse piki külgi, (2 dc, 2 ahelsilmust, 2 dc) igasse ülejäänud 3 nurgavahesse, ühenda ({b} dc igal küljel).
+{a}. ring: 2 ahelsilmust, (1 hdc, 2 ahelsilmust, 2 hdc) samasse nurgavahesse, 1 hdc igasse dc-sse ja igasse 1 ahelsilmuse vahesse piki külgi, (2 hdc, 2 ahelsilmust, 2 hdc) igasse ülejäänud 3 nurgavahesse, ühenda ({b} hdc igal küljel).
+{a}. ring: 2 ahelsilmust, (1 hdc, 2 ahelsilmust, 2 hdc) samasse nurgavahesse, 1 hdc igasse silmusesse piki külgi, (2 hdc, 2 ahelsilmust, 2 hdc) igasse ülejäänud 3 nurgavahesse, ühenda ({b} hdc igal küljel).
+{a}. ring: 1 ahelsilmust, (1 sc, 2 ahelsilmust, 1 sc) samasse nurgavahesse, 1 sc igasse dc-sse ja igasse 1 ahelsilmuse vahesse piki külgi, (1 sc, 2 ahelsilmust, 1 sc) igasse ülejäänud 3 nurgavahesse, ühenda esimesse sc-sse ({b} sc igal küljel).
+{a}. ring: 1 ahelsilmust, (1 sc, 2 ahelsilmust, 1 sc) samasse nurgavahesse, 1 sc igasse silmusesse piki külgi, (1 sc, 2 ahelsilmust, 1 sc) igasse ülejäänud 3 nurgavahesse, ühenda esimesse sc-sse ({b} sc igal küljel).
+Lõika lõng, peida otsad ja vormi ruut.
+Klassikaline granny
+Täisruut
+Raamiga granny
+Äärisega granny
+Pehme raamiga granny
+Äärisega täisruut
+hdc-ruut
+Päikeseloojang
+Ookean
+Aas
+Mari
+Lagrits
+Limonaad
+Lavendel
+Sügis
+Münt
+Roosiaed
+Mustrid
+Otsi mustreid
+Tasuta
+Keskmine
+Granny ruudud
+Sobivaid mustreid pole. Proovi teist filtrit.
+Värvid
+Puuduta värvi, et seda muuta
+Sega värvid
+Ava Proga
+Ava kogu muster Loopkeeper Proga
+Ringe: {a}
+Värve: {a}
+Värv {x}
+Pro avab kõik kogu mustrid, sh kõik granny ruudud.

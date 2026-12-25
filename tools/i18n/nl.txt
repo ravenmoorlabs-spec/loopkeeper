@@ -1437,3 +1437,47 @@ Kies een garendikte om de maat en het benodigde garen te zien.
 Zelfde patroon, dikker garen: je werk wordt groter.
 Zelfde patroon, dunner garen: je werk wordt kleiner.
 Dit patroon heeft een vaste maat. Met ander garen pas je de steken aan met Patroon omrekenen.
+Maak met kleur {x} een magische ring.
+Hecht af. Hecht kleur {x} aan in een willekeurige hoekboog.
+Hv tot de volgende hoekboog.
+Toer {a}: 3 l, (2 stk, 2 l, 3 stk) in dezelfde hoekboog, *1 l, (3 stk, 2 l, 3 stk) in de volgende hoekboog* 3 keer, 1 l, sluit (2 groepjes per kant).
+Toer {a}: 3 l, (2 stk, 2 l, 3 stk) in dezelfde hoekboog, *1 l, (3 stk, 1 l) in elke 1-l-boog langs de kant, (3 stk, 2 l, 3 stk) in de volgende hoekboog* 3 keer, 1 l, (3 stk, 1 l) in elke 1-l-boog langs de laatste kant, sluit ({b} groepjes per kant).
+Toer {a}: 3 l, (1 stk, 2 l, 2 stk) in dezelfde hoekboog, 1 stk in elke stk en in elke 1-l-boog langs de kanten, (2 stk, 2 l, 2 stk) in elk van de andere 3 hoekbogen, sluit ({b} stk per kant).
+Toer {a}: 3 l, (1 stk, 2 l, 2 stk) in dezelfde hoekboog, 1 stk in elke st langs de kanten, (2 stk, 2 l, 2 stk) in elk van de andere 3 hoekbogen, sluit ({b} stk per kant).
+Toer {a}: 2 l, (1 hstk, 2 l, 2 hstk) in dezelfde hoekboog, 1 hstk in elke stk en in elke 1-l-boog langs de kanten, (2 hstk, 2 l, 2 hstk) in elk van de andere 3 hoekbogen, sluit ({b} hstk per kant).
+Toer {a}: 2 l, (1 hstk, 2 l, 2 hstk) in dezelfde hoekboog, 1 hstk in elke st langs de kanten, (2 hstk, 2 l, 2 hstk) in elk van de andere 3 hoekbogen, sluit ({b} hstk per kant).
+Toer {a}: 1 l, (1 v, 2 l, 1 v) in dezelfde hoekboog, 1 v in elke stk en in elke 1-l-boog langs de kanten, (1 v, 2 l, 1 v) in elk van de andere 3 hoekbogen, sluit in de eerste v ({b} v per kant).
+Toer {a}: 1 l, (1 v, 2 l, 1 v) in dezelfde hoekboog, 1 v in elke st langs de kanten, (1 v, 2 l, 1 v) in elk van de andere 3 hoekbogen, sluit in de eerste v ({b} v per kant).
+Hecht af, werk de draadjes weg en span het vierkant op.
+Klassieke granny
+Dicht vierkant
+Granny met rand
+Granny met afwerkrand
+Granny met zachte rand
+Dicht vierkant met rand
+Vierkant van halve stokjes
+Zonsondergang
+Oceaan
+Weide
+Bes
+Drop
+Limonade
+Lavendel
+Herfst
+Munt
+Rozentuin
+Patronen
+Patronen zoeken
+Gratis
+Gemiddeld
+Granny squares
+Geen patronen gevonden. Probeer een ander filter.
+Kleuren
+Tik op een kleur om die te wijzigen
+Kleuren mengen
+Ontgrendelen met Pro
+Ontgrendel het hele patroon met Loopkeeper Pro
+{a} toeren
+{a} kleuren
+Kleur {x}
+Pro ontgrendelt elk patroon in de bibliotheek, ook alle granny squares.

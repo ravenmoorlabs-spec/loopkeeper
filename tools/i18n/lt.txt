@@ -1437,3 +1437,47 @@ Pasirinkite siūlų storį ir pamatysite dydį bei reikiamą siūlų kiekį.
 Tas pats raštas, storesni siūlai: dirbinys bus didesnis.
 Tas pats raštas, plonesni siūlai: dirbinys bus mažesnis.
 Šis raštas pritaikytas dydžiui. Su kitais siūlais pakoreguokite akių skaičių schemų dydžio keitimu.
+Spalva {x} nunerkite magišką žiedą.
+Nukirpkite siūlą. Prijunkite spalvą {x} į bet kurį kampo tarpą.
+Slankiosiomis akimis iki kito kampo tarpo.
+{a} ratas: 3 grandinėlės akys, (2 dc, 2 grandinėlės akys, 3 dc) į tą patį kampo tarpą, *1 grandinėlės akys, (3 dc, 2 grandinėlės akys, 3 dc) į kitą kampo tarpą* 3 kartus, 1 grandinėlės akys, sujunkite (2 grupės kiekvienoje kraštinėje).
+{a} ratas: 3 grandinėlės akys, (2 dc, 2 grandinėlės akys, 3 dc) į tą patį kampo tarpą, *1 grandinėlės akys, (3 dc, 1 grandinėlės akys) į kiekvieną 1 grandinėlės akies tarpą išilgai kraštinės, (3 dc, 2 grandinėlės akys, 3 dc) į kitą kampo tarpą* 3 kartus, 1 grandinėlės akys, (3 dc, 1 grandinėlės akys) į kiekvieną 1 grandinėlės akies tarpą išilgai paskutinės kraštinės, sujunkite ({b} grupės kiekvienoje kraštinėje).
+{a} ratas: 3 grandinėlės akys, (1 dc, 2 grandinėlės akys, 2 dc) į tą patį kampo tarpą, 1 dc į kiekvieną dc ir į kiekvieną 1 grandinėlės akies tarpą išilgai kraštinių, (2 dc, 2 grandinėlės akys, 2 dc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite ({b} dc kiekvienoje kraštinėje).
+{a} ratas: 3 grandinėlės akys, (1 dc, 2 grandinėlės akys, 2 dc) į tą patį kampo tarpą, 1 dc į kiekvieną akį išilgai kraštinių, (2 dc, 2 grandinėlės akys, 2 dc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite ({b} dc kiekvienoje kraštinėje).
+{a} ratas: 2 grandinėlės akys, (1 hdc, 2 grandinėlės akys, 2 hdc) į tą patį kampo tarpą, 1 hdc į kiekvieną dc ir į kiekvieną 1 grandinėlės akies tarpą išilgai kraštinių, (2 hdc, 2 grandinėlės akys, 2 hdc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite ({b} hdc kiekvienoje kraštinėje).
+{a} ratas: 2 grandinėlės akys, (1 hdc, 2 grandinėlės akys, 2 hdc) į tą patį kampo tarpą, 1 hdc į kiekvieną akį išilgai kraštinių, (2 hdc, 2 grandinėlės akys, 2 hdc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite ({b} hdc kiekvienoje kraštinėje).
+{a} ratas: 1 grandinėlės akys, (1 sc, 2 grandinėlės akys, 1 sc) į tą patį kampo tarpą, 1 sc į kiekvieną dc ir į kiekvieną 1 grandinėlės akies tarpą išilgai kraštinių, (1 sc, 2 grandinėlės akys, 1 sc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite į pirmą sc ({b} sc kiekvienoje kraštinėje).
+{a} ratas: 1 grandinėlės akys, (1 sc, 2 grandinėlės akys, 1 sc) į tą patį kampo tarpą, 1 sc į kiekvieną akį išilgai kraštinių, (1 sc, 2 grandinėlės akys, 1 sc) į kiekvieną iš likusių 3 kampo tarpų, sujunkite į pirmą sc ({b} sc kiekvienoje kraštinėje).
+Nukirpkite siūlą, paslėpkite galus ir suformuokite kvadratą.
+Klasikinis granny
+Pilnas kvadratas
+Granny su rėmeliu
+Granny su apvadu
+Granny su švelniu rėmeliu
+Pilnas kvadratas su apvadu
+Kvadratas iš hdc
+Saulėlydis
+Vandenynas
+Pieva
+Uoga
+Saldymedis
+Limonadas
+Levanda
+Ruduo
+Mėta
+Rožių sodas
+Raštai
+Ieškoti raštų
+Nemokamai
+Vidutinis
+Granny kvadratai
+Tinkamų raštų nėra. Pabandykite kitą filtrą.
+Spalvos
+Palieskite spalvą, kad ją pakeistumėte
+Sumaišyti spalvas
+Atrakinti su Pro
+Atrakinkite visą raštą su Loopkeeper Pro
+Ratų: {a}
+Spalvų: {a}
+Spalva {x}
+Pro atrakina visus bibliotekos raštus, įskaitant visus granny kvadratus.

@@ -1437,3 +1437,47 @@ Wybierz grubość włóczki, aby zobaczyć rozmiar i potrzebną włóczkę.
 Ten sam wzór, grubsza włóczka: praca wyjdzie większa.
 Ten sam wzór, cieńsza włóczka: praca wyjdzie mniejsza.
 Ten wzór ma określony rozmiar. Przy innej włóczce dopasuj oczka przeliczaniem wzoru.
+Kolorem {x} zrób magiczne kółko.
+Odetnij nitkę. Dołącz kolor {x} w dowolnym łuku narożnika.
+Oczkami ścisłymi do następnego łuku narożnika.
+Okr. {a}: 3 oł, (2 sł, 2 oł, 3 sł) w ten sam łuk narożnika, *1 oł, (3 sł, 2 oł, 3 sł) w następny łuk narożnika* 3 razy, 1 oł, połącz (2 grupy na każdym boku).
+Okr. {a}: 3 oł, (2 sł, 2 oł, 3 sł) w ten sam łuk narożnika, *1 oł, (3 sł, 1 oł) w każdy łuk z 1 oł wzdłuż boku, (3 sł, 2 oł, 3 sł) w następny łuk narożnika* 3 razy, 1 oł, (3 sł, 1 oł) w każdy łuk z 1 oł wzdłuż ostatniego boku, połącz (grup na każdym boku: {b}).
+Okr. {a}: 3 oł, (1 sł, 2 oł, 2 sł) w ten sam łuk narożnika, 1 sł w każdy sł i w każdy łuk z 1 oł wzdłuż boków, (2 sł, 2 oł, 2 sł) w każdy z pozostałych 3 łuków narożnika, połącz ({b} sł na każdym boku).
+Okr. {a}: 3 oł, (1 sł, 2 oł, 2 sł) w ten sam łuk narożnika, 1 sł w każde oczko wzdłuż boków, (2 sł, 2 oł, 2 sł) w każdy z pozostałych 3 łuków narożnika, połącz ({b} sł na każdym boku).
+Okr. {a}: 2 oł, (1 półsł. z narz., 2 oł, 2 półsł. z narz.) w ten sam łuk narożnika, 1 półsł. z narz. w każdy sł i w każdy łuk z 1 oł wzdłuż boków, (2 półsł. z narz., 2 oł, 2 półsł. z narz.) w każdy z pozostałych 3 łuków narożnika, połącz ({b} półsł. z narz. na każdym boku).
+Okr. {a}: 2 oł, (1 półsł. z narz., 2 oł, 2 półsł. z narz.) w ten sam łuk narożnika, 1 półsł. z narz. w każde oczko wzdłuż boków, (2 półsł. z narz., 2 oł, 2 półsł. z narz.) w każdy z pozostałych 3 łuków narożnika, połącz ({b} półsł. z narz. na każdym boku).
+Okr. {a}: 1 oł, (1 półsł., 2 oł, 1 półsł.) w ten sam łuk narożnika, 1 półsł. w każdy sł i w każdy łuk z 1 oł wzdłuż boków, (1 półsł., 2 oł, 1 półsł.) w każdy z pozostałych 3 łuków narożnika, połącz z pierwszym półsł. ({b} półsł. na każdym boku).
+Okr. {a}: 1 oł, (1 półsł., 2 oł, 1 półsł.) w ten sam łuk narożnika, 1 półsł. w każde oczko wzdłuż boków, (1 półsł., 2 oł, 1 półsł.) w każdy z pozostałych 3 łuków narożnika, połącz z pierwszym półsł. ({b} półsł. na każdym boku).
+Odetnij nitkę, wpleć końce i zblokuj kwadrat.
+Klasyczny granny
+Pełny kwadrat
+Granny w ramce
+Granny z obwódką
+Granny z miękką ramką
+Pełny kwadrat z obwódką
+Kwadrat z półsłupków z narzutem
+Zachód słońca
+Ocean
+Łąka
+Jagoda
+Lukrecja
+Lemoniada
+Lawenda
+Jesień
+Mięta
+Ogród różany
+Wzory
+Szukaj wzorów
+Za darmo
+Średni
+Kwadraty granny
+Brak pasujących wzorów. Spróbuj innego filtra.
+Kolory
+Dotknij koloru, aby go zmienić
+Wymieszaj kolory
+Odblokuj z Pro
+Odblokuj cały wzór z Loopkeeper Pro
+{a} okrążeń
+{a} kolorów
+Kolor {x}
+Pro odblokowuje każdy wzór w bibliotece, w tym wszystkie kwadraty granny.

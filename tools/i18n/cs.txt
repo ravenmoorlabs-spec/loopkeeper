@@ -1437,3 +1437,47 @@ Vyberte sílu příze a uvidíte velikost a potřebnou přízi.
 Stejný návod, silnější příze: výrobek bude větší.
 Stejný návod, slabší příze: výrobek bude menší.
 Tento návod je na určitou velikost. S jinou přízí upravte počet ok přepočtem návodu.
+Barvou {x} udělejte magický kroužek.
+Ukončete přízi. Připojte barvu {x} do libovolného rohového oblouku.
+Pevnými oky do dalšího rohového oblouku.
+Kruh {a}: 3 řet. oka, (2 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do téhož rohového oblouku, *1 řet. oka, (3 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do dalšího rohového oblouku* 3×, 1 řet. oka, spojte (2 skupiny na každé straně).
+Kruh {a}: 3 řet. oka, (2 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do téhož rohového oblouku, *1 řet. oka, (3 dl. sloupky, 1 řet. oka) do každého oblouku z 1 řet. oka podél strany, (3 dl. sloupky, 2 řet. oka, 3 dl. sloupky) do dalšího rohového oblouku* 3×, 1 řet. oka, (3 dl. sloupky, 1 řet. oka) do každého oblouku z 1 řet. oka podél poslední strany, spojte (skupin na každé straně: {b}).
+Kruh {a}: 3 řet. oka, (1 dl. sloupky, 2 řet. oka, 2 dl. sloupky) do téhož rohového oblouku, 1 dl. sloupky do každého dl. sloupku a do každého oblouku z 1 řet. oka podél stran, (2 dl. sloupky, 2 řet. oka, 2 dl. sloupky) do každého ze zbylých 3 rohových oblouků, spojte ({b} dl. sloupky na každé straně).
+Kruh {a}: 3 řet. oka, (1 dl. sloupky, 2 řet. oka, 2 dl. sloupky) do téhož rohového oblouku, 1 dl. sloupky do každého oka podél stran, (2 dl. sloupky, 2 řet. oka, 2 dl. sloupky) do každého ze zbylých 3 rohových oblouků, spojte ({b} dl. sloupky na každé straně).
+Kruh {a}: 2 řet. oka, (1 pol. sloupky, 2 řet. oka, 2 pol. sloupky) do téhož rohového oblouku, 1 pol. sloupky do každého dl. sloupku a do každého oblouku z 1 řet. oka podél stran, (2 pol. sloupky, 2 řet. oka, 2 pol. sloupky) do každého ze zbylých 3 rohových oblouků, spojte ({b} pol. sloupky na každé straně).
+Kruh {a}: 2 řet. oka, (1 pol. sloupky, 2 řet. oka, 2 pol. sloupky) do téhož rohového oblouku, 1 pol. sloupky do každého oka podél stran, (2 pol. sloupky, 2 řet. oka, 2 pol. sloupky) do každého ze zbylých 3 rohových oblouků, spojte ({b} pol. sloupky na každé straně).
+Kruh {a}: 1 řet. oka, (1 kr. sloupky, 2 řet. oka, 1 kr. sloupky) do téhož rohového oblouku, 1 kr. sloupky do každého dl. sloupku a do každého oblouku z 1 řet. oka podél stran, (1 kr. sloupky, 2 řet. oka, 1 kr. sloupky) do každého ze zbylých 3 rohových oblouků, spojte do prvního kr. sloupku ({b} kr. sloupky na každé straně).
+Kruh {a}: 1 řet. oka, (1 kr. sloupky, 2 řet. oka, 1 kr. sloupky) do téhož rohového oblouku, 1 kr. sloupky do každého oka podél stran, (1 kr. sloupky, 2 řet. oka, 1 kr. sloupky) do každého ze zbylých 3 rohových oblouků, spojte do prvního kr. sloupku ({b} kr. sloupky na každé straně).
+Ukončete přízi, zapošijte konce a čtverec vypněte.
+Klasický granny
+Plný čtverec
+Granny s rámečkem
+Granny s lemem
+Granny s jemným rámečkem
+Plný čtverec s lemem
+Čtverec z polodlouhých sloupků
+Západ slunce
+Oceán
+Louka
+Bobule
+Lékořice
+Limonáda
+Levandule
+Podzim
+Máta
+Růžová zahrada
+Návody
+Hledat návody
+Zdarma
+Středně pokročilé
+Granny čtverce
+Žádný návod neodpovídá. Zkuste jiný filtr.
+Barvy
+Klepnutím na barvu ji změníte
+Zamíchat barvy
+Odemknout s Pro
+Odemkněte celý návod s Loopkeeper Pro
+Kruhů: {a}
+Barev: {a}
+Barva {x}
+Pro odemyká všechny návody v knihovně včetně všech granny čtverců.

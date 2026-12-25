@@ -69,27 +69,34 @@ export function verify(seq) {
 }
 
 // Tarif satırları (İngilizce kalıplar; çeviri td ile, sayılar sonra yerleştirilir)
-const f = (key, a = '', b = '') => td(key).replace('{a}', a).replace('{b}', b);
+const f = (key, a = '', b = '') => td(String(key).replace('{a}', a).replace('{x}', a).replace('{b}', b));
+export const GK = {
+  ring: 'With color {x}, make a magic ring.',
+  r1: 'Rnd 1: ch 3 (counts as 1 dc), 2 dc in ring, *ch 2, 3 dc in ring* 3 times, ch 2, join with sl st to top of ch-3 (12 dc).',
+  newc: 'Fasten off. Join color {x} in any corner space.',
+  same: 'Sl st to the next corner space.',
+  g2: 'Rnd {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space, *ch 1, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1, join (2 clusters on each side).',
+  g: 'Rnd {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space, *ch 1, (3 dc, ch 1) in each ch-1 space along the side, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1, (3 dc, ch 1) in each ch-1 space along the last side, join ({b} clusters on each side).',
+  sg: 'Rnd {a}: ch 3, (dc, ch 2, 2 dc) in the same corner space, dc in each dc and in each ch-1 space along the sides, (2 dc, ch 2, 2 dc) in each of the other 3 corner spaces, join ({b} dc on each side).',
+  ss: 'Rnd {a}: ch 3, (dc, ch 2, 2 dc) in the same corner space, dc in each st along the sides, (2 dc, ch 2, 2 dc) in each of the other 3 corner spaces, join ({b} dc on each side).',
+  hg: 'Rnd {a}: ch 2, (hdc, ch 2, 2 hdc) in the same corner space, hdc in each dc and in each ch-1 space along the sides, (2 hdc, ch 2, 2 hdc) in each of the other 3 corner spaces, join ({b} hdc on each side).',
+  hs: 'Rnd {a}: ch 2, (hdc, ch 2, 2 hdc) in the same corner space, hdc in each st along the sides, (2 hdc, ch 2, 2 hdc) in each of the other 3 corner spaces, join ({b} hdc on each side).',
+  bg: 'Rnd {a}: ch 1, (sc, ch 2, sc) in the same corner space, sc in each dc and in each ch-1 space along the sides, (sc, ch 2, sc) in each of the other 3 corner spaces, join to the first sc ({b} sc on each side).',
+  bs: 'Rnd {a}: ch 1, (sc, ch 2, sc) in the same corner space, sc in each st along the sides, (sc, ch 2, sc) in each of the other 3 corner spaces, join to the first sc ({b} sc on each side).',
+  end: 'Fasten off, weave in the ends and block the square.',
+};
 export function patternLines(seq, colors) {
   const c = countRounds(seq), L = [];
   const order = [...new Set(colors)], letter = i => String.fromCharCode(65 + order.indexOf(colors[i]));
-  L.push(f('With color {a}: make a magic ring.', letter(0)));
-  L.push(f('Round 1: ch 3 (counts as a dc), 2 dc in the ring, *ch 2, 3 dc in the ring* 3 times, ch 2. Join with a sl st to the top of the ch-3. (12 dc)'));
+  L.push(f(GK.ring, letter(0)));
+  L.push(f(GK.r1));
   for (let i = 1; i < seq.length; i++) {
-    const r = c[i], t = seq[i], newColor = colors[i] !== colors[i - 1];
-    const start = newColor ? f('Fasten off. Join color {a} in any corner space.', letter(i)) : f('Sl st in the next stitches up to the next corner space and into it.');
-    let body;
-    if (t === 'G' && i === 1) body = f('Round {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space, *ch 1, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1. Join. (2 clusters on each side)', i + 1);
-    else if (t === 'G') body = f('Round {a}: ch 3, (2 dc, ch 2, 3 dc) in the same corner space. *Ch 1, (3 dc, ch 1) in each ch-1 space along the side, (3 dc, ch 2, 3 dc) in the next corner space* 3 times, ch 1, (3 dc, ch 1) in each ch-1 space along the last side. Join. ({b} clusters on each side)', i + 1, r.clusters);
-    else if (t === 'S') body = f(r.overGranny ? 'Round {a}: ch 3, (1 dc, ch 2, 2 dc) in the same corner space. Along each side: dc in each dc and in each ch-1 space. In each corner: (2 dc, ch 2, 2 dc). Join. ({b} dc on each side)'
-      : 'Round {a}: ch 3, (1 dc, ch 2, 2 dc) in the same corner space. Along each side: dc in each st. In each corner: (2 dc, ch 2, 2 dc). Join. ({b} dc on each side)', i + 1, r.perSide);
-    else if (t === 'H') body = f(r.overGranny ? 'Round {a}: ch 2, (1 hdc, ch 2, 2 hdc) in the same corner space. Along each side: hdc in each dc and in each ch-1 space. In each corner: (2 hdc, ch 2, 2 hdc). Join. ({b} hdc on each side)'
-      : 'Round {a}: ch 2, (1 hdc, ch 2, 2 hdc) in the same corner space. Along each side: hdc in each st. In each corner: (2 hdc, ch 2, 2 hdc). Join. ({b} hdc on each side)', i + 1, r.perSide);
-    else body = f(r.overGranny ? 'Round {a}: ch 1, (sc, ch 2, sc) in the same corner space. Along each side: sc in each dc and in each ch-1 space. In each corner: (sc, ch 2, sc). Join to the first sc. ({b} sc on each side)'
-      : 'Round {a}: ch 1, (sc, ch 2, sc) in the same corner space. Along each side: sc in each st. In each corner: (sc, ch 2, sc). Join to the first sc. ({b} sc on each side)', i + 1, r.perSide);
-    L.push(start + ' ' + body);
+    const r = c[i], t = seq[i], over = r.overGranny ? 'g' : 's';
+    L.push(colors[i] !== colors[i - 1] ? f(GK.newc, letter(i)) : f(GK.same));
+    const key = t === 'G' ? (i === 1 ? 'g2' : 'g') : (t === 'S' ? 's' : t === 'H' ? 'h' : 'b') + over;
+    L.push(f(GK[key], i + 1, t === 'G' ? r.clusters : r.perSide));
   }
-  L.push(f('Fasten off and weave in the ends. Block the square to shape.'));
+  L.push(f(GK.end));
   return L;
 }
 

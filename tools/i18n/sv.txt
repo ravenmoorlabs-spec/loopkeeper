@@ -1437,3 +1437,47 @@ Välj garntjocklek för att se storlek och garnåtgång.
 Samma mönster, tjockare garn: arbetet blir större.
 Samma mönster, tunnare garn: arbetet blir mindre.
 Mönstret är anpassat till en storlek. Med annat garn justerar du maskantalet med mönsterskalningen.
+Gör en magisk ring med färg {x}.
+Klipp av garnet. Fäst färg {x} i valfri hörnbåge.
+Sm till nästa hörnbåge.
+Varv {a}: 3 lm, (2 st, 2 lm, 3 st) i samma hörnbåge, *1 lm, (3 st, 2 lm, 3 st) i nästa hörnbåge* 3 gånger, 1 lm, sluta (2 grupper per sida).
+Varv {a}: 3 lm, (2 st, 2 lm, 3 st) i samma hörnbåge, *1 lm, (3 st, 1 lm) i varje 1-lm-båge längs sidan, (3 st, 2 lm, 3 st) i nästa hörnbåge* 3 gånger, 1 lm, (3 st, 1 lm) i varje 1-lm-båge längs den sista sidan, sluta ({b} grupper per sida).
+Varv {a}: 3 lm, (1 st, 2 lm, 2 st) i samma hörnbåge, 1 st i varje st och i varje 1-lm-båge längs sidorna, (2 st, 2 lm, 2 st) i var och en av de andra 3 hörnbågarna, sluta ({b} st per sida).
+Varv {a}: 3 lm, (1 st, 2 lm, 2 st) i samma hörnbåge, 1 st i varje m längs sidorna, (2 st, 2 lm, 2 st) i var och en av de andra 3 hörnbågarna, sluta ({b} st per sida).
+Varv {a}: 2 lm, (1 hst, 2 lm, 2 hst) i samma hörnbåge, 1 hst i varje st och i varje 1-lm-båge längs sidorna, (2 hst, 2 lm, 2 hst) i var och en av de andra 3 hörnbågarna, sluta ({b} hst per sida).
+Varv {a}: 2 lm, (1 hst, 2 lm, 2 hst) i samma hörnbåge, 1 hst i varje m längs sidorna, (2 hst, 2 lm, 2 hst) i var och en av de andra 3 hörnbågarna, sluta ({b} hst per sida).
+Varv {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samma hörnbåge, 1 fm i varje st och i varje 1-lm-båge längs sidorna, (1 fm, 2 lm, 1 fm) i var och en av de andra 3 hörnbågarna, sluta i den första fm ({b} fm per sida).
+Varv {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samma hörnbåge, 1 fm i varje m längs sidorna, (1 fm, 2 lm, 1 fm) i var och en av de andra 3 hörnbågarna, sluta i den första fm ({b} fm per sida).
+Klipp av garnet, fäst trådarna och blocka rutan.
+Klassisk granny
+Hel ruta
+Granny med ram
+Granny med kant
+Granny med mjuk ram
+Hel ruta med kant
+Ruta av halvstolpar
+Solnedgång
+Hav
+Äng
+Bär
+Lakrits
+Lemonad
+Lavendel
+Höst
+Mynta
+Rosenträdgård
+Mönster
+Sök mönster
+Gratis
+Medel
+Grannyrutor
+Inga mönster matchar. Prova ett annat filter.
+Färger
+Tryck på en färg för att ändra den
+Blanda färger
+Lås upp med Pro
+Lås upp hela mönstret med Loopkeeper Pro
+{a} varv
+{a} färger
+Färg {x}
+Pro låser upp alla mönster i biblioteket, även alla grannyrutor.

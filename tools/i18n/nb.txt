@@ -1437,3 +1437,47 @@ Velg en garntykkelse for å se størrelse og garnforbruk.
 Samme oppskrift, tykkere garn: arbeidet blir større.
 Samme oppskrift, tynnere garn: arbeidet blir mindre.
 Oppskriften passer en bestemt størrelse. Med annet garn justerer du maskeantallet med mønsterskalering.
+Lag en magisk ring med farge {x}.
+Klipp garnet. Fest farge {x} i en hvilken som helst hjørnebue.
+Kjm til neste hjørnebue.
+Omg {a}: 3 lm, (2 st, 2 lm, 3 st) i samme hjørnebue, *1 lm, (3 st, 2 lm, 3 st) i neste hjørnebue* 3 ganger, 1 lm, lukk (2 grupper på hver side).
+Omg {a}: 3 lm, (2 st, 2 lm, 3 st) i samme hjørnebue, *1 lm, (3 st, 1 lm) i hver 1-lm-bue langs siden, (3 st, 2 lm, 3 st) i neste hjørnebue* 3 ganger, 1 lm, (3 st, 1 lm) i hver 1-lm-bue langs den siste siden, lukk ({b} grupper på hver side).
+Omg {a}: 3 lm, (1 st, 2 lm, 2 st) i samme hjørnebue, 1 st i hver st og i hver 1-lm-bue langs sidene, (2 st, 2 lm, 2 st) i hver av de andre 3 hjørnebuene, lukk ({b} st på hver side).
+Omg {a}: 3 lm, (1 st, 2 lm, 2 st) i samme hjørnebue, 1 st i hver m langs sidene, (2 st, 2 lm, 2 st) i hver av de andre 3 hjørnebuene, lukk ({b} st på hver side).
+Omg {a}: 2 lm, (1 hst, 2 lm, 2 hst) i samme hjørnebue, 1 hst i hver st og i hver 1-lm-bue langs sidene, (2 hst, 2 lm, 2 hst) i hver av de andre 3 hjørnebuene, lukk ({b} hst på hver side).
+Omg {a}: 2 lm, (1 hst, 2 lm, 2 hst) i samme hjørnebue, 1 hst i hver m langs sidene, (2 hst, 2 lm, 2 hst) i hver av de andre 3 hjørnebuene, lukk ({b} hst på hver side).
+Omg {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samme hjørnebue, 1 fm i hver st og i hver 1-lm-bue langs sidene, (1 fm, 2 lm, 1 fm) i hver av de andre 3 hjørnebuene, lukk i første fm ({b} fm på hver side).
+Omg {a}: 1 lm, (1 fm, 2 lm, 1 fm) i samme hjørnebue, 1 fm i hver m langs sidene, (1 fm, 2 lm, 1 fm) i hver av de andre 3 hjørnebuene, lukk i første fm ({b} fm på hver side).
+Klipp garnet, fest trådene og spenn ut ruten.
+Klassisk granny
+Hel rute
+Granny med ramme
+Granny med kant
+Granny med myk ramme
+Hel rute med kant
+Rute av halvstaver
+Solnedgang
+Hav
+Eng
+Bær
+Lakris
+Limonade
+Lavendel
+Høst
+Mynte
+Rosehage
+Oppskrifter
+Søk i oppskrifter
+Gratis
+Middels
+Grannyruter
+Ingen oppskrifter passer. Prøv et annet filter.
+Farger
+Trykk på en farge for å endre den
+Bland fargene
+Lås opp med Pro
+Lås opp hele oppskriften med Loopkeeper Pro
+{a} omganger
+{a} farger
+Farge {x}
+Pro låser opp alle oppskriftene i biblioteket, også alle grannyrutene.

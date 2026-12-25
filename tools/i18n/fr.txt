@@ -1437,3 +1437,47 @@ Choisis une grosseur de fil pour voir la taille et la laine nécessaires.
 Même modèle, fil plus épais : ta pièce sera plus grande.
 Même modèle, fil plus fin : ta pièce sera plus petite.
 Ce modèle est prévu pour une taille. Avec un autre fil, ajuste les mailles avec l’Ajustement des modèles.
+Avec la couleur {x}, fais un cercle magique.
+Coupe le fil. Attache la couleur {x} dans un arceau d’angle.
+Mc jusqu’à l’arceau d’angle suivant.
+Tour {a} : 3 ml, (2 B, 2 ml, 3 B) dans le même arceau d’angle, *1 ml, (3 B, 2 ml, 3 B) dans l’arceau d’angle suivant* 3 fois, 1 ml, ferme (2 groupes par côté).
+Tour {a} : 3 ml, (2 B, 2 ml, 3 B) dans le même arceau d’angle, *1 ml, (3 B, 1 ml) dans chaque arceau de 1 ml le long du côté, (3 B, 2 ml, 3 B) dans l’arceau d’angle suivant* 3 fois, 1 ml, (3 B, 1 ml) dans chaque arceau de 1 ml du dernier côté, ferme ({b} groupes par côté).
+Tour {a} : 3 ml, (1 B, 2 ml, 2 B) dans le même arceau d’angle, 1 B dans chaque B et dans chaque arceau de 1 ml le long des côtés, (2 B, 2 ml, 2 B) dans chacun des 3 autres arceaux d’angle, ferme ({b} B par côté).
+Tour {a} : 3 ml, (1 B, 2 ml, 2 B) dans le même arceau d’angle, 1 B dans chaque maille le long des côtés, (2 B, 2 ml, 2 B) dans chacun des 3 autres arceaux d’angle, ferme ({b} B par côté).
+Tour {a} : 2 ml, (1 dB, 2 ml, 2 dB) dans le même arceau d’angle, 1 dB dans chaque B et dans chaque arceau de 1 ml le long des côtés, (2 dB, 2 ml, 2 dB) dans chacun des 3 autres arceaux d’angle, ferme ({b} dB par côté).
+Tour {a} : 2 ml, (1 dB, 2 ml, 2 dB) dans le même arceau d’angle, 1 dB dans chaque maille le long des côtés, (2 dB, 2 ml, 2 dB) dans chacun des 3 autres arceaux d’angle, ferme ({b} dB par côté).
+Tour {a} : 1 ml, (1 ms, 2 ml, 1 ms) dans le même arceau d’angle, 1 ms dans chaque B et dans chaque arceau de 1 ml le long des côtés, (1 ms, 2 ml, 1 ms) dans chacun des 3 autres arceaux d’angle, ferme dans la 1re ms ({b} ms par côté).
+Tour {a} : 1 ml, (1 ms, 2 ml, 1 ms) dans le même arceau d’angle, 1 ms dans chaque maille le long des côtés, (1 ms, 2 ml, 1 ms) dans chacun des 3 autres arceaux d’angle, ferme dans la 1re ms ({b} ms par côté).
+Coupe le fil, rentre les fils et bloque le carré.
+Granny classique
+Carré plein
+Granny encadré
+Granny avec bordure
+Granny au cadre doux
+Carré plein bordé
+Carré en demi-brides
+Coucher de soleil
+Océan
+Prairie
+Baies
+Réglisse
+Limonade
+Lavande
+Automne
+Menthe
+Roseraie
+Modèles
+Rechercher un modèle
+Gratuit
+Intermédiaire
+Granny squares
+Aucun modèle ne correspond. Essaie un autre filtre.
+Couleurs
+Touche une couleur pour la changer
+Mélanger les couleurs
+Débloquer avec Pro
+Débloque le modèle complet avec Loopkeeper Pro
+{a} tours
+{a} couleurs
+Couleur {x}
+Pro débloque tous les modèles de la bibliothèque, y compris tous les granny squares.

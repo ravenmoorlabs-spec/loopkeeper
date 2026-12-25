@@ -1437,3 +1437,47 @@ Scegli uno spessore di filato per vedere misura e filato necessari.
 Stesso schema, filato più grosso: il lavoro viene più grande.
 Stesso schema, filato più sottile: il lavoro viene più piccolo.
 Questo schema è pensato per una taglia. Con un altro filato, adatta le maglie con il Ridimensiona schemi.
+Con il colore {x}, fai un anello magico.
+Taglia il filo. Attacca il colore {x} in un qualsiasi arco d’angolo.
+M.bss fino al successivo arco d’angolo.
+Giro {a}: 3 cat, (2 m.a., 2 cat, 3 m.a.) nello stesso arco d’angolo, *1 cat, (3 m.a., 2 cat, 3 m.a.) nell’arco d’angolo seguente* 3 volte, 1 cat, chiudi (2 gruppi per lato).
+Giro {a}: 3 cat, (2 m.a., 2 cat, 3 m.a.) nello stesso arco d’angolo, *1 cat, (3 m.a., 1 cat) in ogni arco di 1 cat lungo il lato, (3 m.a., 2 cat, 3 m.a.) nell’arco d’angolo seguente* 3 volte, 1 cat, (3 m.a., 1 cat) in ogni arco di 1 cat dell’ultimo lato, chiudi ({b} gruppi per lato).
+Giro {a}: 3 cat, (1 m.a., 2 cat, 2 m.a.) nello stesso arco d’angolo, 1 m.a. in ogni m.a. e in ogni arco di 1 cat lungo i lati, (2 m.a., 2 cat, 2 m.a.) in ciascuno degli altri 3 archi d’angolo, chiudi ({b} m.a. per lato).
+Giro {a}: 3 cat, (1 m.a., 2 cat, 2 m.a.) nello stesso arco d’angolo, 1 m.a. in ogni maglia lungo i lati, (2 m.a., 2 cat, 2 m.a.) in ciascuno degli altri 3 archi d’angolo, chiudi ({b} m.a. per lato).
+Giro {a}: 2 cat, (1 m.m.a., 2 cat, 2 m.m.a.) nello stesso arco d’angolo, 1 m.m.a. in ogni m.a. e in ogni arco di 1 cat lungo i lati, (2 m.m.a., 2 cat, 2 m.m.a.) in ciascuno degli altri 3 archi d’angolo, chiudi ({b} m.m.a. per lato).
+Giro {a}: 2 cat, (1 m.m.a., 2 cat, 2 m.m.a.) nello stesso arco d’angolo, 1 m.m.a. in ogni maglia lungo i lati, (2 m.m.a., 2 cat, 2 m.m.a.) in ciascuno degli altri 3 archi d’angolo, chiudi ({b} m.m.a. per lato).
+Giro {a}: 1 cat, (1 m.b., 2 cat, 1 m.b.) nello stesso arco d’angolo, 1 m.b. in ogni m.a. e in ogni arco di 1 cat lungo i lati, (1 m.b., 2 cat, 1 m.b.) in ciascuno degli altri 3 archi d’angolo, chiudi nella prima m.b. ({b} m.b. per lato).
+Giro {a}: 1 cat, (1 m.b., 2 cat, 1 m.b.) nello stesso arco d’angolo, 1 m.b. in ogni maglia lungo i lati, (1 m.b., 2 cat, 1 m.b.) in ciascuno degli altri 3 archi d’angolo, chiudi nella prima m.b. ({b} m.b. per lato).
+Taglia il filo, nascondi le code e metti in forma la mattonella.
+Granny classico
+Mattonella piena
+Granny con cornice
+Granny con bordo
+Granny con cornice morbida
+Mattonella piena bordata
+Mattonella a mezze alte
+Tramonto
+Oceano
+Prato
+Frutti di bosco
+Liquirizia
+Limonata
+Lavanda
+Autunno
+Menta
+Roseto
+Schemi
+Cerca schemi
+Gratis
+Intermedio
+Granny square
+Nessuno schema corrisponde. Prova un altro filtro.
+Colori
+Tocca un colore per cambiarlo
+Mescola i colori
+Sblocca con Pro
+Sblocca lo schema completo con Loopkeeper Pro
+{a} giri
+{a} colori
+Colore {x}
+Pro sblocca tutti gli schemi della libreria, compresi tutti i granny square.
