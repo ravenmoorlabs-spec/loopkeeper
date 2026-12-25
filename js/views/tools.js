@@ -17,6 +17,8 @@ import { translateLine } from '../patternTr.js';
 import { resizePattern } from '../resize.js';
 import { makeChart, drawChart, hex } from '../chart.js';
 import { makeRounds } from '../rounds.js';
+import { TEXTURES, SHAPES, ROUNDS, drawTexture, drawShape, drawRound } from '../made.js';
+import { GRANNIES, drawSquare } from '../granny.js';
 import { shareBlob } from '../shareCard.js';
 import { importPattern, canAddPattern } from '../patterns.js';
 import { sheet } from '../ui.js';
@@ -25,6 +27,7 @@ import { allProjects, getProject } from '../db.js';
 import { stitchesFor, convertCount, spread, substitute, NEEDLES, HOOKS, TERMS, CONVERT, convert } from '../calc.js';
 
 const TOOLS = [
+  { id: 'library', href: '#/library', title: 'Patterns', text: '100 patterns with stitch counts for your yarn', ic: 'book', tone: 'coral' },
   { id: 'planner', title: 'Project planner', text: 'What to make, how many stitches to start, how long it gets', ic: 'needles', tone: 'sun' },
   { id: 'gauge', title: 'Gauge calculator', text: 'How many stitches and rows for your size', ic: 'grid', pro: true, tone: 'coral' },
   { id: 'spread', title: 'Increase & decrease evenly', text: 'Exact instructions to spread changes across a row', ic: 'sort', pro: true, tone: 'sky' },
@@ -32,7 +35,6 @@ const TOOLS = [
   { id: 'sizes', title: 'Needle & hook sizes', text: 'Metric, US and UK sizes side by side', ic: 'needles', tone: 'sun' },
   { id: 'convert', title: 'Unit converter', text: 'Centimetres, inches, yards, grams and ounces', ic: 'arrow', tone: 'plum' },
   { id: 'terms', title: 'US ↔ UK crochet terms', text: 'Never mix up a double and a treble again', ic: 'hook', tone: 'slate' },
-  { id: 'library', href: '#/library', title: 'Patterns', text: '100 patterns with stitch counts for your yarn', ic: 'book', tone: 'coral' },
   { id: 'chart', title: 'Chart from photo', text: 'Turn any picture into a stitch chart', ic: 'grid', pro: true, tone: 'sky' },
   { id: 'rounds', title: 'Amigurumi maker', text: 'Round-by-round patterns for balls, circles and tubes', ic: 'hook', tone: 'sage' },
   { id: 'measure', title: 'Size notebook', text: 'Measurements of your loved ones, plus size charts', ic: 'note', tone: 'plum' },
@@ -43,6 +45,17 @@ const TOOLS = [
   { id: 'glossary', title: 'Abbreviations & symbols', text: 'Look up any pattern abbreviation or chart symbol', ic: 'book', tone: 'sky' },
   { id: 'palette', title: 'Colour palette from photo', text: 'Pull yarn colours out of any picture', ic: 'palette', pro: true, tone: 'coral' }
 ];
+// Kalıp kütüphanesi: araçların en üstünde, iki sütunu kaplayan vitrin kartı (birkaç kalıbın küçük resmiyle)
+function libCard() {
+  const pick = [SHAPES.find(x => x.id === 'a12'), GRANNIES[4], TEXTURES.find(x => x.id === 't08'), ROUNDS.find(x => x.id === 'h04')];
+  const arts = [drawShape(pick[0], 72), drawSquare(pick[1].seq, pick[1].pal, 72), drawTexture(pick[2], 72), drawRound(pick[3], 72)];
+  return `
+      <a class="tcard tcard-wide t-coral" href="#/library">
+        <span class="tw-text"><span class="tcard-ic">${icon('book')}</span><b>Patterns</b><span class="tiny">100 patterns with stitch counts for your yarn</span>
+          <span class="tw-go">Browse 100 patterns${icon('chev')}</span></span>
+        <span class="tw-arts" aria-hidden="true">${arts.map(a => `<i>${a}</i>`).join('')}</span>
+      </a>`;
+}
 // Olayları paylaşılan kapsayıcıya değil, bu sayfanın kendi öğesine bağla (sayfa değişince kendiliğinden temizlenir)
 const page = root => root.firstElementChild;
 const metric = () => prefs.get('units', 'metric') === 'metric';
@@ -57,7 +70,7 @@ export function renderTools(root, id) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
-    <div class="tgrid">${TOOLS.map((t, i) => `
+    <div class="tgrid">${TOOLS.map((t, i) => t.id === 'library' ? libCard() : `
       <a class="tcard t-${t.tone}" href="${t.href || `#/tools/${t.id}`}">
         <span class="tcard-img"><img src="${t.id === 'library' ? 'img/patterns/granny.jpg' : `img/photos/tool-${t.id}.jpg`}" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
         <span class="tcard-ic">${icon(t.ic)}</span>
