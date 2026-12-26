@@ -1618,3 +1618,6 @@ Varv {a}: {b} fm, ökning, *{c} fm, ökning* ×5, {d} fm ({e})
 Varv {a}: {b} fm, minskning, *{c} fm, minskning* ×5, {d} fm ({e})
 Sortera
 Vy
+Översätt
+Blanda
+Alternativ

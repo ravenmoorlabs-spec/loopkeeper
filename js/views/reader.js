@@ -30,9 +30,9 @@ export async function renderReader(root, projectId, fileId) {
     <header class="rd-bar">
       <a class="icon-btn" href="#/project/${esc(p.id)}/pattern" aria-label="Close pattern">${icon('back')}</a>
       <div class="grow rd-title"><b>${esc(meta.name)}</b><span class="tiny" id="pageInd">Page 1 of ${meta.pages}</span></div>
-      <button class="icon-btn" id="zoomOut" aria-label="Zoom out">${icon('minus')}</button>
-      <button class="icon-btn" id="zoomIn" aria-label="Zoom in">${icon('plus')}</button>
-      <button class="icon-btn" id="menu" aria-label="Pattern options">${icon('more')}</button>
+      <button class="icon-btn lbl" id="zoomOut">${icon('minus')}<span class="ib-lbl">Zoom out</span></button>
+      <button class="icon-btn lbl" id="zoomIn">${icon('plus')}<span class="ib-lbl">Zoom in</span></button>
+      <button class="icon-btn lbl" id="menu">${icon('more')}<span class="ib-lbl">Options</span></button>
     </header>
     <div class="rd-key" id="key" hidden><button class="rd-key-h" id="keyToggle" aria-expanded="true">${icon('pin')}<b>Chart key</b><span class="grow"></span>${icon('chev')}</button><div class="rd-key-body"><canvas id="keyCv"></canvas></div></div>
     <div class="rd-scroll" id="scroll"><div class="rd-pages" id="pages"></div></div>

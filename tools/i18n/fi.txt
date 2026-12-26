@@ -1618,3 +1618,6 @@ Kerros {a}: {b} ks, lisäys, *{c} ks, lisäys* ×5, {d} ks ({e})
 Kerros {a}: {b} ks, kavennus, *{c} ks, kavennus* ×5, {d} ks ({e})
 Lajittele
 Näkymä
+Käännä
+Sekoita
+Valinnat

@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Tour {a}: {b} ms, diminution, *{c} ms, diminution* ×5, {d} ms ({e})",
  "Sort": "Trier",
  "View": "Vue",
+ "Translate": "Traduire",
+ "Shuffle": "Mélanger",
+ "Options": "Options",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

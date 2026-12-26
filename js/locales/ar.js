@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "الدور {a}: {b} حشو قصير, تنقيص, *{c} حشو قصير, تنقيص* ×5, {d} حشو قصير ({e})",
  "Sort": "ترتيب",
  "View": "عرض",
+ "Translate": "ترجمة",
+ "Shuffle": "خلط",
+ "Options": "خيارات",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

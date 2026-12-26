@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. aplis: {b} īs, samazinājums, *{c} īs, samazinājums* ×5, {d} īs ({e})",
  "Sort": "Kārtot",
  "View": "Skats",
+ "Translate": "Tulkot",
+ "Shuffle": "Sajaukt",
+ "Options": "Opcijas",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

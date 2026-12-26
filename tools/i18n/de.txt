@@ -1618,3 +1618,6 @@ Runde {a}: {b} fM, Zunahme, *{c} fM, Zunahme* ×5, {d} fM ({e})
 Runde {a}: {b} fM, Abnahme, *{c} fM, Abnahme* ×5, {d} fM ({e})
 Sortieren
 Ansicht
+Übersetzen
+Mischen
+Optionen

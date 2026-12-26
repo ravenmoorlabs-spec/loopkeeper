@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. krug: {b} čb, smanjenje, *{c} čb, smanjenje* ×5, {d} čb ({e})",
  "Sort": "Poredaj",
  "View": "Prikaz",
+ "Translate": "Prevedi",
+ "Shuffle": "Promiješaj",
+ "Options": "Opcije",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

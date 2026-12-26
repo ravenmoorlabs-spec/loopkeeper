@@ -1618,3 +1618,6 @@ Ağırlık (g, ons, lb)
 {a}. tur: {b} sık iğne, azaltma, *{c} sık iğne, azaltma* ×5, {d} sık iğne ({e})
 Sırala
 Görünüm
+Çevir
+Karıştır
+Seçenekler

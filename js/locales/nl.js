@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Toer {a}: {b} v, mindering, *{c} v, mindering* ×5, {d} v ({e})",
  "Sort": "Sorteren",
  "View": "Weergave",
+ "Translate": "Vertalen",
+ "Shuffle": "Schudden",
+ "Options": "Opties",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

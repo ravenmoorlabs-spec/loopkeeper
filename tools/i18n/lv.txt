@@ -1618,3 +1618,6 @@ Svars (g, oz, lb)
 {a}. aplis: {b} īs, samazinājums, *{c} īs, samazinājums* ×5, {d} īs ({e})
 Kārtot
 Skats
+Tulkot
+Sajaukt
+Opcijas

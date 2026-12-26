@@ -1618,3 +1618,6 @@ Toer {a}: {b} v, meerdering, *{c} v, meerdering* ×5, {d} v ({e})
 Toer {a}: {b} v, mindering, *{c} v, mindering* ×5, {d} v ({e})
 Sorteren
 Weergave
+Vertalen
+Schudden
+Opties

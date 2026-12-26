@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. ring: {b} ks, kahandus, *{c} ks, kahandus* ×5, {d} ks ({e})",
  "Sort": "Sordi",
  "View": "Vaade",
+ "Translate": "Tõlgi",
+ "Shuffle": "Sega",
+ "Options": "Valikud",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

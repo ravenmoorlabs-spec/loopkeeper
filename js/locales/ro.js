@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Turul {a}: {b} pc, scădere, *{c} pc, scădere* ×5, {d} pc ({e})",
  "Sort": "Sortează",
  "View": "Vizualizare",
+ "Translate": "Traduce",
+ "Shuffle": "Amestecă",
+ "Options": "Opțiuni",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1618,3 +1618,6 @@ Težina (g, oz, lb)
 {a}. krug: {b} čb, smanjenje, *{c} čb, smanjenje* ×5, {d} čb ({e})
 Poredaj
 Prikaz
+Prevedi
+Promiješaj
+Opcije

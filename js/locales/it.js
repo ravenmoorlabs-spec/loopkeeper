@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Giro {a}: {b} mb, diminuzione, *{c} mb, diminuzione* ×5, {d} mb ({e})",
  "Sort": "Ordina",
  "View": "Vista",
+ "Translate": "Traduci",
+ "Shuffle": "Mescola",
+ "Options": "Opzioni",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -229,7 +229,7 @@ function renderGranny(root, g) {
     <div class="gr-art" id="art"></div>
     <div class="lib-facts2" id="facts"></div>
     <div class="seg lib-w" id="wsel">${['sport', 'dk', 'worsted', 'aran'].map(x => `<button data-w="${x}" class="${x === w ? 'on' : ''}">${weightLabel(x)}</button>`).join('')}</div>
-    <div class="card gr-cols"><div class="card-head"><h3 class="grow">Colors</h3><button class="icon-btn" id="shuffle" aria-label="Shuffle colors">${icon('auto')}</button></div>
+    <div class="card gr-cols"><div class="card-head"><h3 class="grow">Colors</h3><button class="icon-btn lbl" id="shuffle">${icon('auto')}<span class="ib-lbl">Shuffle</span></button></div>
       <p class="tiny">Tap a color to change it</p><div class="gr-sw" id="sw"></div></div>
     <button class="btn btn-primary btn-block" id="libStart">${icon('plus')}${locked ? 'Unlock with Pro' : 'Start this project'}</button>
     <h3 class="yl-h">Pattern</h3>

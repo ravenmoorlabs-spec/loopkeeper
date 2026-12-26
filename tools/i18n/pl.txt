@@ -1618,3 +1618,6 @@ Okrążenie {a}: {b} pół., dodanie, *{c} pół., dodanie* ×5, {d} pół. ({e}
 Okrążenie {a}: {b} pół., ujęcie, *{c} pół., ujęcie* ×5, {d} pół. ({e})
 Sortuj
 Widok
+Tłumacz
+Losuj
+Opcje

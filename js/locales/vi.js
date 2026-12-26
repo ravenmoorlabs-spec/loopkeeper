@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Vòng {a}: {b} X, A, *{c} X, A* ×5, {d} X ({e})",
  "Sort": "Sắp xếp",
  "View": "Chế độ xem",
+ "Translate": "Dịch",
+ "Shuffle": "Xáo trộn",
+ "Options": "Tùy chọn",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

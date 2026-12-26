@@ -1618,3 +1618,6 @@ Putaran {a}: {b} sc, inc, *{c} sc, inc* ×5, {d} sc ({e})
 Putaran {a}: {b} sc, dec, *{c} sc, dec* ×5, {d} sc ({e})
 Urutkan
 Tampilan
+Terjemahkan
+Acak
+Opsi

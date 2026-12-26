@@ -1618,3 +1618,6 @@ Svoris (g, oz, lb)
 {a} ratas: {b} ts, sumažinimas, *{c} ts, sumažinimas* ×5, {d} ts ({e})
 Rūšiuoti
 Rodinys
+Versti
+Maišyti
+Parinktys

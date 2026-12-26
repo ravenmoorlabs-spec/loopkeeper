@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Putaran {a}: {b} sc, dec, *{c} sc, dec* ×5, {d} sc ({e})",
  "Sort": "Urutkan",
  "View": "Tampilan",
+ "Translate": "Terjemahkan",
+ "Shuffle": "Acak",
+ "Options": "Opsi",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

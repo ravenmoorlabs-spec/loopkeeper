@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Kerros {a}: {b} ks, kavennus, *{c} ks, kavennus* ×5, {d} ks ({e})",
  "Sort": "Lajittele",
  "View": "Näkymä",
+ "Translate": "Käännä",
+ "Shuffle": "Sekoita",
+ "Options": "Valinnat",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}段目: 細編み{b}、減らし目、*細編み{c}、減らし目* ×5、細編み{d} ({e})",
  "Sort": "並べ替え",
  "View": "表示",
+ "Translate": "翻訳",
+ "Shuffle": "シャッフル",
+ "Options": "オプション",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

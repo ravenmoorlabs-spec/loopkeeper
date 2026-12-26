@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. kolo: {b} ks, ubratie, *{c} ks, ubratie* ×5, {d} ks ({e})",
  "Sort": "Zoradiť",
  "View": "Zobrazenie",
+ "Translate": "Preložiť",
+ "Shuffle": "Zamiešať",
+ "Options": "Možnosti",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

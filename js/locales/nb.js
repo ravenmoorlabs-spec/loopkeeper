@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Omgang {a}: {b} fm, felling, *{c} fm, felling* ×5, {d} fm ({e})",
  "Sort": "Sorter",
  "View": "Visning",
+ "Translate": "Oversett",
+ "Shuffle": "Bland",
+ "Options": "Valg",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

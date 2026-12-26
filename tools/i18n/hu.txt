@@ -1618,3 +1618,6 @@ Tömeg (g, oz, lb)
 {a}. kör: {b} rp, fogyasztás, *{c} rp, fogyasztás* ×5, {d} rp ({e})
 Rendezés
 Nézet
+Fordítás
+Keverés
+Beállítások

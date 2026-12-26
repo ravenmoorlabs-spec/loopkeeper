@@ -1618,3 +1618,6 @@ Teža (g, oz, lb)
 {a}. krog: {b} ns, zmanjšanje, *{c} ns, zmanjšanje* ×5, {d} ns ({e})
 Razvrsti
 Pogled
+Prevedi
+Premešaj
+Možnosti

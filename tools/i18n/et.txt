@@ -1618,3 +1618,6 @@ Kaal (g, oz, lb)
 {a}. ring: {b} ks, kahandus, *{c} ks, kahandus* ×5, {d} ks ({e})
 Sordi
 Vaade
+Tõlgi
+Sega
+Valikud

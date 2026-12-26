@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "第{a}圈: {b}短针、减针、*{c}短针、减针* ×5、{d}短针 ({e})",
  "Sort": "排序",
  "View": "视图",
+ "Translate": "翻译",
+ "Shuffle": "随机",
+ "Options": "选项",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

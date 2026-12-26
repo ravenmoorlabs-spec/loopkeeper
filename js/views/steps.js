@@ -97,8 +97,8 @@ export async function renderSteps(root, id) {
     <header class="rd-bar">
       <a class="icon-btn" href="#/project/${esc(p.id)}/pattern" aria-label="Close pattern">${icon('back')}</a>
       <div class="grow rd-title"><b translate="no">${esc(w.name)}</b><span class="tiny" id="stInd"></span></div>
-      <button class="icon-btn st-trb" id="stTr" aria-label="Show in my language" aria-pressed="false">${icon('translate')}</button>
-      <button class="icon-btn" id="stMenu" aria-label="Pattern options">${icon('more')}</button>
+      <button class="icon-btn lbl st-trb" id="stTr" aria-pressed="false">${icon('translate')}<span class="ib-lbl">Translate</span></button>
+      <button class="icon-btn lbl" id="stMenu">${icon('more')}<span class="ib-lbl">Options</span></button>
     </header>
     <div class="st-prog"><span id="stBar"></span></div>
     <div class="rd-scroll st-scroll" id="stScroll"><ol class="st-list" id="stList" translate="no"></ol><div class="st-end" id="stEnd" hidden>🎉 <b>All steps done!</b></div></div>

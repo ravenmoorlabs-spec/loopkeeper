@@ -1618,3 +1618,6 @@ Volta {a}: {b} pb, aumento, *{c} pb, aumento* ×5, {d} pb ({e})
 Volta {a}: {b} pb, diminuição, *{c} pb, diminuição* ×5, {d} pb ({e})
 Ordenar
 Exibição
+Traduzir
+Misturar
+Opções

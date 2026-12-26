@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Okrążenie {a}: {b} pół., ujęcie, *{c} pół., ujęcie* ×5, {d} pół. ({e})",
  "Sort": "Sortuj",
  "View": "Widok",
+ "Translate": "Tłumacz",
+ "Shuffle": "Losuj",
+ "Options": "Opcje",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

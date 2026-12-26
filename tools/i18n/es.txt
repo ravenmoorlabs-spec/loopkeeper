@@ -1618,3 +1618,6 @@ Vuelta {a}: {b} pb, aumento, *{c} pb, aumento* ×5, {d} pb ({e})
 Vuelta {a}: {b} pb, disminución, *{c} pb, disminución* ×5, {d} pb ({e})
 Ordenar
 Vista
+Traducir
+Mezclar
+Opciones

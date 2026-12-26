@@ -1618,6 +1618,9 @@ export default {
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. kör: {b} rp, fogyasztás, *{c} rp, fogyasztás* ×5, {d} rp ({e})",
  "Sort": "Rendezés",
  "View": "Nézet",
+ "Translate": "Fordítás",
+ "Shuffle": "Keverés",
+ "Options": "Beállítások",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

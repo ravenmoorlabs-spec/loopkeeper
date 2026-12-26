@@ -1618,3 +1618,6 @@ Vòng {a}: {b} X, V, *{c} X, V* ×5, {d} X ({e})
 Vòng {a}: {b} X, A, *{c} X, A* ×5, {d} X ({e})
 Sắp xếp
 Chế độ xem
+Dịch
+Xáo trộn
+Tùy chọn
