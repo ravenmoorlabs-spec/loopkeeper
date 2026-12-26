@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a} ratas: *{b} ts, sumažinimas* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a} ratas: {b} ts, pridėjimas, *{c} ts, pridėjimas* ×5, {d} ts ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a} ratas: {b} ts, sumažinimas, *{c} ts, sumažinimas* ×5, {d} ts ({e})",
+ "Sort": "Rūšiuoti",
+ "View": "Rodinys",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

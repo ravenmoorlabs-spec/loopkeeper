@@ -1616,3 +1616,5 @@ Hmotnosť (g, oz, lb)
 {a}. kolo: *{b} ks, ubratie* ×6 ({c})
 {a}. kolo: {b} ks, pridanie, *{c} ks, pridanie* ×5, {d} ks ({e})
 {a}. kolo: {b} ks, ubratie, *{c} ks, ubratie* ×5, {d} ks ({e})
+Zoradiť
+Zobrazenie

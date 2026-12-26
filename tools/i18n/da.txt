@@ -1616,3 +1616,5 @@ Omgang {a}: *{b} fm, udtagning* ×6 ({c})
 Omgang {a}: *{b} fm, indtagning* ×6 ({c})
 Omgang {a}: {b} fm, udtagning, *{c} fm, udtagning* ×5, {d} fm ({e})
 Omgang {a}: {b} fm, indtagning, *{c} fm, indtagning* ×5, {d} fm ({e})
+Sorter
+Visning

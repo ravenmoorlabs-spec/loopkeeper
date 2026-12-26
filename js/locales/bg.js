@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Кръг {a}: *{b} ниско, намаление* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Кръг {a}: {b} ниско, увеличение, *{c} ниско, увеличение* ×5, {d} ниско ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Кръг {a}: {b} ниско, намаление, *{c} ниско, намаление* ×5, {d} ниско ({e})",
+ "Sort": "Подреди",
+ "View": "Изглед",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

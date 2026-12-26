@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "第{a}圈: *{b}短针、减针* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "第{a}圈: {b}短针、加针、*{c}短针、加针* ×5、{d}短针 ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "第{a}圈: {b}短针、减针、*{c}短针、减针* ×5、{d}短针 ({e})",
+ "Sort": "排序",
+ "View": "视图",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

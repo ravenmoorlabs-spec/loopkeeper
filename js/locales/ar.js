@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "الدور {a}: *{b} حشو قصير, تنقيص* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "الدور {a}: {b} حشو قصير, زيادة, *{c} حشو قصير, زيادة* ×5, {d} حشو قصير ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "الدور {a}: {b} حشو قصير, تنقيص, *{c} حشو قصير, تنقيص* ×5, {d} حشو قصير ({e})",
+ "Sort": "ترتيب",
+ "View": "عرض",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

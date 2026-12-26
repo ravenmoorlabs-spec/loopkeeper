@@ -25,9 +25,9 @@ export async function renderList(root) {
   <div class="page">
     <header class="page-head">
       <div class="grow"><h1>Projects${mascot()}</h1>${projects.length ? `<p class="sub">${projects.length} project${projects.length === 1 ? '' : 's'}${active ? ` · ${active} in progress` : ''}</p>` : ''}</div>
-      <a class="icon-btn" href="#/library" aria-label="Patterns">${icon('book')}</a>
-      ${projects.length ? `<button class="icon-btn" id="viewBtn" aria-label="Switch layout"></button>
-      <button class="icon-btn" id="sortBtn" aria-label="Sort projects">${icon('sort')}</button>` : ''}
+      <a class="icon-btn lbl" href="#/library">${icon('book')}<span class="ib-lbl">Patterns</span></a>
+      ${projects.length ? `<button class="icon-btn lbl" id="viewBtn"><span class="vb-ic"></span><span class="ib-lbl">View</span></button>
+      <button class="icon-btn lbl" id="sortBtn">${icon('sort')}<span class="ib-lbl">Sort</span></button>` : ''}
     </header>
     ${projects.length ? `
     <div class="stack">
@@ -52,7 +52,7 @@ export async function renderList(root) {
     if (state.tag && !tags.includes(state.tag)) state.tag = '';
     const tf = $('#tagF', root); tf.hidden = !tags.length;
     tf.innerHTML = tags.map(t => `<button class="chip tag ${state.tag === t ? 'on' : ''}" data-tag="${esc(t)}" aria-pressed="${state.tag === t}">${icon('tag')}<span translate="no">${esc(t)}</span></button>`).join('');
-    $('#viewBtn', root).innerHTML = icon(state.view === 'grid' ? 'list' : 'grid');
+    $('#viewBtn .vb-ic', root).innerHTML = icon(state.view === 'grid' ? 'list' : 'grid');
 
     const list = projects
       .filter(p => state.filter === 'all' || p.status === state.filter)

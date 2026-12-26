@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Kerros {a}: *{b} ks, kavennus* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Kerros {a}: {b} ks, lisäys, *{c} ks, lisäys* ×5, {d} ks ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Kerros {a}: {b} ks, kavennus, *{c} ks, kavennus* ×5, {d} ks ({e})",
+ "Sort": "Lajittele",
+ "View": "Näkymä",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

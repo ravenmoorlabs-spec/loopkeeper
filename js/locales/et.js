@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}. ring: *{b} ks, kahandus* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}. ring: {b} ks, kasvatus, *{c} ks, kasvatus* ×5, {d} ks ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. ring: {b} ks, kahandus, *{c} ks, kahandus* ×5, {d} ks ({e})",
+ "Sort": "Sordi",
+ "View": "Vaade",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1616,3 +1616,5 @@ Putaran {a}: *{b} sc, inc* ×6 ({c})
 Putaran {a}: *{b} sc, dec* ×6 ({c})
 Putaran {a}: {b} sc, inc, *{c} sc, inc* ×5, {d} sc ({e})
 Putaran {a}: {b} sc, dec, *{c} sc, dec* ×5, {d} sc ({e})
+Urutkan
+Tampilan

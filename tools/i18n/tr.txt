@@ -1616,3 +1616,5 @@ Ağırlık (g, ons, lb)
 {a}. tur: *{b} sık iğne, azaltma* ×6 ({c})
 {a}. tur: {b} sık iğne, artırma, *{c} sık iğne, artırma* ×5, {d} sık iğne ({e})
 {a}. tur: {b} sık iğne, azaltma, *{c} sık iğne, azaltma* ×5, {d} sık iğne ({e})
+Sırala
+Görünüm

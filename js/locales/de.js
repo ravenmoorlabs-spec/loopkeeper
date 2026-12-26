@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Runde {a}: *{b} fM, Abnahme* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Runde {a}: {b} fM, Zunahme, *{c} fM, Zunahme* ×5, {d} fM ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Runde {a}: {b} fM, Abnahme, *{c} fM, Abnahme* ×5, {d} fM ({e})",
+ "Sort": "Sortieren",
+ "View": "Ansicht",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

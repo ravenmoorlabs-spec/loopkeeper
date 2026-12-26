@@ -1616,3 +1616,5 @@ Svoris (g, oz, lb)
 {a} ratas: *{b} ts, sumažinimas* ×6 ({c})
 {a} ratas: {b} ts, pridėjimas, *{c} ts, pridėjimas* ×5, {d} ts ({e})
 {a} ratas: {b} ts, sumažinimas, *{c} ts, sumažinimas* ×5, {d} ts ({e})
+Rūšiuoti
+Rodinys

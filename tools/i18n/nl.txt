@@ -1616,3 +1616,5 @@ Toer {a}: *{b} v, meerdering* ×6 ({c})
 Toer {a}: *{b} v, mindering* ×6 ({c})
 Toer {a}: {b} v, meerdering, *{c} v, meerdering* ×5, {d} v ({e})
 Toer {a}: {b} v, mindering, *{c} v, mindering* ×5, {d} v ({e})
+Sorteren
+Weergave

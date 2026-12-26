@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Omgang {a}: *{b} fm, indtagning* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Omgang {a}: {b} fm, udtagning, *{c} fm, udtagning* ×5, {d} fm ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Omgang {a}: {b} fm, indtagning, *{c} fm, indtagning* ×5, {d} fm ({e})",
+ "Sort": "Sorter",
+ "View": "Visning",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

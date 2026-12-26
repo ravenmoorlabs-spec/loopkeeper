@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}단: *짧은뜨기 {b}, 줄이기* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}단: 짧은뜨기 {b}, 늘리기, *짧은뜨기 {c}, 늘리기* ×5, 짧은뜨기 {d} ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}단: 짧은뜨기 {b}, 줄이기, *짧은뜨기 {c}, 줄이기* ×5, 짧은뜨기 {d} ({e})",
+ "Sort": "정렬",
+ "View": "보기",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

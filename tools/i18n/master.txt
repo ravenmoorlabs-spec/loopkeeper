@@ -1616,3 +1616,5 @@ Rnd {a}: *{b} sc, inc* x6 ({c})
 Rnd {a}: *{b} sc, dec* x6 ({c})
 Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})
 Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})
+Sort
+View

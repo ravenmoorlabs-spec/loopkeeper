@@ -1616,3 +1616,5 @@ Omgang {a}: *{b} fm, økning* ×6 ({c})
 Omgang {a}: *{b} fm, felling* ×6 ({c})
 Omgang {a}: {b} fm, økning, *{c} fm, økning* ×5, {d} fm ({e})
 Omgang {a}: {b} fm, felling, *{c} fm, felling* ×5, {d} fm ({e})
+Sorter
+Visning

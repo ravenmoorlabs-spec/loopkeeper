@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Putaran {a}: *{b} sc, dec* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Putaran {a}: {b} sc, inc, *{c} sc, inc* ×5, {d} sc ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Putaran {a}: {b} sc, dec, *{c} sc, dec* ×5, {d} sc ({e})",
+ "Sort": "Urutkan",
+ "View": "Tampilan",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

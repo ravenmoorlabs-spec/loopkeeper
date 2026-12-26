@@ -1616,3 +1616,5 @@ Turul {a}: *{b} pc, creștere* ×6 ({c})
 Turul {a}: *{b} pc, scădere* ×6 ({c})
 Turul {a}: {b} pc, creștere, *{c} pc, creștere* ×5, {d} pc ({e})
 Turul {a}: {b} pc, scădere, *{c} pc, scădere* ×5, {d} pc ({e})
+Sortează
+Vizualizare

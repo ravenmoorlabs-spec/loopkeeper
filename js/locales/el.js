@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Γύρος {a}: *{b} σφ., μείωση* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Γύρος {a}: {b} σφ., αύξηση, *{c} σφ., αύξηση* ×5, {d} σφ. ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Γύρος {a}: {b} σφ., μείωση, *{c} σφ., μείωση* ×5, {d} σφ. ({e})",
+ "Sort": "Ταξινόμηση",
+ "View": "Προβολή",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

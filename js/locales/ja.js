@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}段目: *細編み{b}、減らし目* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}段目: 細編み{b}、増し目、*細編み{c}、増し目* ×5、細編み{d} ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}段目: 細編み{b}、減らし目、*細編み{c}、減らし目* ×5、細編み{d} ({e})",
+ "Sort": "並べ替え",
+ "View": "表示",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

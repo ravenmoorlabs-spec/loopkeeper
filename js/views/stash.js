@@ -25,8 +25,8 @@ export async function renderStash(root) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head"><h1 class="grow">Stash${mascot('paw')}</h1>
-      <a class="icon-btn cart" href="#/stash/shop" aria-label="Shopping list">${icon('cart')}${shopOpen() ? `<span class="badge">${shopOpen()}</span>` : ''}</a>
-      <button class="icon-btn" id="sortBtn" aria-label="Sort yarn">${icon('sort')}</button></header>
+      <a class="icon-btn lbl cart" href="#/stash/shop">${icon('cart')}<span class="ib-lbl">Shopping list</span>${shopOpen() ? `<span class="badge">${shopOpen()}</span>` : ''}</a>
+      <button class="icon-btn lbl" id="sortBtn">${icon('sort')}<span class="ib-lbl">Sort</span></button></header>
     ${yarns.length ? `
     <section class="summary">
       <div><b>${Math.round(skeins * 10) / 10}</b><span>skeins</span></div>

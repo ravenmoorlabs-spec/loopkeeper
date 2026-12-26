@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Varv {a}: *{b} fm, minskning* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Varv {a}: {b} fm, ökning, *{c} fm, ökning* ×5, {d} fm ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Varv {a}: {b} fm, minskning, *{c} fm, minskning* ×5, {d} fm ({e})",
+ "Sort": "Sortera",
+ "View": "Vy",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

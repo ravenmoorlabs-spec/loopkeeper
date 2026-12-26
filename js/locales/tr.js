@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}. tur: *{b} sık iğne, azaltma* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}. tur: {b} sık iğne, artırma, *{c} sık iğne, artırma* ×5, {d} sık iğne ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. tur: {b} sık iğne, azaltma, *{c} sık iğne, azaltma* ×5, {d} sık iğne ({e})",
+ "Sort": "Sırala",
+ "View": "Görünüm",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

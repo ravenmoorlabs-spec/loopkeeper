@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}. krog: *{b} ns, zmanjšanje* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}. krog: {b} ns, povečanje, *{c} ns, povečanje* ×5, {d} ns ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. krog: {b} ns, zmanjšanje, *{c} ns, zmanjšanje* ×5, {d} ns ({e})",
+ "Sort": "Razvrsti",
+ "View": "Pogled",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

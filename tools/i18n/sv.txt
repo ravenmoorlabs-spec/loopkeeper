@@ -1616,3 +1616,5 @@ Varv {a}: *{b} fm, ökning* ×6 ({c})
 Varv {a}: *{b} fm, minskning* ×6 ({c})
 Varv {a}: {b} fm, ökning, *{c} fm, ökning* ×5, {d} fm ({e})
 Varv {a}: {b} fm, minskning, *{c} fm, minskning* ×5, {d} fm ({e})
+Sortera
+Vy

@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Turul {a}: *{b} pc, scădere* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Turul {a}: {b} pc, creștere, *{c} pc, creștere* ×5, {d} pc ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Turul {a}: {b} pc, scădere, *{c} pc, scădere* ×5, {d} pc ({e})",
+ "Sort": "Sortează",
+ "View": "Vizualizare",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

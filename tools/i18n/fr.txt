@@ -1616,3 +1616,5 @@ Tour {a}: *{b} ms, augmentation* ×6 ({c})
 Tour {a}: *{b} ms, diminution* ×6 ({c})
 Tour {a}: {b} ms, augmentation, *{c} ms, augmentation* ×5, {d} ms ({e})
 Tour {a}: {b} ms, diminution, *{c} ms, diminution* ×5, {d} ms ({e})
+Trier
+Vue

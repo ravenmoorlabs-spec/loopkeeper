@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Ряд {a}: *{b} сбн, убавка* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Ряд {a}: {b} сбн, прибавка, *{c} сбн, прибавка* ×5, {d} сбн ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Ряд {a}: {b} сбн, убавка, *{c} сбн, убавка* ×5, {d} сбн ({e})",
+ "Sort": "Сортування",
+ "View": "Вигляд",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

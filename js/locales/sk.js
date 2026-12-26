@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}. kolo: *{b} ks, ubratie* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}. kolo: {b} ks, pridanie, *{c} ks, pridanie* ×5, {d} ks ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. kolo: {b} ks, ubratie, *{c} ks, ubratie* ×5, {d} ks ({e})",
+ "Sort": "Zoradiť",
+ "View": "Zobrazenie",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

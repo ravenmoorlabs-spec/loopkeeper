@@ -1616,3 +1616,5 @@ Hmotnost (g, oz, lb)
 {a}. kruh: *{b} ks, ubrání* ×6 ({c})
 {a}. kruh: {b} ks, přidání, *{c} ks, přidání* ×5, {d} ks ({e})
 {a}. kruh: {b} ks, ubrání, *{c} ks, ubrání* ×5, {d} ks ({e})
+Řadit
+Zobrazení

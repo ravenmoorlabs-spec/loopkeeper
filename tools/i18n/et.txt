@@ -1616,3 +1616,5 @@ Kaal (g, oz, lb)
 {a}. ring: *{b} ks, kahandus* ×6 ({c})
 {a}. ring: {b} ks, kasvatus, *{c} ks, kasvatus* ×5, {d} ks ({e})
 {a}. ring: {b} ks, kahandus, *{c} ks, kahandus* ×5, {d} ks ({e})
+Sordi
+Vaade

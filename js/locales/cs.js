@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "{a}. kruh: *{b} ks, ubrání* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "{a}. kruh: {b} ks, přidání, *{c} ks, přidání* ×5, {d} ks ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "{a}. kruh: {b} ks, ubrání, *{c} ks, ubrání* ×5, {d} ks ({e})",
+ "Sort": "Řadit",
+ "View": "Zobrazení",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

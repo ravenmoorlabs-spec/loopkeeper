@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Toer {a}: *{b} v, mindering* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Toer {a}: {b} v, meerdering, *{c} v, meerdering* ×5, {d} v ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Toer {a}: {b} v, mindering, *{c} v, mindering* ×5, {d} v ({e})",
+ "Sort": "Sorteren",
+ "View": "Weergave",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

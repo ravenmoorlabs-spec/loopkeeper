@@ -1616,3 +1616,5 @@ Giro {a}: *{b} mb, aumento* ×6 ({c})
 Giro {a}: *{b} mb, diminuzione* ×6 ({c})
 Giro {a}: {b} mb, aumento, *{c} mb, aumento* ×5, {d} mb ({e})
 Giro {a}: {b} mb, diminuzione, *{c} mb, diminuzione* ×5, {d} mb ({e})
+Ordina
+Vista

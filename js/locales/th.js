@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "รอบ {a}: *แทงคอร์เชต์ {b}, ลด* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "รอบ {a}: แทงคอร์เชต์ {b}, เพิ่ม, *แทงคอร์เชต์ {c}, เพิ่ม* ×5, แทงคอร์เชต์ {d} ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "รอบ {a}: แทงคอร์เชต์ {b}, ลด, *แทงคอร์เชต์ {c}, ลด* ×5, แทงคอร์เชต์ {d} ({e})",
+ "Sort": "เรียง",
+ "View": "มุมมอง",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

@@ -1616,3 +1616,5 @@ Vòng {a}: *{b} X, V* ×6 ({c})
 Vòng {a}: *{b} X, A* ×6 ({c})
 Vòng {a}: {b} X, V, *{c} X, V* ×5, {d} X ({e})
 Vòng {a}: {b} X, A, *{c} X, A* ×5, {d} X ({e})
+Sắp xếp
+Chế độ xem

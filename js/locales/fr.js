@@ -1616,6 +1616,8 @@ export default {
  "Rnd {a}: *{b} sc, dec* x6 ({c})": "Tour {a}: *{b} ms, diminution* ×6 ({c})",
  "Rnd {a}: {b} sc, inc, *{c} sc, inc* x5, {d} sc ({e})": "Tour {a}: {b} ms, augmentation, *{c} ms, augmentation* ×5, {d} ms ({e})",
  "Rnd {a}: {b} sc, dec, *{c} sc, dec* x5, {d} sc ({e})": "Tour {a}: {b} ms, diminution, *{c} ms, diminution* ×5, {d} ms ({e})",
+ "Sort": "Trier",
+ "View": "Vue",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",

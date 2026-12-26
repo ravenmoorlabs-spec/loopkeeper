@@ -1616,3 +1616,5 @@ Svars (g, oz, lb)
 {a}. aplis: *{b} īs, samazinājums* ×6 ({c})
 {a}. aplis: {b} īs, palielinājums, *{c} īs, palielinājums* ×5, {d} īs ({e})
 {a}. aplis: {b} īs, samazinājums, *{c} īs, samazinājums* ×5, {d} īs ({e})
+Kārtot
+Skats
