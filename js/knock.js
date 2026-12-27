@@ -50,15 +50,16 @@ function onMotion(e) {
   const prevEnv = env;
   env = Math.max(m, env * 0.8);
   const wasCalm = !!calmSince && now - calmSince >= 300;
-  if (m < thr * 0.5) calmSince = calmSince || now; else if (m >= thr * 0.8) calmSince = 0;
+  const busy = Math.max(thr * 0.8, 0.6);         // bunun üstü "hareket var" sayılır
+  if (m < busy * 0.6) calmSince = calmSince || now; else if (m >= busy) calmSince = 0;
   // genel hareket seviyesi (elde sallanma, yürüme). Tepe kırpılır ki sert vuruş kendini iptal etmesin;
   // telefonun kendi titreşimi ve ekran açılışı katılmaz.
   if (now >= quietUntil) noise += (Math.min(m, thr * 1.2) - noise) * 0.03;
   if (now < quietUntil || now - touchedAt < 700) return;   // ekrana dokunurken / kaydırırken sayma
   // Sensör saniyede ~60 kez ölçer, kısa bir vuruşun tepesini çoğu zaman ıskalar.
   // İlk vuruş bulunduysa ikincisi için daha düşük bir eşik yeter.
-  peaks = peaks.filter(t0 => now - t0 < 1500);
-  const need = peaks.length ? thr * 0.6 : thr;
+  peaks = peaks.filter(t0 => now - t0 < 700);     // eski tek vuruş yeni çifte karışmasın
+  const need = peaks.length === 1 ? thr * 0.45 : thr;   // üçüncü (sarsıntı) için yine tam eşik
   if (m < need || m < prevEnv * 1.8 || now - peakAt < 90) return;
   // ilk vuruştan önce telefon en az 0,3 sn sakin olmalı (eldeyken / yere konurken sayma)
   if (!peaks.length && !wasCalm) { peakAt = now; return; }
