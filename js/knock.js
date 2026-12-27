@@ -5,7 +5,8 @@ import { isPro } from './pro.js';
 
 const COUNT_SCREENS = '#plus, #stNext, .focus';
 // Hassasiyet → tepe eşiği (m/s², yerçekimi hariç ivme)
-const LEVELS = { high: 0.9, mid: 1.6, low: 2.6 };
+// (gerçek telefon kaydına göre: masada taban ~0,1; vuruşlar tek örnekte 0,6–3 arası görünür)
+const LEVELS = { high: 0.5, mid: 0.8, low: 1.5 };
 
 export const knockSupported = () => typeof window.DeviceMotionEvent !== 'undefined';
 export const knockOn = () => !!prefs.get('knock', false) && isPro();
@@ -54,8 +55,11 @@ function onMotion(e) {
   // telefonun kendi titreşimi ve ekran açılışı katılmaz.
   if (now >= quietUntil) noise += (Math.min(m, thr * 1.2) - noise) * 0.03;
   if (now < quietUntil || now - touchedAt < 700) return;   // ekrana dokunurken / kaydırırken sayma
-  if (m < thr || m < prevEnv * 1.8 || now - peakAt < 90) return;
+  // Sensör saniyede ~60 kez ölçer, kısa bir vuruşun tepesini çoğu zaman ıskalar.
+  // İlk vuruş bulunduysa ikincisi için daha düşük bir eşik yeter.
   peaks = peaks.filter(t0 => now - t0 < 1500);
+  const need = peaks.length ? thr * 0.6 : thr;
+  if (m < need || m < prevEnv * 1.8 || now - peakAt < 90) return;
   // ilk vuruştan önce telefon en az 0,3 sn sakin olmalı (eldeyken / yere konurken sayma)
   if (!peaks.length && !wasCalm) { peakAt = now; return; }
   peakAt = now; peaks.push(now);
