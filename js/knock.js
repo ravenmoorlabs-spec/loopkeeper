@@ -64,7 +64,7 @@ function onMotion(e) {
     // üçüncü bir vuruş gelirse bu bir sarsıntıdır; gelmezse say
     decide = setTimeout(() => {
       const t1 = performance.now();
-      if (peaks.filter(t0 => t1 - t0 < 1000).length === 2 && noise < thr * 0.5) { quietUntil = t1 + 900; peaks = []; fire(); }
+      if (peaks.filter(t0 => t1 - t0 < 1000).length === 2 && noise < thr * 0.5) { quietUntil = t1 + 350; peaks = []; fire(); }
       else peaks = [];
     }, 320);
   }
