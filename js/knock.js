@@ -11,7 +11,7 @@ export const knockSupported = () => typeof window.DeviceMotionEvent !== 'undefin
 export const knockOn = () => !!prefs.get('knock', false) && isPro();
 
 let listening = false, testFn = null, gotEvent = false;
-let g = null, noise = 0.15, peakAt = 0, quietUntil = 0, peaks = [], decide = 0;
+let g = null, noise = 0.15, peakAt = 0, lastHi = 0, hiStart = 0, quietUntil = 0, peaks = [], decide = 0;
 
 function fire() {
   if (testFn) return testFn();
@@ -34,9 +34,18 @@ function onMotion(e) {
   }
   const m = Math.hypot(x, y, z);
   const thr = LEVELS[prefs.get('knockSens', 'mid')] || LEVELS.mid;
-  noise += (Math.min(m, thr * 3) - noise) * 0.04;   // genel hareket seviyesi
+  // Bir vuruş, sinyal 70 ms susana kadar sürer. Sert vuruşun uzun titreşimi
+  // ikinci/üçüncü vuruş sanılmasın (yoksa "sarsıntı" deyip hiç saymıyordu).
+  const ringing = now - lastHi < 70;
+  const hi = m >= thr * 0.7;
+  if (hi && !ringing) hiStart = now;
+  if (hi) lastHi = now;
+  // genel hareket seviyesi (elde sallanma, yürüme). Tepe değeri kırpılır ki sert bir
+  // vuruşun kendi titreşimi bunu şişirip vuruşu iptal etmesin; telefonun kendi titreşimi katılmaz.
+  if (now >= quietUntil) noise += (Math.min(m, thr * 1.2) - noise) * 0.03;
+  if (hi && lastHi - hiStart > 300) { peaks = []; return; }   // vuruş değil, süren hareket
   if (now < quietUntil) return;
-  if (m < thr || now - peakAt < 80) return;           // eşik altı ya da aynı vuruşun titreşimi
+  if (m < thr || ringing) return;
   peakAt = now;
   peaks = peaks.filter(t0 => now - t0 < 1500); peaks.push(now);
   if (noise > thr * 0.5) { peaks = []; return; }      // telefon elde sallanıyor
@@ -70,8 +79,23 @@ export function knockTest(fn) {
 /** Sensör gerçekten veri gönderiyor mu? (açtıktan ~1,5 sn sonra sor) */
 export const knockAlive = () => gotEvent;
 
+// Uygulamanın kendi titreşimi (sayaç, rozet kutlaması) vuruş sanılmasın
+function hushVibrate() {
+  const v = navigator.vibrate?.bind(navigator);
+  if (!v || navigator.__lkHush) return;
+  navigator.__lkHush = true;
+  try {
+    navigator.vibrate = p => {
+      const ms = Array.isArray(p) ? p.reduce((a, b) => a + (+b || 0), 0) : (+p || 0);
+      if (ms > 0) quietUntil = Math.max(quietUntil, performance.now() + ms + 250);
+      return v(p);
+    };
+  } catch (e) {}
+}
+
 export function startKnock() {
   if (!knockSupported()) return;
+  hushVibrate();
   let t;
   new MutationObserver(() => { clearTimeout(t); t = setTimeout(check, 150); }).observe(document.documentElement, { childList: true, subtree: true });
   document.addEventListener('visibilitychange', check);
