@@ -19,9 +19,14 @@ function fire() {
   document.dispatchEvent(new KeyboardEvent('keydown', { key: 'AudioVolumeUp', bubbles: true, cancelable: true }));
 }
 
+// Tanı bilgisi (Ayarlar'daki deneme alanında gösterilir)
+let nEv = 0, t0Ev = 0, maxM = 0;
+export const knockDiag = () => ({ hz: t0Ev ? Math.round(nEv * 1000 / Math.max(1, performance.now() - t0Ev)) : 0, max: maxM, noise, thr: LEVELS[prefs.get('knockSens', 'mid')] || LEVELS.mid });
+
 function onMotion(e) {
   gotEvent = true;
   const now = performance.now();
+  if (!t0Ev) t0Ev = now; nEv++;
   let x, y, z;
   const a = e.acceleration;
   if (a && a.x != null) { x = a.x; y = a.y; z = a.z; }
@@ -33,21 +38,25 @@ function onMotion(e) {
     x = b.x - g.x; y = b.y - g.y; z = b.z - g.z;
   }
   const m = Math.hypot(x, y, z);
+  maxM = Math.max(maxM * 0.995, m);
   const thr = LEVELS[prefs.get('knockSens', 'mid')] || LEVELS.mid;
-  // Bir vuruş, sinyal 70 ms susana kadar sürer. Sert vuruşun uzun titreşimi
-  // ikinci/üçüncü vuruş sanılmasın (yoksa "sarsıntı" deyip hiç saymıyordu).
+  // Bir vuruş, sinyal 70 ms susana kadar sürer: sert vuruşun uzun titreşimi
+  // ikinci/üçüncü vuruş sanılmaz. "Hareketli" eşiği sensörün kendi gürültüsüne göre ayarlanır.
   const ringing = now - lastHi < 70;
-  const hi = m >= thr * 0.7;
+  const hi = m >= Math.max(thr * 0.6, noise * 2.5);
+  const calmBefore = now - lastHi;              // bu hareketten önce ne kadar sakindi
   if (hi && !ringing) hiStart = now;
   if (hi) lastHi = now;
-  // genel hareket seviyesi (elde sallanma, yürüme). Tepe değeri kırpılır ki sert bir
-  // vuruşun kendi titreşimi bunu şişirip vuruşu iptal etmesin; telefonun kendi titreşimi katılmaz.
+  // genel hareket seviyesi (elde sallanma, yürüme). Tepe kırpılır ki sert vuruş kendini iptal etmesin;
+  // telefonun kendi titreşimi ve ekran açılışı katılmaz.
   if (now >= quietUntil) noise += (Math.min(m, thr * 1.2) - noise) * 0.03;
   if (hi && lastHi - hiStart > 300) { peaks = []; return; }   // vuruş değil, süren hareket
   if (now < quietUntil) return;
   if (m < thr || ringing) return;
-  peakAt = now;
-  peaks = peaks.filter(t0 => now - t0 < 1500); peaks.push(now);
+  peaks = peaks.filter(t0 => now - t0 < 1500);
+  // ilk vuruştan önce telefon en az 0,3 sn hareketsiz olmalı (eldeyken / yere konurken sayma)
+  if (!peaks.length && calmBefore < 300) return;
+  peakAt = now; peaks.push(now);
   if (noise > thr * 0.5) { peaks = []; return; }      // telefon elde sallanıyor
   const n = peaks.length, dt = n >= 2 ? peaks[n - 1] - peaks[n - 2] : 0;
   if (n >= 2 && dt >= 110 && dt <= 650) {
@@ -64,7 +73,7 @@ function onMotion(e) {
 function setListen(on) {
   if (on === listening) return;
   listening = on;
-  if (on) { g = null; noise = 0.15; peaks = []; addEventListener('devicemotion', onMotion); }
+  if (on) { g = null; noise = 0.15; peaks = []; lastHi = performance.now(); quietUntil = Math.max(quietUntil, performance.now() + 1500); nEv = 0; t0Ev = 0; maxM = 0; addEventListener('devicemotion', onMotion); }
   else removeEventListener('devicemotion', onMotion);
 }
 
@@ -87,6 +96,8 @@ function hushVibrate() {
   try {
     navigator.vibrate = p => {
       const ms = Array.isArray(p) ? p.reduce((a, b) => a + (+b || 0), 0) : (+p || 0);
+      // vurarak sayma açıkken sayma ekranında titreşim yok: titreşim sensörü şaşırtır
+      if (listening && ms > 0) return true;
       if (ms > 0) quietUntil = Math.max(quietUntil, performance.now() + ms + 250);
       return v(p);
     };
