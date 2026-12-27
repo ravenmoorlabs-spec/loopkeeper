@@ -11,7 +11,7 @@ export const knockSupported = () => typeof window.DeviceMotionEvent !== 'undefin
 export const knockOn = () => !!prefs.get('knock', false) && isPro();
 
 let listening = false, testFn = null, gotEvent = false;
-let g = null, noise = 0.15, peakAt = 0, lastHi = 0, hiStart = 0, quietUntil = 0, peaks = [], decide = 0;
+let g = null, noise = 0.15, peakAt = 0, env = 0, calmSince = 0, touchedAt = 0, trace = [], quietUntil = 0, peaks = [], decide = 0;
 
 function fire() {
   if (testFn) return testFn();
@@ -21,6 +21,8 @@ function fire() {
 
 // Tanı bilgisi (Ayarlar'daki deneme alanında gösterilir)
 let nEv = 0, t0Ev = 0, maxM = 0;
+/** Son ~10 sn'lik sensör kaydı (ayarlardan kopyalanabilir, sorun çözmek için) */
+export const knockTrace = () => trace.join(',');
 export const knockDiag = () => ({ hz: t0Ev ? Math.round(nEv * 1000 / Math.max(1, performance.now() - t0Ev)) : 0, max: maxM, noise, thr: LEVELS[prefs.get('knockSens', 'mid')] || LEVELS.mid });
 
 function onMotion(e) {
@@ -39,23 +41,23 @@ function onMotion(e) {
   }
   const m = Math.hypot(x, y, z);
   maxM = Math.max(maxM * 0.995, m);
+  trace.push(Math.round(m * 10)); if (trace.length > 600) trace.shift();
   const thr = LEVELS[prefs.get('knockSens', 'mid')] || LEVELS.mid;
-  // Bir vuruş, sinyal 70 ms susana kadar sürer: sert vuruşun uzun titreşimi
-  // ikinci/üçüncü vuruş sanılmaz. "Hareketli" eşiği sensörün kendi gürültüsüne göre ayarlanır.
-  const ringing = now - lastHi < 70;
-  const hi = m >= Math.max(thr * 0.6, noise * 2.5);
-  const calmBefore = now - lastHi;              // bu hareketten önce ne kadar sakindi
-  if (hi && !ringing) hiStart = now;
-  if (hi) lastHi = now;
+  // Vuruşun başlangıcı: sinyal aniden, son anlardaki titreşimin en az iki katına sıçrar.
+  // Masanın uzun titreşimi yavaşça söner, bu yüzden yeni vuruş sanılmaz; ama hemen
+  // ardından gelen ikinci vuruş titreşimin üstüne çıktığı için yakalanır.
+  const prevEnv = env;
+  env = Math.max(m, env * 0.8);
+  const wasCalm = !!calmSince && now - calmSince >= 300;
+  if (m < thr * 0.5) calmSince = calmSince || now; else if (m >= thr * 0.8) calmSince = 0;
   // genel hareket seviyesi (elde sallanma, yürüme). Tepe kırpılır ki sert vuruş kendini iptal etmesin;
   // telefonun kendi titreşimi ve ekran açılışı katılmaz.
   if (now >= quietUntil) noise += (Math.min(m, thr * 1.2) - noise) * 0.03;
-  if (hi && lastHi - hiStart > 300) { peaks = []; return; }   // vuruş değil, süren hareket
-  if (now < quietUntil) return;
-  if (m < thr || ringing) return;
+  if (now < quietUntil || now - touchedAt < 700) return;   // ekrana dokunurken / kaydırırken sayma
+  if (m < thr || m < prevEnv * 1.8 || now - peakAt < 90) return;
   peaks = peaks.filter(t0 => now - t0 < 1500);
-  // ilk vuruştan önce telefon en az 0,3 sn hareketsiz olmalı (eldeyken / yere konurken sayma)
-  if (!peaks.length && calmBefore < 300) return;
+  // ilk vuruştan önce telefon en az 0,3 sn sakin olmalı (eldeyken / yere konurken sayma)
+  if (!peaks.length && !wasCalm) { peakAt = now; return; }
   peakAt = now; peaks.push(now);
   if (noise > thr * 0.5) { peaks = []; return; }      // telefon elde sallanıyor
   const n = peaks.length, dt = n >= 2 ? peaks[n - 1] - peaks[n - 2] : 0;
@@ -73,7 +75,7 @@ function onMotion(e) {
 function setListen(on) {
   if (on === listening) return;
   listening = on;
-  if (on) { g = null; noise = 0.15; peaks = []; lastHi = performance.now(); quietUntil = Math.max(quietUntil, performance.now() + 1500); nEv = 0; t0Ev = 0; maxM = 0; addEventListener('devicemotion', onMotion); }
+  if (on) { g = null; noise = 0.15; peaks = []; env = 0; calmSince = 0; quietUntil = Math.max(quietUntil, performance.now() + 1500); nEv = 0; t0Ev = 0; maxM = 0; addEventListener('devicemotion', onMotion); }
   else removeEventListener('devicemotion', onMotion);
 }
 
@@ -107,6 +109,8 @@ function hushVibrate() {
 export function startKnock() {
   if (!knockSupported()) return;
   hushVibrate();
+  addEventListener('pointerdown', () => { touchedAt = performance.now(); }, { capture: true, passive: true });
+  addEventListener('scroll', () => { touchedAt = performance.now(); }, { capture: true, passive: true });
   let t;
   new MutationObserver(() => { clearTimeout(t); t = setTimeout(check, 150); }).observe(document.documentElement, { childList: true, subtree: true });
   document.addEventListener('visibilitychange', check);

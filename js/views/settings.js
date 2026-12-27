@@ -7,11 +7,11 @@ import { isPro, proPlan, PLANS } from '../pro.js';
 import { LANGS, lang } from '../i18n.js';
 import { isNative, N } from '../native.js';
 import { PLAY_URL } from '../rate.js';
-import { knockSupported, knockTest, knockAlive, knockDiag } from '../knock.js';
+import { knockSupported, knockTest, knockAlive, knockDiag, knockTrace } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.2.8';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 141;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 142;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -141,7 +141,7 @@ export async function renderSettings(root) {
         <input type="checkbox" id="knock" ${prefs.get('knock', false) && isPro() ? 'checked' : ''}><i></i></label>
       <div class="knock-box" id="knockBox" ${prefs.get('knock', false) && isPro() ? '' : 'hidden'}>
         <div class="seg" id="knockSens">${[['high', 'Light knocks'], ['mid', 'Normal'], ['low', 'Firm knocks']].map(([v, l]) => `<button data-v="${v}" class="${prefs.get('knockSens', 'mid') === v ? 'on' : ''}">${l}</button>`).join('')}</div>
-        <div class="knock-pad" id="knockPad">${icon('knock')}<b>Try it: put the phone down and knock twice next to it</b><span class="tiny" id="knockN"></span><span class="tiny" id="knockDg" dir="ltr" style="opacity:.6"></span></div>
+        <div class="knock-pad" id="knockPad">${icon('knock')}<b>Try it: put the phone down and knock twice next to it</b><span class="tiny" id="knockN"></span><button type="button" class="tiny" id="knockDg" dir="ltr" style="opacity:.6;background:none;border:0;color:inherit;padding:6px;font:inherit"></button></div>
       </div>` : ''}
       ${isNative ? `
       <label class="set-row toggle">${icon('plus')}<span class="grow"><b>Count with volume buttons</b><br><span class="tiny">Volume up adds a row, volume down undoes it, while counting</span></span>
@@ -208,6 +208,11 @@ export async function renderSettings(root) {
         const d = knockDiag(); el.textContent = `${d.hz} Hz · ${d.max.toFixed(1)} / ${d.thr} · ${d.noise.toFixed(2)}`;
       }, 400);
       setTimeout(() => { if (root.isConnected && !$('#knockBox', root).hidden && !knockAlive()) $('#knockN', root).textContent = 'This phone’s motion sensor isn’t sending data, so knocking can’t work here.'; }, 1800);
+    };
+    $('#knockDg', root).onclick = async e => {
+      e.stopPropagation();
+      const t = 'LK-KNOCK ' + JSON.stringify(knockDiag()) + ' ' + knockTrace();
+      try { await navigator.clipboard.writeText(t); toast('Copied'); } catch (er) { toast('Copy failed'); }
     };
     const showBox = on => { $('#knockBox', root).hidden = !on; if (on) startTest(); else { stopTest?.(); stopTest = null; } };
     $('#knock', root).onchange = e => {
