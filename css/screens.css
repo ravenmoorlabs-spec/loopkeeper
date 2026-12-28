@@ -1190,7 +1190,8 @@ input[type=range] { width: 100%; accent-color: var(--coral); }
 .lib-search { display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 14px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); margin: 4px 0 10px; }
 .lib-search svg { width: 18px; height: 18px; color: var(--ink-3); flex: none; }
 .lib-search input { flex: 1; border: 0; background: none; font: inherit; color: inherit; outline: none; min-width: 0; }
-.lib-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
+.lib-chips { display: flex; flex-wrap: wrap; gap: 8px 14px; padding: 2px 0 8px; }
+.lib-grp { display: flex; flex-wrap: wrap; gap: 6px; }
 .lib-chips::-webkit-scrollbar { display: none; }
 .lib-chip { flex: none; height: 34px; padding: 0 13px; border-radius: 99px; background: var(--surface); box-shadow: var(--shadow); font-weight: 600; font-size: 13.5px; color: var(--ink-2); }
 .lib-chip.on { background: var(--ink); color: var(--bg); box-shadow: none; }

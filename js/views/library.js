@@ -183,7 +183,7 @@ export function renderLibrary(root, id) {
   <div class="page">
     <header class="page-head"><a class="icon-btn" href="${libFrom}" aria-label="Back">${icon('back')}</a><h1 class="h-sm grow">Patterns</h1></header>
     <label class="lib-search">${icon('search')}<input id="lq" type="search" placeholder="Search patterns" value="${esc(f.q)}"></label>
-    <div class="lib-chips">${chip('craft', '', 'All')}${chip('craft', 'knit', 'Knitting')}${chip('craft', 'crochet', 'Crochet')}<span class="lib-sep"></span>${chip('level', 'Beginner', 'Beginner')}${chip('level', 'Easy', 'Easy')}${chip('level', 'Intermediate', 'Intermediate')}<span class="lib-sep"></span>${chip('access', 'free', 'Free')}${chip('access', 'pro', 'Pro')}</div>
+    <div class="lib-chips"><span class="lib-grp">${chip('craft', '', 'All')}${chip('craft', 'knit', 'Knitting')}${chip('craft', 'crochet', 'Crochet')}</span><span class="lib-grp">${chip('access', 'free', 'Free')}${chip('access', 'pro', 'Pro')}</span><span class="lib-grp">${chip('level', 'Beginner', 'Beginner')}${chip('level', 'Easy', 'Easy')}${chip('level', 'Intermediate', 'Intermediate')}</span></div>
     <div id="libList"></div>
   </div>`;
   const draw = () => {
