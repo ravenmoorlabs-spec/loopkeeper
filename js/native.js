@@ -139,7 +139,32 @@ export async function pushCounter(p) {
     return;
   }
   currentId = p.id;
-  await N.counterUpdate({ id: p.id, name: p.sample ? td(p.name) : p.name, rows: p.counter?.rows || 0, goal: p.counter?.goal || 0, ...labels });
+  const rows = p.counter?.rows || 0;
+  await N.counterUpdate({ id: p.id, name: p.sample ? td(p.name) : p.name, rows, goal: p.counter?.goal || 0, ...labels, ...(await counterInfo(p, rows)) });
+}
+
+// Widget ve bildirimde gösterilen ek bilgiler: bugünkü sıralar, sıradaki hatırlatmalar, bitiş tahmini
+async function counterInfo(p, rows) {
+  try {
+    const [{ t, td, locale }, { dayKey, forecast }, { nextAfter, normalize }] = await Promise.all([import('./i18n.js'), import('./stats.js'), import('./counters.js')]);
+    normalize(p);
+    const key = dayKey();
+    const marks = [];
+    let r = rows;
+    for (let i = 0; i < 20; i++) {
+      const n = nextAfter(p, r);
+      if (!n || n.row > rows + 500) break;
+      marks.push({ row: n.row, text: n.r.text || td('Reminder') });
+      r = n.row;
+    }
+    let finish = '';
+    const f = forecast(p);
+    const day = d => d.toLocaleDateString(locale(), { month: 'short', day: 'numeric' });
+    if (f?.finish) finish = t('At your pace you’ll finish around {x}.', { x: day(f.finish) });
+    else if (f?.perDay) finish = t('To finish by {x}: about {a} rows a day.', { x: day(f.due), a: f.perDay });
+    return { todayKey: key, todayRows: p.log?.[key]?.r || 0, todayLabel: td('Today'), rowsWord: td('rows'),
+      nextFmt: t('Next: {x} · row {a}'), marks: JSON.stringify(marks), finish };
+  } catch (e) { return {}; }
 }
 
 // Widget/bildirimde basılan +1/−1'leri projeye işle (hatırlatmalar, bağlı sayaçlar ve istatistikler de güncellenir)
