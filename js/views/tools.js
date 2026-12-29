@@ -74,7 +74,7 @@ export function renderTools(root, id) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
-    ${!isPro() ? `<p class="tools-note">Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.</p>` : ''}
+    ${!isPro() ? `<p class="tools-note"><span class="tn-ic">${icon('check')}</span><span>Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.</span></p>` : ''}
     <div class="tgrid">${TOOLS.map((t, i) => t.id === 'library' ? libCard() : `
       <a class="tcard t-${t.tone}" href="${t.href || `#/tools/${t.id}`}">
         <span class="tcard-img"><img src="${t.id === 'library' ? 'img/patterns/granny.jpg' : `img/photos/tool-${t.id}.jpg`}" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
