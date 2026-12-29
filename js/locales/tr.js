@@ -1661,5 +1661,7 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ]
+ ],
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro işaretli araçlar Loopkeeper Pro ile açılır. Buradaki diğer her şey ücretsiz.",
+ "{a} free patterns": "{a} ücretsiz kalıp"
 };

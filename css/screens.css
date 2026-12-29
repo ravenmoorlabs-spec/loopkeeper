@@ -722,6 +722,9 @@ body.no-scroll { overflow: hidden; }
 .tcard-ic { margin: -24px 0 0 12px; position: relative; box-shadow: 0 0 0 3px var(--surface), var(--shadow); width: 40px; height: 40px; }
 .tcard b, .tcard .tiny { padding: 0 14px; }
 .tcard b { margin-top: 4px; }
+.tools-note { margin: -4px 0 14px; font-size: 13.5px; color: var(--ink-2, #6b5b57); }
+.tcard .lock.lock-free { background: rgba(46,125,82,.88); }
+.tcard-wide { position: relative; }
 .tcard .lock { position: absolute; top: 10px; right: 10px; z-index: 1; background: rgba(20,20,22,.72); color: #fff; backdrop-filter: blur(6px); }
 .tool-hero { position: relative; border-radius: var(--r-lg); overflow: hidden; margin: 2px 0 16px; aspect-ratio: 16 / 7; box-shadow: var(--shadow); }
 .tool-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }

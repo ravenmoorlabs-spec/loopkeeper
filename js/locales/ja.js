@@ -1661,5 +1661,7 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ]
+ ],
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Proマークのツールは Loopkeeper Pro で使えます。それ以外はすべて無料です。",
+ "{a} free patterns": "無料の編み図 {a} 点"
 };

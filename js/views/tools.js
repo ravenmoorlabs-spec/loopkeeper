@@ -19,6 +19,7 @@ import { makeChart, drawChart, hex } from '../chart.js';
 import { makeRounds } from '../rounds.js';
 import { TEXTURES, SHAPES, ROUNDS, drawTexture, drawShape, drawRound } from '../made.js';
 import { GRANNIES, drawSquare } from '../granny.js';
+import { PATTERNS } from './library.js';
 import { shareBlob } from '../shareCard.js';
 import { importPattern, canAddPattern } from '../patterns.js';
 import { sheet } from '../ui.js';
@@ -51,11 +52,14 @@ function libCard() {
   const arts = [drawShape(pick[0], 72), drawSquare(pick[1].seq, pick[1].pal, 72), drawTexture(pick[2], 72), drawRound(pick[3], 72)];
   return `
       <a class="tcard tcard-wide t-coral" href="#/library">
+        ${!isPro() ? `<span class="lock lock-free">${td('{a} free patterns').replace('{a}', fmtNum(freePatterns()))}</span>` : ''}
         <span class="tw-text"><span class="tcard-ic">${icon('book')}</span><b>Patterns</b><span class="tiny">100 patterns with stitch counts for your yarn</span>
           <span class="tw-go">Browse 100 patterns${icon('chev')}</span></span>
         <span class="tw-arts" aria-hidden="true">${arts.map(a => `<i>${a}</i>`).join('')}</span>
       </a>`;
 }
+// Ücretsiz kalıp sayısı (kütüphanedeki "free" işaretlerinden)
+const freePatterns = () => PATTERNS.length + [...TEXTURES, ...ROUNDS, ...SHAPES].filter(t => t.free).length + GRANNIES.filter(g => g.free).length;
 // Olayları paylaşılan kapsayıcıya değil, bu sayfanın kendi öğesine bağla (sayfa değişince kendiliğinden temizlenir)
 const page = root => root.firstElementChild;
 const metric = () => prefs.get('units', 'metric') === 'metric';
@@ -70,11 +74,12 @@ export function renderTools(root, id) {
   root.innerHTML = `
   <div class="page">
     <header class="page-head"><div class="grow"><h1>Tools${mascot()}</h1><p class="sub">Calculators and quick references</p></div></header>
+    ${!isPro() ? `<p class="tools-note">Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.</p>` : ''}
     <div class="tgrid">${TOOLS.map((t, i) => t.id === 'library' ? libCard() : `
       <a class="tcard t-${t.tone}" href="${t.href || `#/tools/${t.id}`}">
         <span class="tcard-img"><img src="${t.id === 'library' ? 'img/patterns/granny.jpg' : `img/photos/tool-${t.id}.jpg`}" alt="" ${i < 4 ? '' : 'loading="lazy" '}decoding="async"></span>
         <span class="tcard-ic">${icon(t.ic)}</span>
-        ${t.pro && !isPro() ? `<span class="lock">${icon('star')}Pro</span>` : ''}
+        ${!isPro() ? (t.pro ? `<span class="lock">${icon('star')}Pro</span>` : `<span class="lock lock-free">Free</span>`) : ''}
         <b>${t.title}</b><span class="tiny">${t.text}</span>
       </a>`).join('')}
     </div>

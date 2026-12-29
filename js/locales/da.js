@@ -1661,5 +1661,7 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ]
+ ],
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Værktøjer mærket Pro låses op med Loopkeeper Pro. Alt andet her er gratis.",
+ "{a} free patterns": "{a} gratis opskrifter"
 };
