@@ -595,6 +595,9 @@ body.scrolled .page-head { box-shadow: 0 1px 0 var(--line); }
 /* ---------- Odak modu ve sesli sayma ---------- */
 .counter2 { position: relative; }
 .c2-tools { position: absolute; top: 12px; right: 12px; left: 12px; display: flex; justify-content: space-between; z-index: 1; pointer-events: none; }
+.c2-left { display: inline-flex; gap: 6px; pointer-events: none; }
+/* Tools sit in the corners; the ring starts below them so it never runs under the mic button. */
+.counter2 { padding-top: 46px; }
 .c2-btn { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; height: 38px; min-width: 38px; justify-content: center; padding: 0 10px; border-radius: 11px; background: var(--surface-2); color: var(--ink); font-size: 13px; font-weight: 600; }
 .c2-btn svg { width: 18px; height: 18px; }
 .c2-btn.listening, .rd-tool.listening, .fo-mic.listening { background: var(--coral); color: #fff; animation: micPulse 1.4s infinite; }

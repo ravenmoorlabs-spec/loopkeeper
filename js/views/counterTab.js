@@ -28,8 +28,10 @@ export function paneCounter(pane, p, save) {
   <div class="stack">
     <div class="card counter2">
       <div class="c2-tools">
-        ${knockSupported() ? `<button class="c2-btn${knockOn() ? ' on' : ''}" id="knockBtn" aria-label="Knock to count" aria-pressed="${knockOn()}">${icon('knock')}</button>` : ''}
-        <button class="c2-btn" id="micBtn" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
+        <span class="c2-left">
+          ${knockSupported() ? `<button class="c2-btn${knockOn() ? ' on' : ''}" id="knockBtn" aria-label="Knock to count" aria-pressed="${knockOn()}">${icon('knock')}</button>` : ''}
+          <button class="c2-btn" id="micBtn" aria-label="${t('voice.label')}" aria-pressed="false">${icon('mic')}</button>
+        </span>
         <button class="c2-btn" id="focusBtn" aria-label="${t('focus.title')}">${icon('expand')}<span>${t('focus.open')}</span></button>
       </div>
       <div class="ring-wrap">
