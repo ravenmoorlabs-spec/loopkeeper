@@ -10,8 +10,8 @@ import { PLAY_URL } from '../rate.js';
 import { knockSupported, knockTest, knockAlive, knockDiag, knockTrace } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
-export const VERSION = '1.2.8';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 147;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const VERSION = '1.3.0';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
+export const WEB_BUILD = 148;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -165,7 +165,7 @@ export async function renderSettings(root) {
       <a class="set-row link-row" href="${PLAY_URL}" target="_blank" rel="noopener">${icon('star')}<span class="grow"><b>Rate Loopkeeper</b><br><span class="tiny">A quick review helps other knitters find us</span></span>${icon('chev', 'class="ic-more"')}</a>
       <a class="set-row link-row" href="privacy.html">${icon('shield')}<span class="grow"><b>Privacy policy</b><br><span class="tiny">No accounts, no tracking, no ads</span></span>${icon('chev', 'class="ic-more"')}</a>
       <div class="set-row">${icon('mail')}<span class="grow"><b>Contact</b><br><span class="tiny">ravenmoorlabs@gmail.com</span></span></div>
-      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b id="ver-name">Loopkeeper ${VERSION}</b> <span class="tiny" translate="no">(${WEB_BUILD})</span><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
+      <button class="set-row" id="ver">${icon('info')}<span class="grow"><b id="ver-name">Loopkeeper ${VERSION}</b> <span class="tiny" translate="no">· web ${WEB_BUILD}</span><br><span class="tiny">Made by Ravenmoor Labs</span></span></button>
     </div>
     <button class="btn btn-ghost btn-block" id="replay" style="margin-top:8px">Show welcome screens again</button>
     <button class="btn btn-ghost btn-block" id="replayTour">Show the tour again</button>
@@ -185,7 +185,7 @@ export async function renderSettings(root) {
   if (isNative) {
     try {
       const A = window.Capacitor?.Plugins?.App;
-      A?.getInfo?.().then(i => { const el = $('#ver-name', root); if (el && i?.version) el.textContent = 'Loopkeeper ' + i.version; }).catch(() => {});
+      A?.getInfo?.().then(i => { const el = $('#ver-name', root); if (el && i?.version) el.textContent = 'Loopkeeper ' + i.version + (i.build ? ` (${i.build})` : ''); }).catch(() => {});
     } catch (e) {}
   }
   $('#goalRow', root).onclick = async () => (await import('../goal.js')).goalSheet();
@@ -243,7 +243,7 @@ export async function renderSettings(root) {
       // Canlı sürümde 5 dokunuş: ödeme sistemi tanılama bilgisi (yalnızca okur, hiçbir şeyi değiştirmez)
       if (++taps < 5) return; taps = 0;
       const { billingDebug } = await import('../pro.js');
-      let info = `${$('#ver-name', root)?.textContent || 'Loopkeeper ' + VERSION} (${WEB_BUILD})\n${new Date().toISOString()}\n\n` + JSON.stringify(await billingDebug(), null, 1);
+      let info = `${$('#ver-name', root)?.textContent || 'Loopkeeper ' + VERSION} · web ${WEB_BUILD}\n${new Date().toISOString()}\n\n` + JSON.stringify(await billingDebug(), null, 1);
       try { info += '\n\nSplash:\n' + (localStorage.getItem('lk-splash-log') || '-'); } catch (e) {}
       const full = info + '\n\nApp log:\n' + (window.LKLOG ? window.LKLOG.dump() : '-');
       const d = sheet(`<h2 translate="no">Billing diagnostics</h2><pre translate="no" style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto;user-select:text">${esc(info)}</pre>

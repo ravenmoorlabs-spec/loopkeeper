@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Инструментите с Pro се отключват с Loopkeeper Pro. Всичко останало тук е безплатно.",
- "{a} free patterns": "{a} безплатни схеми"
+ "{a} free patterns": "{a} безплатни схеми",
+ "Remember: ch 1 between clusters on the sides": "Не забравяй: 1 в. б. между групите отстрани"
 };

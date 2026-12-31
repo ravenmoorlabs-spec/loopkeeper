@@ -48,7 +48,6 @@ export function paneCounter(pane, p, save) {
         </div>
       </div>
       <p class="fc" id="forecast" hidden></p>
-      <div id="alert" aria-live="assertive"></div>
       <button class="tap" id="plus" aria-label="Add one row">${icon('plus')}<span>Row</span></button>
       <div class="acts4">
         <button id="minus" aria-label="Remove one row">${icon('minus')}<span>−1 row</span></button>
@@ -56,6 +55,8 @@ export function paneCounter(pane, p, save) {
         <button id="setRows">${icon('edit')}<span>Set</span></button>
         <button id="reset">${icon('reset')}<span>Reset</span></button>
       </div>
+      <!-- Uyarı düğmelerin ALTINDA: çıkınca "+ Sıra" yerinden kaymasın (eskiden 170 px aşağı iniyordu, test kullanıcısı yanlışlıkla −1’e bastı) -->
+      <div id="alert" aria-live="assertive"></div>
       <p class="next" id="next"></p>
     </div>
 

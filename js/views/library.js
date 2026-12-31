@@ -79,7 +79,7 @@ export const PATTERNS = [
 ];
 const linesOf = p => p.lines || makeRounds('ball', 7, 0, 20, 22, 10).lines;
 // Kendi kalıplarımızın satırları sözlükte tam çevrili; yoksa (top) kalıp çevirmeni
-export const loc = l => { const t = td(l); return t !== l ? t : translateLine(l); };
+export const loc = l => translateLine(l);
 const toolText = (p, mm = p.tool) => p.craft === 'knit' ? `${fmtNum(mm)} mm needles` : `${fmtNum(mm)} mm hook`;
 
 // İplik kalınlığına göre yeniden hesap. Aynı ilmek sayısıyla daha kalın iplik → daha büyük parça.

@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Hulpmiddelen met Pro ontgrendel je met Loopkeeper Pro. Al het andere hier is gratis.",
- "{a} free patterns": "{a} gratis patronen"
+ "{a} free patterns": "{a} gratis patronen",
+ "Remember: ch 1 between clusters on the sides": "Let op: 1 l tussen de groepjes aan de zijkanten"
 };

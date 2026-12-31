@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Rīki ar atzīmi Pro tiek atbloķēti ar Loopkeeper Pro. Viss pārējais šeit ir bez maksas.",
- "{a} free patterns": "Bezmaksas raksti: {a}"
+ "{a} free patterns": "Bezmaksas raksti: {a}",
+ "Remember: ch 1 between clusters on the sides": "Atceries: malās 1 gaisa valdziņš starp grupām"
 };

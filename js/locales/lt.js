@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Įrankiai su žyma Pro atrakinami su Loopkeeper Pro. Visa kita čia nemokama.",
- "{a} free patterns": "Nemokamų raštų: {a}"
+ "{a} free patterns": "Nemokamų raštų: {a}",
+ "Remember: ch 1 between clusters on the sides": "Nepamirškite: šonuose 1 o. a. tarp grupių"
 };

@@ -93,17 +93,19 @@ function compile() {
   templates.sort((a, b) => b.fixed - a.fixed);   // en çok sabit metni olan önce denensin
 }
 
-export function tr(s) {
+export function tr(s, slot) {
   if (!exact) return null;
   const key = norm(s); if (!key || !/[A-Za-z]/.test(key)) return null;
   const hit = exact.get(key);
   if (hit != null) return hit;
   // Aynı metin tekrar tekrar geliyor (her ekran açılışında): sonucu hatırla, yüzlerce kalıbı yeniden deneme
-  if (trCache.has(key)) return trCache.get(key);
+  if (!slot && trCache.has(key)) return trCache.get(key);
   for (const tp of templates) {
     const m = key.match(tp.re); if (!m) continue;
     const vals = Object.fromEntries(tp.names.map((n, i) => [n, m[i + 1]]));
-    const out = tp.v.replace(/\{(\w+)\}/g, (x, n) => vals[n] != null ? (tr(vals[n]) ?? vals[n]) : x);
+    // slot: sözlükte olmayan boşluk değerini çevirecek işlev (kalıp çevirmeni kısaltmaları açar)
+    const out = tp.v.replace(/\{(\w+)\}/g, (x, n) => vals[n] != null ? (tr(vals[n]) ?? (slot && !/^[a-d]$/.test(n) ? slot(vals[n]) : vals[n])) : x);
+    if (slot) return out;
     if (trCache.size > 5000) trCache.clear();
     trCache.set(key, out); return out;
   }

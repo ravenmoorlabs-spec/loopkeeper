@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "الأدوات المميزة بـ Pro تُفتح مع Loopkeeper Pro. كل ما عدا ذلك هنا مجاني.",
- "{a} free patterns": "{a} باترون مجاني"
+ "{a} free patterns": "{a} باترون مجاني",
+ "Remember: ch 1 between clusters on the sides": "تذكّر: غرزة سلسلة واحدة بين المجموعات على الجانبين"
 };

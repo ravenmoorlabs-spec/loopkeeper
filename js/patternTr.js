@@ -2,7 +2,7 @@
 // Örn. "Row 3: k2tog, yo, ssk, k5" → "Sıra 3: iki ilmeği birlikte düz ör, iplik atma, kaydır, kaydır, ör, düz ilmek 5"
 // Tam bir makine çevirisi değildir; sözlükle çalışır, internet gerektirmez ve ücretsizdir.
 import { TERMS } from './glossary.js';
-import { td, lang } from './i18n.js';
+import { td, tr, lang } from './i18n.js';
 
 // Sözlükte ayrıca bulunan yazım biçimleri
 const ALIASES = { sts: 'sts', st: 'sts', rnds: 'rnd', reps: 'rep', yos: 'yo', chs: 'ch', 'sl sts': 'slst', 'ch sp': 'chsp', sk: 'sk', 'sc dec': 'sc2tog', 'beg ch': 'ch' };
@@ -50,10 +50,12 @@ const lc = (s, l) => (l === 'de' ? s : s.charAt(0).toLocaleLowerCase(l) + s.slic
 // Aynı satır tekrar tekrar çevrilmesin (ücretsiz kalıp sayfası ve adım ekranı aynı satırları kullanır)
 const LINE_CACHE = new Map();
 export function translateLine(line) {
-  const full = td(line); if (full !== line) return full;     // sözlükte hazır cümle varsa onu kullan
   const ck = lang() + '\u0000' + line;
   const hit = LINE_CACHE.get(ck); if (hit !== undefined) return hit;
-  const res = translateLineRaw(line);
+  // Sözlükte hazır cümle ya da şablon varsa onu kullan. "Row {a}: {x}" gibi bir şablonda {x} sözlükte yoksa
+  // (ör. "k2tog, yo, knit to end") kısaltma çevirmeni açsın; eskiden İngilizce kalıyordu.
+  const full = tr(line, x => translateLineRaw(x));
+  const res = full != null ? full : translateLineRaw(line);
   if (LINE_CACHE.size > 3000) LINE_CACHE.clear();
   LINE_CACHE.set(ck, res); return res;
 }

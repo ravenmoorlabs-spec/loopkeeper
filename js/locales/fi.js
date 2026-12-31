@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro-merkityt työkalut avautuvat Loopkeeper Prolla. Kaikki muu täällä on ilmaista.",
- "{a} free patterns": "{a} ilmaista ohjetta"
+ "{a} free patterns": "{a} ilmaista ohjetta",
+ "Remember: ch 1 between clusters on the sides": "Muista: sivuilla 1 kjs ryhmien väliin"
 };

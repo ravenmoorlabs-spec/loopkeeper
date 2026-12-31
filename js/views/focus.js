@@ -8,7 +8,8 @@ import { normalize, hitsAt, nextAfter, restore } from '../counters.js';
 import { logActivity } from '../stats.js';
 import { isPro } from '../pro.js';
 import { voiceSupported, startVoice } from '../voice.js';
-import { t, lang } from '../i18n.js';
+import { t, td, lang } from '../i18n.js';
+import { isNative } from '../native.js';
 
 /* ---------- Sesli sayma düğmesi (sayaç, odak modu ve kalıp okuyucuda ortak) ---------- */
 let stopVoice = null;
@@ -50,6 +51,7 @@ export function openFocus(p, onClose) {
       <span class="fo-num" id="foNum">${c.rows}</span>
       <span class="fo-goal" id="foGoal"></span>
       <span class="fo-hint">${t('focus.hint')}</span>
+      ${isNative && prefs.get('volumeKeys', true) ? `<span class="fo-hint fo-vol">${esc(td('Volume buttons'))}: ${esc(td('Up adds a row, down undoes it'))}</span>` : ''}
     </button>
     <div class="fo-alert" id="foAlert" aria-live="assertive"></div>
     <div class="fo-bottom">

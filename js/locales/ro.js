@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Instrumentele marcate Pro se deblochează cu Loopkeeper Pro. Tot restul de aici este gratuit.",
- "{a} free patterns": "{a} modele gratuite"
+ "{a} free patterns": "{a} modele gratuite",
+ "Remember: ch 1 between clusters on the sides": "Nu uita: 1 lanț între grupuri pe laterale"
 };

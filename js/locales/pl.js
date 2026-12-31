@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Narzędzia oznaczone Pro odblokujesz w Loopkeeper Pro. Wszystko inne tutaj jest darmowe.",
- "{a} free patterns": "{a} darmowych wzorów"
+ "{a} free patterns": "{a} darmowych wzorów",
+ "Remember: ch 1 between clusters on the sides": "Pamiętaj: 1 oł między grupami na bokach"
 };

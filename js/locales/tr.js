@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro işaretli araçlar Loopkeeper Pro ile açılır. Buradaki diğer her şey ücretsiz.",
- "{a} free patterns": "{a} ücretsiz kalıp"
+ "{a} free patterns": "{a} ücretsiz kalıp",
+ "Remember: ch 1 between clusters on the sides": "Unutma: yanlarda kümeler arasında 1 zincir"
 };

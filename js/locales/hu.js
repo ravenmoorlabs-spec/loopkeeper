@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "A Pro jelzésű eszközök a Loopkeeper Próval érhetők el. Minden más itt ingyenes.",
- "{a} free patterns": "{a} ingyenes minta"
+ "{a} free patterns": "{a} ingyenes minta",
+ "Remember: ch 1 between clusters on the sides": "Ne feledd: oldalt 1 lsz a csoportok közé"
 };

@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "标有 Pro 的工具需开通 Loopkeeper Pro，其余全部免费。",
- "{a} free patterns": "{a} 份免费图解"
+ "{a} free patterns": "{a} 份免费图解",
+ "Remember: ch 1 between clusters on the sides": "注意：两侧的组之间钩1针锁针"
 };

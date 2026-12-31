@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Alat bertanda Pro terbuka dengan Loopkeeper Pro. Semua yang lain di sini gratis.",
- "{a} free patterns": "{a} pola gratis"
+ "{a} free patterns": "{a} pola gratis",
+ "Remember: ch 1 between clusters on the sides": "Ingat: 1 rantai di antara kelompok di sisi samping"
 };

@@ -1663,5 +1663,6 @@ export default {
   "Super Bulky"
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Alati označeni s Pro otključavaju se uz Loopkeeper Pro. Sve ostalo ovdje je besplatno.",
- "{a} free patterns": "{a} besplatnih uzoraka"
+ "{a} free patterns": "{a} besplatnih uzoraka",
+ "Remember: ch 1 between clusters on the sides": "Ne zaboravi: 1 lančić između grupa na stranama"
 };

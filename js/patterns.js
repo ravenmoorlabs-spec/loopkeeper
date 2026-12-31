@@ -3,6 +3,7 @@
 // uygulamayla birlikte gelir, internet gerektirmez). Sadece kalıp açılınca yüklenir.
 import { uid, putFile, getFile, deleteFile, shrink, allProjects } from './db.js';
 import { isPro } from './pro.js';
+import { td } from './i18n.js';
 
 let lib = null;
 export async function pdfjs() {
@@ -104,7 +105,7 @@ export async function addSamplePattern() {
       }
       meta.ruler = { page: 1, y: .62, size: 'm', on: true };
       meta.sample = true;
-      meta.markers = [{ id: uid(), page: 1, x: .78, y: .66, text: 'Remember: ch 1 between clusters on the sides' }];
+      meta.markers = [{ id: uid(), page: 1, x: .78, y: .66, text: td('Remember: ch 1 between clusters on the sides') }];
       p.pattern ||= 'Classic Granny Square';
       await putProject(p);
     }
