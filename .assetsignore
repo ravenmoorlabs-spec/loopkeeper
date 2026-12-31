@@ -1,0 +1,9 @@
+.git
+.github
+tests
+tools
+node_modules
+wrangler.jsonc
+.assetsignore
+*.md
+*.py
