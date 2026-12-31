@@ -37,6 +37,9 @@ function open() {
   return dbp;
 }
 
+// Veri taşıma (migrate.js) için: hazır, şeması kurulmuş veritabanı
+export const openDb = () => open();
+
 // Küçük yardımcı: bir IndexedDB isteğini Promise'e çevirir
 const wait = req => new Promise((res, rej) => { req.onsuccess = () => res(req.result); req.onerror = () => rej(req.error); });
 

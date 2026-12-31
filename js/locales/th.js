@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "เครื่องมือที่มีป้าย Pro ใช้ได้กับ Loopkeeper Pro ส่วนที่เหลือที่นี่ใช้ได้ฟรีทั้งหมด",
  "{a} free patterns": "แพทเทิร์นฟรี {a} แบบ",
- "Remember: ch 1 between clusters on the sides": "อย่าลืม: ด้านข้างเว้นโซ่ 1 ห่วงระหว่างกลุ่ม"
+ "Remember: ch 1 between clusters on the sides": "อย่าลืม: ด้านข้างเว้นโซ่ 1 ห่วงระหว่างกลุ่ม",
+ "Turn off": "ปิด"
 };

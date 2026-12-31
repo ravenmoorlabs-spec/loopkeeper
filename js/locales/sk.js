@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Nástroje označené Pro odomknete s Loopkeeper Pro. Všetko ostatné je tu zadarmo.",
  "{a} free patterns": "{a} návodov zadarmo",
- "Remember: ch 1 between clusters on the sides": "Nezabudni: po stranách 1 ro medzi skupinkami"
+ "Remember: ch 1 between clusters on the sides": "Nezabudni: po stranách 1 ro medzi skupinkami",
+ "Turn off": "Vypnúť"
 };

@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Công cụ có nhãn Pro được mở khóa với Loopkeeper Pro. Mọi thứ khác ở đây đều miễn phí.",
  "{a} free patterns": "{a} mẫu miễn phí",
- "Remember: ch 1 between clusters on the sides": "Nhớ: ở hai bên móc 1 mũi xích giữa các cụm"
+ "Remember: ch 1 between clusters on the sides": "Nhớ: ở hai bên móc 1 mũi xích giữa các cụm",
+ "Turn off": "Tắt"
 };

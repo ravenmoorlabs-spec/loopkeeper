@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Τα εργαλεία με την ένδειξη Pro ξεκλειδώνουν με το Loopkeeper Pro. Όλα τα υπόλοιπα εδώ είναι δωρεάν.",
  "{a} free patterns": "{a} δωρεάν σχέδια",
- "Remember: ch 1 between clusters on the sides": "Θυμήσου: 1 αλυσίδα ανάμεσα στις ομάδες στα πλάγια"
+ "Remember: ch 1 between clusters on the sides": "Θυμήσου: 1 αλυσίδα ανάμεσα στις ομάδες στα πλάγια",
+ "Turn off": "Απενεργοποίηση"
 };

@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Les outils marqués Pro se débloquent avec Loopkeeper Pro. Tout le reste ici est gratuit.",
  "{a} free patterns": "{a} modèles gratuits",
- "Remember: ch 1 between clusters on the sides": "N’oublie pas : 1 ml entre les groupes sur les côtés"
+ "Remember: ch 1 between clusters on the sides": "N’oublie pas : 1 ml entre les groupes sur les côtés",
+ "Turn off": "Désactiver"
 };

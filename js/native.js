@@ -133,7 +133,7 @@ let currentId = null;
 export async function pushCounter(p) {
   if (!N) return;
   const { td } = await import('./i18n.js');
-  const labels = { rowLabel: td('Row'), emptyLabel: td('Open Loopkeeper to start counting'), channel: td('Row counter') };
+  const labels = { rowLabel: td('Row'), emptyLabel: td('Open Loopkeeper to start counting'), channel: td('Row counter'), hideLabel: td('Hide'), offLabel: td('Turn off') };
   if (!p || p.status === 'done' || p.sample && !p.lastWorkedAt) {
     if (p && p.id === currentId) { currentId = null; await N.counterUpdate({ id: '', ...labels }); }
     return;

@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Proマークのツールは Loopkeeper Pro で使えます。それ以外はすべて無料です。",
  "{a} free patterns": "無料の編み図 {a} 点",
- "Remember: ch 1 between clusters on the sides": "注意：両端ではグループの間に鎖編み1目"
+ "Remember: ch 1 between clusters on the sides": "注意：両端ではグループの間に鎖編み1目",
+ "Turn off": "オフにする"
 };

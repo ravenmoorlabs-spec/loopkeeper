@@ -9,7 +9,7 @@
 //   #/project/ID          → proje detayı
 //   #/project/ID/edit     → proje düzenleme
 //   #/stash #/tools #/stats → sonraki aşamalardaki bölümler
-import { startNative } from './native.js';
+import { startNative, isNative } from './native.js';
 import { startKnock } from './knock.js';
 import { startBadges, renderBadges } from './badges.js';
 import { syncReminder } from './goal.js';
@@ -196,6 +196,13 @@ async function clearSamplesOnce() {
 (async () => {
   // Verilerin tarayıcı tarafından silinmemesi için kalıcı depolama iste
   try { await navigator.storage?.persist?.(); } catch (e) {}
+  // Android 1.3.1: eski adresteki (GitHub) verileri bu adrese taşı. Yönlendirme olursa burada dur.
+  if (isNative) {
+    try {
+      const { runMigration } = await import('./migrate.js');
+      if (await runMigration() === 'redirected') return;
+    } catch (e) {}
+  }
   await initI18n();
   startTranslator();
   await migrateV1();

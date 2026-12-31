@@ -1664,5 +1664,6 @@ export default {
  ],
  "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro-märgisega tööriistad avanevad Loopkeeper Proga. Kõik muu siin on tasuta.",
  "{a} free patterns": "{a} tasuta mustrit",
- "Remember: ch 1 between clusters on the sides": "Pea meeles: külgedel 1 ahelsilmus rühmade vahel"
+ "Remember: ch 1 between clusters on the sides": "Pea meeles: külgedel 1 ahelsilmus rühmade vahel",
+ "Turn off": "Lülita välja"
 };
