@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Dịch",
  "Shuffle": "Xáo trộn",
  "Options": "Tùy chọn",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Công cụ có nhãn Pro được mở khóa với Loopkeeper Pro. Mọi thứ khác ở đây đều miễn phí.",
+ "{a} free patterns": "{a} mẫu miễn phí",
+ "Remember: ch 1 between clusters on the sides": "Nhớ: ở hai bên móc 1 mũi xích giữa các cụm",
+ "Turn off": "Tắt",
+ "Thank you for supporting an independent app.": "Cảm ơn bạn đã ủng hộ một ứng dụng độc lập.",
+ "Loopkeeper backup": "Bản sao lưu Loopkeeper",
+ "Copy failed": "Không sao chép được",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Công cụ có nhãn Pro được mở khóa với Loopkeeper Pro. Mọi thứ khác ở đây đều miễn phí.",
- "{a} free patterns": "{a} mẫu miễn phí",
- "Remember: ch 1 between clusters on the sides": "Nhớ: ở hai bên móc 1 mũi xích giữa các cụm",
- "Turn off": "Tắt"
+ ]
 };

@@ -1621,6 +1621,13 @@ export default {
  "Translate": "번역",
  "Shuffle": "섞기",
  "Options": "옵션",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro 표시가 있는 도구는 Loopkeeper Pro로 열려요. 나머지는 모두 무료예요.",
+ "{a} free patterns": "무료 도안 {a}개",
+ "Remember: ch 1 between clusters on the sides": "기억하세요: 옆면에서는 무리 사이에 사슬 1코",
+ "Turn off": "끄기",
+ "Thank you for supporting an independent app.": "독립 앱을 응원해 주셔서 감사합니다.",
+ "Loopkeeper backup": "Loopkeeper 백업",
+ "Copy failed": "복사하지 못했습니다",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro 표시가 있는 도구는 Loopkeeper Pro로 열려요. 나머지는 모두 무료예요.",
- "{a} free patterns": "무료 도안 {a}개",
- "Remember: ch 1 between clusters on the sides": "기억하세요: 옆면에서는 무리 사이에 사슬 1코",
- "Turn off": "끄기"
+ ]
 };

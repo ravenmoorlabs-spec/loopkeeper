@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Çevir",
  "Shuffle": "Karıştır",
  "Options": "Seçenekler",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro işaretli araçlar Loopkeeper Pro ile açılır. Buradaki diğer her şey ücretsiz.",
+ "{a} free patterns": "{a} ücretsiz kalıp",
+ "Remember: ch 1 between clusters on the sides": "Unutma: yanlarda kümeler arasında 1 zincir",
+ "Turn off": "Kapat",
+ "Thank you for supporting an independent app.": "Bağımsız bir uygulamayı desteklediğin için teşekkürler.",
+ "Loopkeeper backup": "Loopkeeper yedeği",
+ "Copy failed": "Kopyalanamadı",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Pro işaretli araçlar Loopkeeper Pro ile açılır. Buradaki diğer her şey ücretsiz.",
- "{a} free patterns": "{a} ücretsiz kalıp",
- "Remember: ch 1 between clusters on the sides": "Unutma: yanlarda kümeler arasında 1 zincir",
- "Turn off": "Kapat"
+ ]
 };

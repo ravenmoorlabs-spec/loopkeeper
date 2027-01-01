@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Tulkot",
  "Shuffle": "Sajaukt",
  "Options": "Opcijas",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Rīki ar atzīmi Pro tiek atbloķēti ar Loopkeeper Pro. Viss pārējais šeit ir bez maksas.",
+ "{a} free patterns": "Bezmaksas raksti: {a}",
+ "Remember: ch 1 between clusters on the sides": "Atceries: malās 1 gaisa valdziņš starp grupām",
+ "Turn off": "Izslēgt",
+ "Thank you for supporting an independent app.": "Paldies, ka atbalsti neatkarīgu lietotni.",
+ "Loopkeeper backup": "Loopkeeper dublējums",
+ "Copy failed": "Neizdevās nokopēt",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Rīki ar atzīmi Pro tiek atbloķēti ar Loopkeeper Pro. Viss pārējais šeit ir bez maksas.",
- "{a} free patterns": "Bezmaksas raksti: {a}",
- "Remember: ch 1 between clusters on the sides": "Atceries: malās 1 gaisa valdziņš starp grupām",
- "Turn off": "Izslēgt"
+ ]
 };

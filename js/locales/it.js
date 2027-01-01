@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Traduci",
  "Shuffle": "Mescola",
  "Options": "Opzioni",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Gli strumenti con Pro si sbloccano con Loopkeeper Pro. Tutto il resto qui è gratis.",
+ "{a} free patterns": "{a} schemi gratis",
+ "Remember: ch 1 between clusters on the sides": "Ricorda: 1 cat tra i gruppi sui lati",
+ "Turn off": "Disattiva",
+ "Thank you for supporting an independent app.": "Grazie per sostenere un'app indipendente.",
+ "Loopkeeper backup": "Backup di Loopkeeper",
+ "Copy failed": "Copia non riuscita",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Gli strumenti con Pro si sbloccano con Loopkeeper Pro. Tutto il resto qui è gratis.",
- "{a} free patterns": "{a} schemi gratis",
- "Remember: ch 1 between clusters on the sides": "Ricorda: 1 cat tra i gruppi sui lati",
- "Turn off": "Disattiva"
+ ]
 };

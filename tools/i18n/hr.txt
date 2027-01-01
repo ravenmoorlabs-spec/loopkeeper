@@ -1621,3 +1621,10 @@ Prikaz
 Prevedi
 Promiješaj
 Opcije
+Alati označeni s Pro otključavaju se uz Loopkeeper Pro. Sve ostalo ovdje je besplatno.
+{a} besplatnih uzoraka
+Ne zaboravi: 1 lančić između grupa na stranama
+Isključi
+Hvala što podržavaš neovisnu aplikaciju.
+Sigurnosna kopija Loopkeepera
+Kopiranje nije uspjelo

@@ -4,14 +4,14 @@ import { allProjects, putProject, deleteProject, allPhotos, putPhotoRaw, allFile
 import { icon } from '../icons.js';
 import { esc, $, $$, toast, confirmSheet, sheet, timeAgo } from '../ui.js';
 import { isPro, proPlan, PLANS } from '../pro.js';
-import { LANGS, lang } from '../i18n.js';
+import { LANGS, lang, td } from '../i18n.js';
 import { isNative, N } from '../native.js';
 import { PLAY_URL } from '../rate.js';
 import { knockSupported, knockTest, knockAlive, knockDiag, knockTrace } from '../knock.js';
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.3.2';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 151;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 152;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {
@@ -65,7 +65,7 @@ export async function exportBackup(to = 'save') {
     // Android paylaşım menüsü .json kabul etmiyor; içerik aynı, uzantı .txt (geri yüklemede sorun olmaz)
     if (isNative && N) {
       let r;
-      try { r = await N.shareFiles({ files: [{ name: base + '.txt', type: 'text/plain', data: await toB64(blob) }], title: 'Loopkeeper backup' }); }
+      try { r = await N.shareFiles({ files: [{ name: base + '.txt', type: 'text/plain', data: await toB64(blob) }], title: td('Loopkeeper backup') }); }
       catch (e) { toast('Could not open the share menu'); return false; }
       if (r && r.chosen === false) { toast('Backup not sent'); return false; }
       if (r && r.chosen === true) return done('Backup sent');
@@ -75,7 +75,7 @@ export async function exportBackup(to = 'save') {
     }
     const file = new File([blob], base + '.txt', { type: 'text/plain' });
     if (navigator.canShare?.({ files: [file] })) {
-      try { await navigator.share({ files: [file], title: 'Loopkeeper backup' }); return done('Backup sent'); }
+      try { await navigator.share({ files: [file], title: td('Loopkeeper backup') }); return done('Backup sent'); }
       catch (e) { if (e.name === 'AbortError') { toast('Backup not sent'); return false; } }
     }
   }

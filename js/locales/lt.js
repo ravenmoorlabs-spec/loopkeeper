@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Versti",
  "Shuffle": "Maišyti",
  "Options": "Parinktys",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Įrankiai su žyma Pro atrakinami su Loopkeeper Pro. Visa kita čia nemokama.",
+ "{a} free patterns": "Nemokamų raštų: {a}",
+ "Remember: ch 1 between clusters on the sides": "Nepamirškite: šonuose 1 o. a. tarp grupių",
+ "Turn off": "Išjungti",
+ "Thank you for supporting an independent app.": "Ačiū, kad palaikai nepriklausomą programėlę.",
+ "Loopkeeper backup": "Loopkeeper atsarginė kopija",
+ "Copy failed": "Nepavyko nukopijuoti",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Įrankiai su žyma Pro atrakinami su Loopkeeper Pro. Visa kita čia nemokama.",
- "{a} free patterns": "Nemokamų raštų: {a}",
- "Remember: ch 1 between clusters on the sides": "Nepamirškite: šonuose 1 o. a. tarp grupių",
- "Turn off": "Išjungti"
+ ]
 };

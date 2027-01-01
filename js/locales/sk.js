@@ -1621,6 +1621,13 @@ export default {
  "Translate": "Preložiť",
  "Shuffle": "Zamiešať",
  "Options": "Možnosti",
+ "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Nástroje označené Pro odomknete s Loopkeeper Pro. Všetko ostatné je tu zadarmo.",
+ "{a} free patterns": "{a} návodov zadarmo",
+ "Remember: ch 1 between clusters on the sides": "Nezabudni: po stranách 1 ro medzi skupinkami",
+ "Turn off": "Vypnúť",
+ "Thank you for supporting an independent app.": "Ďakujeme, že podporuješ nezávislú aplikáciu.",
+ "Loopkeeper backup": "Záloha Loopkeeper",
+ "Copy failed": "Kopírovanie zlyhalo",
  "__sample": [
   "Cable-knit cardigan",
   "Granny square blanket",
@@ -1661,9 +1668,5 @@ export default {
   "Merino DK",
   "Cotton 4-ply",
   "Super Bulky"
- ],
- "Tools marked Pro unlock with Loopkeeper Pro. Everything else here is free.": "Nástroje označené Pro odomknete s Loopkeeper Pro. Všetko ostatné je tu zadarmo.",
- "{a} free patterns": "{a} návodov zadarmo",
- "Remember: ch 1 between clusters on the sides": "Nezabudni: po stranách 1 ro medzi skupinkami",
- "Turn off": "Vypnúť"
+ ]
 };
