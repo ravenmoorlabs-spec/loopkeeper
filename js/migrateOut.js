@@ -24,7 +24,8 @@ const N = C && typeof C.isNativePlatform === 'function' && C.isNativePlatform() 
 
 (async () => {
   // Tarayıcıda açıldıysa: taşınacak bir şey yok, normal uygulamaya git
-  if (!N) { location.replace('./index.html'); return; }
+  // Android uygulamasında köprü yoksa eski uygulamayı açma: yeni adrese dön (taşıma sonraki açılışta tekrar denenir)
+  if (!N) { location.replace(/LoopkeeperAndroid/.test(navigator.userAgent) ? NEW_APP : './index.html'); return; }
   let state = 'failed';
   try {
     const { state: s } = await N.migrationState();
