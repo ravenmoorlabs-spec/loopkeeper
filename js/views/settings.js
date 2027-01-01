@@ -11,7 +11,7 @@ import { knockSupported, knockTest, knockAlive, knockDiag, knockTrace } from '..
 import { cleanProject, cleanYarn, isDataUrl, IMAGE_TYPES, PATTERN_TYPES, isId, ownerOk } from '../sanitize.js';
 
 export const VERSION = '1.3.2';   // web için yedek; uygulamada gerçek sürüm telefondan okunur
-export const WEB_BUILD = 150;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
+export const WEB_BUILD = 151;   // sw.js'teki önbellek numarasıyla aynı tut: telefonda hangi güncellemenin yüklü olduğunu gösterir
 
 // Temayı uygular: 'system' | 'light' | 'dark'
 export function applyTheme(t = prefs.get('theme', 'system')) {

@@ -4,7 +4,7 @@
 //     Yeni sürüm arka planda indirilir, uygulama bir sonraki öne gelişte ona geçer.
 //   - Yazı tipleri: telefondaki kopya varsa onu kullan (hiç değişmezler).
 // Uygulamayı güncellediğinde sürüm numarasını 1 artır.
-const CACHE = 'loopkeeper-v150';
+const CACHE = 'loopkeeper-v151';
 const CORE = [
   './', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './css/app.css', './css/screens.css',
@@ -92,13 +92,15 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
     const hit = await c.match(req, { ignoreSearch: req.mode === 'navigate' });
-    if (hit) return hit;
+    // Yönlendirmeyle gelmiş bir kopya sayfa açılışında kullanılamaz (WebView ERR_FAILED verir): ağdan al
+    if (hit && !hit.redirected) return hit;
     try {
       const res = await fetch(req);
       if (res.ok && res.type === 'basic') c.put(req, res.clone());
       return res;
     } catch (err) {
-      return (await c.match('./index.html')) || Response.error();
+      const idx = await c.match('./index.html');
+      return (idx && !idx.redirected) ? idx : Response.error();
     }
   })());
 });
